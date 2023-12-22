@@ -1,4 +1,18 @@
 # Xenotypes
+**Blankind** - Blankinds require very little food, but this is compensated by their increased sleepiness. They don't experience nervous breakdowns, but they can't do any work at all. They do not age and grow very fast, and their health is very poor. The only thing for which they can be suitable is for experiments.
+
+**Mechakin** - Mechakins need a lot of food, can regrow lost limbs, have excellent armor, never experience a nervous breakdown, are immune to toxins, and have an innate mechlink. They are most often a sub-xenotype of the Blankinds and inherit many of their flaws from them. Most skills are practically not available to them and the best role for them is a combat mechanitor.
+
+**Throwex** - Throwex needs a lot of food, they move fast, have the ability to put out emergency fires, and can also produce mechapacks. They are very poorly suited for combat and will be quite useful as crafters, gardeners or ideological leaders. They cannot reproduce normally and have a special ability to do so.
+
+**Rogkind** - Rogkinds have gene that determine their strengths. Vitality, regeneration, psi abilities, hunger, etc. Their skills are largely fixed, for example, cooking is not their forte. They are not prone to disease, do not age, are vulnerable to the sun, are not tolerant of those who are different, and most importantly, they can reimplant their genes. They are also excellent fighters or psycasters.
+
+**Runeex** - Runeex require very little food but a lot of sleep, they have good immunity and can never be in danger of food poisoning. They move very slowly and are completely useless in combat. But they have the ability to summon and control golems, which completely neutralize the weaknesses of the xenotype.
+
+**Golemkind** - Golemkinds are very slow, eat very little, and can take a lot of damage. They are immune to most diseases, do not age, but have poor health regeneration and weak psi-sensitivity. Usually golemkinds are a sub-xenotype of Runeex, which rethinks the approach to controlling golems a bit.
+
+**Undead** - Undead have 7 genes that are always randomized. Their hunger, immunity, movement speed, regeneration and work efficiency are always random. Common to all representatives is incredible fragility, they are very vulnerable in battle. All this is compensated by their partial immortality. They can also reanimate the dead by turning them into their own kind.
+
 ## Blankind
 ![Blankind](https://steamuserimages-a.akamaihd.net/ugc/2143209976949333158/83A0C114E830764EE36FE51C37F983EE53B1D724/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false)
 ## Mechakin
