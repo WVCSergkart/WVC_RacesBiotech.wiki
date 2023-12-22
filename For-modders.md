@@ -17,13 +17,13 @@ Can have one of 4 values, each of which is responsible for how the xenotype will
 * Custom
 * CustomHybrid
 
-**Base **- applies only one of the xenotypes, depending on whether it is inherited or not.
+**Base** - applies only one of the xenotypes, depending on whether it is inherited or not.
 
-**Hybrid **- applies 2 xenotypes at once, necessarily of different heritability.
+**Hybrid** - applies 2 xenotypes at once, necessarily of different heritability.
 
-**Custom **- like Base only for custom xenotypes.
+**Custom** - like Base only for custom xenotypes.
 
-**CustomHybrid **- appropriately hybrid.
+**CustomHybrid** - appropriately hybrid.
 
 `<removeEndogenes>true</removeEndogenes>` and `<removeXenogenes>true</removeXenogenes>` - Responsible for whether genes will be removed before applying the xenotype.
 
