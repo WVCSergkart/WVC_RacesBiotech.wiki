@@ -1,6 +1,5 @@
-# WVC - XaG Wiki (Work In Progress)
-
-Welcome to the WVC - Xenotypes and Genes wiki!
+# WVC - XaG Wiki
+Welcome to the WVC - Xenotypes and Genes wiki! (Work In Progress)
 
 [Steam page](https://steamcommunity.com/sharedfiles/filedetails/?id=2886992038)
 
