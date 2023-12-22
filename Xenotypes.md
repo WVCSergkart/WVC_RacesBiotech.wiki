@@ -56,8 +56,6 @@ You also need modExtension:
 
 When added, a `WVC_XenotypesAndGenes_SubXenotypeShapeshifter` takes information about genes from the sub-xenotype. Removes unnecessary ones and adds necessary ones. But this only happens with endogens. Xenogens are added relative to the xenotype itself.
 
-This is how the Featherdust and Resurgent xenotypes were created. Screenshots can be found above.
-
 ```
   <XenotypeDef ParentName="WVC_XenotypesAndGenes_UndeadSubXenotypes_Base">
 	<defName>WVC_Featherdust</defName>
@@ -100,9 +98,7 @@ This is how the Featherdust and Resurgent xenotypes were created. Screenshots ca
 		<li>WVC_RandomMetabolism</li>
 		<li>WVC_RandomMoveSpeed</li>
 		<li>WVC_RandomPsychicAbility</li>
-		<!-- = -->
 		<li>StrongStomach</li>
-		<!-- <li>ToxResist_Total</li> -->
 		<li>WVC_MildGeneticInstability</li>
 		<li>WVC_AgeDebuff_Sterile</li>
 		<li>WVC_SkinColor_Undead</li>
@@ -111,10 +107,8 @@ This is how the Featherdust and Resurgent xenotypes were created. Screenshots ca
 	</removeGenes>
 	<!-- endogenes are always added to the germline of the main xenotype. -->
 	<endogenes>
-		<!-- <li>WVC_ToxResist_Total</li> -->
 		<li>WVC_FeatherSkin</li>
 		<li>WVC_BodySize_Small</li>
-		<!-- <li>WVC_SameBloodSameXenotype</li> -->
 		<li>WVC_Pain_Extra</li>
 		<li>WVC_Learning_SlowNoSkillDecay</li>
 		<li>Skin_SheerWhite</li>
@@ -137,9 +131,10 @@ This is how the Featherdust and Resurgent xenotypes were created. Screenshots ca
 		<li>WVC_Wings_FeatheredWings</li>
 		<li>WVC_FamilyByBlood_Dustogenic</li>
 		<li>WVC_Hands_Angel</li>
-		<!-- = -->
 		<li>Aggression_HyperAggressive</li>
 		<li>WVC_SlaveSuppression_Unruly</li>
 	</xenogenes>
   </WVC_XenotypesAndGenes.SubXenotypeDef>
 ```
+
+This is how the Featherdust and Resurgent xenotypes were created. Screenshots can be found above.
