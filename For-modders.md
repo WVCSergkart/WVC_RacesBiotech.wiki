@@ -27,7 +27,7 @@ Can have one of 4 values, each of which is responsible for how the xenotype will
 
 `<removeEndogenes>true</removeEndogenes>` and `<removeXenogenes>true</removeXenogenes>` - Responsible for whether genes will be removed before applying the xenotype.
 
-`<xenotypeDef>Baseliner</xenotypeDef>` - The xenotype that will be applied. For the hybrid type, you can choose only 1 of the two xenotypes. The second one is always random.
+`<xenotypeDef>Baseliner</xenotypeDef>` - The xenotype that will be applied. For the hybrid type, you can choose only 1 of the two xenotypes. The second one is always random. If not specified, a random one will be selected.
 
 ```
 <li Class="WVC_XenotypesAndGenes.CompProperties_UseEffect_XenotypeForcer">
