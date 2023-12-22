@@ -11,7 +11,7 @@ In total, the mod contains 4 types of possible xenotype serums. Basic, hybrid, c
 
 Whether a xenotype is considered suitable is affected by the modlist and game version. Please note that when you change the modlist or update the game, be sure to re-save custom xenotypes.
 
-There are also several additional serums with slightly different mechanics:
+_There are also several additional serums with slightly different mechanics:_
 
 **Gene restoration serum** - After using the serum, it removes from the user the effect associated with the reimplantation of genes.
 
