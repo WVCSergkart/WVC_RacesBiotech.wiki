@@ -1,4 +1,4 @@
-# Serums
+# Main
 In total, the mod contains 4 types of possible xenotype serums. Basic, hybrid, custom and hybrid custom.
 
 **Xenotype serum (_name_)** - This is a basic serum, it changes the xenotype in accordance with the one indicated in the name. If the xenotype is not inherited, then the germline is not overwritten and you can thus create a hybrid xenotype.
