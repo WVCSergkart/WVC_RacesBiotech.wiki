@@ -1,4 +1,4 @@
-# Xenotypes
+# Main
 **Blankind** - Blankinds require very little food, but this is compensated by their increased sleepiness. They don't experience nervous breakdowns, but they can't do any work at all. They do not age and grow very fast, and their health is very poor. The only thing for which they can be suitable is for experiments.
 
 **Mechakin** - Mechakins need a lot of food, can regrow lost limbs, have excellent armor, never experience a nervous breakdown, are immune to toxins, and have an innate mechlink. They are most often a sub-xenotype of the Blankinds and inherit many of their flaws from them. Most skills are practically not available to them and the best role for them is a combat mechanitor.
