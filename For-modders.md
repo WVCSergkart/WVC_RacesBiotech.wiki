@@ -1,5 +1,5 @@
 # `GeneExtension_General`
-## Basic
+## General
 ```
 <li Class="WVC_XenotypesAndGenes.GeneExtension_General">
 	<canBePredatorPrey>true</canBePredatorPrey>
