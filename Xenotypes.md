@@ -27,9 +27,9 @@
 ![Golemkind](https://steamuserimages-a.akamaihd.net/ugc/2307595172314338930/15C7EB8B63854EAF1EAB8643F3E18C00D5E0E070/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false)
 ## Undead
 ![Undead](https://steamuserimages-a.akamaihd.net/ugc/2143209976949339199/20C4ADAA8C055E23FD52538089DF542D0D4FBC23/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false)
-### Resurgent
+### [Resurgent](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki#resurgent)
 ![Resurgent](https://steamuserimages-a.akamaihd.net/ugc/2143209976949336956/CAA2BFDBB0D414543829CFC445D9210823F8136C/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false)
-### Featherdust
+### [Featherdust](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki#dustogenic)
 ![Featherdust](https://steamuserimages-a.akamaihd.net/ugc/2143209976949334271/033D49116D2502F51F1B67F2AFFA38C3C14C519D/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false)
-### Ashen
+### [Ashen](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki#scarifier)
 ![Ashen](https://steamuserimages-a.akamaihd.net/ugc/2306470541990281759/7A1EEFA77700B04EFB869DC48EB28E9D200FB8A4/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false)
