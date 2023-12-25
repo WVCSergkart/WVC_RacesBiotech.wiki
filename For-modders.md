@@ -36,6 +36,20 @@ For example, the "Perfect senescent" gene inherits immunity from the vanilla "Pe
 
 Currently inherited: `exclusionTags`, `makeImmuneTo`, `hediffGiversCannotGive`, `suppressedTraits`, `forcedTraits`, `conditionalStatAffecters`, `statFactors`, `statOffsets`, `symbolPack`.
 
+# `GeneExtension_Background`
+Allows you to set a custom background for genes. Bypasses the VEF hardcode.
+
+![Background1_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/4bce66d6-36fa-4dd3-ad1f-8241189cb93f)
+
+```
+<li Class="WVC_XenotypesAndGenes.GeneExtension_Background">
+	<backgroundPathEndogenes>WVC/UI/Genes/GeneBackground_Endogene</backgroundPathEndogenes>
+	<backgroundPathXenogenes>WVC/UI/Genes/GeneBackground_Xenogene</backgroundPathXenogenes>
+	<backgroundPathEndoArchite>WVC/UI/Genes/GeneBackground_ArchiteGene</backgroundPathEndoArchite>
+	<backgroundPathXenoArchite>WVC/UI/Genes/GeneBackground_XenoArchiteGene</backgroundPathXenoArchite>
+</li>
+```
+
 # Serums
 There are two variants of XenotypeForcer:
 
