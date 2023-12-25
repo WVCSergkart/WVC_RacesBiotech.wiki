@@ -77,7 +77,7 @@ And class: `Class="WVC_XenotypesAndGenes.SubXenotypeDef"`
 	<!-- If any genes need to be removed, they can be listed here. -->
 	<!-- The code is run in this order: double xenotype -> genes -> removeGenes -> endogenes -->
         <!-- removeGenes removes genes from the double xenotype -->
-        <!-- Please note that if a gene is in removeGenes, it cannot be added -->
+        <!-- Please note that if a gene is in removeGenes, it cannot be added to endogens -->
 	<removeGenes>
 		<li>WVC_RandomLearning</li>
 		<li>WVC_RandomHands</li>
