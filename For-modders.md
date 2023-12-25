@@ -66,7 +66,7 @@ From the vanilla double xenotype mechanics:
 And class: `Class="WVC_XenotypesAndGenes.SubXenotypeDef"`
 
 ```
-  <XenotypeDef ParentName="WVC_XenotypesAndGenes_UndeadSubXenotypes_Base" Class="WVC_XenotypesAndGenes.SubXenotypeDef">
+  <XenotypeDef Class="WVC_XenotypesAndGenes.SubXenotypeDef">
 	<defName>WVC_Featherdust</defName>
 	<label>featherdust</label>
 	<iconPath>WVC/UI/Mecha_Icons/Gene_DustAngel_v0</iconPath>
@@ -75,8 +75,9 @@ And class: `Class="WVC_XenotypesAndGenes.SubXenotypeDef"`
 	  <WVC_Undead>1.0</WVC_Undead>
         </doubleXenotypeChances>
 	<!-- If any genes need to be removed, they can be listed here. -->
-	<!-- The code is run in this order: genes -> removeGenes -> endogenes -->
-        <!--  removeGenes removes genes from the double xenotype. Please note that if a gene is in removeGenes, it cannot be added -->
+	<!-- The code is run in this order: double xenotype -> genes -> removeGenes -> endogenes -->
+        <!-- removeGenes removes genes from the double xenotype -->
+        <!-- Please note that if a gene is in removeGenes, it cannot be added -->
 	<removeGenes>
 		<li>WVC_RandomLearning</li>
 		<li>WVC_RandomHands</li>
