@@ -65,8 +65,6 @@ From the vanilla double xenotype mechanics:
 ```
 And class: `Class="WVC_XenotypesAndGenes.SubXenotypeDef"`
 
-When added, a `WVC_XenotypesAndGenes_SubXenotypeShapeshifter` takes information about genes from the sub-xenotype. Removes unnecessary ones and adds necessary ones. But this only happens with endogens. Xenogens are added relative to the xenotype itself.
-
 ```
   <XenotypeDef ParentName="WVC_XenotypesAndGenes_UndeadSubXenotypes_Base" Class="WVC_XenotypesAndGenes.SubXenotypeDef">
 	<defName>WVC_Featherdust</defName>
