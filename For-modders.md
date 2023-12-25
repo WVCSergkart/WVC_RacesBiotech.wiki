@@ -93,7 +93,7 @@ And class: `Class="WVC_XenotypesAndGenes.SubXenotypeDef"`
 		<li>Hair_Grayless</li>
 		<li>WVC_PatchSkin</li>
 	</removeGenes>
-	<!-- endogenes are always added to the germline of the main xenotype. -->
+	<!-- endogenes are always added to the germline -->
 	<endogenes>
 		<li>WVC_FeatherSkin</li>
 		<li>WVC_BodySize_Small</li>
