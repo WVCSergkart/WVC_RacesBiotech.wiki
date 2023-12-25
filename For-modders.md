@@ -63,53 +63,22 @@ From the vanilla double xenotype mechanics:
 	<WVC_Undead>1.0</WVC_Undead>
 </doubleXenotypeChances>
 ```
-And gene: `WVC_XenotypesAndGenes_SubXenotypeShapeshifter`
-
-You also need modExtension:
-```
-<modExtensions>
-	<li Class="WVC_XenotypesAndGenes.XenotypeExtension_XenotypeShapeShift">
-		<subXenotypeDef>WVC_DustAngel</subXenotypeDef>
-	</li>
-</modExtensions>
-```
+And class: `Class="WVC_XenotypesAndGenes.SubXenotypeDef"`
 
 When added, a `WVC_XenotypesAndGenes_SubXenotypeShapeshifter` takes information about genes from the sub-xenotype. Removes unnecessary ones and adds necessary ones. But this only happens with endogens. Xenogens are added relative to the xenotype itself.
 
 ```
-  <XenotypeDef ParentName="WVC_XenotypesAndGenes_UndeadSubXenotypes_Base">
+  <XenotypeDef ParentName="WVC_XenotypesAndGenes_UndeadSubXenotypes_Base" Class="WVC_XenotypesAndGenes.SubXenotypeDef">
 	<defName>WVC_Featherdust</defName>
-	<genes>
-		<li>WVC_Dustogenic</li>
-		<li>WVC_Dustogenic_WoundHealing</li>
-		<li>WVC_Dustogenic_Ageless</li>
-		<li>WVC_Dustogenic_Metabolism</li>
-		<li>WVC_Dustogenic_Blesslink</li>
-		<li>WVC_Dustogenic_AngelBeauty</li>
-		<li>WVC_Dustogenic_GeneticStability</li>
-		<li>WVC_Dustogenic_ImmaculateConception</li>
-		<li>WVC_Dustogenic_Clotting</li>
-		<li>WVC_Dustogenic_FeatherBlades</li>
-		<li>WVC_Wings_FeatheredWings</li>
-		<li>WVC_FamilyByBlood_Dustogenic</li>
-		<li>WVC_Hands_Angel</li>
-		<li>Aggression_HyperAggressive</li>
-		<li>WVC_SlaveSuppression_Unruly</li>
-		<!-- = -->
-		<li>WVC_XenotypesAndGenes_SubXenotypeShapeshifter</li>
-	</genes>
-	<modExtensions>
-		<li Class="WVC_XenotypesAndGenes.XenotypeExtension_XenotypeShapeShift">
-			<subXenotypeDef>WVC_DustAngel</subXenotypeDef>
-		</li>
-	</modExtensions>
-  </XenotypeDef>
-
-  <WVC_XenotypesAndGenes.SubXenotypeDef ParentName="WVC_XenotypesAndGenes_SubXenotypeDef_Undead">
-	<defName>WVC_DustAngel</defName>
+	<label>featherdust</label>
+	<iconPath>WVC/UI/Mecha_Icons/Gene_DustAngel_v0</iconPath>
 	<selectionWeight>0.7</selectionWeight>
+        <doubleXenotypeChances>
+	  <WVC_Undead>1.0</WVC_Undead>
+        </doubleXenotypeChances>
 	<!-- If any genes need to be removed, they can be listed here. -->
-	<!-- The code is run in this order: removeGenes -> endogenes -> xenogenes -->
+	<!-- The code is run in this order: genes -> removeGenes -> endogenes -->
+        <!--  removeGenes removes genes from the double xenotype. Please note that if a gene is in removeGenes, it cannot be added -->
 	<removeGenes>
 		<li>WVC_RandomLearning</li>
 		<li>WVC_RandomHands</li>
@@ -136,8 +105,8 @@ When added, a `WVC_XenotypesAndGenes_SubXenotypeShapeshifter` takes information 
 		<li>WVC_NaturalImmunity_PerfectImmunity</li>
 		<li>WVC_HeadBoneHorns</li>
 	</endogenes>
-	<!-- Xenogenes currently used for information only. -->
-	<xenogenes>
+	<!-- genes are always added to the xenogenes -->
+	<genes>
 		<li>WVC_Dustogenic</li>
 		<li>WVC_Dustogenic_WoundHealing</li>
 		<li>WVC_Dustogenic_Ageless</li>
@@ -153,8 +122,8 @@ When added, a `WVC_XenotypesAndGenes_SubXenotypeShapeshifter` takes information 
 		<li>WVC_Hands_Angel</li>
 		<li>Aggression_HyperAggressive</li>
 		<li>WVC_SlaveSuppression_Unruly</li>
-	</xenogenes>
-  </WVC_XenotypesAndGenes.SubXenotypeDef>
+	</genes>
+  </XenotypeDef>
 ```
 
 This is how the [Featherdust](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#featherdust) and [Resurgent](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#resurgent) xenotypes were created. Screenshots can be found above.
