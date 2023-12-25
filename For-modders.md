@@ -1,6 +1,5 @@
-# For modders
-## `GeneExtension_General`
-### Basic
+# `GeneExtension_General`
+## Basic
 ```
 <li Class="WVC_XenotypesAndGenes.GeneExtension_General">
 	<canBePredatorPrey>true</canBePredatorPrey>
@@ -19,7 +18,7 @@
 
 `<geneIsAngelBeauty>false</geneIsAngelBeauty>` - if `true` then all psi-sensitive pawns receive +500 opinions about gene carrier.
 
-### Gene stats inheritance
+## Gene stats inheritance
 Mod extension
 ```
 <li Class="WVC_XenotypesAndGenes.GeneExtension_General">
@@ -35,14 +34,14 @@ For example, the "Perfect senescent" gene inherits immunity from the vanilla "Pe
 
 Currently inherited: `exclusionTags`, `makeImmuneTo`, `hediffGiversCannotGive`, `suppressedTraits`, `forcedTraits`, `conditionalStatAffecters`, `statFactors`, `statOffsets`, `symbolPack`.
 
-## Serums
+# Serums
 There are two variants of XenotypeForcer:
 
 `CompProperties_UseEffect_XenotypeForcer `- Basic, in the mod it is used when generating serums.
 
 `CompProperties_UseEffect_XenotypeForcer_II `- Random, used only for a few serums.
 
-### Basic
+## Basic
 
 `<xenotypeForcerType>Base</xenotypeForcerType>`
 
@@ -73,7 +72,7 @@ Can have one of 4 values, each of which is responsible for how the xenotype will
 	<removeXenogenes>true</removeXenogenes>
 </li>
 ```
-### Random
+## Random
 
 `<xenotypeType>Base</xenotypeType>` - Type of xenotype, there are two of them. Basic and Archite.
 
@@ -88,7 +87,7 @@ Can have one of 4 values, each of which is responsible for how the xenotype will
 </li>
 ```
 
-## Sub-Xenotype
+# Sub-Xenotype
 Mechanics of hybrid sub-xenotypes.
 
 A hybrid xenotype is created from several things.
