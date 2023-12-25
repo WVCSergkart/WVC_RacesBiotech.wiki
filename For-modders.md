@@ -126,3 +126,19 @@ And class: `Class="WVC_XenotypesAndGenes.SubXenotypeDef"`
 ```
 
 This is how the [Featherdust](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#featherdust) and [Resurgent](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#resurgent) xenotypes were created. Screenshots can be found above.
+
+## Gene stats inheritance
+Mod extension
+```
+<li Class="WVC_XenotypesAndGenes.GeneExtension_General">
+	<inheritableGeneDefs>
+	  <li>PerfectImmunity</li>
+	  <li>DiseaseFree</li>
+	</inheritableGeneDefs>
+</li>
+```
+allows genes to inherit different stats from other genes.
+
+For example, the "Perfect senescent" gene inherits immunity from the vanilla "Perfect immunity" and "Non-senescent" genes.
+
+Currently inherited: `exclusionTags`, `makeImmuneTo`, `hediffGiversCannotGive`, `suppressedTraits`, `forcedTraits`, `conditionalStatAffecters`, `statFactors`, `statOffsets`, `symbolPack`.
