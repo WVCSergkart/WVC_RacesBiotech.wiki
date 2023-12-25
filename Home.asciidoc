@@ -10,3 +10,5 @@ Welcome to the WVC - Xenotypes and Genes wiki! (Work In Progress)
 ![Dustogenic](https://steamuserimages-a.akamaihd.net/ugc/2307595172343248891/E987CE52F0536C8CB22359285947BB35716535AD/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false)
 ### [Scarifier](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#ashen)
 ![Scarifier](https://steamuserimages-a.akamaihd.net/ugc/2306470541990283283/B1E7B1EA7062CD5AE41E483819A3254131576B2D/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false)
+
+image::https://steamuserimages-a.akamaihd.net/ugc/2306470541990283283/B1E7B1EA7062CD5AE41E483819A3254131576B2D/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false[Scarifier]
