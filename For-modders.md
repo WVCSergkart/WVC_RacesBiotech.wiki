@@ -108,6 +108,32 @@ Allows you to set a custom background for genes. Bypasses the VEF hardcode.
 </li>
 ```
 
+# `Gene_Spawner`
+Allows you to create a spawner gene for any item.
+```
+  <GeneDef>
+	<defName>SteelSpawner</defName>
+	<label>steel spawner</label>
+	<description>Spawn steel.</description>
+	<geneClass>WVC_XenotypesAndGenes.Gene_Spawner</geneClass>
+	<iconPath>WVC/UI/Genes/Gene_Spawner</iconPath>
+	<customEffectDescriptions>
+		<li>Spawns steel every (*DateTime)2-3 days(/DateTime).</li>
+		<li>Stack count increases or decreases relative to metabolism.</li>
+	</customEffectDescriptions>
+	<exclusionTags>
+	  <li>ResourceSpawner</li>
+	</exclusionTags>
+	<modExtensions>
+		<li Class="WVC_XenotypesAndGenes.GeneExtension_Spawner">
+			<thingDefToSpawn>Steel</thingDefToSpawn>
+			<stackCount>22</stackCount>
+			<spawnIntervalRange><min>120000</min><max>360000</max></spawnIntervalRange>
+		</li>
+	</modExtensions>
+  </GeneDef>
+```
+
 # Serums
 There are two variants of XenotypeForcer:
 
