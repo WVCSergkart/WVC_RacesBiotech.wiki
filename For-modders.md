@@ -1,15 +1,63 @@
-# `GeneExtension_General`
-## General
+# Compatibility Filter
+A special def that is needed for compatibility with other mods.
+
 ```
-<li Class="WVC_XenotypesAndGenes.GeneExtension_General">
-	<canBePredatorPrey>true</canBePredatorPrey>
-	<noSkillDecay>false</noSkillDecay>
-	<geneIsAngelBeauty>false</geneIsAngelBeauty>
-	<inheritableGeneDefs>
-	  <li>PerfectImmunity</li>
-	  <li>DiseaseFree</li>
-	</inheritableGeneDefs>
-</li>
+  <WVC_XenotypesAndGenes.XenotypesAndGenesListDef>
+	<defName>AnyDefName</defName>
+	<!-- Keywords that allow you to filter out defNames of xenotypes. -->
+	<!-- Xenotypes containing these words will not spawn in serums. Any string -->
+	<blackListedXenotypesForSerums>
+		<li>Baseliner</li>
+	</blackListedXenotypesForSerums>
+	<!-- List of xenotypes that can be in the resurrection serum. Any xenotype defs -->
+	<!-- It is combined with the usual list, it is only necessary to determine which of the prohibited xenotypes are allowed specifically for these purposes. -->
+	<whiteListedXenotypesForResurrectorSerums>
+		<!-- <li>WVC_Undead</li> -->
+	</whiteListedXenotypesForResurrectorSerums>
+	<!-- Xenotypes for xenotype filter. Needed to determine default xenotypes for serums. Any string -->
+	<!-- In addition to this filter, there are several more filtering stages.  -->
+	<!-- All of them are in C# code and cannot be changed via XML. However, this filter takes precedence. -->
+	<whiteListedXenotypesForFilter>
+		<!-- <li>Pigskin</li> -->
+	</whiteListedXenotypesForFilter>
+	<!-- Defs that can't use serums. Any defNames -->
+	<blackListedDefsForSerums>
+		<!-- <li>SuperNiftyChityHumanoidRace</li> -->
+	</blackListedDefsForSerums>
+	<!-- Genes with which pawns do not lose consciousness when using serums. Any gene defNames -->
+	<perfectCandidatesForSerums>
+		<!-- <li>WVC_MildGeneticInstability</li> -->
+	</perfectCandidatesForSerums>
+	<!-- Genes with which it is not possible to use the serum or wvc reimplanters. Any gene defNames -->
+	<nonCandidatesForSerums>
+		<!-- <li>WVC_GeneticStability</li> -->
+	</nonCandidatesForSerums>
+	<!-- Hediffs that prevent gene reimplantation. Needed as a measure of anti-bug. Any hediff defNames -->
+	<blackListedHediffDefForReimplanter>
+		<!-- <li>WVC_Dustogenic_DelayedReimplanter</li> -->
+	</blackListedHediffDefForReimplanter>
+	<!-- List of backstories that will not be overridden by the backstory changer. Required backstory defNames -->
+	<blackListedBackstoryForChanger>
+		<!-- <li>Colonist</li> -->
+	</blackListedBackstoryForChanger>
+	<!-- Undead gene does not work in the presence of these hediffs. Required hediff defNames -->
+	<hediffsThatPreventUndeadResurrection>
+		<!-- <li>ResurrectionSickness</li> -->
+	</hediffsThatPreventUndeadResurrection>
+	<!-- Words that should not be in the defName of Mechanoids. Used to random summon mechanoids. Required any string -->
+	<mechDefNameShouldNotContain>
+		<!-- <li>Zombie_</li> -->
+	</mechDefNameShouldNotContain>
+	<!-- Work only for WVC -XaG CompSpawnSubplant. Required thing defNames -->
+	<!-- WVC_XenotypesAndGenes.CompSpawnOnDeath_Subplants or WVC_XenotypesAndGenes.CompSpawnSubplantDuration -->
+	<plantsToNotOverwrite_SpawnSubplant>
+		<!-- <li>GauranlenTree</li> -->
+	</plantsToNotOverwrite_SpawnSubplant>
+	<!-- Ignored by shapeshifter mechanic. Required gene Types -->
+	<shapeShift_IgnoredGeneClasses>
+		<!-- <li>Gene_Spawner</li> -->
+	</shapeShift_IgnoredGeneClasses>
+  </WVC_XenotypesAndGenes.XenotypesAndGenesListDef>
 ```
 
 `<canBePredatorPrey>true</canBePredatorPrey>` - if `false`, then animals will not be able to hunt the carrier of the gene.
