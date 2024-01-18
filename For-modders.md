@@ -65,13 +65,10 @@ Mod extension
 ```
 <li Class="WVC_XenotypesAndGenes.GeneExtension_General">
 	<canBePredatorPrey>true</canBePredatorPrey>
-	<noSkillDecay>false</noSkillDecay>
 </li>
 ```
 
 `<canBePredatorPrey>true</canBePredatorPrey>` - if `false`, then animals will not be able to hunt the carrier of the gene.
-
-`<noSkillDecay>false</noSkillDecay>` - if `true`, then the carrier of the gene does not lose skills.
 
 ## Gene stats inheritance
 Mod extension
