@@ -131,6 +131,8 @@ Allows you to create a spawner gene for any item.
 # `Gene_Exoskin`
 Allows you to create a furskin gene with visible tattoos and a mask.
 
+Please note that the "Disable mecha/node/rune/stone(skin) graphic" option disables this mechanic.
+
 ```
   <modExtensions>
 	<li Class="WVC_XenotypesAndGenes.GeneExtension_Graphic">
@@ -141,11 +143,11 @@ Allows you to create a furskin gene with visible tattoos and a mask.
   </modExtensions>
 ```
 
-`furIsSkin `- If true, then the furskin will replace the pawn skin.
+`furIsSkin` - If true, then the furskin will replace the pawn skin.
 
-`furIsSkinWithHair `- If true, then the furskin will replace the pawn skin and use a mask. Red for skin color, green for hair color.
+`furIsSkinWithHair` - If true, then the furskin will replace the pawn skin and use a mask. Red for skin color, green for hair color.
 
-`furCanRot `- If true, then when the pawn rots the furskin will not disappear.
+`furCanRot` - If true, then when the pawn rots the furskin will not disappear.
 
 ```
   <GeneDef WVC_Tag="MechaAndNodeSkins_EasyPatch">
@@ -176,9 +178,9 @@ Allows you to create a furskin gene with visible tattoos and a mask.
 # Serums
 There are two variants of XenotypeForcer:
 
-`CompProperties_UseEffect_XenotypeForcer `- Basic, in the mod it is used when generating serums.
+`CompProperties_UseEffect_XenotypeForcer` - Basic, in the mod it is used when generating serums.
 
-`CompProperties_UseEffect_XenotypeForcer_II `- Random, used only for a few serums.
+`CompProperties_UseEffect_XenotypeForcer_II` - Random, used only for a few serums.
 
 ## Basic
 
