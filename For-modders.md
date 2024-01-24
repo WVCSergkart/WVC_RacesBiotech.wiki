@@ -128,6 +128,51 @@ Allows you to create a spawner gene for any item.
   </GeneDef>
 ```
 
+# `Gene_Exoskin`
+Allows you to create a furskin gene with visible tattoos and a mask.
+
+```
+  <modExtensions>
+	<li Class="WVC_XenotypesAndGenes.GeneExtension_Graphic">
+		<furIsSkin>true</furIsSkin>
+		<furIsSkinWithHair>false</furIsSkinWithHair>
+		<furCanRot>true</furCanRot>
+	</li>
+  </modExtensions>
+```
+
+`furIsSkin `- If true, then the furskin will replace the pawn skin.
+
+`furIsSkinWithHair `- If true, then the furskin will replace the pawn skin and use a mask. Red for skin color, green for hair color.
+
+`furCanRot `- If true, then when the pawn rots the furskin will not disappear.
+
+```
+  <GeneDef WVC_Tag="MechaAndNodeSkins_EasyPatch">
+	<defName>NewFurskin</defName>
+	<label>new furskin</label>
+	<geneClass>WVC_XenotypesAndGenes.Gene_Exoskin</geneClass>
+	<iconPath>WVC/UI/Genes/Gene_FurskinD_v0</iconPath>
+	<graphicData>
+	  <fur>WVC_MechaSkin</fur>
+	  <skinIsHairColor>false</skinIsHairColor>
+	  <tattoosVisible>true</tattoosVisible>
+	</graphicData>
+	<exclusionTags>
+	  <li>AG_Bodies</li>
+	  <li>Bodies</li>
+	  <li>Fur</li>
+	</exclusionTags>
+	<modExtensions>
+		<li Class="WVC_XenotypesAndGenes.GeneExtension_Graphic">
+			<furIsSkin>true</furIsSkin>
+			<furIsSkinWithHair>false</furIsSkinWithHair>
+			<furCanRot>true</furCanRot>
+		</li>
+	</modExtensions>
+  </GeneDef>
+```
+
 # Serums
 There are two variants of XenotypeForcer:
 
