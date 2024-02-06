@@ -20,22 +20,6 @@ A special def that is needed for compatibility with other mods.
 	<whiteListedXenotypesForFilter>
 		<!-- <li>Pigskin</li> -->
 	</whiteListedXenotypesForFilter>
-	<!-- Defs that can't use serums. Any defNames -->
-	<blackListedDefsForSerums>
-		<!-- <li>SuperNiftyChityHumanoidRace</li> -->
-	</blackListedDefsForSerums>
-	<!-- Genes with which pawns do not lose consciousness when using serums. Any gene defNames -->
-	<perfectCandidatesForSerums>
-		<!-- <li>WVC_MildGeneticInstability</li> -->
-	</perfectCandidatesForSerums>
-	<!-- Genes with which it is not possible to use the serum or wvc reimplanters. Any gene defNames -->
-	<nonCandidatesForSerums>
-		<!-- <li>WVC_GeneticStability</li> -->
-	</nonCandidatesForSerums>
-	<!-- Hediffs that prevent gene reimplantation. Needed as a measure of anti-bug. Any hediff defNames -->
-	<blackListedHediffDefForReimplanter>
-		<!-- <li>WVC_Dustogenic_DelayedReimplanter</li> -->
-	</blackListedHediffDefForReimplanter>
 	<!-- List of backstories that will not be overridden by the backstory changer. Required backstory defNames -->
 	<blackListedBackstoryForChanger>
 		<!-- <li>Colonist</li> -->
