@@ -1,9 +1,11 @@
 # Main
 In total, the mod contains 4 types of possible xenotype serums. Basic, hybrid, custom and hybrid custom.
 
-**Xenotype serum (_name_)** - This is a basic serum, it changes the xenotype in accordance with the one indicated in the name. If the xenotype is not inherited, then the germline is not overwritten and you can thus create a hybrid xenotype.
+**Basetype serum (_name_)** - This is a basic serum, it changes the xenotype in accordance with the one indicated in the name. If the xenotype is not inherited, then the germline is not overwritten and you can thus create a hybrid xenotype. Contains only non-archite xenotypes.
 
-**Hybrid serum (_name_)** - This is a hybrid serum, hybrid serum give 2 xenotypes, for germline and xeno respectively. The name indicates a guaranteed xenotype.
+**Ultratype serum (_name_)** - Same as basetype serum but for archite xenotypes.
+
+**Hybridtype serum (_name_ + _name_)** - This is a hybrid serum, hybrid serum give 2 xenotypes, for germline and xeno respectively. The name indicates a guaranteed xenotype.
 
 **Xenotype serum (custom)** - This is a custom serum that gives a random xenotype that you have created yourself. Note that if there is no suitable xenotype, then the base serum rule will be used.
 
@@ -18,6 +20,8 @@ _There are also several additional serums with slightly different mechanics:_
 **Xenotype nullifier serum** - Removes all genes and resets the xenotype to the baseliner.
 
 **Xenotype resurrector serum (any_xenotype)** - Resurrects a fresh human corpse and changes its xenotype. The xenotype is indicated in the name of the serum.
+
+![ShortMiniGuide](https://steamuserimages-a.akamaihd.net/ugc/2370651275652272742/0CC97300247FF87B6B6CF227D8A947FA4DCD4485/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false)
 
 ***
 
