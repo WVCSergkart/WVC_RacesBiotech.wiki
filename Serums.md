@@ -21,6 +21,8 @@ _There are also several additional serums with slightly different mechanics:_
 
 **Xenotype resurrector serum (any_xenotype)** - Resurrects a fresh human corpse and changes its xenotype. The xenotype is indicated in the name of the serum.
 
+## Basetype serum short guide
+
 ![ShortMiniGuide](https://steamuserimages-a.akamaihd.net/ugc/2370651275652272742/0CC97300247FF87B6B6CF227D8A947FA4DCD4485/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false)
 
 ***
