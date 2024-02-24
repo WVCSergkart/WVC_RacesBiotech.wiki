@@ -24,10 +24,6 @@ A special def that is needed for compatibility with other mods.
 	<blackListedBackstoryForChanger>
 		<!-- <li>Colonist</li> -->
 	</blackListedBackstoryForChanger>
-	<!-- Undead gene does not work in the presence of these hediffs. Required hediff defNames -->
-	<hediffsThatPreventUndeadResurrection>
-		<!-- <li>ResurrectionSickness</li> -->
-	</hediffsThatPreventUndeadResurrection>
 	<!-- Words that should not be in the defName of Mechanoids. Used to random summon mechanoids. Required any string -->
 	<mechDefNameShouldNotContain>
 		<!-- <li>Zombie_</li> -->
