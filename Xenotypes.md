@@ -1,5 +1,5 @@
 # Main
-**Blankind** - Blankinds require very little food, but this is compensated by their increased sleepiness. They don't experience nervous breakdowns, but they can't do any work at all. They do not age and grow very fast, and their health is very poor. The only thing for which they can be suitable is for experiments.
+**Blankind** - Blankinds require very little food, but this is compensated by their increased sleepiness. They don't experience nervous breakdowns, but they quickly lose all the experience in skills. They do not age and mature very quickly, and their wounds heal almost instantly. But their immunity is very weak and they can easily die from any disease.
 
 **Mechakin** - Mechakins can regrow lost limbs, never experience a nervous breakdown, are immune to toxins, and have an innate mechlink. They are most often a sub-xenotype of the Blankinds and inherit many of their flaws from them. Most skills are practically not available to them and the best role for them is a combat mechanitor.
 
@@ -12,6 +12,10 @@
 **Golemkind** - Golemkinds are very slow, eat very little, and can take a lot of damage. They are immune to most diseases, do not age, but have poor health regeneration and weak psi-sensitivity. Usually golemkinds are a sub-xenotype of Runeex, which rethinks the approach to controlling golems a bit.
 
 **Undead** - Undead have 7 genes that are always randomized. Their hunger, immunity, movement speed, regeneration and work efficiency are always random. Common to all representatives is incredible fragility, they are very vulnerable in battle. All this is compensated by their partial immortality. They can also reanimate the dead by turning them into their own kind.
+
+**Lilif** - Lilifs are ageless, psy-gifted, divinely beautiful, can communicate with the power of thought, never suffer from disease and learn the skills of exploring the memories of others. But their endless hemogen thirst, incredible fragility and genetic blindness makes them dependent. They cannot exist on their own and greatly need others, because those around them mean protection, food and knowledge.
+
+**Deadcat** - Deadcats are ageless, partially immortal, psy-gifted, can communicate with the power of thought, learn the skills of exploring the memories of others, and they don't need food at all. However, they completely lack immunity, do not regenerate wounds, and due to genetic instability, they can die at any time. They are dependent and cannot survive alone, without help of others they are weak and useless.
 
 ## Blankind
 ![Blankind](https://steamuserimages-a.akamaihd.net/ugc/2468606470811820706/0663F4ECBAE24A8BDA5C85D3488B092D0243C3D1/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false)
