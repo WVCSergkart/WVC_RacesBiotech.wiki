@@ -14,9 +14,9 @@
 **Undead** - Undead have 7 genes that are always randomized. Their hunger, immunity, movement speed, regeneration and work efficiency are always random. Common to all representatives is incredible fragility, they are very vulnerable in battle. All this is compensated by their partial immortality. They can also reanimate the dead by turning them into their own kind.
 
 ## Blankind
-![Blankind](https://steamuserimages-a.akamaihd.net/ugc/2143209976949333158/83A0C114E830764EE36FE51C37F983EE53B1D724/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false)
+![Blankind](https://steamuserimages-a.akamaihd.net/ugc/2468606470811820706/0663F4ECBAE24A8BDA5C85D3488B092D0243C3D1/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false)
 ## Mechakin
-![Mechakin](https://steamuserimages-a.akamaihd.net/ugc/2307595172314339240/D47D999F9996A2337099E5A2E9C2F9C6A9DACB87/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false)
+![Mechakin](https://steamuserimages-a.akamaihd.net/ugc/2468606470811824576/C91E15798F96982B1F40A578EC31E9C3C96FFD49/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false)
 ## Throwex
 ![Throwex](https://steamuserimages-a.akamaihd.net/ugc/2307595172314339918/59CBAA1ECED88A99F93CAC98AF535B5E203BC5FE/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false)
 ## Rogkind
@@ -33,3 +33,7 @@
 ![Featherdust](https://steamuserimages-a.akamaihd.net/ugc/2370651275627291599/F460130D6F35CA673ED368EFB9E064B9B1925058/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false)
 ### [Ashen](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki#scarifier)
 ![Ashen](https://steamuserimages-a.akamaihd.net/ugc/2306470541990281759/7A1EEFA77700B04EFB869DC48EB28E9D200FB8A4/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false)
+## Lilif
+![Lilif](https://steamuserimages-a.akamaihd.net/ugc/2468606470811823782/AEF7B32C331E991D95E1B98617DA07586A354489/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false)
+## Deadcat
+![Deadcat](https://steamuserimages-a.akamaihd.net/ugc/2468606470811821511/F004574D640699F5069AE0B04C3F5F3537C8615D/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false)
