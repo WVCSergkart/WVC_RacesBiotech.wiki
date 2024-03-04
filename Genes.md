@@ -35,3 +35,23 @@ Clones are considered the "children" of the original.
 Since the gene has rather specific mechanics, a special list of tested xenotypes has been added for it. This list contains xenotypes that have been tested in combination with this gene.
 
 However, in theory, all xenotypes should be fully compatible with this gene. The only xenotypes you should be careful with are those marked pink.
+
+# Undead
+![Gene_Undead_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/9b2db517-ce39-486b-97dc-6c1fbb12bc10)
+
+Undead - this gene allows the pawn to be resurrected in case of death. A pawn resurrected in this way is cured of all wounds and illnesses, and also restores lost limbs.
+
+The gene has 2 versions. One is classic, with an ability cooldown. And one without a cooldown, which always works until the pawn’s body is destroyed.
+
+The time until the pawn is resurrected can be found in the inspect panel. The pawn will be resurrected within 1-2 days. The time required for resurrection is longer for a gene without CD.
+
+By default, this gene only has an effect on the player's pawns. This can be changed in the mod settings.
+
+# Destined dead
+![Gene_DestinedDead_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/6935df69-9af0-453f-94a2-92bdabd7b650)
+
+Destined dead - this gene has reincarnation mechanics. When the carrier dies, a pawn inheriting the xenotype and genes of the deceased joins the settlement.
+
+This gene has a number of restrictions so as not to create absurdly illogical situations. For example, for the effect to work, the carrier must have at least ~54 chronological years, and also be an adult, according to the logic of the game.
+
+The pawn joins within 1-2 days. Information about whether the gene will work can be seen in the pawn's info card or in the pop-up description of the gene.
