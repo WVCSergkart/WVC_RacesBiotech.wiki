@@ -15,7 +15,7 @@ The coma effect can be “turned off” using a special serum. This has a perman
 The colors of xenotype icons are determined by the number of genes in these xenotypes.
 Gray - 0+, Green - 7+, Blue - 14+, Purple - 21+, Orange - 24+. Pink - xenotypes with non-standard classes (Standard xenotypes have the class XenotypeDef).
 
-Some genes and mechanics can remove the Shapeshifer gene, in which case the gene tries to revert itself back. By default, this only affects shapeshift via the menu; in the mod settings you can switch it to “undeletable” mode. In this mode, the gene will add itself back every time it is deleted (Please note that the gene inherits parameters after deletion only through the menu).
+Some genes and mechanics can remove the Shapeshifer gene, in which case the gene tries to add itself back. By default, this only affects shapeshift via the menu; in the mod settings you can switch it to “undeletable” mode. In this mode, the gene will add itself back every time it is deleted (Please note that the gene inherits parameters after deletion only through the menu).
 
 ### Shiftphobe trait
 Pawns with this trait cannot use the gene ability.
