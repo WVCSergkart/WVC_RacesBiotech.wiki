@@ -55,3 +55,10 @@ Destined dead - this gene has reincarnation mechanics. When the carrier dies, a 
 This gene has a number of restrictions so as not to create absurdly illogical situations. For example, for the effect to work, the carrier must have at least ~54 chronological years, and also be an adult, according to the logic of the game.
 
 The pawn joins within 1-2 days. Information about whether the gene will work can be seen in the pawn's info card or in the pop-up description of the gene.
+
+# Eternal hunger
+![Gene_EternalHunger_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/e50a3746-2678-4b4a-a8d6-1fa2995bbd09)
+
+Eternal hunger - this gene allows the pawn to obtain hemogen from any meat, but introduces a number of penalties. In addition to the most banal increase in hemogen consumption. This gene also reduces the host's hunger relative to the level of hemogen. However, this hunger only changes when the pawn is looking for meat; if there is no meat, the pawn will try to “snack” one of the colonists in the settlement.
+
+In case of a shortage of hemogen and meat, the pawn automatically uses the "Bloodfeeder" ability on a random pawn in the settlement.
