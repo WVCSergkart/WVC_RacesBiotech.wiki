@@ -62,3 +62,15 @@ The pawn joins within 1-2 days. Information about whether the gene will work can
 Eternal hunger - this gene allows the pawn to obtain hemogen from any meat, but introduces a number of penalties. In addition to the most banal increase in hemogen consumption. This gene also reduces the host's hunger relative to the level of hemogen. However, hunger only changes when the pawn is looking for meat; if there is no meat, the pawn will try to “snack” one of the colonists in the settlement.
 
 In case of a shortage of hemogen and meat, the pawn automatically uses the "Bloodfeeder" ability on a random pawn in the settlement.
+
+# Scarifier
+![Gene_Scarifier_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/f5b14f27-4db5-4d1c-a1b8-41cf2dcb7dcb)
+
+Scarifier - This gene adds scars to the pawn from time to time. The part of the body on which the scar will be applied is chosen randomly, and all scars created by this gene have no pain effect. The limit on the number of scars a gene can create depends on certain genes. For example, the shapeshifter gene reduces the number of scars.
+
+This gene requires the Ideology DLC.
+
+## Aptitude
+![Gene_Scarifier_Aptitude_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/32d95db9-6b4c-4673-8e59-96b8606972bc)
+
+Scarifier aptitude genes - These archite genes reduce skills by 6 and increase the number of scars by 1. The main feature of these aptitude genes is a decrease in complexity by 3.
