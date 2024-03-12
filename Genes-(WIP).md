@@ -1,4 +1,4 @@
-# Main (WIP)
+# Main
 The mod contains more than 400 genes. From very simple to quite complex with new mechanics.
 
 # Shapeshifter
