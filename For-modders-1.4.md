@@ -281,4 +281,4 @@ And class: `Class="WVC_XenotypesAndGenes.SubXenotypeDef"`
   </XenotypeDef>
 ```
 
-This is how the [Featherdust](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#featherdust) and [Resurgent](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#resurgent) xenotypes were created. Screenshots can be found above.
+This is how the [Featherdust](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes-(WIP)#featherdust) and [Resurgent](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes-(WIP)#resurgent) xenotypes were created. Screenshots can be found above.
