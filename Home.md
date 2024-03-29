@@ -7,6 +7,7 @@ Welcome to the Xenotypes and Genes wiki! (Work In Progress)
 
 ## Main
 ### [Resurgent](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes-(WIP)#resurgent)
+1.4:
 ![Resurgent](https://steamuserimages-a.akamaihd.net/ugc/2307595172342655794/92ECCF54721ADD6C3326B5C4451E53B10DB71B10/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false)
 ### [Dustogenic](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes-(WIP)#featherdust)
 ![Dustogenic](https://steamuserimages-a.akamaihd.net/ugc/2307595172343248891/E987CE52F0536C8CB22359285947BB35716535AD/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false)
