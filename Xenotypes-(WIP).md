@@ -32,6 +32,7 @@
 ## Undead
 ![Undead](https://steamuserimages-a.akamaihd.net/ugc/2143209976949339199/20C4ADAA8C055E23FD52538089DF542D0D4FBC23/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false)
 ### [Resurgent](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki#resurgent)
+1.4:
 ![Resurgent](https://steamuserimages-a.akamaihd.net/ugc/2143209976949336956/CAA2BFDBB0D414543829CFC445D9210823F8136C/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false)
 ### [Featherdust](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki#dustogenic)
 ![Featherdust](https://steamuserimages-a.akamaihd.net/ugc/2468606470811822422/745BEA46B486E0F4A85D495C06F3E4E7BF0C5625/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false)
