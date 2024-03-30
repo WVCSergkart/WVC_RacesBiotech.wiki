@@ -1,6 +1,21 @@
 # Main
 The mod contains more than 400 genes. From very simple to quite complex with new mechanics.
 
+Information about genes is only for the current version of the game (1.5), for earlier versions everything can be very different.
+
+# Thrall master and Thrall
+![Gene_Thralls_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/2fa439dd-d2c3-4d66-aa0e-58406e9c3033)
+
+The mechanic is called Thralls. Thralls are specific xenotypes with strict limitations and their own strengths and weaknesses. Thralls are created from corpses using the "Thrall master" gene, the player can raise an unlimited number of thralls, but their lifespan is limited to 15 days, to prolong it, thralls must regularly absorb the resurgent cells of resurgent pawns.
+
+The thrall limit is calculated based on the "Cellsfeed" ability, the number of resurgent pawns and the number of resurgent cells restored per day for the pawns.
+
+![Gene_Thralls_GizmoTip_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/8fe6b31a-511c-4f19-b424-ef325a2521c3)
+
+Please note that the limit only approximately shows the recommended number of active thralls; if resurgent cells are spent on pawn abilities, then there may not be enough for thralls.
+
+![Gene_Thralls_Gizmo_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/a7397a5c-5784-435c-ad8e-31e931bc552b)
+
 # Shapeshifter
 ![Gene_Shapeshifter_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/f89e608c-6b4f-4a6f-ab77-f73cd67c8221)
 
