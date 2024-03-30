@@ -17,6 +17,8 @@
 
 **Deadcat** - Deadcats are ageless, partially immortal, psy-gifted, can communicate with the power of thought, learn the skills of exploring the memories of others, and they don't need food at all. However, they completely lack immunity, do not regenerate wounds, and due to genetic instability, they can die at any time. They are dependent and cannot survive alone, without help of others they are weak and useless.
 
+_All xenotypes are very rare, and are almost never found in factions._
+
 ## Blankind
 ![Blankind](https://steamuserimages-a.akamaihd.net/ugc/2468606470811820706/0663F4ECBAE24A8BDA5C85D3488B092D0243C3D1/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false)
 ## Mechakin
