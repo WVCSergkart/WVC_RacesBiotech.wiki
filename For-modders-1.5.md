@@ -284,8 +284,8 @@ New types of thralls can be easily added via ThrallDef.
   <WVC_XenotypesAndGenes.ThrallDef>
 	<defName>NewThrall</defName>
 	<label>thrall</label>
-	<description>FirstDesc.</description>
-	<generalDesc>SecondDesc</generalDesc>
+	<description>Information specifically about this thrall.</description>
+	<generalDesc>General information about thralls.</generalDesc>
 	<xenotypeIconDef>WVC_Thrall_x1c</xenotypeIconDef>
 	<genes>
 		<li>WVC_GauntSkin</li>
