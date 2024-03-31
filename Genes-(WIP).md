@@ -21,7 +21,7 @@ Thralls can inherit some of the master's genes.
 
 For example, if a master has the archite gene "Undead", then his thralls will also receive this gene.
 
-![Gene_Thralls_MasterGenesExample_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/c0d3c885-4755-4b4b-a5e3-86b22db60cd7)
+![Gene_Thralls_MasterGenesExample_v1](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/319d1e25-2106-4cf4-9d0c-6ddb534c67c2)
 
 # Shapeshifter
 ![Gene_Shapeshifter_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/f89e608c-6b4f-4a6f-ab77-f73cd67c8221)
