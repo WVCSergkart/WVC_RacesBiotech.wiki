@@ -87,7 +87,7 @@ Eternal hunger - this gene allows the pawn to obtain hemogen from any meat, but 
 
 In case of a shortage of hemogen and meat, the pawn automatically uses the "Bloodfeeder" ability on a random pawn in the settlement.
 
-# Scarifier
+# Scarifier (WIP)
 ![Gene_Scarifier_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/f5b14f27-4db5-4d1c-a1b8-41cf2dcb7dcb)
 
 Scarifier - This gene adds scars to the pawn from time to time. The part of the body on which the scar will be applied is chosen randomly, and all scars created by this gene have no pain effect. The limit on the number of scars a gene can create depends on certain genes. For example, the shapeshifter gene reduces the number of scars.
@@ -98,3 +98,22 @@ This gene requires the Ideology DLC.
 ![Gene_Scarifier_Aptitude_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/32d95db9-6b4c-4673-8e59-96b8606972bc)
 
 Scarifier aptitude genes - These archite genes reduce skills by 6 and increase the number of scars by 1. The main feature of these aptitude genes is a decrease in complexity by 3.
+
+# Resurgent (WIP)
+![Gene_Resurgent_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/15699821-a47b-46e5-91eb-b8fa4b2f3bfd)
+
+The "Resurgent" gene gives the pawn a supply that is used passively or actively by other genes. Resurgent cells cannot be replenished; they accumulate on their own.
+
+![Gene_Resurgent_Genes_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/94ff13b4-a8da-426e-81ec-55312ca8b7ed)
+
+Resurgent cells are also used to prolong the life of Thralls.
+
+## Resurgent healing
+![Gene_Resurgent_Healing_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/5e9d6f15-32ee-4ed8-b4de-4e1eb54ac452)
+
+At some intervals, it restores a missing body part or heals a scar. Spends 22 cells per trigger.
+
+## Resurgent clotting
+![Gene_Resurgent_Clotting_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/82bb070f-d567-4512-9c90-47f9282117f9)
+
+Approximately every game hour (1500 ticks), treat all pawn wounds. Each wound costs 1 resurgent cell.
