@@ -3,6 +3,8 @@ Welcome to the Xenotypes and Genes wiki! (Work In Progress)
 
 [Steam page](https://steamcommunity.com/sharedfiles/filedetails/?id=2886992038)
 
+1.4:
+
 ![MainGenesInfoPage1_v0](https://steamuserimages-a.akamaihd.net/ugc/2306470541995091010/5C4696F3D99C30E5FDA58FA3BA52253243B04503/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false)
 
 ## Main
