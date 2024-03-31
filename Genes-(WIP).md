@@ -8,6 +8,8 @@ Information about genes is only for the current version of the game (1.5), for e
 
 The mechanic is called Thralls. Thralls are specific xenotypes with strict limitations and their own strengths and weaknesses. Thralls are created from corpses using the "Thrall master" gene, the player can raise an unlimited number of thralls, but their lifespan is limited to 15 days, to prolong it, thralls must regularly absorb the resurgent cells of resurgent pawns.
 
+Thralls cannot communicate with other pawns. But they can have an ideology and their death will be counted as the full death of the colonist.
+
 The thrall limit is calculated based on the "Cellsfeed" ability, the number of resurgent pawns and the number of resurgent cells restored per day for the pawns.
 
 ![Gene_Thralls_GizmoTip_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/8fe6b31a-511c-4f19-b424-ef325a2521c3)
