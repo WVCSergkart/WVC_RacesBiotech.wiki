@@ -272,7 +272,7 @@ And class: `Class="WVC_XenotypesAndGenes.SubXenotypeDef"`
   </XenotypeDef>
 ```
 
-This is how the [Featherdust](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#featherdust) and [Resurgent](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#resurgent) xenotypes were created. Screenshots can be found above.
+This is how the [Featherdust](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes-(WIP)#featherdust) and [Resurgent](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes-(WIP)#resurgent) xenotypes were created. Screenshots can be found above.
 
 # ThrallDef
 
@@ -284,8 +284,8 @@ New types of thralls can be easily added via ThrallDef.
   <WVC_XenotypesAndGenes.ThrallDef>
 	<defName>NewThrall</defName>
 	<label>thrall</label>
-	<description>An ordinary thrall with its own strengths and weaknesses.</description>
-	<generalDesc>In general thralls are rare xenohumans with a set of genes that does not fall into any known xenotype. Thralls are created from fresh corpses and usually cannot exist without the support of a master, since their genetic instabilization inevitably leads to death.</generalDesc>
+	<description>FirstDesc.</description>
+	<generalDesc>SecondDesc</generalDesc>
 	<xenotypeIconDef>WVC_Thrall_x1c</xenotypeIconDef>
 	<genes>
 		<li>WVC_GauntSkin</li>
