@@ -16,6 +16,13 @@ Please note that the limit only approximately shows the recommended number of ac
 
 ![Gene_Thralls_Gizmo_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/a7397a5c-5784-435c-ad8e-31e931bc552b)
 
+## Inheritance of genes
+Thralls can inherit some of the master's genes.
+
+For example, if a master has the archite gene "Undead", then his thralls will also receive this gene.
+
+![Gene_Thralls_MasterGenesExample_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/c0d3c885-4755-4b4b-a5e3-86b22db60cd7)
+
 # Shapeshifter
 ![Gene_Shapeshifter_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/f89e608c-6b4f-4a6f-ab77-f73cd67c8221)
 
