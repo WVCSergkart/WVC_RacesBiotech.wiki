@@ -8,6 +8,8 @@ Information about genes is only for the current version of the game (1.5), for e
 
 The mechanic is called Thralls. Thralls are specific xenotypes with strict limitations and their own strengths and weaknesses. Thralls are created from corpses using the "Thrall master" gene, the player can raise an unlimited number of thralls, but their lifespan is limited to 15 days, to prolong it, thralls must regularly absorb the resurgent cells of resurgent pawns.
 
+![Gene_Thralls_InterfaceTab_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/fbe41b28-c87b-4f87-be47-acb840e26d2b)
+
 Thralls cannot communicate with other pawns. But they can have an ideology and their death will be counted as the full death of the colonist.
 
 The thrall limit is calculated based on the "Cellsfeed" ability, the number of resurgent pawns and the number of resurgent cells restored per day for the pawns.
@@ -24,6 +26,11 @@ Thralls can inherit some of the master's genes.
 For example, if a master has the archite gene "Undead", then his thralls will also receive this gene.
 
 ![Gene_Thralls_MasterGenesExample_v1](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/319d1e25-2106-4cf4-9d0c-6ddb534c67c2)
+
+## Anomaly DLC
+The gene has support for the Anomaly DLC, which allows the player to create ghouls using the thrall maker ability.
+
+Ghouls created in this way have significantly increased hunger, but greatly increased strength.
 
 # Shapeshifter
 ![Gene_Shapeshifter_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/f89e608c-6b4f-4a6f-ab77-f73cd67c8221)
