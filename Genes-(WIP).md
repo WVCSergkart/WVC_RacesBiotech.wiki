@@ -20,6 +20,10 @@ Please note that the limit only approximately shows the recommended number of ac
 
 ![Gene_Thralls_Gizmo_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/a7397a5c-5784-435c-ad8e-31e931bc552b)
 
+The process leading to the death of thralls is called instabilization. The time to instabilization can be tracked in the info panel at the bottom left. If the corresponding option is enabled in the mod settings.
+
+![Gene_Thralls_InstabilityInfo_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/abdfe62c-9159-464b-9e73-26833ebfd4f3)
+
 ## Inheritance of genes
 Thralls can inherit some of the master's genes.
 
@@ -28,9 +32,11 @@ For example, if a master has the archite gene "Undead", then his thralls will al
 ![Gene_Thralls_MasterGenesExample_v1](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/319d1e25-2106-4cf4-9d0c-6ddb534c67c2)
 
 ## Anomaly DLC
-The gene has support for the Anomaly DLC, which allows the player to create ghouls using the thrall maker ability.
+The thrall master gene has support for the Anomaly DLC, which allows the player to create ghouls using the thrall maker ability.
 
 Ghouls created in this way have significantly increased hunger, but greatly increased strength.
+
+Also, instead of dying, when instabilized, thralls turn into ghouls.
 
 # Shapeshifter
 ![Gene_Shapeshifter_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/f89e608c-6b4f-4a6f-ab77-f73cd67c8221)
