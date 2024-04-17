@@ -66,6 +66,8 @@ Sandycat is a xenotype of cat-people vampires.
 
 The main mechanic of this xenotype is [bloodeater](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#bloodeater). Pawns with this xenotype must regularly bloodfeed on non-hemogenic pawns, since they cannot eat food.
 
+The second most important mechanic for cats is [Thralls](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#thrall-master-and-thrall). They can raise the dead and use them as livestock, workers, and warriors.
+
 The xenotype spreads with the help of a special [implanter gene](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#implanter-fangs), with some chance of turning the victims of the gene carrier into their own kind.
 
 Sandycats also cannot tolerate low temperatures; heat is necessary for their survival.
