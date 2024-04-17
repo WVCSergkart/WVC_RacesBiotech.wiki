@@ -139,7 +139,7 @@ In total, the mod contains 8 genes based on this mechanics.
 ## Genetic stability
 Stability genes are removes the xenogerm reimplantation hediffs from the carrier. For example genes regrowing.
 
-The average frequency of operation is 2-5 days. The frequency of the effect varies from gene to gene and can be less frequent or more frequent. Also, in addition to the frequency of activation of stability genes, some additional parameters differ. For example, scarifier affects the number of scars of the scarifier gene, and resurgent replenishes resurgent cells.
+The average frequency is 2-5 days. The frequency of the effect varies from gene to gene and can be less frequent or more frequent. Also, in addition to the frequency of activation of stability genes, some additional parameters differ. For example, scarifier affects the number of scars of the scarifier gene, and resurgent replenishes resurgent cells.
 
 ## Genetic instability
 Instability genes, on the contrary, impose these hediffs or even kill the carrier.
