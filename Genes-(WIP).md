@@ -137,7 +137,7 @@ Approximately every game hour (1500 ticks), treat all pawn wounds. Each wound co
 In total, the mod contains 8 genes based on this mechanics.
 
 ## Genetic stability
-Stability genes are removed from the carrier hediffs that are associated with xenogerm reimplantation. For example genes regrowing.
+Stability genes are removes the xenogerm reimplantation hediffs from the carrier. For example genes regrowing.
 
 The average frequency of operation is 2-5 days. The frequency of the effect varies from gene to gene and can be less frequent or more frequent. Also, in addition to the frequency of activation of stability genes, some additional parameters differ. For example, scarifier affects the number of scars of the scarifier gene, and resurgent replenishes resurgent cells.
 
