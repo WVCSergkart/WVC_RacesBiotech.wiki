@@ -1,5 +1,5 @@
 # Main
-Information about xenotypes is supplemented relative to the latest version of the game and the latest github version of the mod and may differ from the steam version.
+Information about xenotypes is updated relative to the latest version of the game and the latest github version of the mod and may differ from the steam version.
 
 # Xenotypes (Old Desc)
 **Blankind** - Blankinds require very little food, but this is compensated by their increased sleepiness. They don't experience nervous breakdowns, but they quickly lose all the experience in skills. They do not age and mature very quickly, and their wounds heal almost instantly. But their immunity is very weak and they can easily die from any disease.
