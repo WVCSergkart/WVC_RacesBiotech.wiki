@@ -147,3 +147,39 @@ Instability genes, on the contrary, impose these hediffs or even kill the carrie
 ![Gene_Thralls_InstabilityInfo_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/abdfe62c-9159-464b-9e73-26833ebfd4f3)
 
 The effect of these genes can be delayed using a special serum. For some genes there are alternative methods of delay, for example the [Thrall](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#thrall-master-and-thrall) gene.
+
+# Bloodeater
+![Gene_Bloodeater_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/eb4bdb89-fa41-4dc4-bc0d-b8bf7946fa91)
+
+The bloodeater gene completely changes the mechanics of how a pawn eats. Pawns with this gene get food poisoning when they eat food, but gain significantly more nutrition when using the bloodfeed ability.
+
+Thus, bloodeaters are forced to regularly bite non-hemogenic pawns in order to survive.
+
+Please note: Pawns with this gene automatically use the bloodfeed ability when hungry. But the ban on food must be imposed manually, since in some cases, instead of bloodfeeding, the pawn may try to eat as usual.
+
+# Gene implanters
+![Gene_Implanters_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/ece25dae-1760-4197-a7c6-6aea6216f122)
+
+Gene implanters allow you to copy carrier genes and implant them into a chosen target. In general, the mechanics are almost completely similar to vanilla with a few exceptions.
+
+For example in types. In total, the mod contains 6 types of implanters. 3 standard ones, one each for endo and xeno genes, and which does both. + 3 more for implantation into a corpse, called post-implanters. Post-implanters first resurrect the target and then implant genes into it.
+
+For example in mechanics. Gene implantation resulting in the death of the owner of the genes in the vanilla game removes only a set of xenogenes. Implanters from the mod remove all genes, regardless of the type of implanter.
+
+Implanters also have 2 variations. Archite and natural, respectively. The main difference in terms of heritability is that the Archite version makes the pawn sterile.
+
+## Implanter fangs
+![Gene_ImplanterFangs_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/361057b9-3bf0-4b0f-b3f6-6441b11f32c5)
+
+Imlanter fangs - this gene complements the mechanics of the bloodfeed ability with the mechanics of gene implantation.
+
+Thus, when a gene carrier bites someone, there is a chance that all the carrier's genes will be implanted into the victim.
+
+The chance is calculated as follows: 0.03 * ImmunityGainSpeed (target)
+
+Pawns with zero immunity will be guaranteed to be turned.
+
+Also, in addition to immunity, there are several other factors that can interfere with implantation.
+
+For example. Pawns that are not human (this is determined by the vanilla tag and testing for android genes) are not affected by the gene's effect, even if the gene carrier can bite them.
+Also, the gene effect will not work if the carrier’s genes are regrowing.
