@@ -1,4 +1,7 @@
 # Main
+Information about xenotypes is supplemented relative to the latest version of the game and the latest github version of the mod and may differ from the steam version.
+
+# Xenotypes
 **Blankind** - Blankinds require very little food, but this is compensated by their increased sleepiness. They don't experience nervous breakdowns, but they quickly lose all the experience in skills. They do not age and mature very quickly, and their wounds heal almost instantly. But their immunity is very weak and they can easily die from any disease.
 
 **Mechakin** - Mechakins can regrow lost limbs, never experience a nervous breakdown, are immune to toxins, and have an innate mechlink. They are most often a sub-xenotype of the Blankinds and inherit many of their flaws from them. Most skills are practically not available to them and the best role for them is a combat mechanitor.
@@ -33,9 +36,21 @@ _All xenotypes are very rare, and are almost never found in factions._
 ![Golemkind](https://steamuserimages-a.akamaihd.net/ugc/2307595172314338930/15C7EB8B63854EAF1EAB8643F3E18C00D5E0E070/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false)
 ## Undead
 ![Undead](https://steamuserimages-a.akamaihd.net/ugc/2143209976949339199/20C4ADAA8C055E23FD52538089DF542D0D4FBC23/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false)
-### [Resurgent](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki#resurgent)
-1.4:
-![Resurgent](https://steamuserimages-a.akamaihd.net/ugc/2143209976949336956/CAA2BFDBB0D414543829CFC445D9210823F8136C/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false)
+### Resurgent
+![Xenotype_Resurgent_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/42390d10-97e5-469c-a6fb-f52396782fb6)
+
+Resurgent - Is a hybrid xenotype of the undead xenotype and contains a number of its genes.
+
+This xenotype is based on the mechanics of [resurgent cells](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#resurgent-wip) and the difficulty of playing with this xenotype directly depends on the level of resurgent cells of the pawn.
+
+Hunger, fatigue and bleeding depend on the level of cells. The more cells, the less the pawn eats and sleeps.
+
+Resurgent cells are replenished automatically and are spent either on special xenotype abilities (such as clotting wounds) or other effects, such as supporting [Thralls](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#thrall-master-and-thrall).
+
+[Thralls](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#thrall-master-and-thrall) are the main mechanic of this xenotype, with the help of it the player can raise the dead, thus creating workers or warriors for the colony.
+
+Since this xenotype is inherited from the undead xenotype, it also has a number of randomized genes that can either complicate or simplify the game.
+
 ### [Featherdust](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki#dustogenic)
 ![Featherdust](https://steamuserimages-a.akamaihd.net/ugc/2468606470811822422/745BEA46B486E0F4A85D495C06F3E4E7BF0C5625/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false)
 ### [Ashen](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki#scarifier)
