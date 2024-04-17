@@ -130,3 +130,20 @@ At some intervals, it restores a missing body part or heals a scar. Spends 22 ce
 ![Gene_Resurgent_Clotting_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/82bb070f-d567-4512-9c90-47f9282117f9)
 
 Approximately every game hour (1500 ticks), treat all pawn wounds. Each wound costs 1 resurgent cell.
+
+# Genetic (in)stability
+![Gene_GeneticStability_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/35054247-6499-42da-9f58-dba267ffe4ee)
+
+In total, the mod contains 8 genes based on this mechanics.
+
+## Genetic stability
+Stability genes are removed from the carrier hediffs that are associated with xenogerm reimplantation. For example genes regrowing.
+
+The average frequency of operation is 2-5 days. The frequency of the effect varies from gene to gene and can be less frequent or more frequent. Also, in addition to the frequency of activation of stability genes, some additional parameters differ. For example, scarifier affects the number of scars of the scarifier gene, and resurgent replenishes resurgent cells.
+
+## Genetic instability
+Instability genes, on the contrary, impose these hediffs or even kill the carrier.
+
+![Gene_Thralls_InstabilityInfo_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/abdfe62c-9159-464b-9e73-26833ebfd4f3)
+
+The effect of these genes can be delayed using a special serum. For some genes there are alternative methods of delay, for example the [Thrall](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#thrall-master-and-thrall) gene.
