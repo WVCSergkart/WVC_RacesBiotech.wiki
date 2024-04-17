@@ -1,7 +1,7 @@
 # Main
 The mod contains more than 400 genes. From very simple to quite complex with new mechanics.
 
-Information about genes is only for the current version of the game (1.5), for earlier versions everything can be very different.
+Information about genes is updated relative to the latest version of the game and the latest github version of the mod and may differ from the steam version.
 
 # Thrall master and Thrall
 ![Gene_Thralls_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/2fa439dd-d2c3-4d66-aa0e-58406e9c3033)
