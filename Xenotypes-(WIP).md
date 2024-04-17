@@ -22,19 +22,19 @@ Information about xenotypes is updated relative to the latest version of the gam
 
 _All xenotypes are very rare, and are almost never found in factions._
 
-# Blankind
+# Blankind (Old Desc)
 ![Blankind](https://steamuserimages-a.akamaihd.net/ugc/2468606470811820706/0663F4ECBAE24A8BDA5C85D3488B092D0243C3D1/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false)
-# Mechakin
+# Mechakin (Old Desc)
 ![Mechakin](https://steamuserimages-a.akamaihd.net/ugc/2468606470811824576/C91E15798F96982B1F40A578EC31E9C3C96FFD49/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false)
-# Throwex
+# Throwex (Old Desc)
 ![Throwex](https://steamuserimages-a.akamaihd.net/ugc/2307595172314339918/59CBAA1ECED88A99F93CAC98AF535B5E203BC5FE/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false)
-# Rogkind
+# Rogkind (Old Desc)
 ![Rogkind](https://steamuserimages-a.akamaihd.net/ugc/2143209976949337504/3654AF14957F00215C582FEF8E5B8D753EB38BC3/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false)
-# Runeex
+# Runeex (Old Desc)
 ![Runeex](https://steamuserimages-a.akamaihd.net/ugc/2307595172314339551/F067433AB438ECAE39A401061EBA2CFF4D890E46/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false)
-# Golemkind
+# Golemkind (Old Desc)
 ![Golemkind](https://steamuserimages-a.akamaihd.net/ugc/2307595172314338930/15C7EB8B63854EAF1EAB8643F3E18C00D5E0E070/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false)
-# Undead
+# Undead (Old Desc)
 ![Undead](https://steamuserimages-a.akamaihd.net/ugc/2143209976949339199/20C4ADAA8C055E23FD52538089DF542D0D4FBC23/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false)
 ## Resurgent
 ![Xenotype_Resurgent_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/42390d10-97e5-469c-a6fb-f52396782fb6)
@@ -51,13 +51,13 @@ Resurgent cells are replenished automatically and are spent either on special xe
 
 Since this xenotype is inherited from the undead xenotype, it also has a number of randomized genes that can either complicate or simplify the game.
 
-## [Featherdust](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki#dustogenic)
+## [Featherdust](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki#dustogenic) (Old Desc)
 ![Featherdust](https://steamuserimages-a.akamaihd.net/ugc/2468606470811822422/745BEA46B486E0F4A85D495C06F3E4E7BF0C5625/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false)
-## [Ashen](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki#scarifier)
+## [Ashen](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki#scarifier) (Old Desc)
 ![Ashen](https://steamuserimages-a.akamaihd.net/ugc/2306470541990281759/7A1EEFA77700B04EFB869DC48EB28E9D200FB8A4/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false)
-# Lilif
+# Lilif (Old Desc)
 ![Lilif](https://steamuserimages-a.akamaihd.net/ugc/2468606470811823782/AEF7B32C331E991D95E1B98617DA07586A354489/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false)
-# Deadcat
+# Deadcat (Old Desc)
 ![Deadcat](https://steamuserimages-a.akamaihd.net/ugc/2468606470811821511/F004574D640699F5069AE0B04C3F5F3537C8615D/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false)
 # Sandycat
 ![Xenotype_Sandycat_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/58084cd4-cf80-426a-a3b6-8b682a53ed4a)
