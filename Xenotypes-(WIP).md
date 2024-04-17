@@ -59,3 +59,15 @@ Since this xenotype is inherited from the undead xenotype, it also has a number 
 ![Lilif](https://steamuserimages-a.akamaihd.net/ugc/2468606470811823782/AEF7B32C331E991D95E1B98617DA07586A354489/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false)
 # Deadcat
 ![Deadcat](https://steamuserimages-a.akamaihd.net/ugc/2468606470811821511/F004574D640699F5069AE0B04C3F5F3537C8615D/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false)
+# Sandycat
+![Xenotype_Sandycat_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/58084cd4-cf80-426a-a3b6-8b682a53ed4a)
+
+Sandycat is a xenotype of cat-people vampires.
+
+The main mechanic of this xenotype is [bloodeater](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#bloodeater). Pawns with this xenotype must regularly bloodfeed on non-hemogenic pawns, since they cannot eat food.
+
+The xenotype spreads with the help of a special [implanter gene](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#implanter-fangs), with some chance of turning the victims of the gene carrier into their own kind.
+
+Sandycats also cannot tolerate low temperatures; heat is necessary for their survival.
+
+This is a rather difficult xenotype to play. Since, in addition to the unusual requirement for the temperature range, there is the need for “unusual food”. To feed one cat, it is recommended to keep at least 2 non-hemogenic pawns.
