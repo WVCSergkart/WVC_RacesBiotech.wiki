@@ -183,3 +183,28 @@ Also, in addition to immunity, there are several other factors that can interfer
 
 For example. Pawns that are not human (this is determined by the vanilla tag and testing for android genes) are not affected by the gene's effect, even if the gene carrier can bite them.
 Also, the gene effect will not work if the carrier’s genes are regrowing.
+
+# Wings and similar
+![Gene_WingsAndBoys_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/a84e4b6b-ed76-468e-b275-2589ac4e4785)
+
+The mod has several genes that allow pawns to ignore movement cost.
+
+All of these genes have a switch that allows you to turn movement cost ignore on or off.
+
+So there is support for the Pathfinding Framework, which significantly improves pathfinding.
+
+# Psyfeeder
+![Gene_Psyfeeder_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/51b3dad0-1068-4848-91da-7a19f0d68358)
+
+Allows the pawn to automatically replenish hemogen without consuming hemogen packs.
+
+The effect of the gene is the same as using the vanilla Bloodfeed ability. This gene literally casts the ability from a distance. But this gene DOES NOT ALLOW you to use bloodfeed manually at a distance.
+
+# Blood harvester
+![Gene_BloodHarvester_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/95d39e50-f822-4b7f-9b9f-f87c260c170e)
+
+This gene allows you to automatically collect hemogen from pawns in the colony.
+
+All non-hemogenic pawns will spawn one hemogen pack every few days. The effect of losing blood is the same as using the bloodfeed ability.
+
+Does not affect quest pawns or pawns with blood loss.
