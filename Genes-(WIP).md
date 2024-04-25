@@ -129,6 +129,23 @@ The tree takes into account the genes of all pawns (colonists) on the map and re
 
 The tree does not spawn on its own, but it can be planted. The seed of this tree can be found in the quest, but with a very low chance.
 
+# Stone mechlink (Golems (Mechanoids))
+![Gene_StoneMechlink_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/f4e14b88-4249-4069-8372-8f8093d1ea77)
+
+This gene adds a mechlink to the pawn, but also gives access to golem mechanics.
+
+Briefly about golems - these are mechanoids that require very little bandwidth for control, but in return they require golembond, which can be increased by shrines (royalty) or with the help of ideology.
+
+They require significantly more energy, but they replenish their charge very quickly in shutdown state (+96% per day).
+
+Also, golems cannot be resurrected or gestated in gestators like vanilla mechanoids, but they are summoned for free using the gene.
+
+Even though golems are a tribal version of mechanoids, they still require energy. They are designed for more micromanaged gameplay.
+
+It is very important to use groups of golems in turns, let one accumulate a charge while the others are working, otherwise they may all be left without energy.
+
+At a later stage of the game, with mech-chargers and vanilla mechanoids, golems still remain relevant. They can be used as a cheap fighting force, and rotating groups of them becomes unnecessary.
+
 # Eternal hunger
 ![Gene_EternalHunger_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/e50a3746-2678-4b4a-a8d6-1fa2995bbd09)
 
