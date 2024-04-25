@@ -264,3 +264,14 @@ The normal ageless gene makes the pawn young if the gene was added to the germli
 Rejuvenating ageless genes, they make the pawn young if they were simply added to the pawn, but they also gradually rejuvenate the pawn if it has somehow “outgrown” the age limit.
 
 To determine the limit for rejuvenation, the vanilla method of “requesting the adult stage” of a pawn is used. And may differ for different races.
+
+# Exoskins (Furskins) and similar
+![Gene_Exoskins_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/23798cc2-286b-4a14-ace0-ca62a0ff54cf)
+
+As in the vanilla game, these genes replace the body and head of the pawn.
+
+![FurskinsMiniScreen_GeneralInfo_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/e2cc4bf1-6489-45ea-923f-da93af2af4bb)
+
+But they have a number of important differences. Vanilla furskin is applied as an additional texture on top of the body, which introduces a number of serious restrictions (For example, tattoos are located under the skin, they cannot be made visible without serious intervention in the code).
+
+Furskins from mod, without exception, replace the texture of the body, so there are no phantom lines peeking out from under the body, and tattoos are located on the skin, and not under it.
