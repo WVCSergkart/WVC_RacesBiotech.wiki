@@ -140,9 +140,13 @@ They require significantly more energy, but they replenish their charge very qui
 
 Also, golems cannot be resurrected or gestated in gestators like vanilla mechanoids, but they are summoned for free using the gene.
 
+![Gene_StoneMechlink_GizmoInfoB_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/0f4a551c-a9f7-47e8-9bdf-b8cb217c0820)
+
 Even though golems are a tribal version of mechanoids, they still require energy. They are designed for more micromanaged gameplay.
 
 It is very important to use groups of golems in turns, let one accumulate a charge while the others are working, otherwise they may all be left without energy.
+
+![Gene_StoneMechlink_GizmoGroupsInfo_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/d8cd3c97-bf96-48ab-b14a-7b0f19973701)
 
 At a later stage of the game, with mech-chargers and vanilla mechanoids, golems still remain relevant. They can be used as a cheap fighting force, and rotating groups of them becomes unnecessary.
 
