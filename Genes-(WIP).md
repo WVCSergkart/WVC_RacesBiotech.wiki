@@ -93,6 +93,40 @@ This gene has a number of restrictions so as not to create absurdly illogical si
 
 The pawn joins within 1-2 days. Information about whether the gene will work can be seen in the pawn's info card or in the pop-up description of the gene.
 
+# Xenotype gestator
+![Gene_XenotypeGestator_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/f22603d8-0a77-4963-beb8-c38489c031a5)
+
+Xenotype gestator allows the pawn to gestate any xenotype present in the game, including xenotypes from other mods.
+(With the exception of custom xenotypes, they are not considered xenotypes at all by game logic.)
+
+But this ability has a number of limitations. A pawn can only gestate xenotypes with which it matches genetically by 40% (Adjustable in settings).
+
+The period spent on gestation depends directly on the complexity of the selected xenotype. After gestation, it takes some time to recover. The duration of the cooldown also depends on the complexity of the selected xenotype.
+
+![Gene_XenotypeGestator_MenuB_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/68c566e2-89e3-4c90-b871-1b535e49b121)
+
+If the xenotype is xenogenic and has an inherited germline xenotype, then the vanilla rule is applied and the xenotype will be double with the chance specified in xml.
+
+The color of the xenotype icon depends on the number of genes.
+
+This gene also has synergy with the shapeshifter gene, allowing the owner to gestate any xenotypes, bypassing the matching rule.
+
+## Gestator
+The mod also contains a simpler version of the gestator. This gene simply copies the owner's set of genes.
+
+Since this gestator works directly with a set of genes, it supports custom xenotypes.
+
+## Xeno-tree
+The xenotype gestator has a version in the form of not a gene, but a tree.
+
+![Xeno_Tree_Screen_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/c0eb47c3-75a7-4244-96a1-d07e75506a8b)
+
+In general, the mechanics of the tree are exactly the same as those of the gestator, but there are a number of differences.
+
+The tree takes into account the genes of all pawns (colonists) on the map and relative to their gene sets allows you to select a xenotype.
+
+The tree does not spawn on its own, but it can be planted. The seed of this tree can be found in the quest, but with a very low chance.
+
 # Eternal hunger
 ![Gene_EternalHunger_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/e50a3746-2678-4b4a-a8d6-1fa2995bbd09)
 
@@ -208,3 +242,23 @@ This gene allows you to automatically collect hemogen from pawns in the colony.
 All non-hemogenic pawns will spawn one hemogen pack every few days. The effect of losing blood is the same as using the bloodfeed ability.
 
 Does not affect quest pawns or pawns with blood loss.
+
+# Photosynthetic metabolism
+![Gene_DustMetabol_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/11e6fa1e-b26b-46ed-9d86-8ee833774a6d)
+
+Passively replenishes the pawn's hunger bar.
+
+The effect only works when the pawn is in sunlight and only when the pawn is not wearing clothes.
+
+Nudist clothing is not considered clothing.
+
+# Ageless
+![Gene_Ageless_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/74c18b44-7a88-4d85-af40-00ae68a4df31)
+
+The mod contains several types of ageless gene. From a simple one that duplicates vanilla ageless without archites, to versions with rejuvenation mechanics.
+
+The normal ageless gene makes the pawn young if the gene was added to the germline. (The mod has a patch that adds the same mechanics to the vanilla gene.) And like the vanilla gene, it does not allow the pawn to age.
+
+Rejuvenating ageless genes, they make the pawn young if they were simply added to the pawn, but they also gradually rejuvenate the pawn if it has somehow “outgrown” the age limit.
+
+To determine the limit for rejuvenation, the vanilla method of “requesting the adult stage” of a pawn is used. And may differ for different races.
