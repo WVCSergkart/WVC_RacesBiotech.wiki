@@ -248,7 +248,7 @@ The mod has several genes that allow pawns to ignore movement cost.
 
 All of these genes have a switch that allows you to turn movement cost ignore on or off.
 
-So there is support for the Pathfinding Framework, which significantly improves pathfinding.
+So there is support for the Pathfinding Framework, which significantly improves pathfinding with this genes.
 
 # Psyfeeder
 ![Gene_Psyfeeder_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/51b3dad0-1068-4848-91da-7a19f0d68358)
