@@ -51,8 +51,25 @@ Resurgent cells are replenished automatically and are spent either on special xe
 
 Since this xenotype is inherited from the undead xenotype, it also has a number of randomized genes that can either complicate or simplify the game.
 
-## [Featherdust](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki#dustogenic) (Old Desc)
-![Featherdust](https://steamuserimages-a.akamaihd.net/ugc/2468606470811822422/745BEA46B486E0F4A85D495C06F3E4E7BF0C5625/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false)
+## Featherdust
+![Xenotype_Featherdust_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/65290be3-a14c-4d8f-b969-57d93dbc1391)
+
+**Featherdust** - Is a hybrid xenotype of the undead xenotype and contains a number of its genes.
+
+This xenotype is based on the mechanics of [dustogenic genes](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#dustogenic). And the main difficulty of this xenotype is feeding.
+
+Pawns with this xenotype receive almost no nutrients from regular food; they definitely require dustogenic food. Total debuff from all genes for food efficiency of 80%.
+
+However, to compensate for the debuff, they also have a gene that allows them to obtain the [necessary nutrients from the sun](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#photosynthetic-metabolism).
+
+The genes of this xenotype completely protect the owner from diseases, and the mechanics of the [undead](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#undead) gene guarantee additional attempts in case of unsuccessful outcomes.
+
+The xenotype also has the [destined dead](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#destined-dead) gene, which with some chance (Default 8%) in the event of the death of a pawn, will spawn its copy.
+
+The last major and important mechanic of this xenotype is the [false mechlink](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#false-mechlink) gene. With the help of this gene, the colony can quickly be replenished with useful (or not so useful) mechanoids.
+
+This xenotype is not intended as a challenge and the difficulty of playing with this xenotype directly depends on the starting conditions. Its main idea is a heroic playthrough with one pawn that will get a second chance, if it fails, again and again, and continue its story.
+
 ## [Ashen](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki#scarifier) (Old Desc)
 ![Ashen](https://steamuserimages-a.akamaihd.net/ugc/2306470541990281759/7A1EEFA77700B04EFB869DC48EB28E9D200FB8A4/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false)
 # Lilif (Old Desc)
