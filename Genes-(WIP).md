@@ -285,7 +285,7 @@ Also, in addition to immunity, there are several other factors that can interfer
 For example. Pawns that are not human (this is determined by the vanilla tag and testing for android genes) are not affected by the gene's effect, even if the gene carrier can bite them.
 Also, the gene effect will not work if the carrier’s genes are regrowing.
 
-# Wings and similar
+# Wings, Levitation and similar
 ![Gene_WingsAndBoys_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/a84e4b6b-ed76-468e-b275-2589ac4e4785)
 
 The mod has several genes that allow pawns to ignore movement cost.
