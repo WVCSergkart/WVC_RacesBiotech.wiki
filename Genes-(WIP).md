@@ -86,7 +86,7 @@ The time until the pawn is resurrected can be found in the inspect panel. The pa
 
 By default, this gene only has an effect on the player's pawns. This can be changed in the mod settings.
 
-# Destined dead
+## Destined dead
 ![Gene_DestinedDead_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/6935df69-9af0-453f-94a2-92bdabd7b650)
 
 Destined dead - this gene has reincarnation mechanics. When the carrier dies, a pawn inheriting the xenotype and genes of the deceased joins the settlement.
@@ -178,7 +178,16 @@ Despite the fact that mechanoids cannot be resurrected by the carrier of the gen
 
 This gene is not intended to give the player an additional challenge, since due to the fact that the mechanoids are selected randomly, the game can become very easy if you are lucky enough.
 
-# Eternal hunger
+# Bloodeater
+![Gene_Bloodeater_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/eb4bdb89-fa41-4dc4-bc0d-b8bf7946fa91)
+
+The bloodeater gene completely changes the mechanics of how a pawn eats. Pawns with this gene get food poisoning when they eat food, but gain significantly more nutrition when using the bloodfeed ability.
+
+Thus, bloodeaters are forced to regularly bite non-hemogenic pawns in order to survive.
+
+Please note: Pawns with this gene automatically use the bloodfeed ability when hungry. But the ban on food must be imposed manually, since in some cases, instead of bloodfeeding, the pawn may try to eat as usual.
+
+## Eternal hunger
 ![Gene_EternalHunger_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/e50a3746-2678-4b4a-a8d6-1fa2995bbd09)
 
 Eternal hunger - this gene allows the pawn to obtain hemogen from any meat, but introduces a number of penalties. In addition to the most banal increase in hemogen consumption. This gene also reduces the host's hunger relative to the level of hemogen. However, hunger only changes when the pawn is looking for meat; if there is no meat, the pawn will try to “snack” one of the colonists in the settlement.
@@ -232,15 +241,6 @@ Instability genes, on the contrary, impose these hediffs or even kill the carrie
 ![Gene_Thralls_InstabilityInfo_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/abdfe62c-9159-464b-9e73-26833ebfd4f3)
 
 The effect of these genes can be delayed using a special serum. For some genes there are alternative methods of delay, for example the [Thrall](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#thrall-master-and-thrall) gene.
-
-# Bloodeater
-![Gene_Bloodeater_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/eb4bdb89-fa41-4dc4-bc0d-b8bf7946fa91)
-
-The bloodeater gene completely changes the mechanics of how a pawn eats. Pawns with this gene get food poisoning when they eat food, but gain significantly more nutrition when using the bloodfeed ability.
-
-Thus, bloodeaters are forced to regularly bite non-hemogenic pawns in order to survive.
-
-Please note: Pawns with this gene automatically use the bloodfeed ability when hungry. But the ban on food must be imposed manually, since in some cases, instead of bloodfeeding, the pawn may try to eat as usual.
 
 # Gene implanters
 ![Gene_Implanters_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/ece25dae-1760-4197-a7c6-6aea6216f122)
