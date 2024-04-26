@@ -294,7 +294,30 @@ All of these genes have a switch that allows you to turn movement cost ignore on
 
 So there is support for the Pathfinding Framework, which significantly improves pathfinding with this genes.
 
-# Photosynthetic metabolism
+# Stomachs and Metabolism
+The mod adds several stomach genes that slightly change or complement the mechanics of hunger.
+
+For example, [bloodeater](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#bloodeater) also falls into this category, but its mechanics go beyond just the stomach.
+
+## Dead stomach
+![Gene_DeadStomach_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/ce55bb57-6576-44ae-8ffd-333fd99c8267)
+
+A dead stomach makes hunger almost unnecessary. It consistently replenishes your hunger bar by 10% every 900 ticks.
+
+This allows the pawn to get rid of hunger in a standard situation where the pawn's hunger rate is within 300%, but higher hunger can "win" the fight for the hunger bar.
+
+The main idea of this gene is to turn off the pawn's hunger without breaking the vanilla hunger mechanics.
+
+## Super stomach
+![Gene_SuperStomach_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/905ea719-17be-46b0-bd7e-9a80b65edd2c)
+
+This stomach allows the pawn to be guaranteed to be fed with any number of ingestable things.
+
+It is worth emphasizing what exactly is ingestable, not just food. The pawn completely restores the hunger bar when trigger any ingest. And what kind of situations these will be directly depends on the number of player mods.
+
+If someone decides that using the toilet should trigger ingest, then the pawn can restore hunger with radioactive water from the toilet.
+
+## Photosynthetic metabolism
 ![Gene_DustMetabol_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/11e6fa1e-b26b-46ed-9d86-8ee833774a6d)
 
 Passively replenishes the pawn's hunger bar.
