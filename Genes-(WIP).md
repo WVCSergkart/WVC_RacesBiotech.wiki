@@ -194,6 +194,22 @@ Eternal hunger - this gene allows the pawn to obtain hemogen from any meat, but 
 
 In case of a shortage of hemogen and meat, the pawn automatically uses the "Bloodfeeder" ability on a random pawn in the settlement.
 
+## Psyfeeder
+![Gene_Psyfeeder_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/51b3dad0-1068-4848-91da-7a19f0d68358)
+
+Allows the pawn to automatically replenish hemogen without consuming hemogen packs.
+
+The effect of the gene is the same as using the vanilla Bloodfeed ability. This gene literally casts the ability from a distance. But this gene DOES NOT ALLOW you to use bloodfeed manually at a distance.
+
+## Blood harvester
+![Gene_BloodHarvester_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/95d39e50-f822-4b7f-9b9f-f87c260c170e)
+
+This gene allows you to automatically collect hemogen from pawns in the colony.
+
+All non-hemogenic pawns will spawn one hemogen pack every few days. The effect of losing blood is the same as using the bloodfeed ability.
+
+Does not affect quest pawns or pawns with blood loss.
+
 # Scarifier (WIP)
 ![Gene_Scarifier_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/f5b14f27-4db5-4d1c-a1b8-41cf2dcb7dcb)
 
@@ -277,22 +293,6 @@ The mod has several genes that allow pawns to ignore movement cost.
 All of these genes have a switch that allows you to turn movement cost ignore on or off.
 
 So there is support for the Pathfinding Framework, which significantly improves pathfinding with this genes.
-
-# Psyfeeder
-![Gene_Psyfeeder_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/51b3dad0-1068-4848-91da-7a19f0d68358)
-
-Allows the pawn to automatically replenish hemogen without consuming hemogen packs.
-
-The effect of the gene is the same as using the vanilla Bloodfeed ability. This gene literally casts the ability from a distance. But this gene DOES NOT ALLOW you to use bloodfeed manually at a distance.
-
-# Blood harvester
-![Gene_BloodHarvester_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/95d39e50-f822-4b7f-9b9f-f87c260c170e)
-
-This gene allows you to automatically collect hemogen from pawns in the colony.
-
-All non-hemogenic pawns will spawn one hemogen pack every few days. The effect of losing blood is the same as using the bloodfeed ability.
-
-Does not affect quest pawns or pawns with blood loss.
 
 # Photosynthetic metabolism
 ![Gene_DustMetabol_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/11e6fa1e-b26b-46ed-9d86-8ee833774a6d)
