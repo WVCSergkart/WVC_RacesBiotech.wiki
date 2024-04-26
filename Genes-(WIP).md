@@ -190,6 +190,29 @@ Despite the fact that mechanoids cannot be resurrected by the carrier of the gen
 
 This gene is not intended to give the player an additional challenge, since due to the fact that the mechanoids are selected randomly, the game can become very easy if you are lucky enough.
 
+# Psylinks
+![Gene_Psylink_Natural_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/8ab373d7-d315-4fc3-a548-f14724c2f5b9)
+
+The mod has several variants of the psylink gene.
+
+The natural version of the gene simply gives the pawn a permanent psylink.
+
+Just like with a mechlink, a psylink is not removed from a pawn when the gene is deleted. This is also due to the fact that psylink does not have safe remove triggers, and its removal can lead to unexpected bugs.
+
+## Archite psylink
+![Gene_Psylink_Archite_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/23a64cee-4c43-4c88-9d48-37ef6da78b9f)
+
+Archite psylink, unlike natural ones, passively replenishes the pawn's psyfocus. Thanks to this, a psycaster with this gene does not need to spend the whole day in meditation.
+
+The amount of psyfocus restored depends on the level of psylink.
+
+With the VPE mod, this also allows the psycaster to passively level up.
+
+## Blood psylink (Hemogenic)
+![Gene_Psylink_Blood_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/9bd10cb6-cbbb-451a-8dea-17245f739997)
+
+Blood psylink is a hemogenic version of archite psylink. It works in much the same way, but also greatly increases hemogenic thirst.
+
 # Bloodeater
 ![Gene_Bloodeater_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/eb4bdb89-fa41-4dc4-bc0d-b8bf7946fa91)
 
