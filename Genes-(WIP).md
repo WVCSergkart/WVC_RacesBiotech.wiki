@@ -5,6 +5,18 @@ Information about genes is updated relative to the latest version of the game an
 
 (At the moment, the order of gene information is determined relative to the complexity of the mechanics. In the future it will be changed to alphabetical.)
 
+## DLC compatibility and support
+The mod has full support for all released DLCs up to the Anomaly.
+
+All genes were created and designed taking into account the DLC and should not have any logical or technical conflicts with them.
+
+The mod also has a built-in auto-patcher for the Anomaly. Genes that should not work with mutants are automatically blacklisted.
+
+## Perfomance impact
+All genes have been created with a priority on minimal impact on performance, modification of vanilla code using harmony is kept to a minimum, and most functions using harmony can be disabled in the mod settings.
+
+Thanks to this, genes do not affect tps if pawns do not have them. And even if the pawns have them, they are as perfomance friendly as possible.
+
 # Thrall master and Thrall
 ![Gene_Thralls_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/2fa439dd-d2c3-4d66-aa0e-58406e9c3033)
 
@@ -284,6 +296,23 @@ Also, in addition to immunity, there are several other factors that can interfer
 
 For example. Pawns that are not human (this is determined by the vanilla tag and testing for android genes) are not affected by the gene's effect, even if the gene carrier can bite them.
 Also, the gene effect will not work if the carrier’s genes are regrowing.
+
+# Telepath
+![Gene_Telepath_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/c3b521a9-438b-45b3-bfce-3f9e5064d16d)
+
+Telepathy genes allow pawns to engage in random social interaction at a distance and through obstacles.
+
+This gene has two modes:
+
+In standard mode, the gene is triggered every few hours (the cooldown is random) and the pawn enters into interaction with a random psi-sensitive pawn.
+
+In harmony mode, the mechanic is triggered with every interaction and if the pawn that caused the trigger has the required gene, then it enters into interaction with a random psi-sensitive pawn.
+
+Both cases have their pros and cons; the standard mode does not take into account social interactions that have already occurred and is guaranteed to be triggered if the pawn has a gene.
+
+In harmony mode, the trigger is always triggered for all pawns, which is very bad for performance, but in this mode there is higher compatibility with social mods.
+
+By default, Standard mode is enabled. It is highly not recommended to use harmony mode, especially if you are using VE series gene mods.
 
 # Wings, Levitation and similar
 ![Gene_WingsAndBoys_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/a84e4b6b-ed76-468e-b275-2589ac4e4785)
