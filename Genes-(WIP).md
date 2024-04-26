@@ -245,6 +245,38 @@ All non-hemogenic pawns will spawn one hemogen pack every few days. The effect o
 
 Does not affect quest pawns or pawns with blood loss.
 
+# Dustogenic
+![Gene_Dustogenic_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/3c131ccf-3445-45ea-a440-5166a018af92)
+
+This gene somewhat changes the hunger mechanics of the pawn and largely falls under the category of [stomachs](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#stomachs-and-metabolism).
+
+Pawns with this gene receive significantly more nutrition from dustogenic food. The main difference between this food and ordinary food is that crafting requires a higher skill, learning a special technology and a slight debuff to the mood when eating.
+
+Also, the bonus of this gene is triggered when the pawn is downed or in bed, which makes feeding pawns with this gene much easier.
+
+The main idea of this gene is to compensate for debuffs imposed by other genes in this series.
+
+## Sub-genes
+![Gene_Dust_SubGenes_GeneralInfo_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/238d9d7e-c04a-4b52-b9ab-1a46f932420b)
+
+Most sub-genes of the dustogenic series reduce the effectiveness of food, and the more these genes a pawn has, the stronger and more noticeable the debuff.
+
+These genes also increase the capacity of the hunger bar. If a pawn is completely satiated, it will not need to eat again for longer, but it will eat more at a time.
+
+## Gestator (Dustogenic conception)
+![Gene_Dustogenic_Gestator_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/b11b2366-005c-403e-8cc9-2de279782c6b)
+
+It works the same as a regular gestator gene, but requires ~0.9 nutrients to activate, and the gestation process is accompanied by 3 phases of debuffs.
+
+This ability is also limited by the gender of the pawn.
+
+## Sharp feathers
+![Gene_Dustogenic_Feathers_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/1b1c4fa1-36ae-4e96-af60-5441d70bd93b)
+
+This ability allows a pawn to attack with feathers if it has the special wing gene.
+
+Just like other genes in the series, nutrients are used as a resource.
+
 # Scarifier (WIP)
 ![Gene_Scarifier_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/f5b14f27-4db5-4d1c-a1b8-41cf2dcb7dcb)
 
