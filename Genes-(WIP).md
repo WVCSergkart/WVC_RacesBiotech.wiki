@@ -129,7 +129,16 @@ The tree takes into account the genes of all pawns (colonists) on the map and re
 
 The tree does not spawn on its own, but it can be planted. The seed of this tree can be found in the quest, but with a very low chance.
 
-# Stone mechlink (Golems (Mechanoids))
+# Mechlinks (Mechanoids)
+![Gene_Mechlink_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/39e794d3-c5d7-403d-bf5f-3af936bfe1f1)
+
+The mod contains several genes that give the pawn a mechlink. Some have simple mechanics, others are more complex.
+
+Removing the mechlink gene does not remove the mechlink from the pawn.
+This is a forced decision related to the mechanics of the mechlink, since the vanilla mechlink does not have a sufficient number of triggers for removal, removing the mechlink from a pawn can lead to unexpected bugs.
+The same goes for psylink.
+
+## Stone mechlink (Golems (Mechanoids))
 ![Gene_StoneMechlink_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/f4e14b88-4249-4069-8372-8f8093d1ea77)
 
 This gene adds a mechlink to the pawn, but also gives access to golem mechanics.
@@ -149,6 +158,25 @@ It is very important to use groups of golems in turns, let one accumulate a char
 ![Gene_StoneMechlink_GizmoGroupsInfo_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/d8cd3c97-bf96-48ab-b14a-7b0f19973701)
 
 At a later stage of the game, with mech-chargers and vanilla mechanoids, golems still remain relevant. They can be used as a cheap fighting force, and rotating groups of them becomes unnecessary.
+
+## False mechlink
+![Gene_FalseMechlink_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/e0fb9651-3d77-4eb1-b7dd-fbe9be7b934f)
+
+False mechlink, like any mechlink gene, gives the pawn a mechlink.
+
+The main mechanic is that it brings some of the rules of stone mechlink over to vanilla mechlink.
+
+With this gene it is also impossible to craft or resurrect mechanoids, but they are summoned for free from time to time.
+
+![Gene_FalseMechlink_GizmoPanel_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/5e791ee0-4921-46a7-880b-2f79207f2e12)
+
+The type and number of mechanoids are chosen randomly. If a mech is selected from all mechanoids present in the game, then the number of summoned ones is limited from 1 to 6.
+
+Despite the fact that mechanoids cannot be resurrected by the carrier of the gene, they can be resurrected by other mechanitors, but the mechanoids will lose all their unique properties.
+
+![Gene_FalseMechlink_MechHediff_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/7a63392f-8e44-41d8-8e0d-e9de1d2afe1e)
+
+This gene is not intended to give the player an additional challenge, since due to the fact that the mechanoids are selected randomly, the game can become very easy if you are lucky enough.
 
 # Eternal hunger
 ![Gene_EternalHunger_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/e50a3746-2678-4b4a-a8d6-1fa2995bbd09)
