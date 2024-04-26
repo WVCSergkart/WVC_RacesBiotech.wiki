@@ -103,9 +103,11 @@ By default, this gene only has an effect on the player's pawns. This can be chan
 
 Destined dead - this gene has reincarnation mechanics. When the carrier dies, a pawn inheriting the xenotype and genes of the deceased joins the settlement.
 
-This gene has a number of restrictions so as not to create absurdly illogical situations. For example, for the effect to work, the carrier must have at least ~54 chronological years, and also be an adult, according to the logic of the game.
+This gene has a number of restrictions so as not to create absurdly illogical situations. For example, for the effect to work, the carrier must have at least ~200 chronological years, and also be an adult, according to the logic of the game.
 
 The pawn joins within 1-2 days. Information about whether the gene will work can be seen in the pawn's info card or in the pop-up description of the gene.
+
+The chance of the gene triggering is 8%. In the settings you can increase this chance or disable the mechanics.
 
 # Xenotype gestator
 ![Gene_XenotypeGestator_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/f22603d8-0a77-4963-beb8-c38489c031a5)
