@@ -433,3 +433,14 @@ As in the vanilla game, these genes replace the body and head of the pawn.
 But they have a number of important differences. Vanilla furskin is applied as an additional texture on top of the body, which introduces a number of serious restrictions (For example, tattoos are located under the skin, they cannot be made visible without serious intervention in the code).
 
 Furskins from mod, without exception, replace the texture of the body, so there are no phantom lines peeking out from under the body, and tattoos are located on the skin, and not under it.
+
+# Perfect immunity, non-senescent and similar
+![inheritableGeneDefs1_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/b2517dbf-30f6-4634-814a-ad3957b702d2)
+
+The mod adds several genes that copy the mechanics of the vanilla perfect immunity and non-senescent genes.
+
+These genes literally copy vanilla ones. With the help of a built-in autopatcher, they automatically inherit almost all the stats of vanilla genes.
+
+This is done to increase compatibility with mods that add diseases. (Provided that the mod that adds diseases supports biotech.)
+
+![inheritableGeneDefsB_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/389a4e6d-6e16-4c51-845c-9ae378470407)
