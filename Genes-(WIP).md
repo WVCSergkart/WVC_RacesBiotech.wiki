@@ -354,6 +354,47 @@ Also, in addition to immunity, there are several other factors that can interfer
 For example. Pawns that are not human (this is determined by the vanilla tag and testing for android genes) are not affected by the gene's effect, even if the gene carrier can bite them.
 Also, the gene effect will not work if the carrier’s genes are regrowing.
 
+# Study (Learning)
+![Gene_VerySlow_Study_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/b6c39a24-1a65-48df-84da-7cdf9008193c)
+
+The mod adds several study genes.
+
+The most basic of them simply change the learning factor. Meaningless and arrested study genes will also replace the backstory pawn with amnesiac.
+
+Pawns with backstory amnesiac do not have bonuses from backstory, but also do not have debuffs from it, even if they had before.
+
+## Stubborn study
+![Gene_Stubborn_Study_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/3689a733-a814-44f7-a86a-f545c1a73dca)
+
+Stubborn study genes, in addition to the debuff to learning speed, also have a positive effect that does not allow skills to degrade.
+
+It is worth clarifying that this does not protect against externally caused degradation. For example, if some mods add things due to which the pawn will very quickly begin to lose experience, then the effect of this gene will not protect against degradation.
+
+The effect of the gene works like this: when experience in a skill decreases below (100 * current_level_skill), the gene automatically adds experience to the skill, preventing experience from falling below this value. The gene ticks 2-3 times less often than skills and should not have a noticeable impact on performance.
+
+## Telepath study
+![Gene_Telepath_Study_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/6e1f0ddf-743e-4adf-94bd-01027cafc8d2)
+
+Stubborn study genes, in addition to the debuff to learning speed, also have a positive effect that does not allow skills to degrade.
+
+It is worth clarifying that this does not protect against externally caused degradation. For example, if some mods add things due to which the pawn will very quickly begin to lose experience, then the effect of this gene will not protect against degradation.
+
+The effect of the gene works like this: when experience in a skill decreases below (100 * current_level_skill), the gene automatically adds experience to the skill, preventing experience from falling below this value. The gene ticks 2-3 times less often than skills and should not have a noticeable impact on performance.
+
+## Telepath study
+![Gene_Telepath_Study_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/6e1f0ddf-743e-4adf-94bd-01027cafc8d2)
+
+Telepath study has the most interesting mechanics among gene studies.
+
+Pawns with this gene are practically untrainable; they have a huge debuff to learning speed. But in return, they can gain skill experience from the skills of other colonists.
+
+Approximately every day, the gene copies 20% of the experience from each skill from each pawn, provided that the target's skill level is higher than the owner's skill level.
+
+Thus, a pawn with this gene in a large colony learns very quickly, while in a solo one it does not learn at all.
+
+The gene has a “two-way” mode (switched in the mod settings), in this mode the gene copies higher skills and shares experience with lower skills. Which turns the colony into a single super mind, mastering all skills in all directions at once.
+This mode greatly simplifies the game with this gene, so if you are looking for a challenge, it is recommended not to use it.
+
 # Telepath
 ![Gene_Telepath_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/c3b521a9-438b-45b3-bfce-3f9e5064d16d)
 
