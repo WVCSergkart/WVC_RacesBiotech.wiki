@@ -62,7 +62,7 @@ Pawns with this xenotype receive almost no nutrients from regular food; they def
 
 However, to compensate for the debuff, they also have a gene that allows them to obtain the [necessary nutrients from the sun](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#photosynthetic-metabolism).
 
-The genes of this xenotype completely protect the owner from diseases, and the mechanics of the [undead](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#undead) gene guarantee additional attempts in case of unsuccessful outcomes.
+The genes of this xenotype completely [protect the owner from diseases](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#perfect-immunity-non-senescent-and-similar), and the mechanics of the [undead](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#undead) gene guarantee additional attempts in case of unsuccessful outcomes.
 
 The xenotype also has the [destined dead](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#destined-dead) gene, which with some chance (Default 8%) in the event of the death of a pawn, will spawn its copy.
 
