@@ -143,7 +143,7 @@ The tree takes into account the genes of all pawns (colonists) on the map and re
 
 The tree does not spawn on its own, but it can be planted. The seed of this tree can be found in the quest, but with a very low chance.
 
-# Mechlinks (Mechanoids)
+# Mechlinks
 ![Gene_Mechlink_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/39e794d3-c5d7-403d-bf5f-3af936bfe1f1)
 
 The mod contains several genes that give the pawn a mechlink. Some have simple mechanics, others are more complex.
