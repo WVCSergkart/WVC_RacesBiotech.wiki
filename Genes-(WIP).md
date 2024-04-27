@@ -375,15 +375,6 @@ The effect of the gene works like this: when experience in a skill decreases bel
 ## Telepath study
 ![Gene_Telepath_Study_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/6e1f0ddf-743e-4adf-94bd-01027cafc8d2)
 
-Stubborn study genes, in addition to the debuff to learning speed, also have a positive effect that does not allow skills to degrade.
-
-It is worth clarifying that this does not protect against externally caused degradation. For example, if some mods add things due to which the pawn will very quickly begin to lose experience, then the effect of this gene will not protect against degradation.
-
-The effect of the gene works like this: when experience in a skill decreases below (100 * current_level_skill), the gene automatically adds experience to the skill, preventing experience from falling below this value. The gene ticks 2-3 times less often than skills and should not have a noticeable impact on performance.
-
-## Telepath study
-![Gene_Telepath_Study_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/6e1f0ddf-743e-4adf-94bd-01027cafc8d2)
-
 Telepath study has the most interesting mechanics among gene studies.
 
 Pawns with this gene are practically untrainable; they have a huge debuff to learning speed. But in return, they can gain skill experience from the skills of other colonists.
