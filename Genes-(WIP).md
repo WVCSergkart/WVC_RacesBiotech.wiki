@@ -444,6 +444,16 @@ The effect only works when the pawn is in sunlight and only when the pawn is not
 
 Nudist clothing is not considered clothing.
 
+## Healing stomach
+![Gene_HealingStomach_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/8bc969f6-3515-475c-8c92-1c1afa361fd3)
+
+Healing stomach restores 0.5 HP to each wound approximately every 2 hours and 0.005 nutrients per wound.
+
+This gene does not take into account regeneration multipliers or other regenerative effects and acts independently of them.
+That is, even if the pawn has x0 healing injury factor, this gene will stably regenerate wounds.
+
+Also, nutrients are awarded only relative to the effect of the gene itself.
+
 # Ageless
 ![Gene_Ageless_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/74c18b44-7a88-4d85-af40-00ae68a4df31)
 
@@ -476,3 +486,14 @@ These genes literally copy vanilla ones. With the help of a built-in autopatcher
 This is done to increase compatibility with mods that add diseases. (Provided that the mod that adds diseases supports biotech.)
 
 ![inheritableGeneDefsB_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/389a4e6d-6e16-4c51-845c-9ae378470407)
+
+# Deadly UV sensitivity
+![Gene_DeadlyUV_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/6459f51f-4059-4c86-8bb7-01b3911b816f)
+
+Deadly UV sensitivity slowly kills the pawn with burns when it is in sunlight.
+
+The effect only works if the pawn is not completely covered by clothing. The verification conditions are the same as for checking for full cover for some precepts in ideology.
+
+Despite the fire damage, the pawn does not receive other debuffs from fire and can move freely while in sunlight.
+
+Also, the gene does not change the pathfind and pawns with this gene must be manually limited.
