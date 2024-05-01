@@ -497,3 +497,24 @@ The effect only works if the pawn is not completely covered by clothing. The ver
 Despite the fire damage, the pawn does not receive other debuffs from fire and can move freely while in sunlight.
 
 Also, the gene does not change the pathfind and pawns with this gene must be manually limited.
+
+# Opinion and similar
+![Gene_Opinion_General_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/d3831057-a6aa-44c4-aec9-451d932eae1d)
+
+This category includes genes that gradually change the opinion of a pawn/pawns. For example, this category includes genes: by blood, by dust, selection and most of the beauty genes from the mod.
+
+These genes do not change the opinion of pawns instantly, but have a cumulative effect. The longer a pawn lives in a colony with other pawns, the more strongly these genes influence opinion.
+
+This mechanic was created to reduce the burden on calculating the opinions of pawns. Since, unlike instant opinions, this version is triggered only if genes are present, and only once a day.
+
+## Angel beauty
+![Gene_Opinion_Beauty_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/ebd682fd-a043-4a4a-9b82-45dee0357855)
+
+Beauty genes work on the same principle. But to trigger their effect, the target pawns must be psy-sensitive.
+
+They impose a cumulative positive effect on all pawns, increasing the opinions of others about the owner of the gene.
+
+### Demon beauty
+![Gene_Opinion_DemonBeauty_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/371a2f4e-1b12-4630-b642-5846bb58536b)
+
+Demon beauty works a little differently. Instead of a positive effect, they impose a negative one, provided that the target pawns do not have this gene. And positive if the target pawns have the same xenotype as the gene owner.
