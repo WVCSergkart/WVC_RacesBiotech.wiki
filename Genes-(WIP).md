@@ -17,41 +17,6 @@ All genes have been created with a priority on minimal impact on performance, mo
 
 Thanks to this, genes do not affect tps if pawns do not have them. And even if the pawns have them, they are as perfomance friendly as possible.
 
-# Thrall master and Thrall
-![Gene_Thralls_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/2fa439dd-d2c3-4d66-aa0e-58406e9c3033)
-
-The mechanic is called Thralls. Thralls are specific xenotypes with strict limitations and their own strengths and weaknesses. Thralls are created from corpses using the "Thrall master" gene, the player can raise an unlimited number of thralls, but their lifespan is limited to 15 days, to prolong it, thralls must regularly absorb the resurgent cells of resurgent pawns.
-
-![Gene_Thralls_InterfaceTab_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/fbe41b28-c87b-4f87-be47-acb840e26d2b)
-
-Thralls cannot communicate with other pawns. But they can have an ideology and their death will be counted as the full death of the colonist.
-
-The thrall limit is calculated based on the "Cellsfeed" ability, the number of resurgent pawns and the number of resurgent cells restored per day for the pawns.
-
-![Gene_Thralls_GizmoTip_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/8fe6b31a-511c-4f19-b424-ef325a2521c3)
-
-Please note that the limit only approximately shows the recommended number of active thralls; if resurgent cells are spent on pawn abilities, then there may not be enough for thralls.
-
-![Gene_Thralls_Gizmo_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/a7397a5c-5784-435c-ad8e-31e931bc552b)
-
-The process leading to the death of thralls is called instabilization. The time to instabilization can be tracked in the info panel at the bottom left. If the corresponding option is enabled in the mod settings.
-
-![Gene_Thralls_InstabilityInfo_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/abdfe62c-9159-464b-9e73-26833ebfd4f3)
-
-## Inheritance of genes
-Thralls can inherit some of the master's genes.
-
-For example, if a master has the archite gene "Undead", then his thralls will also receive this gene.
-
-![Gene_Thralls_MasterGenesExample_v1](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/319d1e25-2106-4cf4-9d0c-6ddb534c67c2)
-
-## Anomaly DLC
-The thrall master gene has support for the Anomaly DLC, which allows the player to create ghouls using the thrall maker ability.
-
-Ghouls created in this way have significantly increased hunger, but greatly increased strength.
-
-Also, instead of dying, when instabilized, thralls turn into ghouls.
-
 # Shapeshifter
 ![Gene_Shapeshifter_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/f89e608c-6b4f-4a6f-ab77-f73cd67c8221)
 
@@ -68,21 +33,30 @@ Gray - 0+, Green - 7+, Blue - 14+, Purple - 21+, Orange - 24+. Pink - xenotypes 
 
 Some genes and mechanics can remove the Shapeshifer gene, in which case the gene tries to add itself back. By default, this only affects shapeshift via the menu; in the mod settings you can switch it to “undeletable” mode. In this mode, the gene will add itself back every time it is deleted (Please note that the gene inherits parameters after deletion only through the menu).
 
-### Shiftphobe trait
+## Style (Ideology)
+![Gene_Shapeshifter_StyleMenu_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/2238f6df-73a5-4f56-a5df-5b21ab54c99d)
+
+This gene also allows you to change the style of the pawn at any time. Hairstyle, hair color and tattoos.
+
+This has no cooldown or temporary debuffs.
+
+You can disable this feature in the mod settings.
+
+## Shiftphobe trait
 Pawns with this trait cannot use the gene ability.
 
 ![Gene_Shapeshifter_XenoMenu_Shifphobe_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/3ca167fa-d267-4be0-a9d8-303f0f45bc60)
 
 This trait is very rare and can only spawn on pawns with this gene, provided that they received the gene before spawning.
 
-### Duplicate mode
+## Duplicate mode
 ![Gene_Shapeshifter_XenoMenu_DuplicateMode_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/d886f6bc-833d-4cf3-8e54-64a82e74138a)
 
 In this state, the pawn cannot use shapeshift, but instead the pawn can create "clones" of itself of the chosen xenotype. Clones inherit some traits, skill levels, gender, hairstyle, age and some other small details.
 
 Clones are considered the "children" of the original.
 
-### Trusted xenotypes
+## Trusted xenotypes
 Since the gene has rather specific mechanics, a special list of tested xenotypes has been added for it. This list contains xenotypes that have been tested in combination with this gene.
 
 However, in theory, all xenotypes should be fully compatible with this gene. The only xenotypes you should be careful with are those marked pink.
@@ -142,6 +116,41 @@ In general, the mechanics of the tree are exactly the same as those of the gesta
 The tree takes into account the genes of all pawns (colonists) on the map and relative to their gene sets allows you to select a xenotype.
 
 The tree does not spawn on its own, but it can be planted. The seed of this tree can be found in the quest, but with a very low chance.
+
+# Thrall master and Thrall
+![Gene_Thralls_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/2fa439dd-d2c3-4d66-aa0e-58406e9c3033)
+
+The mechanic is called Thralls. Thralls are specific xenotypes with strict limitations and their own strengths and weaknesses. Thralls are created from corpses using the "Thrall master" gene, the player can raise an unlimited number of thralls, but their lifespan is limited to 15 days, to prolong it, thralls must regularly absorb the resurgent cells of resurgent pawns.
+
+![Gene_Thralls_InterfaceTab_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/fbe41b28-c87b-4f87-be47-acb840e26d2b)
+
+Thralls cannot communicate with other pawns. But they can have an ideology and their death will be counted as the full death of the colonist.
+
+The thrall limit is calculated based on the "Cellsfeed" ability, the number of resurgent pawns and the number of resurgent cells restored per day for the pawns.
+
+![Gene_Thralls_GizmoTip_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/8fe6b31a-511c-4f19-b424-ef325a2521c3)
+
+Please note that the limit only approximately shows the recommended number of active thralls; if resurgent cells are spent on pawn abilities, then there may not be enough for thralls.
+
+![Gene_Thralls_Gizmo_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/a7397a5c-5784-435c-ad8e-31e931bc552b)
+
+The process leading to the death of thralls is called instabilization. The time to instabilization can be tracked in the info panel at the bottom left. If the corresponding option is enabled in the mod settings.
+
+![Gene_Thralls_InstabilityInfo_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/abdfe62c-9159-464b-9e73-26833ebfd4f3)
+
+## Inheritance of genes
+Thralls can inherit some of the master's genes.
+
+For example, if a master has the archite gene "Undead", then his thralls will also receive this gene.
+
+![Gene_Thralls_MasterGenesExample_v1](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/319d1e25-2106-4cf4-9d0c-6ddb534c67c2)
+
+## Anomaly DLC
+The thrall master gene has support for the Anomaly DLC, which allows the player to create ghouls using the thrall maker ability.
+
+Ghouls created in this way have significantly increased hunger, but greatly increased strength.
+
+Also, instead of dying, when instabilized, thralls turn into ghouls.
 
 # Mechlinks
 ![Gene_Mechlink_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/39e794d3-c5d7-403d-bf5f-3af936bfe1f1)
@@ -215,7 +224,10 @@ With the VPE mod, this also allows the psycaster to passively level up.
 
 Blood psylink is a hemogenic version of archite psylink. It works in much the same way, but also greatly increases hemogenic thirst.
 
-# Bloodeater
+# Hemogenic
+Genes that are based on vanilla hemogen mechanics.
+
+## Bloodeater
 ![Gene_Bloodeater_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/eb4bdb89-fa41-4dc4-bc0d-b8bf7946fa91)
 
 The bloodeater gene completely changes the mechanics of how a pawn eats. Pawns with this gene get food poisoning when they eat food, but gain significantly more nutrition when using the bloodfeed ability.
@@ -246,6 +258,20 @@ This gene allows you to automatically collect hemogen from pawns in the colony.
 All non-hemogenic pawns will spawn one hemogen pack every few days. The effect of losing blood is the same as using the bloodfeed ability.
 
 Does not affect quest pawns or pawns with blood loss.
+
+## Hemogenic scarless
+![Gene_HemogenicScarless_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/44547f86-4cc2-4d6c-b643-8aee3302929a)
+
+Hemogenic scarless acts the same as vanilla scarless but is not archite and consumes 8 hemogen with each trigger.
+
+Like most healing genes from the mod, it ignores scarification from ideology. (Customizable in settings)
+
+## Hemogenic metabolism
+![Gene_HemogenicMatabolism_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/6274ebd6-b780-45b3-941e-edf7ac66dc95)
+
+Hemogenic metabolism allows the pawn to replenish its hunger bar by increasing the consumption of hemogen.
+
+The effect of a gene can be turned off at any time using the appropriate gizmo.
 
 # Dustogenic
 ![Gene_Dustogenic_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/3c131ccf-3445-45ea-a440-5166a018af92)
@@ -518,3 +544,8 @@ They impose a cumulative positive effect on all pawns, increasing the opinions o
 ![Gene_Opinion_DemonBeauty_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/371a2f4e-1b12-4630-b642-5846bb58536b)
 
 Demon beauty works a little differently. Instead of a positive effect, they impose a negative one, provided that the target pawns do not have this gene. And positive if the target pawns have the same xenotype as the gene owner.
+
+## Bloodfeeder beauty
+![Gene_Opinion_VampireBeauty_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/4df31cd5-e1cb-4dd3-b8d0-fa0dd08ef2b6)
+
+Bloodfeeder beauty increases the opinion of pawns on which the gene carrier used the bloodfeed ability. Opinion lasts 5 days and stacks up to 4 times. Each bite increases opinion by 10 points.
