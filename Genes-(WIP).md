@@ -380,6 +380,15 @@ Also, in addition to immunity, there are several other factors that can interfer
 For example. Pawns that are not human (this is determined by the vanilla tag and testing for android genes) are not affected by the gene's effect, even if the gene carrier can bite them.
 Also, the gene effect will not work if the carrier’s genes are regrowing.
 
+### Implanter fang (Non-archite)
+![Gene_ImplanterFang_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/20543a48-bc74-4f10-83d4-fba814489f53)
+
+There is also a non-archite version of this gene.
+
+Unlike archite, this gene does not replenish hemogen and has a 3 times lower chance of gene implantation.
+
+Otherwise it works exactly the same.
+
 # Study (Learning)
 ![Gene_VerySlow_Study_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/b6c39a24-1a65-48df-84da-7cdf9008193c)
 
