@@ -33,6 +33,17 @@ Gray - 0+, Green - 7+, Blue - 14+, Purple - 21+, Orange - 24+. Pink - xenotypes 
 
 Some genes and mechanics can remove the Shapeshifer gene, in which case the gene tries to add itself back. By default, this only affects shapeshift via the menu; in the mod settings you can switch it to “undeletable” mode. In this mode, the gene will add itself back every time it is deleted (Please note that the gene inherits parameters after deletion only through the menu).
 
+## Double xenotypes
+![GeneShapeshifterDoubleXenotypseCheckbox](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/c7c1b898-745b-4c8f-9913-d7e2d8a228b0)
+
+Disabling this option allows to ignore the double xenotype genes and implant only xenogenes.
+
+The vanilla game has a double xenotype mechanic. This mechanic adds the genes of heritable xenotypes to the set of genes of non-heritable ones. Something like how sanguophages sometimes spawn with genes from other xenotypes.
+
+For example, this is what implantation of a mechakin xenotype looks like with the option turned on and off:
+
+![Gene_ShapeshifterDoubleXenotype_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/d28fb991-a58b-41b1-a157-7bd0ec175e31)
+
 ## Style (Ideology)
 ![Gene_Shapeshifter_StyleMenu_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/2238f6df-73a5-4f56-a5df-5b21ab54c99d)
 
