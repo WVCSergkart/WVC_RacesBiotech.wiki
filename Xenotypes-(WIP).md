@@ -37,7 +37,7 @@ _All xenotypes are very rare, and are almost never found in factions._
 # Undead (Old Desc)
 ![Undead](https://steamuserimages-a.akamaihd.net/ugc/2143209976949339199/20C4ADAA8C055E23FD52538089DF542D0D4FBC23/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false)
 ## Resurgent
-![Xenotype_Resurgent_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/42390d10-97e5-469c-a6fb-f52396782fb6)
+![Xenotype_Resurgent_v1](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/4d33be67-ea4d-4719-99d1-bcd2a0e0a5b0)
 
 **Resurgent** - Is a hybrid xenotype of the undead xenotype and contains a number of its genes.
 
@@ -52,7 +52,7 @@ Resurgent cells are replenished automatically and are spent either on special xe
 Since this xenotype is inherited from the undead xenotype, it also has a number of randomized genes that can either complicate or simplify the game.
 
 ## Featherdust
-![Xenotype_Featherdust_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/65290be3-a14c-4d8f-b969-57d93dbc1391)
+![Xenotype_Featherdust_v1](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/ec283887-b7d6-46bd-80d9-b27b023b7e6a)
 
 **Featherdust** - Is a hybrid xenotype of the undead xenotype and contains a number of its genes.
 
@@ -70,8 +70,21 @@ The last major and important mechanic of this xenotype is the [false mechlink](h
 
 This xenotype is not intended as a challenge and the difficulty of playing with this xenotype directly depends on the starting conditions. Its main idea is a heroic playthrough with one pawn that will get a second chance, if it fails, again and again, and continue its story.
 
-## [Ashen](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki#scarifier) (Old Desc)
-![Ashen](https://steamuserimages-a.akamaihd.net/ugc/2306470541990281759/7A1EEFA77700B04EFB869DC48EB28E9D200FB8A4/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false)
+## Ashen
+![Xenotype_Ashen_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/ea2a0046-c26d-47c7-8174-1d521016f048)
+
+**Ashen** - Is a hybrid xenotype of the undead xenotype and contains a number of its genes.
+
+The main mechanic of this xenotype is [shapeshift](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#shapeshifter). Pawns with this xenotype can change their genset to any other at almost any time. All kinds of xenotypes are supported (except custom ones).
+
+This xenotype has [perfect immunity](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#perfect-immunity-non-senescent-and-similar) and 100% protection against toxins. As well as increased adaptability to temperatures.
+
+Pawns with this xenotype are not at all picky about food, and can satisfy their [hunger](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#super-stomach) with almost anything.
+
+The second major mechanic of this xenotype is the [scarifier](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#scarifier-wip). Pawns occasionally receive scars and buffs based on their numbers.
+
+This xenotype is not at all designed for a challenge; it was designed with an eye to playthrough with no more than 5 pawns, where, depending on the threats, the player would change xenotypes to a more suitable one for the situation, without needing an army of 20+ pawns and hundreds of combat hamsters.
+
 # Lilif (Old Desc)
 ![Lilif](https://steamuserimages-a.akamaihd.net/ugc/2468606470811823782/AEF7B32C331E991D95E1B98617DA07586A354489/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false)
 # Deadcat (Old Desc)
