@@ -33,6 +33,32 @@ Gray - 0+, Green - 7+, Blue - 14+, Purple - 21+, Orange - 24+. Pink - xenotypes 
 
 Some genes and mechanics can remove the Shapeshifer gene, in which case the gene tries to add itself back. By default, this only affects shapeshift via the menu; in the mod settings you can switch it to “undeletable” mode. In this mode, the gene will add itself back every time it is deleted (Please note that the gene inherits parameters after deletion only through the menu).
 
+## Sub-Genes
+![Gene_BasicSubGenes_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/2d439c01-97e7-4858-a827-73d1692e43dc)
+
+Shapeshifter also has sub-genes. Both with simple mechanics, such as temporary bonuses or full restoration, and with more complex mechanics.
+
+For example, postshift regeneration completely restores and regenerates scars, wounds and lost limbs when using shapeshift. But this only works if the pawn has this gene at the time the ability is used.
+
+### True form (Shift form)
+![Gene_ShiftForm_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/f3f94e21-de05-42f8-bb80-e92d04fa1896)
+
+The shift form gene is a beacon for the shapeshift ability. If a xenotype has this or a similar gene, then shapeshift into this xenotype is possible without cd. However, in this case, bonuses for postshift genes will not be awarded.
+
+### Postshift scarred
+![Gene_PostshiftScarred_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/6a18b065-7a55-48a3-9f2a-9dd042c9a728)
+
+Postshift scarred is also a sub-gene of the scarifier. When shifted to a xenotype with this gene, the pawn always receives 5 scarifications. And when shifted from a xenotype with this gene, it loses all scarifications.
+
+### Cellular
+![Gene_Cellular_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/3d415d43-e538-4882-b411-96363ba57c17)
+
+Although this gene is a sub-gene of the shapeshifter, it does not have any special mechanics associated with it, nor does it depend on it.
+
+The mechanics of this gene are similar to how some immortality hediffs work in the anomaly. As long as a pawn has this gene, it cannot be killed at all.
+
+The gene also slowly regenerates the pawn's HP.
+
 ## Double xenotypes
 ![GeneShapeshifterDoubleXenotypseCheckbox](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/c7c1b898-745b-4c8f-9913-d7e2d8a228b0)
 
