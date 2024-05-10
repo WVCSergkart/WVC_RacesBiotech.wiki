@@ -71,7 +71,7 @@ The last major and important mechanic of this xenotype is the [false mechlink](h
 This xenotype is not intended as a challenge and the difficulty of playing with this xenotype directly depends on the starting conditions. Its main idea is a heroic playthrough with one pawn that will get a second chance, if it fails, again and again, and continue its story.
 
 ## Ashen
-![Xenotype_Ashen_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/ea2a0046-c26d-47c7-8174-1d521016f048)
+![Xenotype_Ashen_v1](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/036b84a6-422b-4f2c-bb88-390707157406)
 
 **Ashen** - Is a hybrid xenotype of the undead xenotype and contains a number of its genes.
 
