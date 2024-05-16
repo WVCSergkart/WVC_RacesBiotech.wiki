@@ -98,6 +98,36 @@ Since the gene has rather specific mechanics, a special list of tested xenotypes
 
 However, in theory, all xenotypes should be fully compatible with this gene. The only xenotypes you should be careful with are those marked pink.
 
+# Chimera
+![Gene_Chimera_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/446f86fc-e251-48bf-9e44-04691915d4ef)
+
+The chimera allows to accumulate genes copied using abilities and implant them.
+
+The number of genes is not limited (but the interface cannot support more than 999!!!) and you can copy all genes except those that do not spawn in genepacks. This restriction is for the most part not a balance restriction, but a debugging one, so that it is not possible to copy android genes or dev genes that serve as triggers.
+
+![Gene_Chimera_Menu_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/fbf354c0-815c-4467-b8b0-c73526dc8c3c)
+
+Copied genes can be implanted as xenogenes. Implantation has no CD, but adds genes regrowing hediff to the pawn.
+
+Genes can also be “eaten”. Genes that are eaten are genes that are destroyed and can no longer be copied or implanted. The main function is to filter out unnecessary genes.
+
+The chimera also allows to remove all xenogenes from a pawn at any time.
+
+![Gene_Chimera_Tip_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/47efbef9-7a3c-4dbf-a730-7068310d62f9)
+
+The chimera gene does not have the ability to copy genes, it only saves and implants them.
+
+Copying requires special genes. For example, the vanilla ability bloodfeed.
+
+## Sub-Genes
+![Gene_Chimera_SubGenes_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/7b79859d-6773-41ad-a41b-4bae66c08125)
+
+The chimera has 2 sub genes that allow it to copy genes.
+
+Geneharvest - copies 1 random gene from a pawn without causing any harm to it. Has a cooldown of 9 days.
+
+Packharvest - copies 1 random gene from the target genepack and destroys it. Has no cooldown. All kinds of genepacks are supported (provided that it is a genepack, and not just a geneholder).
+
 # Undead
 ![Gene_Undead_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/9b2db517-ce39-486b-97dc-6c1fbb12bc10)
 
