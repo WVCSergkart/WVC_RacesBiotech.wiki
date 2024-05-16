@@ -103,3 +103,35 @@ The xenotype spreads with the help of a special [implanter gene](https://github.
 Sandycats also cannot tolerate low temperatures; heat is necessary for their survival.
 
 This is a rather difficult xenotype to play. Since, in addition to the unusual requirement for the temperature range, there is the need for “unusual food”. To feed one cat, it is recommended to keep at least 2 non-hemogenic pawns.
+
+# Bloodeater
+![Xenotype_Bloodeater_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/160dc236-c7ce-46ab-84bb-fa62b5306dec)
+
+Bloodeaters are a xenotype of girl-elf vampires.
+
+The main mechanic of this xenotype is [bloodeater](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#bloodeater). Pawns with this xenotype must regularly bloodfeed on non-hemogenic pawns, since they cannot eat food.
+
+They can also get the necessary [nutrients from the sun.](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#photosynthetic-metabolism) or from [hemogen](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#hemogenic-metabolism).
+
+Using bloodfeed they [charm](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#bloodfeeder-beauty) their victims, which slightly compensates for the negative debuff to opinion.
+
+They are virtually [immune](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#perfect-immunity-non-senescent-and-similar) to disease and can [spread](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#implanter-fang-non-archite) using their bloodfeed ability.
+
+This xenotype is not intended for the challenge. And having many strengths, but also several weaknesses, it should be suitable for moderately difficult gameplay.
+
+## Chimerkin
+![Xenotype_Chimerkin_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/9400b83d-1c7b-4722-94e7-c569616d90a7)
+
+Chimerkin is an archite and slightly stronger version of bloodeaters.
+
+Just like bloodeaters, chimerkins must feed on [fresh blood](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#bloodeater). But they cannot get nutrients from the sun.
+
+Instead of the sun, they can feed on their wounds. Their wounds cannot heal naturally; instead, they are eaten by a [special gene](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#healing-stomach).
+
+When exposed to sunlight, they [get burns](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#deadly-uv-sensitivity), and despite the fact that they “eat” the wounds, this can harm them.
+
+Like bloodeaters, they can [implant](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#implanter-fangs) a copy of their genes using the bloodfeed ability.
+
+But the most important distinguishing feature is the [chimera mechanics](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#chimera). Chimera allows chimerkin to copy the genes of other pawns and implant them at will. But this has some limitations.
+
+This xenotype is intended to be one hero's adventure in collecting genes. Being not difficult but with its weaknesses, this xenotype should be a kind of new experience in gene collecting.
