@@ -93,11 +93,6 @@ In this state, the pawn cannot use shapeshift, but instead the pawn can create "
 
 Clones are considered the "children" of the original.
 
-## Trusted xenotypes
-Since the gene has rather specific mechanics, a special list of tested xenotypes has been added for it. This list contains xenotypes that have been tested in combination with this gene.
-
-However, in theory, all xenotypes should be fully compatible with this gene. The only xenotypes you should be careful with are those marked pink.
-
 # Chimera
 ![Gene_Chimera_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/446f86fc-e251-48bf-9e44-04691915d4ef)
 
