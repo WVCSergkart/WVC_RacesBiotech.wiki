@@ -12,7 +12,7 @@ All genes were created and designed taking into account the DLC and should not h
 
 The mod also has a built-in auto-patcher for the Anomaly. Genes that should not work with mutants are automatically blacklisted.
 
-## Perfomance impact
+## Performance impact
 All genes have been created with a priority on minimal impact on performance, modification of vanilla code using harmony is kept to a minimum, and most functions using harmony can be disabled in the mod settings.
 
 Thanks to this, genes do not affect tps if pawns do not have them. And even if the pawns have them, they are as perfomance friendly as possible.
