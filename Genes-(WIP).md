@@ -123,6 +123,40 @@ Geneharvest - copies 1 random gene from a pawn without causing any harm to it. H
 
 Packharvest - copies 1 random gene from the target genepack and destroys it. Has no cooldown. All kinds of genepacks are supported (provided that it is a genepack, and not just a geneholder).
 
+# Dryad queen
+![Gene_DryadQueen_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/37e5785a-e59e-40c0-b98c-ddfe362d11b8)
+
+This gene is a transfer of the mechanics of the gauranlen tree into the gene.
+
+Just like the gauranlen tree, a pawn with this gene spawns dryads. But there are a number of important differences.
+The caste for dryads is set separately for each. And dryads who were gestated by a pawn always follow it.
+
+![Gene_DryadQueen_DryadGizmos_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/cea84ac1-5306-433a-b97e-b8879adf5ffd)
+
+Unlike regular dryads, gestated dryads always defend a pawn whenever possible, and if a pawn is drafted then dryads, regardless of type, will fight for it.
+But non-combat dryads are very easily frightened by shots and can retreat at the most inopportune moment.
+
+## Dryadbond
+The queen can control an unlimited number of dryads, but dryadbond is required to gestate new ones.
+
+![Gene_DryadBond_Simple_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/5a462d47-732a-43d2-94b6-f023828d3a38)
+
+The amount of dryadbond depends on the connected gauranlen trees and on some genes.
+
+![Gene_DryadBond_Tip_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/429a0736-7057-4945-9005-052b05378722)
+
+Dryadbond is a soft limit and if for any reason it decreases, it will not affect existing dryads in any way.
+
+## Dryad castes
+The available castes of dryads are the same as those of the vanilla tree. Except the gaumaker dryad.
+
+![Gene_DryadCaste_Menu_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/6841531c-b94f-461e-972e-a37669b6a513)
+
+The mod has a built-in autopatcher for dryads and supports dryads from mods.
+
+## Sub-genes (WIP)
+Sub-genes add various additional features affecting dryads or gauranlen trees.
+
 # Undead
 ![Gene_Undead_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/9b2db517-ce39-486b-97dc-6c1fbb12bc10)
 
