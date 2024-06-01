@@ -77,8 +77,6 @@ This gene also allows you to change the style of the pawn at any time. Hairstyle
 
 This has no cooldown or temporary debuffs.
 
-You can disable this feature in the mod settings.
-
 ## Shiftphobe trait
 Pawns with this trait cannot use the gene ability.
 
