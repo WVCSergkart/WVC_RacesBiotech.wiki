@@ -22,6 +22,8 @@ Thanks to this, genes do not affect tps if pawns do not have them. And even if t
 
 Shapeshifter is one of the genes with the most complex mechanics. This gene allows you to change the xenotype of the gene carrier to any existing one in the game. All xenotypes are supported, including those from mods, with the only exception being custom ones.
 
+![Gene_ShapeshifterGizmos_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/5064a905-ea1a-49da-9ac1-55f24f955bfe)
+
 After use, the pawn loses consciousness for 2 days and the ability goes into cooldown. CD can be reset using "gene restoration serum".
 
 The coma effect can be “turned off” using a special serum. This has a permanent effect, with some exceptions.
@@ -96,7 +98,9 @@ Clones are considered the "children" of the original.
 
 The chimera allows to accumulate genes copied using abilities and implant them.
 
-The number of genes is not limited (but the interface cannot support more than 999!!!) and you can copy all genes except those that do not spawn in genepacks. This restriction is for the most part not a balance restriction, but a debugging one, so that it is not possible to copy android genes or dev genes that serve as triggers.
+![Gene_ChimeraGizmos_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/23e717df-5863-47c9-ad0c-524d045d8122)
+
+The number of genes is not limited and you can copy all genes except those that do not spawn in genepacks. This restriction is for the most part not a balance restriction, but a debugging one, so that it is not possible to copy android genes or dev genes that serve as triggers.
 
 ![Gene_Chimera_Menu_v1](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/20188622-8dcd-4907-832f-c86a36f62928)
 
