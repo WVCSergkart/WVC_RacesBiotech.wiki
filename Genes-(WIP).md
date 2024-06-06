@@ -259,24 +259,24 @@ Removing the mechlink gene does not remove the mechlink from the pawn.
 This is a forced decision related to the mechanics of the mechlink, since the vanilla mechlink does not have a sufficient number of triggers for removal, removing the mechlink from a pawn can lead to unexpected bugs.
 The same goes for psylink.
 
-## Stone mechlink (Golems (Mechanoids))
+## Golem mechlink (Golems (Mechanoids))
 ![Gene_StoneMechlink_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/f4e14b88-4249-4069-8372-8f8093d1ea77)
 
 This gene adds a mechlink to the pawn, but also gives access to golem mechanics.
 
-Briefly about golems - these are mechanoids that require very little bandwidth for control, but in return they require golembond, which can be increased by shrines (royalty) or with the help of ideology.
+Briefly about golems - these are mechanoids that require very little bandwidth for control, but their creation requires golembond, which can be increased by shrines (royalty) or with the help of ideology.
 
 They require significantly more energy, but they replenish their charge very quickly in shutdown state (+96% per day).
 
 Also, golems cannot be resurrected or gestated in gestators like vanilla mechanoids, but they are summoned for free using the gene.
 
-![Gene_StoneMechlink_GizmoInfoB_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/0f4a551c-a9f7-47e8-9bdf-b8cb217c0820)
+![Gene_StoneMechlink_GizmoInfoB_v1](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/051bc6d4-66e0-4c14-a0b1-b76d62426fc8)
 
 Even though golems are a tribal version of mechanoids, they still require energy. They are designed for more micromanaged gameplay.
 
 It is very important to use groups of golems in turns, let one accumulate a charge while the others are working, otherwise they may all be left without energy.
 
-![Gene_StoneMechlink_GizmoGroupsInfo_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/d8cd3c97-bf96-48ab-b14a-7b0f19973701)
+![Gene_StoneMechlink_GizmoGroupsInfo_v1](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/4c260322-2feb-4508-b755-d2eadaa3dd1a)
 
 At a later stage of the game, with mech-chargers and vanilla mechanoids, golems still remain relevant. They can be used as a cheap fighting force, and rotating groups of them becomes unnecessary.
 
