@@ -401,7 +401,7 @@ The child is guaranteed to receive all the mother’s genes, including archite g
 
 This ability allows a pawn to attack with feathers if it has the special wing gene.
 
-Just like other genes in the series, nutrients are used as a resource.
+The attack does not use any resources, but has a long cooldown.
 
 # Scarifier (WIP)
 ![Gene_Scarifier_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/f5b14f27-4db5-4d1c-a1b8-41cf2dcb7dcb)
