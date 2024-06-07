@@ -389,12 +389,12 @@ Most sub-genes of the dustogenic series reduce the effectiveness of food, and th
 
 These genes also increase the capacity of the hunger bar. If a pawn is completely satiated, it will not need to eat again for longer, but it will eat more at a time.
 
-## Gestator (Dustogenic conception)
-![Gene_Dustogenic_Gestator_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/b11b2366-005c-403e-8cc9-2de279782c6b)
+## Dustogenesis
+![Gene_Dustogenic_Gestator_v1](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/e5b01f04-30a2-4ab9-96e8-31c11df51fcd)
 
-It works the same as a regular gestator gene, but requires ~0.9 nutrients to activate, and the gestation process is accompanied by 3 phases of debuffs.
+This gene gives the ability to allow a pawn to become pregnant without a partner.
 
-This ability is also limited by the gender of the pawn.
+The child is guaranteed to receive all the mother’s genes, including archite genes. And birth quality receives an additional bonus of 100%.
 
 ## Sharp feathers
 ![Gene_Dustogenic_Feathers_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/1b1c4fa1-36ae-4e96-af60-5441d70bd93b)
