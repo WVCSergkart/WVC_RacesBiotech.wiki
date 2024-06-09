@@ -79,20 +79,6 @@ This gene also allows you to change the style of the pawn at any time. Hairstyle
 
 This has no cooldown or temporary debuffs.
 
-## Shiftphobe trait
-Pawns with this trait cannot use the gene ability.
-
-![Gene_Shapeshifter_XenoMenu_Shifphobe_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/3ca167fa-d267-4be0-a9d8-303f0f45bc60)
-
-This trait is very rare and can only spawn on pawns with this gene, provided that they received the gene before spawning.
-
-## Duplicate mode
-![Gene_Shapeshifter_XenoMenu_DuplicateMode_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/d886f6bc-833d-4cf3-8e54-64a82e74138a)
-
-In this state, the pawn cannot use shapeshift, but instead the pawn can create "clones" of itself of the chosen xenotype. Clones inherit some traits, skill levels, gender, hairstyle, age and some other small details.
-
-Clones are considered the "children" of the original.
-
 # Chimera
 ![Gene_Chimera_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/446f86fc-e251-48bf-9e44-04691915d4ef)
 
