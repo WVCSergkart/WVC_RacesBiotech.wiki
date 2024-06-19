@@ -24,16 +24,13 @@ Shapeshifter is one of the genes with the most complex mechanics. This gene allo
 
 ![Gene_ShapeshifterGizmos_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/5064a905-ea1a-49da-9ac1-55f24f955bfe)
 
-After use, the pawn loses consciousness for 2 days and the ability goes into cooldown. CD can be reset using "gene restoration serum".
+After use, the pawn loses consciousness for 2 days and the ability goes into cooldown. CD can be reset using gene restoration serum.
 
-The coma effect can be “turned off” using a special serum. This has a permanent effect, with some exceptions.
+The coma effect can be disabled using a special serum. This has a permanent effect, with some exceptions.
 
-![Gene_Shapeshifter_XenoMenu_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/6cb78e25-6356-4da3-8d5c-9471a2301d9a)
+![Gene_Shapeshifter_XenoMenu_v1](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/5ea8c815-0abe-4160-9954-cc2815c2c57c)
 
-The colors of xenotype icons are determined by the number of genes in these xenotypes.
-Gray - 0+, Green - 7+, Blue - 14+, Purple - 21+, Orange - 24+. Pink - xenotypes with non-standard classes (Standard xenotypes have the class XenotypeDef).
-
-Some genes and mechanics can remove the Shapeshifer gene, in which case the gene tries to add itself back. By default, this only affects shapeshift via the menu; in the mod settings you can switch it to “undeletable” mode. In this mode, the gene will add itself back every time it is deleted (Please note that the gene inherits parameters after deletion only through the menu).
+Some genes and mechanics can remove the Shapeshifer gene, in which case the gene tries to add itself back. (Custom in settings)
 
 ## Sub-Genes
 ![Gene_BasicSubGenes_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/2d439c01-97e7-4858-a827-73d1692e43dc)
