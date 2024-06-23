@@ -315,6 +315,16 @@ The bloodeater gene completely changes the mechanics of how a pawn eats. Pawns w
 
 Thus, bloodeaters are forced to regularly bite non-hemogenic pawns in order to survive.
 
+Pawns with this gene automatically use the bloodfeed ability on others.
+
+Auto-cast ignores pawns with blood loss, so as not to accidentally kill the target. Keep this in mind if you are going to feed bloodeaters with prisoners.
+
+The priority is: prisoners for bloodfeed -> prisoners -> slaves -> colonists. Auto-cast ignores guests and temporary colonists.
+
+Please note that vanilla bloodfeed rules ignore prisoners blood loss, so prisoners selected for bloodfeed will die regularly.
+
+Auto-cast can be disabled in the settings.
+
 Please note: Pawns with this gene automatically use the bloodfeed ability when hungry. But the ban on food must be imposed manually, since in some cases, instead of bloodfeeding, the pawn may try to eat as usual.
 
 ## Eternal hunger
