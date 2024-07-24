@@ -56,7 +56,7 @@ Although this gene is a sub-gene of the shapeshifter, it does not have any speci
 
 The mechanics of this gene are similar to how some immortality hediffs work in the anomaly. As long as a pawn has this gene, it cannot be killed at all.
 
-The gene also slowly regenerates the pawn's HP.
+The gene also slowly regenerates the pawn's HP. In the settings you can change the amount of HP restored.
 
 ## Double xenotypes
 ![GeneShapeshifterDoubleXenotypseCheckbox](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/c7c1b898-745b-4c8f-9913-d7e2d8a228b0)
