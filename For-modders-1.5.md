@@ -185,7 +185,9 @@ Can have one of 4 values, each of which is responsible for how the xenotype will
 </li>
 ```
 
-# SubXenotypeDef
+# SubXenotypeDef (Obsolete)
+(The mechanic is still present in the mod, but is no longer used.)
+
 Mechanics of hybrid sub-xenotypes.
 
 A hybrid xenotype is created from several things.
