@@ -132,59 +132,6 @@ Allows you to create a spawner gene for any item.
   </GeneDef>
 ```
 
-# Serums
-There are two variants of XenotypeForcer:
-
-`CompProperties_UseEffect_XenotypeForcer` - Basic, in the mod it is used when generating serums.
-
-`CompProperties_UseEffect_XenotypeForcer_II` - Random, used only for a few serums.
-
-## Basic
-
-`<xenotypeForcerType>Base</xenotypeForcerType>`
-
-Can have one of 4 values, each of which is responsible for how the xenotype will be applied.
-
-* Base
-* Hybrid
-* Custom
-* CustomHybrid
-
-**Base** - applies only one of the xenotypes, depending on whether it is inherited or not.
-
-**Hybrid** - applies 2 xenotypes at once, necessarily of different heritability.
-
-**Custom** - like Base only for custom xenotypes.
-
-**CustomHybrid** - appropriately hybrid.
-
-`<removeEndogenes>true</removeEndogenes>` and `<removeXenogenes>true</removeXenogenes>` - Responsible for whether genes will be removed before applying the xenotype.
-
-`<xenotypeDef>Baseliner</xenotypeDef>` - The xenotype that will be applied. For the hybrid type, you can choose only 1 of the two xenotypes. The second one is always random. If not specified, a random one will be selected.
-
-```
-<li Class="WVC_XenotypesAndGenes.CompProperties_UseEffect_XenotypeForcer">
-	<xenotypeForcerType>Base</xenotypeForcerType>
-	<xenotypeDef>Baseliner</xenotypeDef>
-	<removeEndogenes>true</removeEndogenes>
-	<removeXenogenes>true</removeXenogenes>
-</li>
-```
-## Random
-
-`<xenotypeType>Base</xenotypeType>` - Type of xenotype, there are two of them. Basic and Archite.
-
-* Base
-* Archite
-
-```
-<li Class="WVC_XenotypesAndGenes.CompProperties_UseEffect_XenotypeForcer_II">
-	<xenotypeType>Base</xenotypeType>
-	<removeEndogenes>false</removeEndogenes>
-	<removeXenogenes>true</removeXenogenes>
-</li>
-```
-
 # SubXenotypeDef (Obsolete)
 (The mechanic is still present in the mod, but is no longer used.)
 
