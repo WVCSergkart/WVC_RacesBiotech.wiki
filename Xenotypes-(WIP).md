@@ -86,7 +86,7 @@ The second major mechanic of this xenotype is the [scarifier](https://github.com
 This xenotype is not at all designed for a challenge; it was designed with an eye to playthrough with no more than 5 pawns, where, depending on the threats, the player would change xenotypes to a more suitable one for the situation, without needing an army of 20+ pawns and hundreds of combat hamsters.
 
 # Lilif
-![Xenotype_Lilif_v0](https://github.com/user-attachments/assets/1f66a388-bbe7-4575-b61b-0f34d11e124a)
+![Xenotype_Lilif_v1](https://github.com/user-attachments/assets/c8b82f28-7631-4696-8d09-138fccf49ca2)
 
 **Lilif** - is a xenotype of feminine vampire psycasters.
 
