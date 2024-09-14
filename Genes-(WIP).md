@@ -543,6 +543,19 @@ The mod adds several stomach genes that slightly change or complement the mechan
 
 For example, [bloodeater](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#bloodeater) also falls into this category, but its mechanics go beyond just the stomach.
 
+## Rechargeable
+![Gene_Rechargeable_v0](https://github.com/user-attachments/assets/6c568fce-6ba5-4cd9-9665-bdd19c646894)
+
+The Rechargeable gene allows the pawn to charge itself on a special charger instead of eating, similar to the mechanoids. 
+
+Just like the mechanoid charger, the xenohuman recharger generates wastepacks, and its destruction at the moment of charging will put the owner of the gene into a berserk state.
+
+Any food except drugs causes poisoning. And the received nutrition is reduced to zero. (This can be disabled in the settings)
+
+Downed pawns and pawns outside the player's faction slowly replenish the hunger bar, about halfway.
+
+The xenohuman recharger, like vanilla chargers, is located in the "Biotech" tab and requires a mechanitor and basic mechanoid technology to build.
+
 ## Dead stomach
 ![Gene_DeadStomach_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/ce55bb57-6576-44ae-8ffd-333fd99c8267)
 
