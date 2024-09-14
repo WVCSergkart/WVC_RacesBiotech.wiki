@@ -42,15 +42,15 @@ They have an innate [mechlink](https://github.com/WVCSergkart/WVC_RacesBiotech/w
 
 This xenotype was designed for solo mechanitor playtrough. It should not provide a challenge, but should provide a new experience for the mechanitor run.
 
-# Throwex (Old Desc)
+# Throwex (Outdated)
 ![Throwex](https://steamuserimages-a.akamaihd.net/ugc/2307595172314339918/59CBAA1ECED88A99F93CAC98AF535B5E203BC5FE/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false)
-# Rogkind (Old Desc)
+# Rogkind (Outdated)
 ![Rogkind](https://steamuserimages-a.akamaihd.net/ugc/2143209976949337504/3654AF14957F00215C582FEF8E5B8D753EB38BC3/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false)
-# Runeex (Old Desc)
+# Runeex (Outdated)
 ![Runeex](https://steamuserimages-a.akamaihd.net/ugc/2307595172314339551/F067433AB438ECAE39A401061EBA2CFF4D890E46/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false)
-# Golemkind (Old Desc)
+# Golemkind (Outdated)
 ![Golemkind](https://steamuserimages-a.akamaihd.net/ugc/2307595172314338930/15C7EB8B63854EAF1EAB8643F3E18C00D5E0E070/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false)
-# Undead (Old Desc)
+# Undead (Outdated)
 ![Undead](https://steamuserimages-a.akamaihd.net/ugc/2143209976949339199/20C4ADAA8C055E23FD52538089DF542D0D4FBC23/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false)
 ## Resurgent
 ![Xenotype_Resurgent_v1](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/4d33be67-ea4d-4719-99d1-bcd2a0e0a5b0)
@@ -116,7 +116,7 @@ They are also blind and very weak physically. And they cannot [learn skills](htt
 
 This xenotype was not designed for a hardcore challenge. And despite the rather significant debuffs, it will greatly simplify the game if handled correctly.
 
-# Deadcat (Old Desc)
+# Deadcat (Outdated)
 ![Deadcat](https://steamuserimages-a.akamaihd.net/ugc/2468606470811821511/F004574D640699F5069AE0B04C3F5F3537C8615D/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false)
 # Sandycat
 ![Xenotype_Sandycat_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/58084cd4-cf80-426a-a3b6-8b682a53ed4a)
