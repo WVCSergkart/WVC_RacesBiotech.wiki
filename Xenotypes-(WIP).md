@@ -22,10 +22,30 @@ Information about xenotypes is updated relative to the latest version of the gam
 
 _All xenotypes are very rare, and are almost never found in factions._
 
-# Blankind (Old Desc)
-![Blankind](https://steamuserimages-a.akamaihd.net/ugc/2468606470811820706/0663F4ECBAE24A8BDA5C85D3488B092D0243C3D1/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false)
-# Mechakin (Old Desc)
-![Mechakin](https://steamuserimages-a.akamaihd.net/ugc/2468606470811824576/C91E15798F96982B1F40A578EC31E9C3C96FFD49/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false)
+# Blankind
+![Xenotype_Blankind_v0](https://github.com/user-attachments/assets/a0d4b73e-7987-4955-afe3-7cc5d1a22374)
+
+**Blankind** - a xenotype for mad scientist experiments. They do not age, their wounds heal very quickly, they very rare have nervous breakdowns and they almost never need to eat.
+
+However, they have very weak immunity, they are unable to learn skills and very quickly forget the ones they have learned.
+
+This xenotype was designed with a challenge in mind, but subsequently underwent a number of rethinking. Its current version should be the weakest of all xenotypes, but with the ability, with proper handling, to turn into a serious force.
+
+## Mechakin
+![Xenotype_Mechakin_v0](https://github.com/user-attachments/assets/eec68eec-ac52-4714-afef-9a9ef90705be)
+
+**Mechakin** - xenotype of mecha-xeno humans.
+
+Mechakins are directly inherited from blankinds and are technically their sub-xenotype. As such, they inherit some of their debuffs and buffs.
+
+They are immortal, they don't need sleep or comfort, they have a sharp tail scythe that they can use as a weapon, they don't bleed, their wounds heal themselves, and they have a cool mechanoid voice.
+
+They can reproduce using a gestator, which is capable of [gestating xenotypes](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#xenotype-gestator) that are 60% genetically identical to them.
+
+They have an innate [mechlink](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#mechlinks) and need to [charge](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#rechargeable) instead of eating.
+
+This xenotype was designed for solo mechanitor playtrough. It should not provide a challenge, but should provide a new experience for the mechanitor run.
+
 # Throwex (Old Desc)
 ![Throwex](https://steamuserimages-a.akamaihd.net/ugc/2307595172314339918/59CBAA1ECED88A99F93CAC98AF535B5E203BC5FE/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false)
 # Rogkind (Old Desc)
