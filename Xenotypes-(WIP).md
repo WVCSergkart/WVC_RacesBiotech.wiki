@@ -85,14 +85,27 @@ The second major mechanic of this xenotype is the [scarifier](https://github.com
 
 This xenotype is not at all designed for a challenge; it was designed with an eye to playthrough with no more than 5 pawns, where, depending on the threats, the player would change xenotypes to a more suitable one for the situation, without needing an army of 20+ pawns and hundreds of combat hamsters.
 
-# Lilif (Old Desc)
-![Lilif](https://steamuserimages-a.akamaihd.net/ugc/2468606470811823782/AEF7B32C331E991D95E1B98617DA07586A354489/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false)
+# Lilif
+![Xenotype_Lilif_v0](https://github.com/user-attachments/assets/1f66a388-bbe7-4575-b61b-0f34d11e124a)
+
+**Lilif** - is a xenotype of feminine vampire psycasters.
+
+Lilif are incredibly powerful psycasters. They do not require meditation as [psyfocusis replenished automatically](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#blood-psylink-hemogenic) over time.
+
+They are [angelically beautiful](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#angel-beauty) and can [communicate via telepathy](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#telepath). [And also use levitation.](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#wings-levitation-and-similar)
+
+They require a lot of hemogen and can obtain it in a variety of ways. [A](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#eternal-hunger), [B](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#psyfeeder), [C](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#blood-harvester)
+
+They are also blind and very weak physically. And they cannot [learn skills](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#telepath-study) in the standard way.
+
+This xenotype was not designed for a hardcore challenge. And despite the rather significant debuffs, it will greatly simplify the game if handled correctly.
+
 # Deadcat (Old Desc)
 ![Deadcat](https://steamuserimages-a.akamaihd.net/ugc/2468606470811821511/F004574D640699F5069AE0B04C3F5F3537C8615D/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false)
 # Sandycat
 ![Xenotype_Sandycat_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/58084cd4-cf80-426a-a3b6-8b682a53ed4a)
 
-Sandycat is a xenotype of cat-people vampires.
+**Sandycat** - is a xenotype of cat-people vampires.
 
 The main mechanic of this xenotype is [bloodeater](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#bloodeater). Pawns with this xenotype must regularly bloodfeed on non-hemogenic pawns, since they cannot eat food.
 
