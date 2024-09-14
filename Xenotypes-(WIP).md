@@ -40,7 +40,7 @@ Mechakins are directly inherited from blankinds and are technically their sub-xe
 
 They are immortal, they don't need sleep or comfort, they have a sharp tail scythe that they can use as a weapon, they don't bleed, their wounds heal themselves, and they have a cool mechanoid voice.
 
-They can reproduce using a gestator, which is capable of [gestating xenotypes](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#xenotype-gestator) that are 60% genetically identical to them.
+They can reproduce using a gestator, which is capable of [gestating xenotypes](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#xenotype-gestator) that are 40% genetically identical to them.
 
 They have an innate [mechlink](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#mechlinks) and need to [charge](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#rechargeable) instead of eating.
 
