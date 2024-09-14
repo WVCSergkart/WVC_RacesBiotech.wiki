@@ -1,26 +1,23 @@
 # Main
 Information about xenotypes is updated relative to the latest version of the game and the latest github version of the mod and may differ from the steam version.
 
-# Xenotypes (Old Desc)
-**Blankind** - Blankinds require very little food, but this is compensated by their increased sleepiness. They don't experience nervous breakdowns, but they quickly lose all the experience in skills. They do not age and mature very quickly, and their wounds heal almost instantly. But their immunity is very weak and they can easily die from any disease.
+## General
+The main focus of the mod is entirely on xenotypes. All genes of the mod are designed in one way or another for xenotypes that will be in the future or that already exist. Sometimes genes are excluded from xenotypes, but for one reason or another they remain in the mod.
 
-**Mechakin** - Mechakins can regrow lost limbs, never experience a nervous breakdown, are immune to toxins, and have an innate mechlink. They are most often a sub-xenotype of the Blankinds and inherit many of their flaws from them. Most skills are practically not available to them and the best role for them is a combat mechanitor.
+Xenotypes are aimed primarily at unique mechanics. Which should give a unique experience in comparison with what the vanilla game offers.
 
-**Throwex** - Throwex needs a lot of food, they move fast, have the ability to put out emergency fires, and can also produce mechapacks. They are very poorly suited for combat and will be quite useful as crafters, gardeners or ideological leaders. They cannot reproduce normally and have a special ability to do so.
+The balance of each xenotype implies solo or small colony (no more than 5!! pawns) experience first and foremost. And almost every xenotype will work best in such conditions. However, this is more of a recommendation than a rule.
 
-**Rogkind** - Rogkinds have gene that determine their strengths. Vitality, regeneration, psi abilities, hunger, etc. Their skills are largely fixed, for example, cooking is not their forte. They are not prone to disease, do not age, are vulnerable to the sun, are not tolerant of those who are different, and most importantly, they can reimplant their genes. They are also excellent fighters or psycasters.
+### About custom xenotypes
+I thought for a long time about the best way to treat custom xenotypes. And I decided to do as the game developers did - don’t give a damn about them.
 
-**Runeex** - Runeex require very little food but a lot of sleep, they have good immunity and can never be in danger of food poisoning. They move very slowly and are completely useless in combat. But they have the ability to summon and control golems, which completely neutralize the weaknesses of the xenotype.
+In the vanilla game, they did everything to make support for custom xenotypes a pain in the neck for modders. The game doesn't even recognize them as xenotypes.
 
-**Golemkind** - Golemkinds are very slow, eat very little, and can take a lot of damage. They are immune to most diseases, do not age, but have poor health regeneration and weak psi-sensitivity. Usually golemkinds are a sub-xenotype of Runeex, which rethinks the approach to controlling golems a bit.
+Therefore, despite the mod's focus on xenotypes, custom xenotypes are not in focus in any way. And large and important mechanics of the mod do not support them without importing them into full-fledged xml-xenotypes.
 
-**Undead** - Undead have 7 genes that are always randomized. Their hunger, immunity, movement speed, regeneration and work efficiency are always random. Common to all representatives is incredible fragility, they are very vulnerable in battle. All this is compensated by their partial immortality. They can also reanimate the dead by turning them into their own kind.
-
-**Lilif** - Lilifs are ageless, psy-gifted, divinely beautiful, can communicate with the power of thought, never suffer from disease and learn the skills of exploring the memories of others. But their endless hemogen thirst, incredible fragility and genetic blindness makes them dependent. They cannot exist on their own and greatly need others, because those around them mean protection, food and knowledge.
-
-**Deadcat** - Deadcats are ageless, partially immortal, psy-gifted, can communicate with the power of thought, learn the skills of exploring the memories of others, and they don't need food at all. However, they completely lack immunity, do not regenerate wounds, and due to genetic instability, they can die at any time. They are dependent and cannot survive alone, without help of others they are weak and useless.
-
-_All xenotypes are very rare, and are almost never found in factions._
+## Gene sets
+When creating xenotypes, I try to add as few genes to them as possible, but so that this does not affect their uniqueness, be it graphics or mechanics.
+Vanilla xenotypes, despite a small set of genes, still remain unique in their own way. I strive to do the same.
 
 # Blankind
 ![Xenotype_Blankind_v0](https://github.com/user-attachments/assets/a0d4b73e-7987-4955-afe3-7cc5d1a22374)
