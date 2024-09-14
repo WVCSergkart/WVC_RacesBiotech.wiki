@@ -90,7 +90,7 @@ This xenotype is not at all designed for a challenge; it was designed with an ey
 
 **Lilif** - is a xenotype of feminine vampire psycasters.
 
-Lilif are incredibly powerful psycasters. They do not require meditation as [psyfocusis replenished automatically](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#blood-psylink-hemogenic) over time.
+Lilif are incredibly powerful psycasters. They do not require meditation as [psyfocus replenished automatically](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#blood-psylink-hemogenic) over time.
 
 They are [angelically beautiful](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#angel-beauty) and can [communicate via telepathy](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#telepath). [And also use levitation.](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#wings-levitation-and-similar)
 
