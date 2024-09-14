@@ -4,6 +4,9 @@ Information about xenotypes is updated relative to the latest version of the gam
 ## General
 The main focus of the mod is entirely on xenotypes. All genes of the mod are designed in one way or another for xenotypes that will be in the future or that already exist. Sometimes genes are excluded from xenotypes, but for one reason or another they remain in the mod.
 
+When creating xenotypes, I try to add as few genes to them as possible, but so that this does not affect their uniqueness, be it graphics or mechanics.
+Vanilla xenotypes, despite a small set of genes, still remain unique in their own way. I strive to do the same.
+
 Xenotypes are aimed primarily at unique mechanics. Which should give a unique experience in comparison with what the vanilla game offers.
 
 The balance of each xenotype implies solo or small colony (no more than 5!! pawns) experience first and foremost. And almost every xenotype will work best in such conditions. However, this is more of a recommendation than a rule.
@@ -14,10 +17,6 @@ I thought for a long time about the best way to treat custom xenotypes. And I de
 In the vanilla game, they did everything to make support for custom xenotypes a pain in the neck for modders. The game doesn't even recognize them as xenotypes.
 
 Therefore, despite the mod's focus on xenotypes, custom xenotypes are not in focus in any way. And large and important mechanics of the mod do not support them without importing them into full-fledged xml-xenotypes.
-
-## Gene sets
-When creating xenotypes, I try to add as few genes to them as possible, but so that this does not affect their uniqueness, be it graphics or mechanics.
-Vanilla xenotypes, despite a small set of genes, still remain unique in their own way. I strive to do the same.
 
 # Blankind
 ![Xenotype_Blankind_v0](https://github.com/user-attachments/assets/a0d4b73e-7987-4955-afe3-7cc5d1a22374)
