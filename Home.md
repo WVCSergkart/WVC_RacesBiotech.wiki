@@ -21,6 +21,18 @@ I try to make major updates compatible with old saves and always create snapshot
 
 Therefore, for protracted playthroughs lasting half a year or a year, it is **strictly recommended** to use the **GitHub version** of the mod, and not the Steam one.
 
+## DLC compatibility and support
+The mod has full support for all released DLCs up to the Anomaly.
+
+All genes were created and designed taking into account the DLC and should not have any logical or technical conflicts with them.
+
+The mod also has a built-in auto-patcher for the Anomaly. Genes that should not work with mutants are automatically blacklisted.
+
+## Performance impact
+All genes have been created with a priority on minimal impact on performance, modification of vanilla code using harmony is kept to a minimum, and most functions using harmony can be disabled in the mod settings.
+
+Thanks to this, genes do not affect tps if pawns do not have them. And even if the pawns have them, they are as performance friendly as possible.
+
 # Work In Progress (Wiki)
 At the moment, the wiki is still in progress and does not contain complete information about the mod.
 
