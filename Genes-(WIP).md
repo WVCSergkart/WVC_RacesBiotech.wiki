@@ -5,18 +5,6 @@ Information about genes is updated relative to the latest version of the game an
 
 (At the moment, the order of gene information is determined relative to the complexity of the mechanics. In the future it will be changed to alphabetical.)
 
-## DLC compatibility and support
-The mod has full support for all released DLCs up to the Anomaly.
-
-All genes were created and designed taking into account the DLC and should not have any logical or technical conflicts with them.
-
-The mod also has a built-in auto-patcher for the Anomaly. Genes that should not work with mutants are automatically blacklisted.
-
-## Performance impact
-All genes have been created with a priority on minimal impact on performance, modification of vanilla code using harmony is kept to a minimum, and most functions using harmony can be disabled in the mod settings.
-
-Thanks to this, genes do not affect tps if pawns do not have them. And even if the pawns have them, they are as performance friendly as possible.
-
 # Shapeshifter
 ![Gene_Shapeshifter_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/f89e608c-6b4f-4a6f-ab77-f73cd67c8221)
 
