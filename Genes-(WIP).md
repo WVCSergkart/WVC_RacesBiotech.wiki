@@ -586,6 +586,8 @@ Downed pawns and pawns outside the player's faction slowly replenish the hunger 
 The xenohuman recharger, like vanilla chargers, is located in the "Biotech" tab and requires a mechanitor and basic mechanoid technology to build.
 
 (The gene has 2 alternative variants. They have different metabolism, charging speed and they have no food limit.)
+![Gene_Rechargeable_Vars_v0](https://github.com/user-attachments/assets/7eca9ea3-e170-4285-ad1b-fa8af1863da9)
+
 
 ## Dead stomach
 ![Gene_DeadStomach_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/ce55bb57-6576-44ae-8ffd-333fd99c8267)
