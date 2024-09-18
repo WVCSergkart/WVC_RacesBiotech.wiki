@@ -489,6 +489,17 @@ The spawned hemogen pack gets a unique blood crystal texture, but only if the Id
 
 This gene also belongs to the category [hemogenic](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#hemogenic).
 
+## Horror plating
+![Gene_HorrorPlating_v0](https://github.com/user-attachments/assets/86358956-1173-4bbd-b324-dc6753652edc)
+
+This gene spawner is quite different in meaning from other spawners.
+
+It spawns metal horror after the gene carrier dies. And some bioferrite, depending on the amount (skin + meat) / 2.
+
+The gene is available without anomaly, but the effect with spawning only works with the DLC.
+
+The age of the horror depends on the age of the pawn, a big horror will always crawl out of an adult pawn.
+
 # Study (Learning)
 ![Gene_VerySlow_Study_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/b6c39a24-1a65-48df-84da-7cdf9008193c)
 
