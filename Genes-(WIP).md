@@ -650,3 +650,12 @@ Demon beauty works a little differently. Instead of a positive effect, they impo
 ![Gene_Opinion_VampireBeauty_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/4df31cd5-e1cb-4dd3-b8d0-fa0dd08ef2b6)
 
 Bloodfeeder beauty increases the opinion of pawns on which the gene carrier used the bloodfeed ability. Opinion lasts 5 days and stacks up to 4 times. Each bite increases opinion by 10 points.
+
+## Metal beauty
+![Gene_MetalBeauty_v0](https://github.com/user-attachments/assets/b62ff8f3-77b4-434d-b97d-0cab10f52579)
+
+The simplest of all beauty genes, since it does not use custom code.
+
+This gene significantly reduces the pawn's beauty stat and makes it almost impossible to raise it above 0. (Note that beauty below -2 is not provided by the vanilla game and opinion has no effect, but can affect other parameters such as trade)
+
+This gene also removes the need for beauty and neutralizes opinion beauty in relation to other pawns. And completely prohibits romances with pawns without this gene (multiplies by 0, does not affect forced methods).
