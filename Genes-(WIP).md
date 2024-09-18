@@ -468,6 +468,27 @@ Unlike archite, this gene does not replenish hemogen and has a 3 times lower cha
 
 Otherwise it works exactly the same.
 
+# Spawner genes (Spawners)
+The mod has several spawner genes. They differ both in mechanics and in the things that spawn.
+
+## Genemaker
+![Gene_Genemaker_v0](https://github.com/user-attachments/assets/b0ea1ed8-5f47-4d1c-8c27-80e5aaaade89)
+
+Genemaker spawn genepacks. Genepack contents depend on carrier genes. Xenotypes that are 40% similar to the geneset are also taken into account. Including custom ones.
+
+After spawning, the genepack gets a unique skin, but this feature is limited to the Ideology DLC, since this is a mechanic from there.
+
+## Bloody growths
+![Gene_BloodyGrowths_v0](https://github.com/user-attachments/assets/de86212e-4ba8-4214-a852-18faf08a637e)
+
+This gene spawns hemogen packs when the owner's hemogen percentage rises above 92%.
+
+After this, the gene carrier loses 16 hemogen points.
+
+The spawned hemogen pack gets a unique blood crystal texture, but only if the Ideology DLC is present. The restrictions are the same as for genemaker.
+
+This gene also belongs to the category [hemogenic](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#hemogenic).
+
 # Study (Learning)
 ![Gene_VerySlow_Study_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/b6c39a24-1a65-48df-84da-7cdf9008193c)
 
