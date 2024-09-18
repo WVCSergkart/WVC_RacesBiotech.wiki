@@ -500,6 +500,8 @@ The gene is available without anomaly, but the effect with spawning only works w
 
 The age of the horror depends on the age of the pawn, a big horror will always crawl out of an adult pawn.
 
+The gene also adds graphics of rusty plates to the pawn. It was intended to be used in combination with the [metal](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#metal-beauty) beauty gene, so despite the obviously shitty appearance of the plates, it does not affect the beauty.
+
 # Study (Learning)
 ![Gene_VerySlow_Study_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/b6c39a24-1a65-48df-84da-7cdf9008193c)
 
