@@ -659,3 +659,29 @@ The simplest of all beauty genes, since it does not use custom code.
 This gene significantly reduces the pawn's beauty stat and makes it almost impossible to raise it above 0. (Note that beauty below -2 is not provided by the vanilla game and opinion has no effect, but can affect other parameters such as trade)
 
 This gene also removes the need for beauty and neutralizes opinion beauty in relation to other pawns. And completely prohibits romances with pawns without this gene (multiplies by 0, does not affect forced methods).
+
+# Wound healing
+The mod has several wound healing genes. Most work the same as vanilla, just have different stat values.
+
+## No wound healing
+![Gene_NoWoundHealing_v0](https://github.com/user-attachments/assets/2660b8a1-53d3-46dd-b526-fb4adf149961)
+
+For example, no wound healing significantly multiplies the healing speed almost to zero.
+
+## Unrealfast wound healing
+![Gene_UnrealFastWoundHealing_v0](https://github.com/user-attachments/assets/a1fca2bb-7c4b-4d42-b999-12451172de14)
+
+Unrealfast, on the contrary, multiplies it by 8 times and sometimes regenerates lost organs.
+
+Extremefast multiplies it by 6 times and has no organ regeneration.
+
+## Machine wound healing
+![Gene_MachineWoundHealing_v0](https://github.com/user-attachments/assets/509fa7ec-4d4e-4ae9-b811-090183680b94)
+
+Machine wound healing is the most unique of them. Since it replaces the usual healing with the one that ghouls from the anomaly have.
+
+Wounds heal in turn, and then the lost organs grow back and so on until complete recovery.
+
+One of the advantages of this option is that hunger does not affect regeneration, as it usually does. Regeneration always continues regardless of satiety or other parameters.
+
+This gene also protects against mechanites diseases.
