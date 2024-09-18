@@ -486,6 +486,15 @@ It is worth clarifying that this does not protect against externally caused degr
 
 The effect of the gene works like this: when experience in a skill decreases below (100 * current_level_skill), the gene automatically adds experience to the skill, preventing experience from falling below this value. The gene ticks 2-3 times less often than skills and should not have a noticeable impact on performance.
 
+## Сyclically self-learning
+![Gene_CycleLearning_v0](https://github.com/user-attachments/assets/5650f9a0-d7d0-45e3-94df-6e076284e205)
+
+Pawns with cyclic learning cannot learn skills in the usual way.
+
+Instead, every few days they gain 1 level for a random skill. Skills with passion have 10 times more weight than those without passion.
+
+It will take a pawn about 5 years to learn all skills.
+
 ## Telepath study
 ![Gene_Telepath_Study_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/6e1f0ddf-743e-4adf-94bd-01027cafc8d2)
 
