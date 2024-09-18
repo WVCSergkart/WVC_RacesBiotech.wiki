@@ -666,7 +666,7 @@ The mod has several wound healing genes. Most work the same as vanilla, just hav
 ## No wound healing
 ![Gene_NoWoundHealing_v0](https://github.com/user-attachments/assets/2660b8a1-53d3-46dd-b526-fb4adf149961)
 
-For example, no wound healing significantly multiplies the healing speed almost to zero.
+For example, no wound healing multiplies the healing speed by 0.01
 
 ## Unrealfast wound healing
 ![Gene_UnrealFastWoundHealing_v0](https://github.com/user-attachments/assets/a1fca2bb-7c4b-4d42-b999-12451172de14)
