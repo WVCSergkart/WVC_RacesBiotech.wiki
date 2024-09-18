@@ -526,6 +526,17 @@ In harmony mode, the trigger is always triggered for all pawns, which is very ba
 
 By default, Standard mode is enabled. It is highly not recommended to use harmony mode, especially if you are using VE series gene mods.
 
+## Telepathy network
+![Gene_TelepathNetwork_v0](https://github.com/user-attachments/assets/582af612-bf8b-4268-9ad2-d45aec272f44)
+
+Unlike the regular "telepath" gene, the "telepathy network" gene allows pawns to communicate only with pawns with the same gene. But in addition to communication, pawns can exchange experience in random skills.
+
+Every few days, depending on how long the cooldown takes, the option of either communication or experience exchange is selected.
+
+Experience exchange should happen 2 times more often, but it also has a longer cooldown.
+
+The pawn skill is chosen randomly, it can be of any level, but this skill must be available to both pawns.
+
 # Wings, Levitation and similar
 ![Gene_WingsAndBoys_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/a84e4b6b-ed76-468e-b275-2589ac4e4785)
 
