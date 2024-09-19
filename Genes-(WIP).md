@@ -432,7 +432,7 @@ Instability genes, on the contrary, impose these hediffs or even kill the carrie
 
 The effect of these genes can be delayed using a special serum. For some genes there are alternative methods of delay, for example the [Thrall](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#thrall-master-and-thrall) gene.
 
-# Gene implanters
+# Gene implanters (Reimplanters)
 ![Gene_Implanters_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/ece25dae-1760-4197-a7c6-6aea6216f122)
 
 Gene implanters allow you to copy carrier genes and implant them into a chosen target. In general, the mechanics are almost completely similar to vanilla with a few exceptions.
@@ -442,6 +442,10 @@ For example in types. In total, the mod contains 6 types of implanters. 3 standa
 For example in mechanics. Gene implantation resulting in the death of the owner of the genes in the vanilla game removes only a set of xenogenes. Implanters from the mod remove all genes, regardless of the type of implanter.
 
 Implanters also have 2 variations. Archite and natural, respectively. The main difference in terms of heritability is that the Archite version makes the pawn sterile.
+
+In 1.5, the vanilla implanter has a hidden mechanic. It can now implant endogens, but only for xml xenotypes.
+
+The mod's implanters do not have similar features/bugs and should work as described.
 
 ## Implanter fangs
 ![Gene_ImplanterFangs_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/361057b9-3bf0-4b0f-b3f6-6441b11f32c5)
