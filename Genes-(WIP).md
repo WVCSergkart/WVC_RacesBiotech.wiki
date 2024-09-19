@@ -671,6 +671,13 @@ This is done to increase compatibility with mods that add diseases. (Provided th
 
 ![inheritableGeneDefsB_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/389a4e6d-6e16-4c51-845c-9ae378470407)
 
+## Machine senescent
+![Gene_MachineSenescent_v0](https://github.com/user-attachments/assets/0f154bdf-28b3-4402-9a85-dd3e1ebec93d)
+
+Just like perfect senescent, machine senescent provides the pawn with protection from both diseases and chronic illnesses. But unlike the first, this gene instead of permanent immunity gives an 8x boost.
+
+This gene also passively emerges metalhorrors, which can have both a positive and negative effect depending on the situation.
+
 # Deadly UV sensitivity
 ![Gene_DeadlyUV_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/6459f51f-4059-4c86-8bb7-01b3911b816f)
 
