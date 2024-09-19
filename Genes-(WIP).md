@@ -435,15 +435,21 @@ The effect of these genes can be delayed using a special serum. For some genes t
 # Gene implanters (Reimplanters)
 ![Gene_Implanters_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/ece25dae-1760-4197-a7c6-6aea6216f122)
 
-Gene implanters allow you to copy carrier genes and implant them into a chosen target. In general, the mechanics are almost completely similar to vanilla with a few exceptions.
+Gene implanters allow you to copy the caster's genes into the target. In general, the same as in the vanilla game.
 
-For example in types. In total, the mod contains 6 types of implanters. 3 standard ones, one each for endo and xeno genes, and which does both. + 3 more for implantation into a corpse, called post-implanters. Post-implanters first resurrect the target and then implant genes into it.
+The mod contains 6 implanters similar to the vanilla one, but with slightly different mechanics.
 
-For example in mechanics. Gene implantation resulting in the death of the owner of the genes in the vanilla game removes only a set of xenogenes. Implanters from the mod remove all genes, regardless of the type of implanter.
+Reimplantation of genes when the caster has genes regrowing will lead to the loss of not only xenogens, but also all genes in general. And will also kill the caster.
 
-Implanters also have 2 variations. Archite and natural, respectively. The main difference in terms of heritability is that the Archite version makes the pawn sterile.
+All 6 implanters are in many ways alt versions of each other.
+For example: endogen implanter, xenogene implanter, dual implanter (reimplanter). Plus each has both an archite and a natural version.
 
-In 1.5, the vanilla implanter has a hidden mechanic. It can now implant endogens, but only for xml xenotypes.
+There is also a post-implanter, its main difference is that it only works on corpses. First resurrecting the target, and then implanting genes.
+The post-implanter can also recruit pawns in this way, provided that this is possible.
+
+Natural and archite implanters, in addition to the obvious differences, also have the difference that archite implanters make the pawn sterile.
+
+In 1.5, the vanilla implanter has a hidden mechanic. It can now implant endogens, but only for xml-xenotypes.
 
 The mod's implanters do not have similar features/bugs and should work as described.
 
