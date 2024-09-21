@@ -42,8 +42,23 @@ They have an innate [mechlink](https://github.com/WVCSergkart/WVC_RacesBiotech/w
 
 This xenotype was designed for solo mechanitor playtrough. It should not provide a challenge, but should provide a new experience for the mechanitor run.
 
-# Throwex (Outdated)
-![Throwex](https://steamuserimages-a.akamaihd.net/ugc/2307595172314339918/59CBAA1ECED88A99F93CAC98AF535B5E203BC5FE/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false)
+# Metalkin
+![Xenotype_Metalkin_v0](https://github.com/user-attachments/assets/9c369e1d-5791-4087-a86f-db23c5c3965d)
+
+**Metalkin** - xenotype of mecha-xeno humans.
+
+Like mechakins, metalkin can charge themselves at special [charging](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#rechargeable) stations instead of eating.
+
+They don't need [sleep or comfort](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#regeneration-sleep), they can fall into a coma at will, they can't [learn skills](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#telepathy-network) and can communicate telepathically.
+
+They have a [repulsive](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#metal-beauty) appearance and spawn [metalhorrors](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#horror-plating) after death. They don't need beauty and they don't care about other people's appearance.
+
+They can [regrow](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#machine-wound-healing) lost organs, have absolute [immunity](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#machine-senescent) and are not susceptible to [toxin](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#overall-adaptation) poisoning.
+
+Their genes can be duplicated and used as [genepacks](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#genemaker). They can also [implant](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#gene-implanters-reimplanters) their genes into others.
+
+This is a fairly easy xenotype to play. It is very unpretentious, doesn't need medicine, and in playthrough with mechanoids, they don't even need food. This xenotype should be suitable for relaxed playthroughs.
+
 # Rogkind (Outdated)
 ![Rogkind](https://steamuserimages-a.akamaihd.net/ugc/2143209976949337504/3654AF14957F00215C582FEF8E5B8D753EB38BC3/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false)
 # Runeex (Outdated)
