@@ -759,3 +759,26 @@ Wounds heal in turn, and then the lost organs grow back and so on until complete
 One of the advantages of this option is that hunger does not affect regeneration, as it usually does. Regeneration always continues regardless of satiety or other parameters.
 
 This gene also protects against mechanites diseases.
+
+# Toxic resistance (Tox immunity)
+The mod has several genes that give immunity to toxins.
+
+## Archite-tox immunity
+![Gene_ToxArchiteImmunity_v0](https://github.com/user-attachments/assets/0a41c557-56d5-4650-848a-58481f32d7ed)
+
+Archite-tox immunity is an archite version of the vanilla tox immunity gene.
+
+## Overall adaptation
+![Gene_OverallProtection_v0](https://github.com/user-attachments/assets/88415ff1-30b7-4f84-a572-9070cc9391c4)
+
+Overall adaptation combines resistance to dangerous temperatures and toxins.
+
+# Sleep
+The mod contains several sleep genes.
+
+## Regeneration sleep
+![Geme_RegenSleep_v0](https://github.com/user-attachments/assets/46f0c500-d7b7-4044-9b40-a200c31693b3)
+
+This gene disable needs sleep and comfort, and also allows you to put the pawn into a coma at any time.
+
+The coma lasts for several days and can be further extended for 6 days or shortened to 1 hour.
