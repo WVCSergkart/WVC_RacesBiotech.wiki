@@ -447,11 +447,7 @@ For example: endogen implanter, xenogene implanter, dual implanter (reimplanter)
 There is also a post-implanter, its main difference is that it only works on corpses. First resurrecting the target, and then implanting genes.
 The post-implanter can also recruit pawns in this way, provided that this is possible.
 
-Natural and archite implanters, in addition to the obvious differences, also have the difference that archite implanters make the pawn sterile.
-
-In 1.5, the vanilla implanter has a hidden mechanic. It can now implant endogens, but only for xml-xenotypes.
-
-The mod's implanters do not have similar features/bugs and should work as described.
+In 1.5, the vanilla implanter has a hidden mechanic. It can now implant endogens, but only for xml-xenotypes. The mod's implanters do not have similar features/bugs and should work as described.
 
 ## Implanter fangs
 ![Gene_ImplanterFangs_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/361057b9-3bf0-4b0f-b3f6-6441b11f32c5)
