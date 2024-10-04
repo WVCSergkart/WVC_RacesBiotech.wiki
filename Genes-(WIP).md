@@ -619,11 +619,7 @@ The main idea of this gene is to turn off the pawn's hunger without breaking the
 ## Super stomach
 ![Gene_SuperStomach_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/905ea719-17be-46b0-bd7e-9a80b65edd2c)
 
-This stomach allows the pawn to be guaranteed to be fed with any number of ingestable things.
-
-It is worth emphasizing what exactly is ingestable, not just food. The pawn completely restores the hunger bar when trigger any ingest. And what kind of situations these will be directly depends on the number of player mods.
-
-If someone decides that using the toilet should trigger ingest, then the pawn can restore hunger with radioactive water from the toilet.
+This stomach increases the amount of nutrients obtained from any ingestible things by 5 times. The effect of the gene extends to anything with nutrition that triggers the ingestible trigger.
 
 ## Photosynthetic metabolism
 ![Gene_DustMetabol_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/11e6fa1e-b26b-46ed-9d86-8ee833774a6d)
