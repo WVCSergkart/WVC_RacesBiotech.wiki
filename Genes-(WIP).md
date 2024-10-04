@@ -235,7 +235,7 @@ The same goes for psylink.
 
 This gene adds a mechlink to the pawn, but also gives access to golem mechanics.
 
-Briefly about golems - these are mechanoids that require very little bandwidth for control, but their creation requires golembond, which can be increased by shrines (royalty) or with the help of ideology.
+Briefly about golems - these are mechanoids that require very little bandwidth for control, but their creation requires golembond, which can be increased by shrines (optional in settings (req dlc royalty)) or with the help of ideology.
 
 They require significantly more energy, but they replenish their charge very quickly in shutdown state (+96% per day).
 
