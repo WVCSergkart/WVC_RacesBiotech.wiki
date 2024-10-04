@@ -61,8 +61,19 @@ This is a fairly easy xenotype to play. It is very unpretentious, doesn't need m
 
 # Rogkind (Outdated)
 ![Rogkind](https://steamuserimages-a.akamaihd.net/ugc/2143209976949337504/3654AF14957F00215C582FEF8E5B8D753EB38BC3/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false)
-# Runeex (Outdated)
-![Runeex](https://steamuserimages-a.akamaihd.net/ugc/2307595172314339551/F067433AB438ECAE39A401061EBA2CFF4D890E46/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false)
+# Golyad
+![Xenotype_Golyad_v0](https://github.com/user-attachments/assets/c34c9856-ea22-4dc8-95f0-58851b8e0b4f)
+
+**Golyads** is a xenotype of golem-dryado overlords. (Xenotype is available without the Ideology DLC, but without the dryad mechanic.)
+
+This xenotype can [control golems](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#golem-mechlink-golems-mechanoids) and [gestate dryads](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#dryad-queen) without a gauranlen tree.
+
+Being very weak and almost incapable of fighting on their own, this xenotype requires either dryads or golems.
+
+They tire very quickly and require a lot of sleep. And any injuries can be fatal for them. However, they have excellent immunity and require very little food.
+
+Being a combination of dryad and golem mechanics, this xenotype should not be difficult to play. Its main focus is solo tribal mechanitor playthrough diluted with dryads. The combination of gene mechanics is designed so that the player will have less direct control over the situation, where planning ahead is more important than reaction.
+
 # Golemkind (Outdated)
 ![Golemkind](https://steamuserimages-a.akamaihd.net/ugc/2307595172314338930/15C7EB8B63854EAF1EAB8643F3E18C00D5E0E070/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false)
 # Undead (Outdated)
