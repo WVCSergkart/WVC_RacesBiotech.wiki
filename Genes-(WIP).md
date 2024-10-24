@@ -186,6 +186,21 @@ The tree takes into account the genes of all pawns (colonists) on the map and re
 
 The tree does not spawn on its own, but it can be planted. The seed of this tree can be found in the quest, but with a very low chance.
 
+# Duplicator
+![Gene_Duplicator_v0](https://github.com/user-attachments/assets/14a19854-e5ec-4b33-bf85-77004b562256)
+
+This gene gives the pawn an ability similar to that of the corrupted obelisk from the Anomaly DLC.
+
+The pawn can create a duplicate of itself or any player-controlled target. The target can only be a human.
+
+You don't need the Anomaly DLC to use this gene, but it works with a number of limitations. The features and side effects that duplication in anomalies has won't be available without this DLC.
+
+So without the DLC, the ability doesn't copy needs, hediffs, gene overrides, and other small things.
+
+Unlike the obelisk, the gene has a chance of a positive outcome, without diseases or hostility. The chance can be changed in the settings.
+
+There are also additional secret outcomes that only this ability can have.
+
 # Thrall master and Thrall
 ![Gene_Thralls_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/2fa439dd-d2c3-4d66-aa0e-58406e9c3033)
 
