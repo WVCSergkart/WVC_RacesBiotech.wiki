@@ -789,3 +789,20 @@ The mod contains several sleep genes.
 This gene disable needs sleep and comfort, and also allows you to put the pawn into a coma at any time.
 
 The coma lasts for several days and can be further extended for 6 days or shortened to 1 hour.
+
+# Eyes
+![Gene_Eyes_v0](https://github.com/user-attachments/assets/2fe02b0e-99ce-4e3a-be08-e027ea16208f)
+
+The mod has a gene for eyes with the ability to recolor. Eye color can be changed using a special Eyedye drug.
+The palette of colors for the eyes is collected from all colorDefs in the game.
+
+![Gene_eyes_menu_v0](https://github.com/user-attachments/assets/4fd8f3a1-8e06-46fa-9cb2-97faae11a304)
+
+The reset button allows you to reset the eye color to the default for the xenotype, if there is a default value for it.
+
+The eye graphics can also be simply disabled by pressing disable.
+
+## Holoeyes
+There is also a version with glowing eyes. They have a different eye texture, and their color can be changed at any time.
+
+Note that glowing eyes are not visible on light surfaces. On white skin, the eyes will be invisible, but will glow in the dark.
