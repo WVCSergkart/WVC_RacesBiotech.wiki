@@ -59,8 +59,25 @@ Their genes can be duplicated and used as [genepacks](https://github.com/WVCSerg
 
 This is a fairly easy xenotype to play. It is very unpretentious, doesn't need medicine, and in playthrough with mechanoids, they don't even need food. This xenotype should be suitable for relaxed playthroughs.
 
-# Rogkind (Outdated)
-![Rogkind](https://steamuserimages-a.akamaihd.net/ugc/2143209976949337504/3654AF14957F00215C582FEF8E5B8D753EB38BC3/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false)
+# Duplicator
+![Xenotype_Duplicator_v0](https://github.com/user-attachments/assets/37b09225-e6ce-49ef-9efe-02fc2b6faf51)
+
+**Duplicators** are a xenotype of xeno-mecho-demon-humans. (The Anomaly DLC is not required to use this xenotype, but it is recommended.)
+
+Like mechakins and metalkins, they can charge themselves at special [charging](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#rechargeable) stations instead of eating. But their charging speed is 2 times slower.
+
+They are vulnerable to light and receive debuffs when not in the dark. In the dark, they receive a boost to melee.
+
+They also cannot talk, which imposes many restrictions associated with this. No speeches, trade, forced romances, etc.
+
+They can [regrow](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#machine-wound-healing) lost organs, have absolute [immunity](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#machine-senescent) and are not susceptible to [toxin](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#overall-adaptation) poisoning.
+
+Their [eyes](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#eyes) can be customized, change the color, or simply turned off.
+
+Their most important ability is the [duplicator](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#duplicator). Like the corrupted obelisk, they can create duplicates. Both of themselves and others.
+
+Compared to other mecha-xenotypes, this one is weaker. And although it is not designed for difficult playthrough, it should give certain challenges in the absence of other xenotypes in the settlement.
+
 # Golyad
 ![Xenotype_Golyad_v0](https://github.com/user-attachments/assets/c34c9856-ea22-4dc8-95f0-58851b8e0b4f)
 
