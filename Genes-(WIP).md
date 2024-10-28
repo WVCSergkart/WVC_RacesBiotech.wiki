@@ -206,11 +206,11 @@ There are also additional secret outcomes that only this ability can have.
 
 The mechanic is called Thralls. Thralls are specific xenotypes with strict limitations and their own strengths and weaknesses. Thralls are created from corpses using the "Thrall master" gene, the player can raise an unlimited number of thralls, but their lifespan is limited to 15 days, to prolong it, thralls must regularly absorb the resurgent cells of resurgent pawns.
 
+Thralls are first and foremost a xenotype. And their social skills, needs, and role in the colony are influenced by their genes. They are not mindless servants, and their deaths will upset the colonists.
+
 ![Gene_Thralls_InterfaceTab_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/fbe41b28-c87b-4f87-be47-acb840e26d2b)
 
-Thralls cannot communicate with other pawns. But they can have an ideology and their death will be counted as the full death of the colonist.
-
-The thrall limit is calculated based on the "Cellsfeed" ability, the number of resurgent pawns and the number of resurgent cells restored per day for the pawns.
+The thralls limit is calculated relative to the cells absorbed from resurgent pawns. It is not exact and represents an expected result over time. Approximately 1 cell for each day of the thralls life.
 
 ![Gene_Thralls_GizmoTip_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/8fe6b31a-511c-4f19-b424-ef325a2521c3)
 
@@ -218,23 +218,25 @@ Please note that the limit only approximately shows the recommended number of ac
 
 ![Gene_Thralls_Gizmo_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/a7397a5c-5784-435c-ad8e-31e931bc552b)
 
-The process leading to the death of thralls is called instabilization. The time to instabilization can be tracked in the info panel at the bottom left. If the corresponding option is enabled in the mod settings.
+The process leading to the death of thralls is called instabilization. The time to instabilization can be tracked in the info panel at the bottom left.
 
 ![Gene_Thralls_InstabilityInfo_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/abdfe62c-9159-464b-9e73-26833ebfd4f3)
 
 ## Inheritance of genes
-Thralls can inherit some of the master's genes.
-
-For example, if a master has the archite gene "Undead", then his thralls will also receive this gene.
+Thralls are guaranteed to inherit some unique genes from the master, such as deathless and undead.
 
 ![Gene_Thralls_MasterGenesExample_v1](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/319d1e25-2106-4cf4-9d0c-6ddb534c67c2)
+
+In addition to unique genes, Thralls also receive random master genes. Roughly 20% of random genes are from the total number of master genes.
+
+If the pawn had any genes before thrallification, then the Thrall also receives 20% of random genes from their number. The inheritance type (endo/xeno) of the gene does not affect this.
+
+The genes that a Thrall receives are determined relative to the balance of metabolism, if it is negative, then genes with a positive balance will be added and vice versa.
 
 ## Anomaly DLC
 The thrall master gene has support for the Anomaly DLC, which allows the player to create ghouls using the thrall maker ability.
 
-Ghouls created in this way have significantly increased hunger, but greatly increased strength.
-
-Also, instead of dying, when instabilized, thralls turn into ghouls.
+Ghouls created this way obey all the rules of gene inheritance. Except for the Thrall gene, since instead of dying, thralls turn into ghouls when instabilized. This does not affect children.
 
 # Mechlinks
 ![Gene_Mechlink_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/39e794d3-c5d7-403d-bf5f-3af936bfe1f1)
