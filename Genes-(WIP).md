@@ -222,6 +222,12 @@ The process leading to the death of thralls is called instabilization. The time 
 
 ![Gene_Thralls_InstabilityInfo_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/abdfe62c-9159-464b-9e73-26833ebfd4f3)
 
+The process of extending the life of thralls is called cellsfeed. Cellsfeed does not require direct interaction, but has a number of requirements.
+
+In order to trigger cellsfeed, the thrall must be on the same map (or in the same caravan) with any pawn whose cells are higher than 20%. The target is chosen randomly.
+
+Cellsfeed cannot be triggered manually, and the thrall must be conscious.
+
 ## Inheritance of genes
 Thralls are guaranteed to inherit some unique genes from the master, such as deathless and undead.
 
