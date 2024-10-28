@@ -216,17 +216,17 @@ The thralls limit is calculated relative to the cells absorbed from resurgent pa
 
 Please note that the limit only approximately shows the recommended number of active thralls; if resurgent cells are spent on pawn abilities, then there may not be enough for thralls.
 
-![Gene_Thralls_Gizmo_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/a7397a5c-5784-435c-ad8e-31e931bc552b)
-
-The process leading to the death of thralls is called instabilization. The time to instabilization can be tracked in the info panel at the bottom left.
-
-![Gene_Thralls_InstabilityInfo_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/abdfe62c-9159-464b-9e73-26833ebfd4f3)
-
 The process of extending the life of thralls is called cellsfeed. Cellsfeed does not require direct interaction, but has a number of requirements.
 
 In order to trigger cellsfeed, the thrall must be on the same map (or in the same caravan) with any pawn whose cells are higher than 20%. The target is chosen randomly.
 
 Cellsfeed cannot be triggered manually, and the thrall must be conscious.
+
+![Gene_Thralls_Gizmo_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/a7397a5c-5784-435c-ad8e-31e931bc552b)
+
+The process leading to the death of thralls is called instabilization. The time to instabilization can be tracked in the info panel at the bottom left.
+
+![Gene_Thralls_InstabilityInfo_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/abdfe62c-9159-464b-9e73-26833ebfd4f3)
 
 ## Inheritance of genes
 Thralls are guaranteed to inherit some unique genes from the master, such as deathless and undead.
