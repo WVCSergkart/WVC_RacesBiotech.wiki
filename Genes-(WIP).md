@@ -193,13 +193,29 @@ This gene gives the pawn an ability similar to that of the corrupted obelisk fro
 
 The pawn can create a duplicate of itself or any player-controlled target. The target can only be a human.
 
-You don't need the Anomaly DLC to use this gene, but it works with a number of limitations. The features and side effects that duplication in anomalies has won't be available without this DLC.
+You don't need the Anomaly DLC to use this gene, but it works with a number of limitations. The features and outcomes that duplication in anomalies has won't be available without this DLC.
 
 So without the DLC, the ability doesn't copy needs, hediffs, gene overrides, and other small things.
 
 Unlike the obelisk, the gene has a chance of a positive outcome, without diseases or hostility. The chance can be changed in the settings.
 
-There are also additional secret outcomes that only this ability can have.
+## Outcomes
+In addition to the standard duplication outcomes, the ability has a number of unique ones, as well as variations of the hostility outcome.
+
+Outcome with a modified backstory. The pawn's backstory is replaced with a random backstory from the same category. If there are no other backstories in the category, the backstory will be nullified (unknown).
+
+Outcome with randomization of traits. All pawn traits will be replaced with random ones. Traits from genes are ignored. New traits are selected through the vanilla trait generator.
+
+The hostility outcome has been slightly reworked. If the pawn is incapabale of violence, then instead of hostility (change of faction and attack) there will be a mental breakdown "humanity break" (inhumanization). If the pawn is already inhumanized, then it will enter berserk rage.
+
+## Mental break
+Also, pawns with this gene have a chance of a special mental break. It can only occur if the ability is not on cooldown.
+
+This mental break results in an instant trigger of the duplicator ability. All outcomes of this trigger are the same as with the normal use of the ability.
+
+Has a higher chance when there are few pawns in the colony, and almost zero if there are more than 5 pawns in the colony.
+
+Requires Anomaly DLC.
 
 # Thrall master and Thrall
 ![Gene_Thralls_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/2fa439dd-d2c3-4d66-aa0e-58406e9c3033)
