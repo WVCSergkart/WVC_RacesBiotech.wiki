@@ -179,7 +179,7 @@ This is a rather difficult xenotype to play. Since, in addition to the unusual r
 # Bloodeater
 ![Xenotype_Bloodeater_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/160dc236-c7ce-46ab-84bb-fa62b5306dec)
 
-Bloodeaters are a xenotype of girl-elf vampires.
+**Bloodeaters** are a xenotype of girl-elf vampires.
 
 The main mechanic of this xenotype is [bloodeater](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#bloodeater). Pawns with this xenotype must regularly bloodfeed on non-hemogenic pawns, since they cannot eat food.
 
@@ -194,7 +194,7 @@ This xenotype is not intended for the challenge. And having many strengths, but 
 ## Chimerkin
 ![Xenotype_Chimerkin_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/9400b83d-1c7b-4722-94e7-c569616d90a7)
 
-Chimerkin is an archite and slightly stronger version of bloodeaters.
+**Chimerkin** is an archite and slightly stronger version of bloodeaters.
 
 Just like bloodeaters, chimerkins must feed on [fresh blood](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#bloodeater). But they cannot get nutrients from the sun.
 
@@ -207,3 +207,14 @@ Like bloodeaters, they can [implant](https://github.com/WVCSergkart/WVC_RacesBio
 But the most important distinguishing feature is the [chimera mechanics](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#chimera). Chimera allows chimerkin to copy the genes of other pawns and implant them at will. But this has some limitations.
 
 This xenotype is intended to be one hero's adventure in collecting genes. Being not difficult but with its weaknesses, this xenotype should be a kind of new experience in gene collecting.
+
+# Thrall
+![Xenotype_Thrall_v0](https://github.com/user-attachments/assets/76a71eb4-bc02-4933-a689-a6dc15c2b683)
+
+**Thralls**, although they are a separate xenotype, do not have a fixed geneset. Since their geneset is collected relative to the genes of the thrall master and the corpse that will later become a thrall.
+
+Thralls have one common feature, this is the genetic [thrall](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#thrall-master-and-thrall) gene, but its presence is not always necessary.
+
+There are templates for thralls that will help set the general predisposition of the thrall. Templates cannot be created manually in the game, but can be created in [xml](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/For-modders-1.5#thralldef).
+
+The main idea of ​​this xenotype is for it to be a direct continuation of the thrall master. Reflecting this in the [inherited genes](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#inheritance-of-genes) and the genes that the thrall retains after transformation.
