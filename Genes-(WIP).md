@@ -8,7 +8,7 @@ Information about genes is updated relative to the latest version of the game an
 # Shapeshifter
 ![Gene_Shapeshifter_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/f89e608c-6b4f-4a6f-ab77-f73cd67c8221)
 
-Shapeshifter is one of the genes with the most complex mechanics. This gene allows you to change the xenotype of the gene carrier to any existing one in the game. All xenotypes are supported, including those from mods, with the only exception being custom ones.
+Shapeshifter is one of the genes with the most complex mechanics. This gene allows you to change the xenotype of the gene carrier to any existing one in the game. All xenotypes are supported, including those from mods.
 
 ![Gene_ShapeshifterGizmos_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/5064a905-ea1a-49da-9ac1-55f24f955bfe)
 
@@ -45,17 +45,6 @@ Although this gene is a sub-gene of the shapeshifter, it does not have any speci
 The mechanics of this gene are similar to how some immortality hediffs work in the anomaly. As long as a pawn has this gene, it cannot be killed at all.
 
 The gene also slowly regenerates the pawn's HP. In the settings you can change the amount of HP restored.
-
-## Double xenotypes
-![GeneShapeshifterDoubleXenotypseCheckbox](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/c7c1b898-745b-4c8f-9913-d7e2d8a228b0)
-
-Disabling this option allows to ignore the double xenotype genes and implant only xenogenes.
-
-The vanilla game has a double xenotype mechanic. This mechanic adds the genes of heritable xenotypes to the set of genes of non-heritable ones. Something like how sanguophages sometimes spawn with genes from other xenotypes.
-
-For example, this is what implantation of a mechakin xenotype looks like with the option turned on and off:
-
-![Gene_ShapeshifterDoubleXenotype_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/d28fb991-a58b-41b1-a157-7bd0ec175e31)
 
 ## Style (Ideology)
 ![Gene_Shapeshifter_StyleMenu_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/2238f6df-73a5-4f56-a5df-5b21ab54c99d)
