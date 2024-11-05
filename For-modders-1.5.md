@@ -14,20 +14,10 @@ A special def that is needed for compatibility with other mods.
 	<whiteListedXenotypesForResurrectorSerums>
 		<!-- <li>WVC_Undead</li> -->
 	</whiteListedXenotypesForResurrectorSerums>
-	<!-- Xenotypes for xenotype filter. Needed to determine default xenotypes for serums. Any string -->
-	<!-- In addition to this filter, there are several more filtering stages.  -->
-	<!-- All of them are in C# code and cannot be changed via XML. However, this filter takes precedence. -->
-	<whiteListedXenotypesForFilter>
-		<!-- <li>Pigskin</li> -->
-	</whiteListedXenotypesForFilter>
 	<!-- List of backstories that will not be overridden by the backstory changer. Required backstory defNames -->
 	<blackListedBackstoryForChanger>
 		<!-- <li>Colonist</li> -->
 	</blackListedBackstoryForChanger>
-	<!-- Undead gene does not work in the presence of these hediffs. Required hediff defNames -->
-	<hediffsThatPreventUndeadResurrection>
-		<!-- <li>ResurrectionSickness</li> -->
-	</hediffsThatPreventUndeadResurrection>
 	<!-- Words that should not be in the defName of Mechanoids. Used to random summon mechanoids. Required any string -->
 	<mechDefNameShouldNotContain>
 		<!-- <li>Zombie_</li> -->
@@ -37,6 +27,11 @@ A special def that is needed for compatibility with other mods.
 	<plantsToNotOverwrite_SpawnSubplant>
 		<!-- <li>GauranlenTree</li> -->
 	</plantsToNotOverwrite_SpawnSubplant>
+	<!-- Ignored dryad modes by dryad queen gene. Required any GauranlenTreeModeDefs -->
+	<ignoredGauranlenTreeModeDefs>
+		<!-- <li MayRequire="ludeon.rimworld.ideology">Gaumaker</li> -->
+		<!-- <li MayRequire="sarg.alphamemes">AM_Corruptor</li> -->
+	</ignoredGauranlenTreeModeDefs>
   </WVC_XenotypesAndGenes.XenotypesAndGenesListDef>
 ```
 
