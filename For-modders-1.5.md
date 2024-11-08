@@ -139,7 +139,20 @@ New types of thralls can be easily added via ThrallDef.
 	<label>thrall</label>
 	<description>Information specifically about this thrall.</description>
 	<generalDesc>General information about thralls.</generalDesc>
-	<xenotypeIconDef>WVC_Thrall_x1c</xenotypeIconDef>
+	<!-- Used if the thrall xenotype is disabled in the settings, and also for the icon in the thrall selection menu. -->
+	<xenotypeIconDef>WVC_Thrall_Ghoul1c</xenotypeIconDef>
+	<!-- If set, the pawn will turn into a mutant. -->
+	<mutantDef>Ghoul</mutantDef>
+	<!-- If true, the pawn will receive the genes specified in the ability in geneDefs. -->
+	<addGenesFromAbility>false</addGenesFromAbility>
+	<!-- If true, the pawn will receive the genes specified in the ability in inheritableGenes. -->
+	<!-- <addGenesFromMaster>true</addGenesFromMaster> -->
+	<!-- The state of the corpse on which the thrall maker can be used. -->
+	<!-- <acceptableRotStages> -->
+		<!-- <li>Fresh</li> -->
+	<!-- </acceptableRotStages> -->
+	<!-- Used only for internal randomizations and is largely useless. -->
+	<!-- <selectionWeight>1</selectionWeight> -->
 	<genes>
 		<li>WVC_GauntSkin</li>
 		<li>Hair_DarkBlack</li>
