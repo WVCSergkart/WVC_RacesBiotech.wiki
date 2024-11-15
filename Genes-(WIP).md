@@ -5,6 +5,8 @@ Information about genes is updated relative to the latest version of the game an
 
 (At the moment, the order of gene information is determined relative to the complexity of the mechanics. In the future it will be changed to alphabetical.)
 
+_For more convenient search use the combination ctrl + f._
+
 # Morpher
 ![Gene_Morpher_v0](https://github.com/user-attachments/assets/0a412027-125f-4a0d-a8d4-b87e79f92e14)
 
@@ -65,25 +67,25 @@ Ability morph - allows the pawn to morph at any time. This trigger has no restri
 
 But this trigger cannot be obtained by the trigger change function.
 
-### Nocturnal morph
+**Nocturnal morph**
 Nocturnal morph - allows the pawn to morph, only at night. Approximately from 10 pm to 6 am, in-game time.
 
-### Diurnal morph
+**Diurnal morph**
 Diurnal morph - allows the pawn to morph, only during the day. Approximately from 8 am to 6 pm, in-game time.
 
-### Seasonal morph
+**Seasonal morph**
 Seasonal morph - allows the pawn to morph once per season. The current season can be found on the right, under the time acceleration buttons. If the season does not change, the pawn will not be able to morph.
 
-### Damage morph
+**Damage morph**
 Damage morph - allows the pawn to morph when its health drops below 80%.
 
-### Deathrest morph
+**Deathrest morph**
 Deathrest morph - allows the pawn to morph only if the deathrest need is above 80%. After morphing, it always lowers the deathrest need to 10%, only for the current genset.
 
-### Deathless morph
+**Deathless morph**
 Deathless morph - allows the pawn to morph only while in a deathless coma. After the morph, it completely heals the pawn.
 
-### Undead morph
+**Undead morph**
 Undead morph - allows the pawn to morph only while in a resurrection sickness coma. After morphing, prolongs the coma for 10 days.
 
 # Shapeshifter
