@@ -34,6 +34,58 @@ The number of possible saved gene sets can be increased using a special serum.
 
 Morpher is a very complex mechanic and I can't predict in advance how it will work with genes from other mods. But I have fully tested it on vanilla genes and genes from the mod, and I have not found any obvious problems.
 
+## Morph
+To morph, a pawn needs genesets, the so-called Forms. New Forms are created in the same way as when morphing into existing ones, by pressing the morph button.
+
+Forms (genesets) are created randomly, relative to all existing xenotypes in the game, both regular and custom.
+
+During randomization, many factors are taken into account that will influence the choice of a particular xenotype.
+
+For archite xenotypes, the chance is reduced by half of their archite genes.
+
+Custom xenotypes have an increased bonus, approximately +2 weight points.
+
+The gene type of the Morpher (xenogene/endogene) also greatly affects this. The chance that the morph will occur in a xenotype of the same heredity as the morpher is increased.
+
+After the morph, the new Form receives a random trigger gene. The old trigger gene remains for the old Form.
+
+Some xenotypes may have a predefined trigger gene or xenotype they morph into. (These can only be set via xml)
+
+## Trigger Genes
+![Morpher_AllGenes_v0](https://github.com/user-attachments/assets/66281005-4271-40a1-a039-52dbf5c651fb)
+
+Genes that allow you to start a morph are called trigger genes. Trigger genes are the only way to morph, since the morpher cannot morph on its own.
+
+Initially, the morph was supposed to be automatic, but after a series of lengthy tests, I came to the conclusion that the vanilla game really does not like it when pawns' genes change abruptly on their own. This broke some quests and sometimes led to false errors in the log. So in the end, I decided that the best option would be a trigger at the will of the player, and not random or ticker.
+
+At the time of writing the wiki, the mod has 8 possible triggers: Ability morph, Nocturnal morph, Diurnal morph, Seasonal morph, Damage morph, Deathrest morph, Deathless morph, Undead morph.
+
+### Ability morph
+Ability morph - allows the pawn to morph at any time. This trigger has no restrictions, rules or debuffs.
+
+But this trigger cannot be obtained by the trigger change function.
+
+### Nocturnal morph
+Nocturnal morph - allows the pawn to morph, only at night. Approximately from 10 pm to 6 am, in-game time.
+
+### Diurnal morph
+Diurnal morph - allows the pawn to morph, only during the day. Approximately from 8 am to 6 pm, in-game time.
+
+### Seasonal morph
+Seasonal morph - allows the pawn to morph once per season. The current season can be found on the right, under the time acceleration buttons. If the season does not change, the pawn will not be able to morph.
+
+### Damage morph
+Damage morph - allows the pawn to morph when its health drops below 80%.
+
+### Deathrest morph
+Deathrest morph - allows the pawn to morph only if the deathrest need is above 80%. After morphing, it always lowers the deathrest need to 10%, only for the current genset.
+
+### Deathless morph
+Deathless morph - allows the pawn to morph only while in a deathless coma. After the morph, it completely heals the pawn.
+
+### Undead morph
+Undead morph - allows the pawn to morph only while in a resurrection sickness coma. After morphing, prolongs the coma for 10 days.
+
 # Shapeshifter
 ![Gene_Shapeshifter_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/f89e608c-6b4f-4a6f-ab77-f73cd67c8221)
 
