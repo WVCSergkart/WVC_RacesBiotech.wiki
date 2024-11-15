@@ -168,3 +168,32 @@ New types of thralls can be easily added via ThrallDef.
 	</genes>
   </WVC_XenotypesAndGenes.ThrallDef>
 ```
+
+# Morpher
+The morpher can be assigned xenotypes and trigger genes in advance, in xml.
+
+[Morpher page](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#morpher)
+
+## Forced Trigger Gene For Xenotype
+By adding this to the XenotypeDef, the morpher will first try to add the specified gene.
+
+```
+<modExtensions>
+	<li Class="WVC_XenotypesAndGenes.GeneExtension_Giver">
+		<morpherTriggerGene>WVC_MorphCondition_Deathrest</morpherTriggerGene>
+	</li>
+</modExtensions>
+```
+
+## Forced Next Xenotype For XenotypeDef
+If this is present in the XenotypeDef, then a random xenotype is selected from the given list.
+
+```
+<modExtensions>
+	<li Class="WVC_XenotypesAndGenes.GeneExtension_Giver">
+		<morpherXenotypeDefs>
+		  <li>WVC_Shadoweater</li>
+		</morpherXenotypeDefs>
+	</li>
+</modExtensions>
+```
