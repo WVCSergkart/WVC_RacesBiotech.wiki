@@ -64,31 +64,21 @@ Initially, the morph was supposed to be automatic, but after a series of lengthy
 
 At the time of writing the wiki, the mod has 8 possible triggers: Ability morph, Nocturnal morph, Diurnal morph, Seasonal morph, Damage morph, Deathrest morph, Deathless morph, Undead morph.
 
-### Ability morph
-Ability morph - allows the pawn to morph at any time. This trigger has no restrictions, rules or debuffs.
+**Ability morph** - allows the pawn to morph at any time. This trigger has no restrictions, rules or debuffs. But this trigger cannot be obtained by the trigger change function.
 
-But this trigger cannot be obtained by the trigger change function.
+**Nocturnal morph** - allows the pawn to morph, only at night. Approximately from 10 pm to 6 am, in-game time.
 
-**Nocturnal morph**
-Nocturnal morph - allows the pawn to morph, only at night. Approximately from 10 pm to 6 am, in-game time.
+**Diurnal morph** - allows the pawn to morph, only during the day. Approximately from 8 am to 6 pm, in-game time.
 
-**Diurnal morph**
-Diurnal morph - allows the pawn to morph, only during the day. Approximately from 8 am to 6 pm, in-game time.
+**Seasonal morph** - allows the pawn to morph once per season. The current season can be found on the right, under the time acceleration buttons. If the season does not change, the pawn will not be able to morph.
 
-**Seasonal morph**
-Seasonal morph - allows the pawn to morph once per season. The current season can be found on the right, under the time acceleration buttons. If the season does not change, the pawn will not be able to morph.
+**Damage morph** - allows the pawn to morph when its health drops below 80%.
 
-**Damage morph**
-Damage morph - allows the pawn to morph when its health drops below 80%.
+**Deathrest morph** - allows the pawn to morph only if the deathrest need is above 80%. After morphing, it always lowers the deathrest need to 10%, only for the current genset.
 
-**Deathrest morph**
-Deathrest morph - allows the pawn to morph only if the deathrest need is above 80%. After morphing, it always lowers the deathrest need to 10%, only for the current genset.
+**Deathless morph** - allows the pawn to morph only while in a deathless coma. After the morph, it completely heals the pawn.
 
-**Deathless morph**
-Deathless morph - allows the pawn to morph only while in a deathless coma. After the morph, it completely heals the pawn.
-
-**Undead morph**
-Undead morph - allows the pawn to morph only while in a resurrection sickness coma. After morphing, prolongs the coma for 10 days.
+**Undead morph** - allows the pawn to morph only while in a resurrection sickness coma. After morphing, prolongs the coma for 10 days.
 
 # Shapeshifter
 ![Gene_Shapeshifter_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/f89e608c-6b4f-4a6f-ab77-f73cd67c8221)
