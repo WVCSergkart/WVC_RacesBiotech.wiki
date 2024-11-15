@@ -194,6 +194,12 @@ If this is present in the XenotypeDef, then a random xenotype is selected from t
 		<morpherXenotypeDefs>
 		  <li>WVC_Shadoweater</li>
 		</morpherXenotypeDefs>
+		<!-- or -->
+		<morpherXenotypeChances>
+		  <WVC_Resurgent>0.80</WVC_Resurgent>
+		  <WVC_Featherdust>0.33</WVC_Featherdust>
+		  <WVC_Ashen>0.11</WVC_Ashen>
+		</morpherXenotypeChances>
 	</li>
 </modExtensions>
 ```
