@@ -5,6 +5,35 @@ Information about genes is updated relative to the latest version of the game an
 
 (At the moment, the order of gene information is determined relative to the complexity of the mechanics. In the future it will be changed to alphabetical.)
 
+# Morpher
+![Gene_Morpher_v0](https://github.com/user-attachments/assets/0a412027-125f-4a0d-a8d4-b87e79f92e14)
+
+Morpher is one of the most complex mechanics of the mod. It allows you to save the genes of the pawn, with all the information contained in them, and implant them at any time, subject to certain conditions.
+
+The main idea of ​​the Morpher is to make a werewolf pawn that can transform (change its set of genes) at will, either at a certain time of day, or subject to other restrictive conditions.
+
+![Morpher_GizmoToolTip_v0](https://github.com/user-attachments/assets/1bcde144-691b-4772-83a8-ab54ea636e49)
+
+Unlike the VE gene morpher, the Morpher from this mod exists only in a single copy. And allows you to change the pawn's gene sets between all available xenotypes in the game, including custom ones. Also, unlike VE morphers, this gene saves the information of all genes, and not just a small list of selected ones. But this does not apply to external information, for example, dryads of the Dryad Queen gene are guaranteed to die during the morph.
+
+![Morpher_AllGenes_v0](https://github.com/user-attachments/assets/66281005-4271-40a1-a039-52dbf5c651fb)
+
+Trigger genes are used for morphing, without them morphing is not possible. Trigger genes can be changed at any time, but this requires an archite capsule, some trigger genes are not available for changing.
+
+There is also a gene that makes the morpher one-time use.
+
+Each morph is done only at the player's request, and always manually. The pawn will not change the gene set chaotically and unexpectedly.
+
+![Morpher_ChangeFormWarningMenu_v0](https://github.com/user-attachments/assets/ddd5dbb7-a5de-4509-b508-56a00aab39f6)
+
+Saved gene sets can be viewed at any time in a special menu.
+
+The number of possible saved gene sets can be increased using a special serum.
+
+![Morpher_Menu_v0](https://github.com/user-attachments/assets/eab16c82-03a8-4852-951b-2ebe545d3a96)
+
+Morpher is a very complex mechanic and I can't predict in advance how it will work with genes from other mods. But I have fully tested it on vanilla genes and genes from the mod, and I have not found any obvious problems.
+
 # Shapeshifter
 ![Gene_Shapeshifter_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/f89e608c-6b4f-4a6f-ab77-f73cd67c8221)
 
