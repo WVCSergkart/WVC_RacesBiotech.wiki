@@ -197,3 +197,57 @@ If this is present in the XenotypeDef, then a random xenotype is selected from t
 	</li>
 </modExtensions>
 ```
+
+## New Trigger Genes
+To add a new trigger gene, you need knowledge of C#.
+
+Anything that inherits from the `Gene_MorpherTrigger` class is considered a gene trigger.
+
+Anything that inherits from the `Gene_AbilityMorph` class is also considered a trigger, but is ignored by the trigger change function.
+
+Anything that inherits from the `Gene_MorpherOneTimeUse` class makes the morpher one-time and blocks most of its functions.
+
+[Gene_Morpher_SubGenes.cs Link](https://github.com/WVCSergkart/WVC_RacesBiotech/blob/main/Source/Resources_Genes/Gene_Morpher_SubGenes.cs)
+
+
+Simple check, if `true`, morph is possible.
+
+The value is cached for 2 seconds, so you can do moderately complex checks without risking performance.
+
+```
+public virtual bool CanMorph()
+{
+	return false;
+}
+```
+
+Responsible for the dialogue when pressing the trigger button. It can be removed, but then miss-clicking will become the player's main enemy.
+
+```
+public virtual void MorpherWarining(PawnGeneSetHolder geneSet)
+{
+	Dialog_MessageBox window = Dialog_MessageBox.CreateConfirmation("WVC_XaG_GeneAbilityMorphWarning".Translate(), delegate
+	{
+		MorpherTrigger(geneSet);
+	});
+	Find.WindowStack.Add(window);
+}
+```
+
+Responsible for the morpher trigger. It is advisable to perform it after the code of the gene that calls the outcomes, otherwise the effect will be reflected on the new pawn geneset, not the old one.
+
+The morpher trigger itself is completely located in the morpher gene.
+
+```
+public virtual void MorpherTrigger(PawnGeneSetHolder geneSet)
+{
+	try
+	{
+		Morpher?.TryMorph(geneSet, true, OneTimeUse);
+	}
+	catch (Exception arg)
+	{
+		Log.Error("Failed create form and morph. Reason: " + arg);
+	}
+}
+```
