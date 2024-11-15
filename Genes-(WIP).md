@@ -53,6 +53,8 @@ After the morph, the new Form receives a random trigger gene. The old trigger ge
 
 Some xenotypes may have a predefined trigger gene or xenotype they morph into. (These can only be set via xml)
 
+[XML Guide](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/For-modders-1.5#morpher)
+
 ## Trigger Genes
 ![Morpher_AllGenes_v0](https://github.com/user-attachments/assets/66281005-4271-40a1-a039-52dbf5c651fb)
 
