@@ -5,7 +5,7 @@ Information about genes is updated relative to the latest version of the game an
 
 (At the moment, the order of gene information is determined relative to the complexity of the mechanics. In the future it will be changed to alphabetical.)
 
-_For more convenient search use the combination ctrl + f._
+_For more convenient search use the combination CTRL + F._ I tried to write down all the important information in text, even if it was present in the attached picture.
 
 # Morpher
 ![Gene_Morpher_v0](https://github.com/user-attachments/assets/0a412027-125f-4a0d-a8d4-b87e79f92e14)
