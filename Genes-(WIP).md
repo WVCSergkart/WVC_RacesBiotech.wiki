@@ -34,7 +34,7 @@ The number of possible saved gene sets can be increased using a special serum.
 
 ![Morpher_Menu_v0](https://github.com/user-attachments/assets/eab16c82-03a8-4852-951b-2ebe545d3a96)
 
-Morpher is a very complex mechanic and I can't predict in advance how it will work with genes from other mods. But I have fully tested it on vanilla genes and genes from the mod, and I have not found any obvious problems.
+Morpher is a complex experimental mechanic and I can't predict how it will work with genes from other mods. I tested it with vanilla genes and genes from the mod, critical bugs were not found, but this does not mean that they do not exist.
 
 ## Morph
 To morph, a pawn needs genesets, the so-called Forms. New Forms are created in the same way as when morphing into existing ones, by pressing the morph button.
