@@ -7,7 +7,7 @@ The main focus of the mod is entirely on xenotypes. All genes of the mod are des
 When creating xenotypes, I try to add as few genes to them as possible, but so that this does not affect their uniqueness, be it graphics or mechanics.
 Vanilla xenotypes, despite a small set of genes, still remain unique in their own way. I strive to do the same.
 
-Xenotypes are aimed primarily at unique mechanics. Which should give a unique experience in comparison with what the vanilla game offers.
+Xenotypes are aimed primarily at unique mechanics, which in turn should provide an experience different from what the vanilla game offers.
 
 The balance of each xenotype implies solo or small colony (no more than 5!! pawns) experience first and foremost. And almost every xenotype will work best in such conditions. However, this is more of a recommendation than a rule.
 
