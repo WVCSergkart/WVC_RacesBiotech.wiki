@@ -93,8 +93,21 @@ Being a combination of dryad and golem mechanics, this xenotype should not be di
 
 # Golemkind (Outdated)
 ![Golemkind](https://steamuserimages-a.akamaihd.net/ugc/2307595172314338930/15C7EB8B63854EAF1EAB8643F3E18C00D5E0E070/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false)
-# Undead (Outdated)
-![Undead](https://steamuserimages-a.akamaihd.net/ugc/2143209976949339199/20C4ADAA8C055E23FD52538089DF542D0D4FBC23/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false)
+# Undead
+![Xenotype_Undead_v0](https://github.com/user-attachments/assets/e3806d00-d6a6-4584-a42f-578449fd3cf4)
+
+**Undead** is a xenotype that is resurrected after death and is capable of resurrecting others.
+
+One of the important features of this xenotype is the [undead](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#undead) gene, which can resurrect the carrier if the body has not yet had time to deteriorate.
+
+Also, after resurrection, this xenotype can [morph](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#morpher) into one of its sub-xenotypes. The xenotype for the morph is chosen randomly.
+
+This xenotype can [implant](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#gene-implanters-reimplanters) its genes into corpses and resurrect them, unlike sub-xenotypes, this xenotype is able to recruit them with this.
+
+Most important stats, such as healig, immunity, hunger, work speed, etc. are randomized. And can be both positive and negative.
+
+This xenotype was not created for challenge, but due to randomized stats may provide some challenge in playthrough.
+
 ## Resurgent
 ![Xenotype_Resurgent_v1](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/4d33be67-ea4d-4719-99d1-bcd2a0e0a5b0)
 
