@@ -138,7 +138,7 @@ New types of thralls can be easily added via ThrallDef.
 	<defName>NewThrall</defName>
 	<label>thrall</label>
 	<description>Information specifically about this thrall.</description>
-	<generalDesc>General information about thralls.</generalDesc>
+	<generalDesc>General information about thralls. (Obsolete)</generalDesc>
 	<!-- Used if the thrall xenotype is disabled in the settings, and also for the icon in the thrall selection menu. -->
 	<xenotypeIconDef>WVC_Thrall_Ghoul1c</xenotypeIconDef>
 	<!-- If set, the pawn will turn into a mutant. -->
