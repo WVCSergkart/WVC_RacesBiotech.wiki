@@ -69,7 +69,7 @@ Genes that allow you to start a morph are called trigger genes. Trigger genes ar
 
 Initially, the morph was supposed to be automatic, but after a series of lengthy tests, I came to the conclusion that the vanilla game really does not like it when pawns' genes change abruptly on their own. This broke some quests and sometimes led to false errors in the log. So in the end, I decided that the best option would be a trigger at the will of the player, and not random or ticker.
 
-At the time of writing the wiki, the mod has 8 possible triggers: Ability morph, Nocturnal morph, Diurnal morph, Seasonal morph, Damage morph, Deathrest morph, Deathless morph, Undead morph.
+Current trigger genes:
 
 **Ability trigger** - allows the pawn to morph at any time. This trigger has no restrictions, rules or debuffs. But this trigger cannot be obtained by the trigger change function.
 
