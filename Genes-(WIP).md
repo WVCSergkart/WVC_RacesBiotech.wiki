@@ -63,7 +63,7 @@ Some xenotypes may have a predefined trigger gene or xenotype they morph into. (
 [XML Guide](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/For-modders-1.5#morpher)
 
 ## Trigger Genes
-![Morpher_AllGenes_v0](https://github.com/user-attachments/assets/66281005-4271-40a1-a039-52dbf5c651fb)
+![Morpher_TriggerGenes_v0](https://github.com/user-attachments/assets/b2e3f54c-aa86-4e47-90db-068b8182f230)
 
 Genes that allow you to start a morph are called trigger genes. Trigger genes are the only way to morph, since the morpher cannot morph on its own.
 
@@ -71,21 +71,25 @@ Initially, the morph was supposed to be automatic, but after a series of lengthy
 
 At the time of writing the wiki, the mod has 8 possible triggers: Ability morph, Nocturnal morph, Diurnal morph, Seasonal morph, Damage morph, Deathrest morph, Deathless morph, Undead morph.
 
-**Ability morph** - allows the pawn to morph at any time. This trigger has no restrictions, rules or debuffs. But this trigger cannot be obtained by the trigger change function.
+**Ability trigger** - allows the pawn to morph at any time. This trigger has no restrictions, rules or debuffs. But this trigger cannot be obtained by the trigger change function.
 
-**Nocturnal morph** - allows the pawn to morph, only at night. Approximately from 10 pm to 6 am, in-game time.
+**Nocturnal trigger** - allows the pawn to morph, only at night. Approximately from 10 pm to 6 am, in-game time.
 
-**Diurnal morph** - allows the pawn to morph, only during the day. Approximately from 8 am to 6 pm, in-game time.
+**Diurnal trigger** - allows the pawn to morph, only during the day. Approximately from 8 am to 6 pm, in-game time.
 
-**Seasonal morph** - allows the pawn to morph once per season. The current season can be found on the right, under the time acceleration buttons. If the season does not change, the pawn will not be able to morph.
+**Seasonal trigger** - allows the pawn to morph once per season. The current season can be found on the right, under the time acceleration buttons. If the season does not change, the pawn will not be able to morph.
 
-**Damage morph** - allows the pawn to morph when its health drops below 80%.
+**Damage trigger** - allows the pawn to morph when its health drops below 80%.
 
-**Deathrest morph** - allows the pawn to morph only if the deathrest need is above 80%. After morphing, it always lowers the deathrest need to 10%, only for the current genset.
+**Deathless trigger** - allows the pawn to morph only while in a deathless coma. After the morph, it completely heals the pawn.
 
-**Deathless morph** - allows the pawn to morph only while in a deathless coma. After the morph, it completely heals the pawn.
+**Hemogen trigger** - allows the pawn to morph only if the hemogen is above 80%. After morphing, it always lowers the hemogen to 10%, only for the current genset.
 
-**Undead morph** - allows the pawn to morph only while in a resurrection sickness coma. After morphing, prolongs the coma for 10 days.
+**Deathrest trigger** - allows the pawn to morph only if the deathrest need is above 80%. After morphing, it always lowers the deathrest need to 10%, only for the current genset.
+
+**Psyfocus trigger** - allows the pawn to morph only if the psyfocus is above 80%. After morphing, consumes all psyfocus.
+
+**Undead trigger** - allows the pawn to morph only while in a resurrection sickness coma. After morphing, prolongs the coma for 10 days.
 
 # Shapeshifter
 ![Gene_Shapeshifter_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/f89e608c-6b4f-4a6f-ab77-f73cd67c8221)
