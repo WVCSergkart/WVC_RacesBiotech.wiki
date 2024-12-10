@@ -171,6 +171,21 @@ Geneharvest - copies 1 random gene from a pawn without causing any harm to it. H
 
 Packharvest - copies 1 random gene from the target genepack and destroys it. Has no cooldown. All kinds of genepacks are supported (provided that it is a genepack, and not just a geneholder).
 
+### Fleshmass nucleus (Anomaly)
+![Gene_FleshmassNucleus_v0](https://github.com/user-attachments/assets/5a1bf10e-3b05-4f78-959f-ad97072005a9)
+
+(This gene, although a sub-gene of the chimera, can be taken separately in the editor.)
+
+This gene gives the pawn very fast regeneration, from time to time causes mutations or spawns twisted meat.
+
+Mutations caused by this gene do not cause pain, unlike normal mutations.
+
+They also have several levels, for each of which a stacking bonus is given. Increased regeneration and increased efficiency of the body part.
+
+In theory, the gene should support any mutations added by mods, as long as they work the same as vanilla (spawn fleshbeast and have a body part tag).
+
+The only honest way to get the gene is to defeat the fleshmass heart, and then devour the nucleus (Right-click on the nucleus, after selecting the pawn with the chimera gene).
+
 # Dryad queen
 ![Gene_DryadQueen_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/37e5785a-e59e-40c0-b98c-ddfe362d11b8)
 
