@@ -176,7 +176,7 @@ Packharvest - copies 1 random gene from the target genepack and destroys it. Has
 
 (This gene, although a sub-gene of the chimera, can be taken separately in the editor.)
 
-This gene gives the pawn very fast regeneration, from time to time causes mutations or spawns twisted meat.
+This gene gives the pawn very fast regeneration, from time to time causes mutations or spawns twisted meat. The death of the pawn spawns a fleshmass heart.
 
 ![Gene_FleshmassNucleus_v0](https://github.com/user-attachments/assets/5a1bf10e-3b05-4f78-959f-ad97072005a9)
 
