@@ -295,7 +295,7 @@ Requires Anomaly DLC.
 # Fleshmass (Anomaly) (WIP)
 wiki in progress
 
-## (WIP) Fleshmass nucleus
+## Fleshmass nucleus (WIP)
 ![Gene_FleshmassNucleus_Classic_v0](https://github.com/user-attachments/assets/16d09a0a-8d60-4a7d-9044-b286db5b9618)
 
 (This gene, although a sub-gene of the chimera, can be taken separately in the editor.)
@@ -311,6 +311,27 @@ They also have several levels, for each of which a stacking bonus is given. Incr
 In theory, the gene should support any mutations added by mods, as long as they work the same as vanilla (spawn fleshbeast and have a body part tag).
 
 The only honest way to get the gene is to defeat the fleshmass heart, and then devour the nucleus (Right-click on the nucleus, after selecting the pawn with the chimera gene).
+
+## Fleshmass regeneration (WIP)
+wiki in progress
+
+## Fleshmass thinker (WIP)
+wiki in progress
+
+## Fleshmass armor (WIP)
+wiki in progress
+
+## Self-devour stomach (WIP)
+wiki in progress
+
+## Flesh-eye skin (WIP)
+wiki in progress
+
+## Deadlife builder (WIP)
+wiki in progress
+
+## Deadlife breathe (WIP)
+wiki in progress
 
 # Thrall master and Thrall
 ![Gene_Thralls_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/2fa439dd-d2c3-4d66-aa0e-58406e9c3033)
@@ -403,6 +424,9 @@ Despite the fact that mechanoids cannot be resurrected by the carrier of the gen
 ![Gene_FalseMechlink_MechHediff_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/7a63392f-8e44-41d8-8e0d-e9de1d2afe1e)
 
 This gene is not intended to give the player an additional challenge, since due to the fact that the mechanoids are selected randomly, the game can become very easy if you are lucky enough.
+
+## Void mechlink (Anomaly) (WIP)
+wiki in progress
 
 # Psylinks
 ![Gene_Psylink_Natural_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/8ab373d7-d315-4fc3-a548-f14724c2f5b9)
