@@ -1,4 +1,4 @@
-# General
+# Test Mode
 Some new features, genes, mechanics, xenotypes (etc.) of the mod are hidden in test mode and will not be available during normal use of the mod.
 
 All this can be in test mode for a very long time, for one reason or another.
