@@ -171,7 +171,7 @@ Geneharvest - copies 1 random gene from a pawn without causing any harm to it. H
 
 Packharvest - copies 1 random gene from the target genepack and destroys it. Has no cooldown. All kinds of genepacks are supported (provided that it is a genepack, and not just a geneholder).
 
-### Fleshmass nucleus (Anomaly)
+### (Outdated) Fleshmass nucleus (Anomaly)
 ![Gene_FleshmassNucleus_Classic_v0](https://github.com/user-attachments/assets/16d09a0a-8d60-4a7d-9044-b286db5b9618)
 
 (This gene, although a sub-gene of the chimera, can be taken separately in the editor.)
