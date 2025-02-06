@@ -7,6 +7,8 @@ Defs, mechanics, saved info and much more can change for everything that is in t
 
 **Do not use test mode for the steam version of the mod!**
 
+_**All released DLCs are required!!!**_
+
 _If you understand the risks_ of using test features but still want to use them, here's what you need to do.
 
 ### For advanced users
