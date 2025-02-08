@@ -1,13 +1,9 @@
 # Test Mode
-Some new features, genes, mechanics, xenotypes (etc.) of the mod are hidden in test mode and will not be available during normal use of the mod.
+Some new genes, xenotype and other mechanics are in the so-called Test Mode before being fully added to the mod. Sometimes they can be there for a very long time, for one reason or another.
 
-All this can be in test mode for a very long time, for one reason or another.
+Below will be instructions for activating the test mode, keep in mind that this will **require the presence of all released DLC**.
 
-Defs, mechanics, saved info and much more can change for everything that is in test mode. This can corrupt saves or create critical bugs, including crashes.
-
-**Do not use test mode for the steam version of the mod!**
-
-_**All released DLCs are required!!!**_
+It is strictly **not recommended to use the steam version in this mode**. Since the test mode is my playground in which I can change anything from update to update that **can break saves**.
 
 _If you understand the risks_ of using test features but still want to use them, here's what you need to do.
 
