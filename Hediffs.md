@@ -1,9 +1,5 @@
 # Main
-The mod has hediffs that are used by genes.
-
-This is mainly used for optimization, so as not to duplicate game mechanics for genes, but to use them directly.
-
-Such hediffs are often hidden and should not be visible to the player.
+The mod has hediffs that are used by genes. This is mainly used for optimization, so as not to duplicate game mechanics for genes, but to use them directly. Such hediffs are often hidden and should not be visible to the player.
 
 But there are also those that deserve special attention. This page is dedicated to that.
 
