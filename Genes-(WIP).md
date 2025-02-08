@@ -300,7 +300,7 @@ These genes cannot be obtained through genepacks. The only way to obtain them is
 ## Fleshmass nucleus
 ![Gene_FleshmassNucleus_Classic_v0](https://github.com/user-attachments/assets/16d09a0a-8d60-4a7d-9044-b286db5b9618)
 
-This gene gradually gives the pawn mutations, and then enhances them. Especially for this gene, the mod has 8 additional mutations that can only be obtained using genes from this mod.
+This gene gradually gives the pawn mutations, and then enhances them. Especially for this gene, the mod has 8 additional [mutations](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Hediffs#fleshmass-body-parts) that can only be obtained using genes from this mod.
 
 ![Gene_FleshmassNucleus_v0](https://github.com/user-attachments/assets/5a1bf10e-3b05-4f78-959f-ad97072005a9)
 
