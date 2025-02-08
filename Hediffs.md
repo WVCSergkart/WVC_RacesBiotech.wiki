@@ -7,7 +7,7 @@ Such hediffs are often hidden and should not be visible to the player.
 
 But there are also those that deserve special attention. This page is dedicated to that.
 
-# Mutations (Anomaly DLC) (WIP)
+# Mutations (Anomaly DLC)
 Additional mutations that can only be obtained using genes from the mod.
 
 The main way to obtain them is the [fleshmass nucleus](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#fleshmass-nucleus) gene. All mutations cause pain, but those caused by this gene do not.
