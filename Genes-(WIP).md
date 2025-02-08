@@ -295,6 +295,8 @@ Requires Anomaly DLC.
 # Fleshmass (Anomaly) (WIP)
 These genes cannot be obtained through genepacks. The only way to obtain them is to defeat the fleshmass heart, and then devour the nucleus (Right-click on the nucleus, after selecting the pawn with the chimera gene) using the [chimera](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#chimera) gene.
 
+**All genes in this category are exclusive to the Anomaly DLC**, for obvious reasons.
+
 ## Fleshmass nucleus
 ![Gene_FleshmassNucleus_Classic_v0](https://github.com/user-attachments/assets/16d09a0a-8d60-4a7d-9044-b286db5b9618)
 
