@@ -293,45 +293,53 @@ Has a higher chance when there are few pawns in the colony, and almost zero if t
 Requires Anomaly DLC.
 
 # Fleshmass (Anomaly) (WIP)
-wiki in progress
+These genes cannot be obtained through genepacks. The only way to obtain them is to defeat the fleshmass heart, and then devour the nucleus (Right-click on the nucleus, after selecting the pawn with the chimera gene) using the [chimera](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#chimera) gene.
 
-## Fleshmass nucleus (WIP)
+## Fleshmass nucleus
 ![Gene_FleshmassNucleus_Classic_v0](https://github.com/user-attachments/assets/16d09a0a-8d60-4a7d-9044-b286db5b9618)
 
-(This gene, although a sub-gene of the chimera, can be taken separately in the editor.)
-
-This gene gives the pawn very fast regeneration, from time to time causes mutations or spawns twisted meat. The death of the pawn spawns a fleshmass heart.
+This gene gradually gives the pawn mutations, and then enhances them. Especially for this gene, the mod has 8 additional mutations that can only be obtained using genes from this mod.
 
 ![Gene_FleshmassNucleus_v0](https://github.com/user-attachments/assets/5a1bf10e-3b05-4f78-959f-ad97072005a9)
 
 Mutations caused by this gene do not cause pain, unlike normal mutations.
 
-They also have several levels, for each of which a stacking bonus is given. Increased regeneration and increased efficiency of the body part.
+They have several levels, for each of which a stacking bonus is given. Increased regeneration and increased efficiency of the body part.
 
 In theory, the gene should support any mutations added by mods, as long as they work the same as vanilla (spawn fleshbeast and have a body part tag).
 
-The only honest way to get the gene is to defeat the fleshmass heart, and then devour the nucleus (Right-click on the nucleus, after selecting the pawn with the chimera gene).
-
 ## Fleshmass regeneration (WIP)
-wiki in progress
+Gives the pawn regeneration relative to wounds, scars, lost limbs and summary percentage of hp.
+
+Thus, the more severely the pawn is wounded, the faster it gets regen.
+
+The regeneration value is cached for about 1-2 game hours, and then updated relative to the current health.
 
 ## Fleshmass thinker (WIP)
-wiki in progress
+Researches the currently selected technology. The research rate is divided by the number of pawns controlled by the player.
+
+Ignores deathresting, quest, duplicates pawns.
 
 ## Fleshmass armor (WIP)
 wiki in progress
 
 ## Self-devour stomach (WIP)
-wiki in progress
+Destroys organs and limbs to replenish hunger.
+
+Triggered by very low hunger. Can kill a pawn.
 
 ## Flesh-eye skin (WIP)
-wiki in progress
+Furskin which greatly enhances the pawn's sight and regenerates the eyes.
+
+Gives significant boosts to melee and ranged combat.
 
 ## Deadlife builder (WIP)
-wiki in progress
+Builds and repairs buildings. Can repair or build up to 3 buildings at once.
+
+The effect is weakened relative to the number of pawns in the colony.
 
 ## Deadlife breathe (WIP)
-wiki in progress
+Constantly raises shamblers and gradually gives the carrier of the gene death refusal.
 
 # Thrall master and Thrall
 ![Gene_Thralls_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/2fa439dd-d2c3-4d66-aa0e-58406e9c3033)
