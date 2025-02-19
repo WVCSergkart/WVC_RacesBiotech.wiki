@@ -438,7 +438,7 @@ This gene is not intended to give the player an additional challenge, since due 
 ## Void mechlink (Anomaly) (WIP)
 Allows the pawn to summon mechanoids using a special resource.
 
-Has a chance of failure, each controlled mechanoid increases the chance of failure by 1% to 50%. In case of failure, instead of the mech, Buder summons a nociosphere that instantly attacks.
+Has a chance of failure, each controlled mechanoid increases the chance of failure by 1% to 50%. In case of failure, instead of the mech, a nociosphere will be summoned, which instantly attacks.
 
 This gene also removes the limit on the number of mechanoids, gradually compensating for it in the case of crafting and instantly in the case of summoning.
 
