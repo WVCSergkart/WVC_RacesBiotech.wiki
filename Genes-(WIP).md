@@ -436,7 +436,11 @@ Despite the fact that mechanoids cannot be resurrected by the carrier of the gen
 This gene is not intended to give the player an additional challenge, since due to the fact that the mechanoids are selected randomly, the game can become very easy if you are lucky enough.
 
 ## Void mechlink (Anomaly) (WIP)
-wiki in progress
+Allows the pawn to summon mechanoids using a special resource.
+
+Has a chance of failure, each controlled mechanoid increases the chance of failure by 1% to 50%. In case of failure, instead of the mech, Buder summons a nociosphere that instantly attacks.
+
+This gene also removes the limit on the number of mechanoids, gradually compensating for it in the case of crafting and instantly in the case of summoning.
 
 # Psylinks
 ![Gene_Psylink_Natural_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/8ab373d7-d315-4fc3-a548-f14724c2f5b9)
