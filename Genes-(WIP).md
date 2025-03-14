@@ -1,11 +1,20 @@
 # Main
-The mod contains more than 400 genes. From very simple to quite complex with new mechanics.
+The mod contains more than 400 manually created genes, with a unique icon and description for them. This list does not include auto-generated genes, which can be enabled or disabled at the player's discretion. All genes were made with a focus on being within the lore of the game and all the released DLC, and not straying from it. The mod does not have any joke or crazy genes, funny descriptions and other crap.
 
-Information about genes is updated relative to the latest version of the game and the **latest github version**(!!!) of the mod and may differ from the steam version.
+**Note** that some genes imply the lore of some DLCs in the descriptions, even if they are available without them.
+
+The mod is already quite a few years old, and in such projects, forgotten descriptions written in a hurry during development or banal typos inevitably appear. Therefore, if you find contradictions in the texts, please report this as well as other bugs in the Steam bug report or GitHub issue.
+
+## README
+At the moment the wiki only contains information about the most complex and/or important mechanics that I think are important to mention. Over time I plan to add as much information about the genes from the mod as possible, leaving out only the very minor ones like skin/hair colors.
+
+Information about genes is updated relative to the latest version of the game and the **latest github version** of the mod and may differ from the steam version.
 
 (At the moment, the order of gene information is determined relative to the complexity of the mechanics. In the future it will be changed to alphabetical.)
 
 _For more convenient search use the combination CTRL + F._ I tried to write down all the important information in text, even if it was present in the attached picture.
+
+Genes marked _**(TEST MODE)**_ either require the test mode to be enabled, or some of their functionality is only available in this mode. Keep this in mind.
 
 # Morpher
 ![Morpher_AllGenes_v0](https://github.com/user-attachments/assets/66281005-4271-40a1-a039-52dbf5c651fb)
@@ -292,8 +301,10 @@ Has a higher chance when there are few pawns in the colony, and almost zero if t
 
 Requires Anomaly DLC.
 
-# Fleshmass (Anomaly) (WIP)
+# Fleshmass (Anomaly) (WIP) (TEST MODE)
 These genes cannot be obtained through genepacks. The only way to obtain them is to defeat the fleshmass heart, and then devour the nucleus (Right-click on the nucleus, after selecting the pawn with the chimera gene) using the [chimera](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#chimera) gene.
+
+Please note that this mechanic is disabled when xenotypes are _disabled_, as it is directly tied to them.
 
 **All genes in this category are exclusive to the Anomaly DLC**, for obvious reasons.
 
