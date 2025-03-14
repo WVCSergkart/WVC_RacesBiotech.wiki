@@ -1,7 +1,7 @@
 # Main
 The mod contains more than 400 genes. From very simple to quite complex with new mechanics.
 
-Information about genes is updated relative to the latest version of the game and the latest github version of the mod and may differ from the steam version.
+Information about genes is updated relative to the latest version of the game and the **latest github version**(!!!) of the mod and may differ from the steam version.
 
 (At the moment, the order of gene information is determined relative to the complexity of the mechanics. In the future it will be changed to alphabetical.)
 
