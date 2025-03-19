@@ -402,9 +402,7 @@ Ghouls created this way obey all the rules of gene inheritance. Except for the T
 
 The mod contains several genes that give the pawn a mechlink. Some have simple mechanics, others are more complex.
 
-Removing the mechlink gene does not remove the mechlink from the pawn.
-This is a forced decision related to the mechanics of the mechlink, since the vanilla mechlink does not have a sufficient number of triggers for removal, removing the mechlink from a pawn can lead to unexpected bugs.
-The same goes for psylink.
+These genes do **not give the pawn a mechlink**, but they can form one over time. Keep this in mind!
 
 ## Golem mechlink (Golems (Mechanoids))
 ![Gene_StoneMechlink_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/f4e14b88-4249-4069-8372-8f8093d1ea77)
