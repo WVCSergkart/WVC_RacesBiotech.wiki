@@ -71,6 +71,19 @@ Some xenotypes may have a predefined trigger gene or xenotype they morph into. (
 
 [XML Guide](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/For-modders-1.5#morpher)
 
+## Targeted morph (currently only GitHub version)
+This mechanic allows you to predetermine a morph using special genes.
+
+Since the genes needed for a targeted morph are not generated automatically, there are currently only a few genes of this type.
+
+Current trigger genes:
+
+**Targeted morph (undead)** - Limits the morph to 3 possible xenotypes: [Resurgent](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes-(WIP)#resurgent), [Featherdust](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes-(WIP)#featherdust) and [Ashen](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes-(WIP)#ashen).
+
+**Targeted morph (wolfman)** - Limits the morph to 1 possible xenotypes: Wolfman ([Forked](https://github.com/WVCSergkart/VRE-Lycanthrope-Forked)).
+
+**Targeted morph (lycan)** - Limits the morph to 1 possible xenotypes: Lycan ([Forked](https://github.com/WVCSergkart/VRE-Lycanthrope-Forked)).
+
 ## Trigger Genes
 ![Morpher_TriggerGenes_v0](https://github.com/user-attachments/assets/b2e3f54c-aa86-4e47-90db-068b8182f230)
 
@@ -99,6 +112,8 @@ Current trigger genes:
 **Psyfocus trigger** - allows the pawn to morph only if the psyfocus is above 80%. After morphing, consumes all psyfocus.
 
 **Undead trigger** - allows the pawn to morph only while in a resurrection sickness coma. After morphing, prolongs the coma for 10 days.
+
+**Death refusal trigger** - allows a pawn to morph at the cost of death refusal attempts. Morph cost 1 attempt per use.
 
 ## VRE - Lycanthrope Forked
 Since the mechanics of my morpher and the VRE morpher are completely different, integration between them is impossible without major code modifications.
