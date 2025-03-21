@@ -100,7 +100,7 @@ Current trigger genes:
 
 **Undead trigger** - allows the pawn to morph only while in a resurrection sickness coma. After morphing, prolongs the coma for 10 days.
 
-## VRE - Lycanthrope
+## VRE - Lycanthrope Forked
 Since the mechanics of my morpher and the VRE morpher are completely different, integration between them is impossible without major code modifications.
 
 This fork replaces similar mechanics of VRE with mechanics of my mod, including the morpher, leaving most of the rest untouched.
