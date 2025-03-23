@@ -27,6 +27,10 @@ When pressed, a small window pops up with a list of supported genes. Each button
 
 ![GenesSettingsHint_Menu_v0](https://github.com/user-attachments/assets/bd75dc1a-3a4a-4314-ba34-c66c74bf4ffb)
 
+You can disable this button in the mod settings. But then you won't be able to use the functionality of some genes.
+
+![GenesSettingsHint_IsSettingsSwitch_v0](https://github.com/user-attachments/assets/806b7141-28f2-493a-b4fb-4744a44eb671)
+
 # Morpher
 ![Morpher_AllGenes_v0](https://github.com/user-attachments/assets/66281005-4271-40a1-a039-52dbf5c651fb)
 
