@@ -16,6 +16,17 @@ _For more convenient search use the combination CTRL + F._ I tried to write down
 
 Genes marked _**(TEST MODE)**_ either require the test mode to be enabled, or some of their functionality is only available in this mode. Keep this in mind.
 
+## Genes settings button
+The buttons for using some genes are grouped into one button called Genes Settings. Genes that use this mechanic have a tip in the description.
+
+On the button panel it looks like this:
+
+![GenesSettingsHint](https://github.com/user-attachments/assets/30ab9bf5-4db6-457a-8e21-93f761709abb)
+
+When pressed, a small window pops up with a list of supported genes. Each button has a description of what it does (if it is not a simple on/off switch), which pops up when hovered over.
+
+![GenesSettingsHint_Menu_v0](https://github.com/user-attachments/assets/bd75dc1a-3a4a-4314-ba34-c66c74bf4ffb)
+
 # Morpher
 ![Morpher_AllGenes_v0](https://github.com/user-attachments/assets/66281005-4271-40a1-a039-52dbf5c651fb)
 
