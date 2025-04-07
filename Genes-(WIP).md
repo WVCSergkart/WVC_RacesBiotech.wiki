@@ -473,15 +473,15 @@ At a later stage of the game, with mech-chargers and vanilla mechanoids, golems 
 
 False mechlink, like any mechlink gene, gives the pawn a mechlink.
 
-The main mechanic is that it brings some of the rules of stone mechlink over to vanilla mechlink.
-
-With this gene it is also impossible to craft or resurrect mechanoids, but they are summoned for free from time to time.
+With this gene it is much more difficult to gestate new mechanoids, but they are summoned by the gene from time to time for free.
 
 ![Gene_FalseMechlink_GizmoPanel_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/5e791ee0-4921-46a7-880b-2f79207f2e12)
 
-The type and number of mechanoids are chosen randomly. If a mech is selected from all mechanoids present in the game, then the number of summoned ones is limited from 1 to 6.
+The mechs to summon are selected from all mechs (except ultra heavy) in the game, including mods, provided that they have vanilla mechanics (have basic mech comps). Note that mods that remove these components will make it impossible to summon mechs.
 
-Despite the fact that mechanoids cannot be resurrected by the carrier of the gene, they can be resurrected by other mechanitors, but the mechanoids will lose all their unique properties.
+The number of mechs per summon varies from 1 to 6 and can be changed in the settings.
+
+Summoned mechanoids do not consume bandwidth, but they lose this buff upon death. These mechanoids can be resurrected, but they will not get the buff back.
 
 ![Gene_FalseMechlink_MechHediff_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/7a63392f-8e44-41d8-8e0d-e9de1d2afe1e)
 
