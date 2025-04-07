@@ -204,10 +204,10 @@ They are virtually [immune](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki
 
 This xenotype is not intended for the challenge. And having many strengths, but also several weaknesses, it should be suitable for moderately difficult gameplay.
 
-## Chimerkin
+# Chimerkin
 ![Xenotype_Chimerkin_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/9400b83d-1c7b-4722-94e7-c569616d90a7)
 
-**Chimerkin** is an archite and slightly stronger version of bloodeaters.
+**Chimerkin** is an archite and stronger version of bloodeaters.
 
 Just like bloodeaters, chimerkins must feed on [fresh blood](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#bloodeater). But they cannot get nutrients from the sun.
 
@@ -220,6 +220,30 @@ Like bloodeaters, they can [implant](https://github.com/WVCSergkart/WVC_RacesBio
 But the most important distinguishing feature is the [chimera mechanics](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#chimera). Chimera allows chimerkin to copy the genes of other pawns and implant them at will. But this has some limitations.
 
 This xenotype is intended to be one hero's adventure in collecting genes. Being not difficult but with its weaknesses, this xenotype should be a kind of new experience in gene collecting.
+
+## Beholdkind
+![Xenotype_Beholdkind_v0](https://github.com/user-attachments/assets/c9bbbe81-b96f-4b81-ad7d-edc37669d83e)
+
+**Beholdkind** is a sub-xenotype of Chimerkin based on the fleshmass genes of the mod.
+
+They do not have regeneration or natural HP recovery in the base, but thanks to the [fleshmass nucleus](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#fleshmass-nucleus) gene, this is gradually compensated for by mutations. Which subsequently progress and give regeneration.
+
+They have increased [armor (WIP)](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#fleshmass-armor-wip), but any apparels they wear deteriorate very quickly.
+
+They have a passive [bonus to vision and can quickly grow eyes (WIP)](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#flesh-eye-skin-wip) (cannot be turned off). And also, being naked, they receive a significant bonus to combat stats, at the cost of a slight increase in damage taken.
+
+They have a gene that helps them [build and repair (WIP)](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#deadlife-builder-wip) buildings, a by-product of which is deadlife gas.
+
+They also have the ability to [implant](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#incrementer) standard (vanilla mechanics based) implants without medication and instantly.
+
+They also slowly generate [research (WIP)](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#fleshmass-thinker-wip) points for the current non-anomaly project.
+
+This xenotype has a very "crooked" balance curve. The start of this xenotype is quite difficult, but gradually it becomes easier, until the pawn becomes almost invulnerable. Genes that give immortality do not work on this xenotype, since upon death the body is destroyed by the spawned fleshmass heart.
+
+## Nociokin
+![Xenotype_Nociokin_v0](https://github.com/user-attachments/assets/8c034a14-4f10-4291-8fd6-f48d836fcf5c)
+
+
 
 # Thrall
 ![Xenotype_Thrall_v0](https://github.com/user-attachments/assets/76a71eb4-bc02-4933-a689-a6dc15c2b683)
