@@ -1029,3 +1029,12 @@ Gene-ability that allows you to quickly and without medications install any impl
 Only works on the caster.
 
 Supports any implants installed using the basic vanilla mechanics. That is, those with a recipe and thing.
+
+# Mechfeeder
+Allows the pawn to receive hemogen from mechanoids.
+
+The effect is not instantaneous and after the cast, the pawn will receive hemogen gradually.
+
+A pawn can receive 50 hemogen per day for one cast.
+
+You cannot cast it twice on the same mech, the cooldown of this debuff lasts 2 days for mechs separately.
