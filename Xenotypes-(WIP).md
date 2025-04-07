@@ -224,7 +224,9 @@ This xenotype is intended to be one hero's adventure in collecting genes. Being 
 ## Beholdkind
 ![Xenotype_Beholdkind_v0](https://github.com/user-attachments/assets/c9bbbe81-b96f-4b81-ad7d-edc37669d83e)
 
-**Beholdkind** is a sub-xenotype of Chimerkin based on the fleshmass genes of the mod.
+**Beholdkind** is a sub-xenotype of Chimerkin based on the fleshmass genes of the mod. This xenotype inherits the key mechanics of its original. (req. Anomaly DLC)
+
+_The only way to get it outside of the start screen is to devour the fleshmass nucleus, after defeating the fleshmass heart._
 
 They do not have regeneration or natural HP recovery in the base, but thanks to the [fleshmass nucleus](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#fleshmass-nucleus) gene, this is gradually compensated for by mutations. Which subsequently progress and give regeneration.
 
@@ -243,7 +245,25 @@ This xenotype has a very "crooked" balance curve. The start of this xenotype is 
 ## Nociokin
 ![Xenotype_Nociokin_v0](https://github.com/user-attachments/assets/8c034a14-4f10-4291-8fd6-f48d836fcf5c)
 
+**Nociokin** is a sub-xenotype of chimerkin with a focus on summoning mechanoids. This xenotype inherits the key mechanics of its original. (req. Anomaly DLC)
 
+_The only way to get it outside of the start screen is to devour nociosphere, after fully studying it._
+
+They are not vulnerable to the sun and do not "eat" their own wounds, instead they have a regeneration [gene](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#self-repair-wound-healing), with a number of limitations.
+
+They cannot eat food, instead they require [charging](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#rechargeable).
+
+As a mechanitor xenotype they can control mechs, but instead of gestation mechanoids, they [summon (WIP)](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#void-mechlink-anomaly-wip) them. However, the number of mechs that can be summoned is limited by the chance of summoning a hostile nociosphere.
+
+Their [eyes](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#eyes) may be recolored.
+
+They can obtain [hemogen](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#mechfeeder) from mechanoids or by charging.
+
+They have fairly high base survivability, but do not tolerate other pawns in the colony unless they are deathresting or quest lodgers.
+
+When they are resting or unconscious, they generate research points.
+
+This xenotype is designed for mechanitor playthrough not limited by the player's resources. And the xenotype is designed so as to motivate the player to cleverly swap deathrest pawns between themselves, while formally remaining solo. This xenotype is considered to be quite simple, but if you are not familiar with its mechanics, it will cause difficulties.
 
 # Thrall
 ![Xenotype_Thrall_v0](https://github.com/user-attachments/assets/76a71eb4-bc02-4933-a689-a6dc15c2b683)
