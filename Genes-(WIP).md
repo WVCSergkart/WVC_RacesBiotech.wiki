@@ -1015,3 +1015,10 @@ The eye graphics can also be simply disabled by pressing disable.
 There is also a version with glowing eyes. They have a different eye texture, and their color can be changed at any time.
 
 Note that glowing eyes are not visible on light surfaces. On white skin, the eyes will be invisible, but will glow in the dark.
+
+# Incrementer
+Gene-ability that allows you to quickly and without medications install any implants.
+
+Only works on the caster.
+
+Supports any implants installed using the basic vanilla mechanics. That is, those with a recipe and thing.
