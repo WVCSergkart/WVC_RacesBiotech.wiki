@@ -976,6 +976,13 @@ One of the advantages of this option is that hunger does not affect regeneration
 
 This gene also protects against mechanites diseases.
 
+## Self-repair wound healing
+Like machine wound healing, this gene blocks normal recovery and gives regeneration, which is capable of restoring both lost body parts and healing scars.
+
+But the main difference is that this gene only works when the pawn is conscious and not drafted.
+
+To restore the pawn's HP when it is unconscious, either any mechanitor or any mechanoid controlled by this particular pawn is required. Otherwise, wounds do not regenerate.
+
 # Toxic resistance (Tox immunity)
 The mod has several genes that give immunity to toxins.
 
