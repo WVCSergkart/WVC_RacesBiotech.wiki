@@ -375,7 +375,9 @@ Researches the currently selected technology. The research rate is divided by th
 Ignores deathresting, quest, duplicates pawns.
 
 ## Fleshmass armor (WIP)
-wiki in progress
+Greatly increases armor, but deals damage to any non-nudist apparels worn. Approximately 40hp per day.
+
+Not mutually exclusive with similar armor genes.
 
 ## Self-devour stomach (WIP)
 Destroys organs and limbs to replenish hunger.
