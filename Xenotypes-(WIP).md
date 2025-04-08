@@ -253,7 +253,7 @@ They are not vulnerable to the sun and do not "eat" their own wounds, instead th
 
 They cannot eat food, instead they require [charging](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#rechargeable).
 
-As a mechanitor xenotype they can control mechs, but instead of gestation mechanoids, they [summon (WIP)](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#void-mechlink-anomaly-wip) them. However, the number of mechs that can be summoned is limited by the chance of summoning a hostile nociosphere.
+As a mechanitor xenotype they can control mechs, but instead of gestation mechanoids, they [summon](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#void-mechlink-anomaly) them. However, the number of mechs that can be summoned is limited by the chance of summoning a hostile nociosphere.
 
 Their [eyes](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#eyes) may be recolored.
 
