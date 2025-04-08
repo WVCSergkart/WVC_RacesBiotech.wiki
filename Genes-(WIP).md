@@ -508,6 +508,12 @@ Each controlled mechanoid increases the chance of failure by 1% to 50%. In case 
 
 This gene also removes the limit on the number of mechanoids, gradually compensating for it in the case of crafting and instantly in the case of summoning.
 
+Summoned mechanoids can be killed at any time with a special button. This will return 25% of the resources spent multiplied by the current health of the mechanoid.
+
+![Voidlink_MechKillButton_v0](https://github.com/user-attachments/assets/72e94905-5235-4e94-888a-fd26b16fcd87)
+
+**In the event of the gene carrier's death, all summoned mechanoids and the mechanitor's body will be destroyed.**
+
 # Psylinks
 ![Gene_Psylink_Natural_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/8ab373d7-d315-4fc3-a548-f14724c2f5b9)
 
