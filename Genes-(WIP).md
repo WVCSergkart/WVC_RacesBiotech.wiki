@@ -487,12 +487,24 @@ Summoned mechanoids do not consume bandwidth, but they lose this buff upon death
 
 This gene is not intended to give the player an additional challenge, since due to the fact that the mechanoids are selected randomly, the game can become very easy if you are lucky enough.
 
-## Void mechlink (Anomaly) (WIP)
+## Void mechlink (Anomaly)
 ![Voidlink_Base_v0](https://github.com/user-attachments/assets/e6c03b67-1b01-49f0-a00d-2d8ec97ad611)
 
 Allows the pawn to summon mechanoids using a special resource.
 
-Has a chance of failure, each controlled mechanoid increases the chance of failure by 1% to 50%. In case of failure, instead of the mech, a nociosphere will be summoned, which instantly attacks.
+![VoidlinkGizmo_v0](https://github.com/user-attachments/assets/d7270da5-133c-4b7d-8d78-bb20d807e246)
+
+Each mechanoid has its own cost of this resource. Which is calculated relative to the class, size, maximum HP and the number of jobs it can perform.
+
+![Voidlink_SkipWindow_v0](https://github.com/user-attachments/assets/e4d23a52-15d9-4cfc-bee4-017b3cff3b8a)
+
+In the settings, you can change the cost of the mechs, increasing or decreasing it.
+
+The summon has a chance of failure, which is calculated relative to the number of mechanoids controlled by the pawn, regardless of whether they were summoned.
+
+Each controlled mechanoid increases the chance of failure by 1% to 50%. In case of failure, instead of the mech, a nociosphere will be summoned, which instantly attacks.
+
+![VoidlinkGizmoTip_v0](https://github.com/user-attachments/assets/4f6bf097-cffa-4072-b455-37aa799622af)
 
 This gene also removes the limit on the number of mechanoids, gradually compensating for it in the case of crafting and instantly in the case of summoning.
 
