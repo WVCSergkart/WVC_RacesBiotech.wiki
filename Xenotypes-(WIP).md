@@ -91,8 +91,19 @@ They tire very quickly and require a lot of sleep. And any injuries can be fatal
 
 Being a combination of dryad and golem mechanics, this xenotype should not be difficult to play. Its main focus is solo tribal mechanitor playthrough diluted with dryads. The combination of gene mechanics is designed so that the player will have less direct control over the situation, where planning ahead is more important than reaction.
 
-# Golemkind (Outdated)
-![Golemkind](https://steamuserimages-a.akamaihd.net/ugc/2307595172314338930/15C7EB8B63854EAF1EAB8643F3E18C00D5E0E070/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false)
+# Golemkind
+![Xenotype_Golemkind_v0](https://github.com/user-attachments/assets/0e08af13-d675-4eaf-bd35-5fc0f7031540)
+
+**Golemkind** is a xenotype of stone people who can summon golems to help them.
+
+This xenotype has good armor, takes less damage and is not hunted by predators.
+
+Like the Golyad xenotype, this xenotype is capable of creating golems, but unlike the Golyads, it is entirely focused on [golems](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#golem-mechlink-golems-mechanoids).
+
+This xenotype requires very little [food](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#stone-stomach), but is very slow.
+
+This xenotype was designed with a focus on golem mechanics. It has a significantly higher maximum golem limit than all other xenotypes. The difficulty balance of this xenotype should be medium, with its own strengths and weaknesses, and should be best suited for tribal mechanitor playthrough.
+
 # Undead
 ![Xenotype_Undead_v0](https://github.com/user-attachments/assets/e3806d00-d6a6-4584-a42f-578449fd3cf4)
 
@@ -172,8 +183,29 @@ They are also blind and very weak physically. And they cannot [learn skills](htt
 
 This xenotype was not designed for a hardcore challenge. And despite the rather significant debuffs, it will greatly simplify the game if handled correctly.
 
-# Deadcat (Outdated)
-![Deadcat](https://steamuserimages-a.akamaihd.net/ugc/2468606470811821511/F004574D640699F5069AE0B04C3F5F3537C8615D/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false)
+# Deadcat
+![Xenotype_Deadcat_v0](https://github.com/user-attachments/assets/f15ec937-aaf9-4264-8207-1d582b601331)
+
+**Deadcat** are cat girls with a penchant for accidental death.
+
+They have no immunity and their wounds cannot regenerate. And the only way to cure them from any disease is to kill them and then [resurrect](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#undead) them, which they can do themselves if their body is not damaged by weather conditions.
+
+They can communicate over distance via [telepathy](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#telepath) with any psychically sensitive pawn.
+
+They cannot [learn](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#telepath-study) skills themselves, instead they copy them from others.
+
+To reproduce, they use a special gene called [gestator](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#xenotype-gestator).
+
+They also don't need [food](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#dead-stomach) at all, but they do need a lot of sleep.
+
+Every now and then they [die](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#genetic-instability-1) on their own, which can be very inconvenient.
+
+They can form a [psylink](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#archite-psylink) and are some of the most powerful psycasters.
+
+Their "[beauty](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#demon-beauty)" is very attractive to themselves, and repels others.
+
+This xenotype's focus is on non-standard playthroughs, where you can neglect most of the necessary things, like food and medicine, but with a dependence on the refrigerator. Playthrough with this xenotype can be both difficult and incredibly easy. A colony of deadcats can be the strongest psycasters capable of defeating huge raids, but they are guaranteed to die from seasonal flu.
+
 # Sandycat
 ![Xenotype_Sandycat_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/58084cd4-cf80-426a-a3b6-8b682a53ed4a)
 
