@@ -496,6 +496,8 @@ Allows to summon mechanoids by spending a special resource and lowers social sta
 
 Each mechanoid has its own cost of this resource. Which is calculated relative to the class, size, maximum HP and the number of works it can perform.
 
+Summoned mechanoids can have damage. The chance of damage can be reduced or increased by using sub-genes.
+
 ![Voidlink_SkipWindow_v0](https://github.com/user-attachments/assets/e4d23a52-15d9-4cfc-bee4-017b3cff3b8a)
 
 In the settings, you can change the cost of the mechs, increasing or decreasing it.
