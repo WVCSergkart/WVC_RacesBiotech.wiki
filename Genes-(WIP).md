@@ -895,6 +895,12 @@ That is, even if the pawn has x0 healing injury factor, this gene will stably re
 
 Also, nutrients are awarded only relative to the effect of the gene itself.
 
+## Stone stomach
+Reduces the rate of hunger by 10 times, but significantly slows down the owner.
+
+## Sleepy stomach
+Reduces the rate of hunger by 10 times, but accelerates fatigue.
+
 # Ageless
 ![Gene_Ageless_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/74c18b44-7a88-4d85-af40-00ae68a4df31)
 
