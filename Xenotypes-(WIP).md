@@ -257,7 +257,7 @@ As a mechanitor xenotype they can control mechs, but instead of gestation mechan
 
 Their [eyes](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#eyes) may be recolored.
 
-They can obtain [hemogen](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#mechfeeder) from mechanoids or by charging.
+They can obtain [hemogen](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#mechfeeder) from mechanoids or by [charging](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#hemogenic-charge).
 
 They have fairly high base survivability, but do not tolerate other pawns in the colony unless they are deathresting or quest lodgers.
 
