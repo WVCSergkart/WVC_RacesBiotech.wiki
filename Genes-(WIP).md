@@ -853,6 +853,15 @@ The xenohuman recharger, like vanilla chargers, is located in the "Biotech" tab 
 (The gene has 2 alternative variants. They have different metabolism, charging speed and they have no food limit.)
 ![Gene_Rechargeable_Vars_v0](https://github.com/user-attachments/assets/7eca9ea3-e170-4285-ad1b-fa8af1863da9)
 
+### Hemogenic charge
+![HemogenCharge_v0](https://github.com/user-attachments/assets/0ffa117c-8d0f-41bf-919c-eb72510db6c9)
+
+Allows the pawn to replenish hemogen on chargers.
+
+The gene requires any recharge gene and hemogen gene respectively to work.
+
+The pawn will try to automatically use the charger if possible. Can be switched in the genes settings menu.
+
 ## Dead stomach
 ![Gene_DeadStomach_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/ce55bb57-6576-44ae-8ffd-333fd99c8267)
 
