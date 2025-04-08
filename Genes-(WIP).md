@@ -95,7 +95,7 @@ Since the genes needed for a targeted morph are not generated automatically, the
 
 Current trigger genes:
 
-**Targeted morph (undead)** - Limits the morph to 3 possible xenotypes: [Resurgent](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes-(WIP)#resurgent), [Featherdust](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes-(WIP)#featherdust) and [Ashen](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes-(WIP)#ashen).
+**Targeted morph (undead)** - Limits the morph to 3 possible xenotypes: [Resurgent](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#resurgent), [Featherdust](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#featherdust) and [Ashen](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#ashen).
 
 **Targeted morph (wolfman)** - Limits the morph to 1 possible xenotypes: Wolfman ([Forked](https://github.com/WVCSergkart/VRE-Lycanthrope-Forked)).
 
