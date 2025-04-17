@@ -31,17 +31,6 @@ You can disable this button in the mod settings. But then you won't be able to u
 
 ![GenesSettingsHint_IsSettingsSwitch_v1](https://github.com/user-attachments/assets/5c8dabe9-e98d-4ee0-bbda-8124d01ddb6f)
 
-# Archiver (Anomaly DLC)
-![Gene_Archiver_v0](https://github.com/user-attachments/assets/9f9e8c76-0179-411e-858e-c30121ee21d8)
-
-Archiver is a significantly enhanced version of [morpher](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#morpher) based on its experimental mode.
-
-Like morpher, this gene allows you to save genesets and swap them at will and relative to trigger restrictions.
-
-However, in fact, archiver swaps not genesets, but pawns. Creating a duplicate, which is the reason why Anomaly DLC is required.
-
-In the settings, you can enable the transfer of armor, weapons and inventory. By default, this is disabled, since some mods that add armor can start to bug, for example VFE - Pirates, which adds wearing armor as a character trait.
-
 # Morpher
 ![Morpher_AllGenes_v0](https://github.com/user-attachments/assets/66281005-4271-40a1-a039-52dbf5c651fb)
 
@@ -64,6 +53,17 @@ Saved gene sets can be viewed at any time in a special menu. Until the first mor
 The number of possible saved gene sets can be increased using a special serum.
 
 ![Morpher_Menu_v0](https://github.com/user-attachments/assets/eab16c82-03a8-4852-951b-2ebe545d3a96)
+
+## Archiver (Anomaly DLC)
+![Gene_Archiver_v0](https://github.com/user-attachments/assets/9f9e8c76-0179-411e-858e-c30121ee21d8)
+
+Archiver is a significantly enhanced version of [morpher](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#morpher) based on its experimental mode.
+
+Like morpher, this gene allows you to save genesets and swap them at will and relative to trigger restrictions.
+
+However, in fact, archiver swaps not genesets, but pawns. Creating a duplicate, which is the reason why Anomaly DLC is required.
+
+In the settings, you can enable the transfer of armor, weapons and inventory. By default, this is disabled, since some mods that add armor can start to bug, for example VFE - Pirates, which adds wearing armor as a character trait.
 
 ## Morph
 To morph, a pawn needs genesets, the so-called Forms. New Forms are created in the same way as when morphing into existing ones, by pressing the morph button.
