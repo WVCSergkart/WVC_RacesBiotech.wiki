@@ -737,6 +737,15 @@ Unlike archite, this gene does not replenish hemogen and has a 3 times lower cha
 
 Otherwise it works exactly the same.
 
+## Storage implanter
+![Gene_StorageImplanter_v0](https://github.com/user-attachments/assets/45d499f9-2c7e-4536-a060-33bcb6d79158)
+
+This gene, unlike a regular implanter, can implant only genes and xenotypes that have been saved in it.
+
+You can implant a geneset only once, and then the geneset must be saved again.
+
+Supported genes: [Archiver](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#archiver-anomaly-dlc), [morpher](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#morpher), [shapeshifter](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#shapeshifter) and [chimera](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#chimera).
+
 # Spawner genes (Spawners)
 The mod has several spawner genes. They differ both in mechanics and in the things that spawn.
 
