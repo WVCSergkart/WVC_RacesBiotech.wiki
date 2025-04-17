@@ -132,8 +132,6 @@ Resurgent cells are replenished automatically and are spent either on special xe
 
 [Thralls](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#thrall-master-and-thrall) are the main mechanic of this xenotype, with the help of it the player can raise the dead, thus creating workers or warriors for the colony.
 
-Since this xenotype is inherited from the undead xenotype, it also has a number of randomized genes that can either complicate or simplify the game.
-
 This xenotype was not designed for challenge. With high resource values, it becomes very easy to play. However, it is not combat-oriented at all, and encounters with the enemy can cause some difficulties.
 
 ## Featherdust
