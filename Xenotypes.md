@@ -120,9 +120,9 @@ Most important stats, such as healig, immunity, hunger, work speed, etc. are ran
 This xenotype was not created for challenge, but due to randomized stats may provide some challenge in playthrough.
 
 ## Resurgent
-![Xenotype_Resurgent_v1](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/4d33be67-ea4d-4719-99d1-bcd2a0e0a5b0)
+![Xenotype_Resurgent_v2](https://github.com/user-attachments/assets/a6b4ceb1-b79a-49b7-b4b2-37278c1effce)
 
-**Resurgent** - Is a hybrid xenotype of the undead xenotype and contains a number of its genes.
+**Resurgent** - This xenotype is a sub-xenotype of the undead xenotype and inherits some genes from it or variations thereof.
 
 This xenotype is based on the mechanics of [resurgent cells](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#resurgent-wip) and the difficulty of playing with this xenotype directly depends on the level of resurgent cells of the pawn.
 
@@ -134,10 +134,12 @@ Resurgent cells are replenished automatically and are spent either on special xe
 
 Since this xenotype is inherited from the undead xenotype, it also has a number of randomized genes that can either complicate or simplify the game.
 
-## Featherdust
-![Xenotype_Featherdust_v1](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/ec283887-b7d6-46bd-80d9-b27b023b7e6a)
+This xenotype was not designed for challenge. With high resource values, it becomes very easy to play. However, it is not combat-oriented at all, and encounters with the enemy can cause some difficulties.
 
-**Featherdust** - Is a hybrid xenotype of the undead xenotype and contains a number of its genes.
+## Featherdust
+![Xenotype_Featherdust_v2](https://github.com/user-attachments/assets/b85f0747-99d6-4fc0-a524-25f60f0be7bd)
+
+**Featherdust** - This xenotype is a sub-xenotype of the undead xenotype and inherits some genes from it or variations thereof.
 
 This xenotype is based on the mechanics of [dustogenic genes](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#dustogenic). And the main difficulty of this xenotype is feeding.
 
@@ -154,11 +156,11 @@ The last major and important mechanic of this xenotype is the [false mechlink](h
 This xenotype is not intended as a challenge and the difficulty of playing with this xenotype directly depends on the starting conditions. Its main idea is a heroic playthrough with one pawn that will get a second chance, if it fails, again and again, and continue its story.
 
 ## Ashen
-![Xenotype_Ashen_v1](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/036b84a6-422b-4f2c-bb88-390707157406)
+![Xenotype_Ashen_v1](https://github.com/user-attachments/assets/ef50797a-9d09-4288-bf11-978effc2d880)
 
-**Ashen** - Is a hybrid xenotype of the undead xenotype and contains a number of its genes.
+**Ashen** - This xenotype is a sub-xenotype of the undead xenotype and inherits some genes from it or variations thereof.
 
-The main mechanic of this xenotype is [shapeshift](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#shapeshifter). Pawns with this xenotype can change their genset to any other at almost any time. All kinds of xenotypes are supported (except custom ones).
+The main mechanic of this xenotype is [shapeshift](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#shapeshifter). Pawns with this xenotype can change their genset to any other at almost any time. All kinds of xenotypes are supported (included custom ones).
 
 This xenotype has [perfect immunity](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#perfect-immunity-non-senescent-and-similar) and 100% protection against toxins. As well as increased adaptability to temperatures.
 
