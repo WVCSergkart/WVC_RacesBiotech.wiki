@@ -31,6 +31,17 @@ You can disable this button in the mod settings. But then you won't be able to u
 
 ![GenesSettingsHint_IsSettingsSwitch_v1](https://github.com/user-attachments/assets/5c8dabe9-e98d-4ee0-bbda-8124d01ddb6f)
 
+# Archiver (Anomaly DLC)
+![Gene_Archiver_v0](https://github.com/user-attachments/assets/9f9e8c76-0179-411e-858e-c30121ee21d8)
+
+Archiver is a significantly enhanced version of [morpher](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#morpher) based on its experimental mode.
+
+Like morpher, this gene allows you to save genesets and swap them at will and relative to trigger restrictions.
+
+However, in fact, archiver swaps not genesets, but pawns. Creating a duplicate, which is the reason why Anomaly DLC is required.
+
+In the settings, you can enable the transfer of armor, weapons and inventory. By default, this is disabled, since some mods that add armor can start to bug, for example VFE - Pirates, which adds wearing armor as a character trait.
+
 # Morpher
 ![Morpher_AllGenes_v0](https://github.com/user-attachments/assets/66281005-4271-40a1-a039-52dbf5c651fb)
 
@@ -53,19 +64,6 @@ Saved gene sets can be viewed at any time in a special menu. Until the first mor
 The number of possible saved gene sets can be increased using a special serum.
 
 ![Morpher_Menu_v0](https://github.com/user-attachments/assets/eab16c82-03a8-4852-951b-2ebe545d3a96)
-
-## Experimental Mode
-The morpher has an experimental feature that allows the gene to save all the information of the geneset. This is a rather tricky mechanic and how it will work with genes from other mods I can't predict.
-
-In experimental mode, genes save all the information, for example, Deathrest saves the maximum building limit, and the Chimera gene from this mod saves the genes.
-
-This mode was tested on most genes from the vanilla game and from the mod, and no critical bugs (crashes or broken saves) were found.
-
-Since in this mode the morpher first adds genes and then replaces them with old ones, this has a number of important problems. The most obvious is the transfer of cached information, for example the Deathrest gene caches the same-name need and being roughly copied with the morpher and then later inserted back, it still remembers the "old" need bar, but ignores the new one. As a result, the gene's need bar displays false information on the gizmo panel.
-
-This is one of the few bugs that I managed to catch, but it can be confusing.
-
-Most bugs should be solved by a simple save-load, but this does not guarantee a solution to all problems.
 
 ## Morph
 To morph, a pawn needs genesets, the so-called Forms. New Forms are created in the same way as when morphing into existing ones, by pressing the morph button.
