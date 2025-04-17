@@ -142,19 +142,36 @@ This fork replaces similar mechanics of VRE with mechanics of my mod, including 
 Please note that this fork will not be compatible with mods that depend on the original.
 
 # Shapeshifter
-![Gene_Shapeshifter_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/f89e608c-6b4f-4a6f-ab77-f73cd67c8221)
+![Gene_Shapeshifter_v1](https://github.com/user-attachments/assets/21e79412-30fd-4798-8090-a7b4940d433e)
 
-Shapeshifter is one of the genes with the most complex mechanics. This gene allows you to change the xenotype of the gene carrier to any existing one in the game. All xenotypes are supported, including those from mods.
+Shapeshifter is one of the most complex genes of the mod. It allows you to instantly change the pawn xenotype to any present in the game, including from mods or custom ones.
 
 ![Gene_ShapeshifterGizmos_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/5064a905-ea1a-49da-9ac1-55f24f955bfe)
 
-After use, the pawn loses consciousness for 2 days and the ability goes into cooldown. CD can be reset using gene restoration serum.
+After using the ability, the pawn will receive genes regrowing hediff and as long as the pawn has this hediff, it will not be possible to use the ability again.
 
-The coma effect can be disabled using a special serum. This has a permanent effect, with some exceptions.
+Xenotypes with the Shift form gene are considered true forms. Shapeshift into these xenotypes is always available.
+
+![Gene_Shapeshifter_GizmoTooltip_v0](https://github.com/user-attachments/assets/ee1522eb-d8a6-4722-950d-1fe22a59e2e1)
+
+This gene is also able to compensate for the metabolic efficiency of a pawn above +5 or below -5.
 
 ![Gene_Shapeshifter_XenoMenu_v1](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/5ea8c815-0abe-4160-9954-cc2815c2c57c)
 
-Some genes and mechanics can remove the Shapeshifer gene, in which case the gene tries to add itself back. (Custom in settings)
+## Genetic material
+Genetic material is a special resource that a gene accumulates when using the shapeshift ability.
+
+For each xenotype, a different amount of resource is given, which depends on the complexity and archites of the selected xenotype. The only exception is true forms, for which the resource is not given.
+
+Also, this resource cannot be obtained if the genes regrowing effect for the gene was turned off by a serum or subgene.
+
+![Gene_Shapeshifter_GizmoGeneMat_v0](https://github.com/user-attachments/assets/64c7603b-6653-4b4d-9839-ea456069d3c0)
+
+This resource can be used to implant certain special genes that would be difficult to obtain in alternatives.
+
+![Gene_Shapeshifter_EditGenesMenu_v0](https://github.com/user-attachments/assets/168c15d6-5da5-427a-afb7-ee8842392ca5)
+
+Genes implanted in this way are not inherited between xenotypes and will be lost if removed, please note this.
 
 ## Sub-Genes
 ![Gene_BasicSubGenes_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/2d439c01-97e7-4858-a827-73d1692e43dc)
@@ -166,7 +183,7 @@ For example, postshift regeneration completely restores and regenerates scars, w
 ### True form (Shift form)
 ![Gene_ShiftForm_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/f3f94e21-de05-42f8-bb80-e92d04fa1896)
 
-The shift form gene is a beacon for the shapeshift ability. If a xenotype has this or a similar gene, then shapeshift into this xenotype is possible without cd. However, in this case, bonuses for postshift genes will not be awarded.
+The shift form gene is a beacon for the shapeshift ability. If a xenotype has this or a similar class gene, then shapeshift into this xenotype is possible without cd. However, in this case, bonuses for postshift genes will not be awarded.
 
 ### Postshift scarred
 ![Gene_PostshiftScarred_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/6a18b065-7a55-48a3-9f2a-9dd042c9a728)
@@ -179,6 +196,8 @@ Postshift scarred is also a sub-gene of the scarifier. When shifted to a xenotyp
 Although this gene is a sub-gene of the shapeshifter, it does not have any special mechanics associated with it, nor does it depend on it.
 
 The mechanics of this gene are similar to how some immortality hediffs work in the anomaly. As long as a pawn has this gene, it cannot be killed at all.
+
+The only way to kill a pawn with this gene is a scripted kill (for example, a cave ceiling collapse) or with a special action that is possible when the owner of the gene is downed.
 
 The gene also slowly regenerates the pawn's HP. In the settings you can change the amount of HP restored.
 
