@@ -3,6 +3,15 @@ The mod has hediffs that are used by genes. This is mainly used for optimization
 
 But there are also those that deserve special attention. This page is dedicated to that.
 
+## Hideable hediffs
+In the mod settings you can hide some hediffs so that they do not take up space in the UI. This will not affect the stats of these hediffs and has a purely cosmetic effect.
+
+![Hediffs_HideableOption_v0](https://github.com/user-attachments/assets/ed60e2a9-730a-4147-b2c6-6c37239bd2de)
+
+This option does not affect all hediffs from the mod. Those hediffs that are temporary or have their own visible/invisible system are not affected by this option.
+
+![HideHediffs_Example_v0](https://github.com/user-attachments/assets/2a752107-8b1e-4fb2-9553-3a623a93bb3f)
+
 # Mutations (Anomaly DLC)
 Additional mutations that can only be obtained using genes from the mod.
 
