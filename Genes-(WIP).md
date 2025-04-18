@@ -23,6 +23,8 @@ Some gene gizmos can be collapsed to take up less space. But this hides some of 
 
 You can change the default state in the settings. By default, they are all uncollapsed.
 
+![Hediffs_HideableOption_v0](https://github.com/user-attachments/assets/ed60e2a9-730a-4147-b2c6-6c37239bd2de)
+
 ## Genes settings button
 The buttons for using some genes are grouped into one button called Genes Settings. Genes that use this mechanic have a tip in the description.
 
