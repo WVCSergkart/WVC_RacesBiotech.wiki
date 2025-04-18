@@ -963,6 +963,9 @@ But they have a number of important differences. Vanilla furskin is applied as a
 Furskins from mod, without exception, replace the texture of the body, so there are no phantom lines peeking out from under the body, and tattoos are located on the skin, and not under it.
 
 ## Shiftskin
+![Gene_ShiftSkin_v0](https://github.com/user-attachments/assets/ed5de413-b950-4dc8-81a6-3b3dbad6f2be)
+
+
 This furskin increases the number of scars a [scarifier (WIP)](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#scarifier-wip) produces and provides genetic material to a [shapeshifter](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#genetic-material) when scarified by a scarifier.
 
 A screenshot of the appearance can be seen on the [ashen](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#ashen) xenotype.
