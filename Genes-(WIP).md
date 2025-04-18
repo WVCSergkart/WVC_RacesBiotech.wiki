@@ -410,10 +410,14 @@ Destroys organs and limbs to replenish hunger.
 
 Triggered by very low hunger. Can kill a pawn.
 
-## Flesh-eye skin (WIP)
-Furskin which greatly enhances the pawn's sight and regenerates the eyes.
+## Flesh-eye skin
+![Gene_FleshEyeSkin_v0](https://github.com/user-attachments/assets/8f785a62-b0c1-4dde-8c99-66bf9d71b73d)
+
+[Furskin](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#exoskins-furskins-and-similar) which greatly enhances the pawn's sight and regenerates the eyes.
 
 Gives significant boosts to melee and ranged combat.
+
+A screenshot of the appearance can be seen on the [beholdkind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#beholdkind) xenotype.
 
 ## Deadlife builder (WIP)
 Builds and repairs buildings. Can repair or build up to 3 buildings at once.
@@ -957,6 +961,14 @@ As in the vanilla game, these genes replace the body and head of the pawn.
 But they have a number of important differences. Vanilla furskin is applied as an additional texture on top of the body, which introduces a number of serious restrictions (For example, tattoos are located under the skin, they cannot be made visible without serious intervention in the code).
 
 Furskins from mod, without exception, replace the texture of the body, so there are no phantom lines peeking out from under the body, and tattoos are located on the skin, and not under it.
+
+## Shiftskin
+This furskin increases the number of scars a [scarifier (WIP)](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#scarifier-wip) produces and provides genetic material to a [shapeshifter](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#genetic-material) when scarified by a scarifier.
+
+A screenshot of the appearance can be seen on the [ashen](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#ashen) xenotype.
+
+## Flesh-eye skin (Anomaly DLC)
+Details in the description of [fleshmass](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#flesh-eye-skin) genes.
 
 # Perfect immunity, non-senescent and similar
 ![inheritableGeneDefs1_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/b2517dbf-30f6-4634-814a-ad3957b702d2)
