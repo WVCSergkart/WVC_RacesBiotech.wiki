@@ -16,6 +16,13 @@ _For more convenient search use the combination CTRL + F._ I tried to write down
 
 Genes marked _**(TEST MODE)**_ either require the test mode to be enabled, or some of their functionality is only available in this mode. Keep this in mind.
 
+## Collapse button
+Some gene gizmos can be collapsed to take up less space. But this hides some of their buttons and information that may be important if you are not familiar with the gene or mod itself.
+
+![СollapseButton_v0](https://github.com/user-attachments/assets/968b9119-cece-474a-bcbc-0f1ac5c539c6)
+
+You can change the default state in the settings. By default, they are all uncollapsed.
+
 ## Genes settings button
 The buttons for using some genes are grouped into one button called Genes Settings. Genes that use this mechanic have a tip in the description.
 
