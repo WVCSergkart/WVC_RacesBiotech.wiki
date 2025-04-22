@@ -135,9 +135,11 @@ Resurgent cells are replenished automatically and are spent either on special xe
 This xenotype was not designed for challenge. With high resource values, it becomes very easy to play. However, it is not combat-oriented at all, and encounters with the enemy can cause some difficulties.
 
 ## Featherdust
-![Xenotype_Featherdust_v2](https://github.com/user-attachments/assets/b85f0747-99d6-4fc0-a524-25f60f0be7bd)
+![Xenotype_Featherdust_v2](https://github.com/user-attachments/assets/88f5c9b8-8078-4f91-b341-4e8bdf72bcfd)
+
 
 **Featherdust** - This xenotype is a sub-xenotype of the undead xenotype and inherits some genes from it or variations thereof.
+
 
 This xenotype is based on the mechanics of [dustogenic genes](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#dustogenic). And the main difficulty of this xenotype is feeding.
 
