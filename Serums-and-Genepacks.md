@@ -7,9 +7,12 @@ Spawning of serums and genepacks can be disabled in the mod settings.
 
 ## Genepacks
 The mod also adds 3 new genepacks. In genepacks from the mod, only genes from the mod will spawn.
-[i]W-pack[/i] - only non-archite genes spawn in it.
-[i]Ultrapack[/i] - it spawns both archite and non-archite ones, or a combination of them.
-[i]Mechapack[/i] - only archite genes spawn in it.
+
+**_W-pack_** - only non-archite genes spawn in it.
+
+**_Ultrapack_** - it spawns both archite and non-archite ones, or a combination of them.
+
+**_Mechapack_** - only archite genes spawn in it.
 
 Genepacks can be found at all traders that sell vanilla genepacks (does not overwrite vanilla genepack spawns)
 
