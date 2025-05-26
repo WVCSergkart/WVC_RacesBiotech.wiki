@@ -883,7 +883,7 @@ The Rechargeable gene allows the pawn to charge itself on a special charger inst
 
 Just like the mechanoid charger, the xenohuman recharger generates wastepacks, and its destruction at the moment of charging will put the owner of the gene into a berserk state.
 
-Any food except drugs causes poisoning. And the received nutrition is reduced to zero. (This can be disabled in the settings)
+Any food except drugs causes poisoning. And the received nutrition is reduced to zero.
 
 Downed pawns and pawns outside the player's faction slowly replenish the hunger bar, about halfway.
 
