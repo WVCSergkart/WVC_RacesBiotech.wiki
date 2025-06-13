@@ -5,6 +5,8 @@ The mod has a page on Steam, the Steam version is updated much less frequently. 
 
 Keep this in mind. Since the _wiki is updated relative to the repository_.
 
+[Steam page](https://steamcommunity.com/sharedfiles/filedetails/?id=2886992038)
+
 [![biotechExtensionLogo16_Git](https://github.com/user-attachments/assets/ae1d642b-5ba9-4e6d-8fab-5cac55c68bf7)](https://steamcommunity.com/sharedfiles/filedetails/?id=2886992038)
 
 ## Focus
