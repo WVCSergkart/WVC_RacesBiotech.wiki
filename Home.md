@@ -7,7 +7,7 @@ Keep this in mind. Since the _wiki is updated relative to the repository_.
 
 [Steam page](https://steamcommunity.com/sharedfiles/filedetails/?id=2886992038)
 
-![biotechExtensionLogo_Git](https://github.com/user-attachments/assets/6b3d0aa2-35f4-468d-8583-7efa2777f25d)
+![biotechExtensionLogo16_Git](https://github.com/user-attachments/assets/ae1d642b-5ba9-4e6d-8fab-5cac55c68bf7)
 
 ## Focus
 The main focus of the mod is on xenotypes, and only then on genes. First of all, when creating mechanics for genes, I create them for xenotypes that I plan to add.
