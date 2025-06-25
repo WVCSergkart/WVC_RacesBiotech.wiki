@@ -718,12 +718,12 @@ The mod contains 6 implanters similar to the vanilla one, but with slightly diff
 Reimplantation of genes when the caster has genes regrowing will lead to the loss of not only xenogens, but also all genes in general. And will also kill the caster.
 
 All 6 implanters are in many ways alt versions of each other.
-For example: endogen implanter, xenogene implanter, dual implanter (reimplanter). Plus each has both an archite and a natural version.
+For example: endogene implanter, xenogene implanter, dual implanter (reimplanter). Plus each has both an archite and a natural version.
 
 There is also a post-implanter, its main difference is that it only works on corpses. First resurrecting the target, and then implanting genes.
-The post-implanter can also recruit pawns in this way, provided that this is possible.
+The post-implanter can also recruit pawns in this way, provided that this is possible (req sub-gene).
 
-In 1.5, the vanilla implanter has a hidden mechanic. It can now implant endogens, but only for xml-xenotypes. The mod's implanters do not have similar features/bugs and should work as described.
+In 1.5, the vanilla implanter has a hidden mechanic. It can now implant endogenes, but only for xml-xenotypes. The mod's implanters do not have similar features/bugs and should work as described.
 
 ## Implanter fangs
 ![Gene_ImplanterFangs_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/361057b9-3bf0-4b0f-b3f6-6441b11f32c5)
