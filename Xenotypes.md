@@ -299,7 +299,7 @@ When they are resting or unconscious, they generate research points.
 
 This xenotype is designed for mechanitor playthrough not limited by the player's resources. And the xenotype is designed so as to motivate the player to cleverly swap deathrest pawns between themselves, while formally remaining solo. This xenotype is considered to be quite simple, but if you are not familiar with its mechanics, it will cause difficulties.
 
-# Thrall
+# Thrall (1.5 only)
 ![Xenotype_Thrall_v0](https://github.com/user-attachments/assets/76a71eb4-bc02-4933-a689-a6dc15c2b683)
 
 **Thralls**, although they are a separate xenotype, do not have a fixed geneset. Since their geneset is collected relative to the genes of the thrall master and the corpse that will later become a thrall.
