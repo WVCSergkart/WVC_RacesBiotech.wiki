@@ -428,6 +428,9 @@ The effect is weakened relative to the number of pawns in the colony.
 Constantly raises shamblers and gradually gives the carrier of the gene death refusal.
 
 # Thrall master and Thrall
+Work in progress
+
+## 1.5 version
 ![Gene_Thralls_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/2fa439dd-d2c3-4d66-aa0e-58406e9c3033)
 
 The mechanic is called Thralls. Thralls are specific xenotypes with strict limitations and their own strengths and weaknesses. Thralls are created from corpses using the "Thrall master" gene, the player can raise an unlimited number of thralls, but their lifespan is limited to 15 days, to prolong it, thralls must regularly absorb the resurgent cells of resurgent pawns.
@@ -454,7 +457,7 @@ The process leading to the death of thralls is called instabilization. The time 
 
 ![Gene_Thralls_InstabilityInfo_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/abdfe62c-9159-464b-9e73-26833ebfd4f3)
 
-## Inheritance of genes
+### Inheritance of genes
 Thralls are guaranteed to inherit some unique genes from the master, such as deathless and undead.
 
 ![Gene_Thralls_MasterGenesExample_v1](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/319d1e25-2106-4cf4-9d0c-6ddb534c67c2)
@@ -465,7 +468,7 @@ If the pawn had any genes before thrallification, then the Thrall also receives 
 
 The genes that a Thrall receives are determined relative to the balance of metabolism, if it is negative, then genes with a positive balance will be added and vice versa.
 
-## Anomaly DLC
+### Anomaly DLC
 The thrall master gene has support for the Anomaly DLC, which allows the player to create ghouls using the thrall maker ability.
 
 Ghouls created this way obey all the rules of gene inheritance. Except for the Thrall gene, since instead of dying, thralls turn into ghouls when instabilized. This does not affect children.
