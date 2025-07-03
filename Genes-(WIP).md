@@ -433,6 +433,8 @@ Thrall maker is a special implanter that allows you to resurrect dead humans as 
 
 Pawns resurrected in this way are guaranteed to receive the selected set of genes, several caster genes and several genes that it had before. Genes are always endogenes (germline).
 
+The number of mutants that can be created is limited only by the duration of the ability's cooldown. (In the settings, you can decrease or increase the cd)
+
 ### Thralls
 Clarification: _Mutants are modifiers introduced into the game with the release of the Anomaly DLC and became available outside of the DLC starting with version 1.6. For example, ghouls are considered mutants._
 
