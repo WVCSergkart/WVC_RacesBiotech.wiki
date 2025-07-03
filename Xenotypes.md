@@ -128,7 +128,7 @@ This xenotype is based on the mechanics of [resurgent cells](https://github.com/
 
 Hunger, fatigue and bleeding depend on the level of cells. The more cells, the less the pawn eats and sleeps.
 
-Resurgent cells are replenished automatically and are spent either on special xenotype abilities (such as clotting wounds) or other effects, such as supporting [Thralls](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#thrall-master-and-thrall).
+Resurgent cells are replenished automatically and are spent either on special xenotype abilities (such as clotting wounds) or other effects, such as supporting [Thralls](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#thrall-master-and-thrall) (1.5 only).
 
 [Thralls](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#thrall-master-and-thrall) are the main mechanic of this xenotype, with the help of it the player can raise the dead, thus creating workers or warriors for the colony.
 
