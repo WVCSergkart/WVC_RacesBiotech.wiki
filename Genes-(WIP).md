@@ -180,6 +180,17 @@ This resource can be used to implant certain special genes that would be difficu
 
 Genes implanted in this way are not inherited between xenotypes and will be lost if removed, please note this.
 
+## Genetic match
+Genetic match is responsible for which xenotypes shapeshift is available.
+
+Genetic match is calculated relative to _similar genes, mutual exclusions, similar categories, current biostats (complexity, metabolism and archites) and accumulated genetic material_. Due to which genetic match can be even for very different xenotypes.
+
+By default, shapeshift requires 70% genetic match, but this value is not strict.
+
+If shapeshift is not possible at least in one of the existing xenotypes (including custom ones), excluding True xenotypes. Then the value begins to decrease, due to which even with a very modest set of genes, shapeshift will be possible.
+
+**In the settings, you can change the required minimum or disable this mechanic altogether.**
+
 ## Sub-Genes
 ![Gene_BasicSubGenes_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/2d439c01-97e7-4858-a827-73d1692e43dc)
 
