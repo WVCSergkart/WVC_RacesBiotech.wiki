@@ -428,7 +428,17 @@ The effect is weakened relative to the number of pawns in the colony.
 Constantly raises shamblers and gradually gives the carrier of the gene death refusal.
 
 # Thrall master and Thrall
-Work in progress
+## Thrall maker
+Thrall maker is a special implanter that allows you to resurrect dead humans as mutants with a selected set of genes.
+
+Pawns resurrected in this way are guaranteed to receive the selected set of genes, several caster genes and several genes that it had before. Genes are always endogenes (germline).
+
+### Thralls
+Clarification: _Mutants are modifiers introduced into the game with the release of the Anomaly DLC and became available outside of the DLC starting with version 1.6. For example, ghouls are considered mutants._
+
+Thralls are mutants that are immune to infections and aging, and depending on the state of the resurrected body, they retain its rot. They also cannot use the thrall maker gene.
+
+![thrallMaker_mutantsThralls_v0](https://github.com/user-attachments/assets/12913e3b-09c0-4639-9290-c73d3d8c7804)
 
 ## 1.5 version
 ![Gene_Thralls_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/2fa439dd-d2c3-4d66-aa0e-58406e9c3033)
