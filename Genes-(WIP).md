@@ -93,7 +93,7 @@ Some xenotypes may have a predefined trigger gene or xenotype they morph into. (
 
 [XML Guide](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/For-modders-1.5#morpher)
 
-## Targeted morph (currently only GitHub version)
+## Targeted morph
 ![TargetGenes_v0](https://github.com/user-attachments/assets/bfd7d694-0764-47a2-abb4-843bf632008b)
 
 This mechanic allows you to predetermine a morph using special genes.
