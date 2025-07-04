@@ -18,6 +18,8 @@ In the vanilla game, they did everything to make support for custom xenotypes a 
 
 Therefore, despite the mod's focus on xenotypes, custom xenotypes are not in focus in any way. And large and important mechanics of the mod do not support them without importing them into full-fledged xml-xenotypes.
 
+[True Xenotypes](https://github.com/WVCSergkart/WVC_TrueXenotypes) - For a better experience, instead of using custom xenotypes, convert them into full ones. The mod is only available on github and is experimental, please keep that in mind.
+
 # Blankind
 ![Xenotype_Blankind_v0](https://github.com/user-attachments/assets/a0d4b73e-7987-4955-afe3-7cc5d1a22374)
 
