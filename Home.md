@@ -10,13 +10,10 @@ Keep this in mind. Since the _wiki is updated relative to the repository_.
 [![biotechExtensionLogo16_Git](https://github.com/user-attachments/assets/ae1d642b-5ba9-4e6d-8fab-5cac55c68bf7)](https://steamcommunity.com/sharedfiles/filedetails/?id=2886992038)
 
 ### Recommendations
-[True Xenotypes](https://github.com/WVCSergkart/WVC_TrueXenotypes) - Improves the logic of xenotypes and corrects minor bugs that may arise with them.
-
-[VRE Lycanthrope Forked](https://github.com/WVCSergkart/VRE-Lycanthrope-Forked) - Integrated version of VRE Lycanthrope mod. Recommended only for users familiar with the original version.
-
-[Work Modes](https://github.com/WVCSergkart/MoreMechanoidsWorkModes) ([Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=2888380373)) - For the best experience playing with mechanoids (golems), use this mod.
-
-[Tweaks and Patches](https://github.com/WVCSergkart/WVC_QualityOfLife) ([Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3107444088)) - A small collection of patches designed to make the gaming experience more enjoyable. It is recommended to use the github version.
+* [True Xenotypes](https://github.com/WVCSergkart/WVC_TrueXenotypes) - Improves the logic of xenotypes and corrects minor bugs that may arise with them.
+* [VRE Lycanthrope Forked](https://github.com/WVCSergkart/VRE-Lycanthrope-Forked) - Integrated version of VRE Lycanthrope mod. Recommended only for users familiar with the original version.
+* [Work Modes](https://github.com/WVCSergkart/MoreMechanoidsWorkModes) ([Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=2888380373)) - For the best experience playing with mechanoids (golems), use this mod.
+* [Tweaks and Patches](https://github.com/WVCSergkart/WVC_QualityOfLife) ([Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3107444088)) - A small collection of patches designed to make the gaming experience more enjoyable. It is recommended to use the github version.
 
 ## Focus
 The main focus of the mod is on xenotypes, and only then on genes. First of all, when creating mechanics for genes, I create them for xenotypes that I plan to add.
