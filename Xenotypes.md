@@ -262,7 +262,7 @@ This xenotype is intended to be one hero's adventure in collecting genes. Being 
 
 **Beholdkind** is a sub-xenotype of Chimerkin based on the fleshmass genes of the mod. This xenotype inherits the key mechanics of its original. (req. Anomaly DLC)
 
-_The only way to get it outside of the start screen is to devour the fleshmass nucleus, after defeating the fleshmass heart._
+_The only way to get it outside of the start screen is to [devour](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#devour-anomaly-dlc) the fleshmass nucleus, after defeating the fleshmass heart._
 
 They do not have regeneration or natural HP recovery in the base, but thanks to the [fleshmass nucleus](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#fleshmass-nucleus) gene, this is gradually compensated for by mutations. Which subsequently progress and give regeneration.
 
@@ -283,7 +283,7 @@ This xenotype has a very "crooked" balance curve. The start of this xenotype is 
 
 **Nociokin** is a sub-xenotype of chimerkin with a focus on summoning mechanoids. This xenotype inherits the key mechanics of its original. (req. Anomaly DLC)
 
-_The only way to get it outside of the start screen is to devour nociosphere, after fully studying it._
+_The only way to get it outside of the start screen is to [devour](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#devour-anomaly-dlc) nociosphere, after fully studying it._
 
 They are not vulnerable to the sun and do not "eat" their own wounds, instead they have a regeneration [gene](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#self-repair-wound-healing), with a number of limitations.
 
