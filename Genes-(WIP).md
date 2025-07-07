@@ -249,6 +249,15 @@ The chimera gene does not have the ability to copy genes, it only saves and impl
 
 Copying requires special genes. For example, the vanilla ability bloodfeed.
 
+## Devour (Anomaly DLC)
+This is a basic ability of the chimera gene. Just select any pawn with the chimera gene, and then right-click on the entity, in the context menu there should be a button "devour". Depending on the requirements, after clicking, a message with a hint will pop up.
+
+![GeneChimera_DevourNote1](https://github.com/user-attachments/assets/01afdb6f-2411-41cc-b304-45c6fca90a50)
+
+_Note that the mechanic is tied to xenotypes and if at least one xenotype was disabled (main xenotype switch), then it is not active._
+
+At the moment, only fleshmass nucleus and nociosphere are supported.
+
 ## Sub-Genes
 ![Gene_Chimera_SubGenes_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/7b79859d-6773-41ad-a41b-4bae66c08125)
 
