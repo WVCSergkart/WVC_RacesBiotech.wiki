@@ -256,6 +256,8 @@ Just select any pawn with the chimera gene, and then right-click on the entity, 
 
 ![GeneChimera_DevourNote1](https://github.com/user-attachments/assets/01afdb6f-2411-41cc-b304-45c6fca90a50)
 
+The entity must be free from the platform and lying on the ground.
+
 _Note that the mechanic is tied to xenotypes and if at least one xenotype was disabled (main xenotype switch), then it is not active._
 
 At the moment, only fleshmass nucleus and nociosphere are supported.
