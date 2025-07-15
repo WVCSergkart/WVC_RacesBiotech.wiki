@@ -521,11 +521,11 @@ These genes do **not give the pawn a mechlink**, but they can form one over time
 
 This gene adds a mechlink to the pawn, but also gives access to golem mechanics.
 
-Briefly about golems - these are mechanoids that require very little bandwidth for control, but their creation requires golembond, which can be increased by shrines (optional in settings (req dlc royalty)) or with the help of ideology.
+Briefly about golems - these are mechanoids that require very little bandwidth for control, but their creation requires golembond, which can be increased with the help of ideology.
 
-They require significantly more energy, but they replenish their charge very quickly in shutdown state (+96% per day).
+They require significantly more energy, but they replenish their charge very quickly in shutdown state (~80% per day).
 
-Also, golems cannot be resurrected or gestated in gestators like vanilla mechanoids, but they are summoned for free using the gene.
+Also, golems cannot be resurrected or gestated in gestators like vanilla mechanoids, they are created for free automatically with some periodicity (configurable in the settings).
 
 ![Gene_StoneMechlink_GizmoInfoB_v1](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/051bc6d4-66e0-4c14-a0b1-b76d62426fc8)
 
