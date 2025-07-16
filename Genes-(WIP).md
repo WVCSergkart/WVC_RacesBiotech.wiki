@@ -631,6 +631,13 @@ Auto-cast can be disabled in the settings.
 Please note: Pawns with this gene automatically use the bloodfeed ability when hungry. But the ban on food must be imposed manually, since in some cases, instead of bloodfeeding, the pawn may try to eat as usual.
 
 ## Eternal hunger
+This gene synchronizes the hunger and hemogen bars, in percentage terms. Thus, satiety directly depends on hemogen.
+
+It also removes poisoning from food and makes it possible to get hemogen from any raw meat (from fish too).
+
+There is also a special diet (food policy) for this gene. (can be disabled in the settings)
+
+# 1.5
 ![Gene_EternalHunger_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/e50a3746-2678-4b4a-a8d6-1fa2995bbd09)
 
 Eternal hunger - this gene allows the pawn to obtain hemogen from any meat, but introduces a number of penalties. In addition to the most banal increase in hemogen consumption. This gene also reduces the host's hunger relative to the level of hemogen. However, hunger only changes when the pawn is looking for meat; if there is no meat, the pawn will try to “snack” one of the colonists in the settlement.
