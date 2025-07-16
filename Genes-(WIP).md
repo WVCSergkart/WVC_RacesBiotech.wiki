@@ -637,7 +637,7 @@ It also removes poisoning from food and makes it possible to get hemogen from an
 
 There is also a special diet (food policy) for this gene. (can be disabled in the settings)
 
-### 1.5
+### 1.5 version
 ![Gene_EternalHunger_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/e50a3746-2678-4b4a-a8d6-1fa2995bbd09)
 
 Eternal hunger - this gene allows the pawn to obtain hemogen from any meat, but introduces a number of penalties. In addition to the most banal increase in hemogen consumption. This gene also reduces the host's hunger relative to the level of hemogen. However, hunger only changes when the pawn is looking for meat; if there is no meat, the pawn will try to “snack” one of the colonists in the settlement.
