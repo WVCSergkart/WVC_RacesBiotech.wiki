@@ -249,6 +249,18 @@ The chimera gene does not have the ability to copy genes, it only saves and impl
 
 Copying requires special genes. For example, the vanilla ability bloodfeed.
 
+## Eating
+Eating - is a special mechanic that serves two purposes. Remove unnecessary genes from the list, and get more tool genes.
+
+Each gene eaten has a chance to give a random tool gene. This chance is not fixed and is based on the duration of the current game, i.e. in the endgame, tool genes drop more often than at the beginning of the game.
+
+Note that the maximum bonus to the chance does not exceed 30%
+
+## Xenogenes limit
+The number of genes that can be implanted is limited. The limit takes into account all xenogenes of the pawn, not only those implanted by the chimera itself.
+
+The limit can be increased with the help of special sub-genes, which are randomly given out for eating genes.
+
 ## Devour (Anomaly DLC)
 Devour - This is a basic ability of the chimera gene. It allows the pawn to obtain one of the unique xenotypes, depending on the entity.
 
