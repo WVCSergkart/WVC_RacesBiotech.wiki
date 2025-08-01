@@ -10,7 +10,7 @@ Keep this in mind. Since the _wiki is updated relative to the repository_.
 [![biotechExtensionLogo16_Git](https://github.com/user-attachments/assets/ae1d642b-5ba9-4e6d-8fab-5cac55c68bf7)](https://steamcommunity.com/sharedfiles/filedetails/?id=2886992038)
 
 ### Recommendations
-* [True Xenotypes](https://github.com/WVCSergkart/WVC_TrueXenotypes) - Improves the logic of xenotypes and corrects minor bugs that may arise with them.
+* [True Xenotypes](https://github.com/WVCSergkart/WVC_TrueXenotypes) - Improves the logic of xenotypes and corrects minor bugs that may arise with them. And also allows you to overwrite unwanted duplicate genes with desirable ones.
 * [VRE Lycanthrope Forked](https://github.com/WVCSergkart/VRE-Lycanthrope-Forked) - Integrated version of VRE Lycanthrope mod. Recommended only for users familiar with the original version.
 * [VRE Sanguophage Forked](https://github.com/WVCSergkart/VRE-Sanguophage-Forked) - Integrated version of VRE Sanguophage mod. Recommended only for users familiar with the original version. (For the mod to work correctly, you may need the latest version of XenoGenes from the repository.)
 * [Work Modes](https://github.com/WVCSergkart/MoreMechanoidsWorkModes) ([Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=2888380373)) - For the best experience playing with mechanoids (golems), use this mod.
