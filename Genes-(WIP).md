@@ -219,6 +219,11 @@ The only way to kill a pawn with this gene is a scripted kill (for example, a ca
 
 The gene also slowly regenerates the pawn's HP. In the settings you can change the amount of HP restored.
 
+### Generemover
+Allows to remove any selected genes. Use with caution!
+
+Total biostats (met, cpx, arc) are converted by a very ungenerous formula into genetic material.
+
 ## Style (Ideology)
 ![Gene_Shapeshifter_StyleMenu_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/2238f6df-73a5-4f56-a5df-5b21ab54c99d)
 
