@@ -409,7 +409,7 @@ Has a higher chance when there are few pawns in the colony, and almost zero if t
 
 Requires Anomaly DLC.
 
-# Fleshmass (Anomaly) (WIP) (TEST MODE)
+# Fleshmass (Anomaly)
 These genes cannot be obtained through genepacks. The only way to obtain them is to defeat the fleshmass heart, and then devour the nucleus (Right-click on the nucleus, after selecting the pawn with the chimera gene) using the [chimera](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#chimera) gene.
 
 Please note that this mechanic is disabled when xenotypes are _disabled_, as it is directly tied to them.
