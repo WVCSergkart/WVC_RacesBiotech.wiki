@@ -61,6 +61,13 @@ Their genes can be duplicated and used as [genepacks](https://github.com/WVCSerg
 
 This is a fairly easy xenotype to play. It is very unpretentious, doesn't need medicine, and in playthrough with mechanoids, they don't even need food. This xenotype should be suitable for relaxed playthroughs.
 
+## Ferrkind (In Dev)
+![Xenotype_Ferrkind_v0](https://github.com/user-attachments/assets/9ec39de1-218e-4f5d-8eb9-c8767707a8d6)
+
+https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#chimera
+https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#ageless
+https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#sub-genes-1
+
 # Duplicator
 ![Xenotype_Duplicator_v0](https://github.com/user-attachments/assets/37b09225-e6ce-49ef-9efe-02fc2b6faf51)
 
@@ -139,9 +146,7 @@ This xenotype was not designed for challenge. With high resource values, it beco
 ## Featherdust
 ![Xenotype_Featherdust_v2](https://github.com/user-attachments/assets/88f5c9b8-8078-4f91-b341-4e8bdf72bcfd)
 
-
 **Featherdust** - This xenotype is a sub-xenotype of the undead xenotype and inherits some genes from it or variations thereof.
-
 
 This xenotype is based on the mechanics of [dustogenic genes](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#dustogenic). And the main difficulty of this xenotype is feeding.
 
@@ -311,3 +316,30 @@ Thralls have one common feature, this is the genetic [thrall](https://github.com
 There are templates for thralls that will help set the general predisposition of the thrall. Templates cannot be created manually in the game, but can be created in [xml](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/For-modders-1.5#thralldef).
 
 The main idea of ​​this xenotype is for it to be a direct continuation of the thrall master. Reflecting this in the [inherited genes](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#inheritance-of-genes) and the genes that the thrall retains after transformation.
+
+# Mergekin (In Dev)
+https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#hybrid-implanter
+https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#merge-implanter
+
+# Reaperkind (In Dev)
+![Xenotype_Reaperkind_v0](https://github.com/user-attachments/assets/f9c068f8-9324-461d-b9bd-c6975ae6d2cb)
+
+https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#chimera
+https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#archiver-anomaly-dlc
+https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#dead-stomach
+
+## Ripperkind (In Dev)
+![Xenotype_Ripperkind_v0](https://github.com/user-attachments/assets/37810303-775e-42e0-a5cc-31a8ad6b6275)
+
+https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#chimera
+https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#thrall-master-and-thrall
+https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#eternal-hunger
+
+# Overrider (In Dev)
+![Xenotype_Overrider_v0](https://github.com/user-attachments/assets/13f4cc44-2a67-493f-9f47-f100d3d60e4c)
+
+https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#chimera
+https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#hybrid-implanter
+https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#fleshmass-anomaly
+https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#fleshmass-nucleus
+https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#flesh-eye-skin
