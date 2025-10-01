@@ -320,11 +320,11 @@ The main idea of ​​this xenotype is for it to be a direct continuation of th
 # Mergekin
 Mergekin is a xenotype with no predetermined appearance or gene set. Before the game starts, these are always randomized from a small list of xenotypes and combined relative to the selected two.
 
-The main mechanic of this xenotype is hybridization, with the pawn combining with this xenotype, specifically with the genes of a [hybrid](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#hybrid-implanter) implanter ([merge](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#merge-implanter)), capable of combining its genes with those of the target. Combination occurs in a random proportion relative to the combined half of each xenotype's genes. The result is a hybrid of the two xenotypes.
+The main mechanic of this xenotype is hybridization. Pawns with the genes of a [hybrid](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#hybrid-implanter) implanter ([merge](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#merge-implanter)) are capable of combining their genes with those of a target. Combination occurs in a random proportion relative to the combined half of each xenotype's genes. The result is a hybrid of the two xenotypes.
 
 The genes are chosen randomly, but identical inputs will produce the same result.
 
-**Dev comment**: This xenotype is quite chaotic, and before the game starts, you might get a combination that will make the game considerably easier. Its main feature is gene hybridization, assembling a suitable xeno- set through trial and error. Unlike the chimera, the result is unpredictable, and it is essentially a more simplified version of the chimera.
+**Dev comment**: Its main feature is gene hybridization, assembling a suitable xeno- set through trial and error. Unlike the chimera, the result is unpredictable, and it is essentially a more simplified version of the chimera. This xenotype is quite chaotic, and before the game starts, you might get a combination that will make the game considerably easier.
 
 # Reaperkind (WIP)
 ![Xenotype_Reaperkind_v0](https://github.com/user-attachments/assets/f9c068f8-9324-461d-b9bd-c6975ae6d2cb)
