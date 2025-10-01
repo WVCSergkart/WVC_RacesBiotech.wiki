@@ -108,6 +108,8 @@ Current trigger genes:
 
 **Targeted morph (lycan)** - Limits the morph to 1 possible xenotypes: Lycan ([Forked](https://github.com/WVCSergkart/VRE-Lycanthrope-Forked)).
 
+**Targeted morph (by match)** - Limits the morph to xenotypes that match the current gene set by 60%.
+
 ## Trigger Genes
 ![Morpher_TriggerGenes_v0](https://github.com/user-attachments/assets/b2e3f54c-aa86-4e47-90db-068b8182f230)
 
@@ -424,6 +426,15 @@ Requires Anomaly DLC.
 
 # Overrider
 This series of genes allows them to be overridden at any time. Furthermore, they cannot be overridden by other genes.
+
+(Work In Progress)
+
+# Hivemind
+These genes allow a pawn to join a hivemind. A pawn is considered a hive member if it has any hivemind gene.
+
+The effectiveness of most hivemind genes depends on the number of pawns with these genes. This means that to increase the hivemind's synchronization frequency, more pawns are needed with genes that synchronize certain stats. Otherwise, the frequency will decrease as the hivemind grows.
+
+_**Only one hivemind can exist at a time, and it belongs to a player.**_
 
 (Work In Progress)
 
