@@ -410,7 +410,9 @@ Has a higher chance when there are few pawns in the colony, and almost zero if t
 Requires Anomaly DLC.
 
 # Overrider
-Work In Progress
+This series of genes allows them to be overridden at any time. Furthermore, they cannot be overridden by other genes.
+
+(Work In Progress)
 
 # Fleshmass (Anomaly)
 These genes cannot be obtained through genepacks. The only way to obtain them is to defeat the fleshmass heart, and then devour the nucleus (Right-click on the nucleus, after selecting the pawn with the chimera gene) using the [chimera](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#chimera) gene.
