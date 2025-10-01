@@ -280,13 +280,26 @@ _Note that the mechanic is tied to xenotypes and if at least one xenotype was di
 At the moment, only fleshmass nucleus and nociosphere are supported.
 
 ## Sub-Genes
-![Gene_Chimera_SubGenes_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/7b79859d-6773-41ad-a41b-4bae66c08125)
+Chimera subgenes or tool genes. These genes essentially allow the chimera to copy the genes of its _target_. The target can be another pawn or certain objects, such as gene packs.
 
-The chimera has 2 sub genes that allow it to copy genes.
+Each tool gene has its own characteristics and abilities; they differ in their operating principles, the targets they trigger on, and more.
+
+Most tools can be obtained through the Eating mechanic, but some require secret or special conditions.
+
+### Sewn-in tools
+By default, the Chimera has several built-in ways to obtain genes. For example, eating corpses and meat has a small chance of yielding one non-rare gene.
+
+Bloodfeed-copy is also built into the Chimera. Any gene that triggers bloodfeed allows the Chimera to copy a random gene from a target.
+
+### Simple tools
+![Gene_Chimera_SubGenes_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/7b79859d-6773-41ad-a41b-4bae66c08125)
 
 Geneharvest - copies 1 random gene from a pawn without causing any harm to it. Has a cooldown of 9 days.
 
 Packharvest - copies 1 random gene from the target genepack and destroys it. Has no cooldown. All kinds of genepacks are supported (provided that it is a genepack, and not just a geneholder).
+
+### Rare tools
+(WIP)
 
 # Dryad queen
 ![Gene_DryadQueen_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/37e5785a-e59e-40c0-b98c-ddfe362d11b8)
