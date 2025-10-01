@@ -352,3 +352,4 @@ https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#fleshmass-anoma
 https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#flesh-eye-skin
 https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#telepath
 https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#overrider
+https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#hivemind
