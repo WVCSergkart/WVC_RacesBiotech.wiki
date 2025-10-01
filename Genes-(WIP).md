@@ -828,10 +828,14 @@ You can implant a geneset only once, and then the geneset must be saved again.
 Supported genes: [Archiver](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#archiver-anomaly-dlc), [morpher](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#morpher), [shapeshifter](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#shapeshifter) and [chimera](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#chimera).
 
 ## Hybrid implanter
-WIP
+Combines half of the target's genes with half of the caster's xenogenes, creating a xenogeneic hybrid.
+
+The implant won't work if the target's overall metabolism is too low or too high, but the ability will be reset. Some genes allow you to bypass this limitation, such as shapeshifter, chimera, and overrider.
 
 ### Merge implanter
-WIP
+Combines the target's genes with the caster's, creating a hybrid and implanting this combination into both the caster and the target.
+
+Hybridization restrictions are the same as for the primary gene.
 
 # Spawner genes (Spawners)
 The mod has several spawner genes. They differ both in mechanics and in the things that spawn.
