@@ -317,28 +317,30 @@ There are templates for thralls that will help set the general predisposition of
 
 The main idea of ​​this xenotype is for it to be a direct continuation of the thrall master. Reflecting this in the [inherited genes](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#inheritance-of-genes) and the genes that the thrall retains after transformation.
 
-# Mergekin (In Dev)
+# Mergekin (WIP)
 https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#hybrid-implanter
 https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#merge-implanter
 
-# Reaperkind (In Dev)
+# Reaperkind (WIP)
 ![Xenotype_Reaperkind_v0](https://github.com/user-attachments/assets/f9c068f8-9324-461d-b9bd-c6975ae6d2cb)
 
 https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#chimera
 https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#archiver-anomaly-dlc
 https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#dead-stomach
 
-## Ripperkind (In Dev)
+## Ripperkind (WIP)
 ![Xenotype_Ripperkind_v0](https://github.com/user-attachments/assets/37810303-775e-42e0-a5cc-31a8ad6b6275)
 
 https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#chimera
 https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#thrall-master-and-thrall
 https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#eternal-hunger
 
-# Overrider (In Dev)
+# Overrider (WIP)
 ![Xenotype_Overrider_v0](https://github.com/user-attachments/assets/26061c6e-ae7a-471b-997e-696132e8ae4f)
 
 https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#chimera
 https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#hybrid-implanter
 https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#fleshmass-anomaly
 https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#flesh-eye-skin
+https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#telepath
+https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#overrider
