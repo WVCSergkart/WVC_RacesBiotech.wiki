@@ -61,7 +61,7 @@ Their genes can be duplicated and used as [genepacks](https://github.com/WVCSerg
 
 This is a fairly easy xenotype to play. It is very unpretentious, doesn't need medicine, and in playthrough with mechanoids, they don't even need food. This xenotype should be suitable for relaxed playthroughs.
 
-## Ferrkind (In Dev)
+## Ferrkind (WIP)
 ![Xenotype_Ferrkind_v0](https://github.com/user-attachments/assets/9ec39de1-218e-4f5d-8eb9-c8767707a8d6)
 
 https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#chimera
@@ -327,6 +327,7 @@ https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#merge-implanter
 https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#chimera
 https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#archiver-anomaly-dlc
 https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#dead-stomach
+https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#sub-genes-1
 
 ## Ripperkind (WIP)
 ![Xenotype_Ripperkind_v0](https://github.com/user-attachments/assets/37810303-775e-42e0-a5cc-31a8ad6b6275)
@@ -334,6 +335,8 @@ https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#dead-stomach
 https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#chimera
 https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#thrall-master-and-thrall
 https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#eternal-hunger
+https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#sub-genes-1
+https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#hemogenic-scarless
 
 # Overrider (WIP)
 ![Xenotype_Overrider_v0](https://github.com/user-attachments/assets/26061c6e-ae7a-471b-997e-696132e8ae4f)
