@@ -21,4 +21,8 @@ Genetic focus memes are difficulty modifiers that force the use of pawns with sp
 
 **Shapeshifter** - is the most flexible of these, allowing you to choose from five different focuses. All of them are related to shapeshifter genes in some way. For example: shapeshifter, chimera, and morpher.
 
+**Great family** - This meme focuses on blood family. Specifically, pawns that are blood relatives. It imposes penalties on non-blood relatives and applies a mood debuff to pawns of different bloodlines. However, it allows slaves of any bloodline.
+
+Pawns of the same bloodline receive a small buff to their opinions of each other.
+
 (Work In Progress)
