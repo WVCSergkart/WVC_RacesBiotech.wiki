@@ -25,4 +25,12 @@ Genetic focus memes are difficulty modifiers that force the use of pawns with sp
 
 Pawns of the same bloodline receive a small buff to their opinions of each other.
 
+*Duplicates are not considered blood relatives, that's just how vanilla works.*
+
+**Duplicate** - This meme focuses on duplicates. Any pawn considered a duplicate, no matter what, is eligible for this meme. Only one non-duplicate pawn is allowed; the rest will incur a mood penalty.
+
+**Deathwatch** - This meme focuses on the deathrest mechanic. The number of pawns and their genes are irrelevant as long as they are in deathrest. No more than one active pawn is allowed at a time; others will incur a mood penalty.
+
+**One-man army** - This meme focuses on a game with just one pawn. Prisoners and non-humanlike pawns are allowed, but anything else incurs a heavy mood penalty.
+
 (Work In Progress)
