@@ -425,6 +425,8 @@ Has a higher chance when there are few pawns in the colony, and almost zero if t
 Requires Anomaly DLC.
 
 # Overrider
+<img width="666" height="282" alt="all_overrider_genes_v0" src="https://github.com/user-attachments/assets/7c70fbb7-02d1-4413-99f4-710a3d69b3a9" />
+
 This series of genes allows them to be overridden at any time. Furthermore, they cannot be overridden by other genes.
 
 (Work In Progress)
