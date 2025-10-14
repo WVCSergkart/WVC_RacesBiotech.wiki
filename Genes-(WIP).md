@@ -440,6 +440,36 @@ _**Only one hivemind can exist at a time, and it belongs to a player.**_
 
 (Work In Progress)
 
+## Hivemind drone
+This gene is a simple flag that marks a pawn as part of a hivemind. It has no effect on the hivemind, but it does indirectly affect the synchronization delay of some hivemind genes.
+
+## Sync node
+This gene is a synchronization gene. Although hivemind synchronizes pawns quite frequently, noticeable delays can occur, which reduces hivemind's efficiency. Sync node eliminates this delay by synchronizing hivemind pawns regularly (once per day).
+
+## Hivemind mood
+This gene gives the carrier a mood buff, the strength of which depends on the number of pawns in the hivemind.
+
+## Ideo sync
+This gene allows to change the ideology of hivemind pawns in a few clicks. Cooldown is 1 day.
+
+## Hivemind telepathy
+This gene works similarly to the standard telepathy gene, but is limited to hivemind pawns only and is triggered significantly less frequently (about once per day).
+
+## Hive maker
+This gene is a variant of the [thrall maker](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#thrall-master-and-thrall) gene, but limited to hivemind presets. Unlike the base presets, hivemind presets do not turn a pawn into a mutant.
+
+All thrall maker gene settings affect this gene as well.
+
+## Shared skills
+This gene synchronizes the hivemind's skill level to a higher value. The synchronization delay depends on the hivemind's size; the larger the hivemind, the less frequently it occurs.
+
+Synchronization does not affect experience.
+
+## Shared needs
+Synchronizes some of hivemind pawns' needs. The synchronization delay depends on the hivemind's size; the larger the hivemind, the less frequently it occurs.
+
+Does not affect needs such as food, sleep, drugs, etc.
+
 # Fleshmass (Anomaly)
 These genes cannot be obtained through genepacks. The only way to obtain them is to defeat the fleshmass heart, and then devour the nucleus (Right-click on the nucleus, after selecting the pawn with the chimera gene) using the [chimera](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#chimera) gene.
 
