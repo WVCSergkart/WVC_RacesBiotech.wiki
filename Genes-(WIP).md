@@ -434,17 +434,38 @@ This series of genes allows them to be overridden at any time. Furthermore, they
 # Hivemind
 These genes allow a pawn to join a hivemind. A pawn is considered a hive member if it has any hivemind gene. However, psi-deaf pawns are an exception and do not participate in hivemind.
 
-The effectiveness of most hivemind genes depends on the number of pawns with these genes. This means that to increase the hivemind's synchronization frequency, more pawns are needed with genes that synchronize certain stats. Otherwise, the frequency will decrease as the hivemind grows.
+The effectiveness of most hivemind genes depends on the number of pawns with these genes. This means that to increase the hivemind's synchronization (gene) frequency, more pawns are needed with genes that synchronize (gene) certain stats. Otherwise, the frequency will decrease as the hivemind (pawns) grows.
+
+**Important:** _Delays between synchronizations of hivemind, its subgenes, new pawns, and much more are part of the hivemind gameplay loop._ Hints to hivemind rules may be contained in some genes. All the non-obvious moments that arise are part of the feature of this series of genes and this mechanics in general.
 
 _**Only one hivemind can exist at a time, and it belongs to a player.**_
 
 (Work In Progress)
+
+### Hivemind synchronization
+Hivemind synchronization is part of its gameplay loop. Without the sync node gene, it occurs randomly and can have either a long or a very short delay.
+
+This is a feature.
+
+Synchronization also occurs after loading a save, which is due to how Rimworld works. It's not an unaddressed issue, as synchronization is random anyway.
+
+(pic)
+
+**It's also worth mentioning** that hivemind pawn synchronization and gene synchronization are different.
+
+_Hivemind pawn synchronization_ is general and occurs after adding or removing genes (etc.). It often has no direct effect on the genes themselves.
+
+_Gene synchronization_, on the other hand, is more localized and occurs within the genes themselves. It's usually timed, and in rare cases, it's linked to hivemind synchronization.
 
 ## Hivemind drone
 This gene is a simple flag that marks a pawn as part of a hivemind. It has no effect on the hivemind, but it does indirectly affect the synchronization delay of some hivemind genes.
 
 ## Sync node
 This gene is a synchronization gene. Although hivemind synchronizes pawns quite frequently, noticeable delays can occur, which reduces hivemind's efficiency. Sync node eliminates this delay by synchronizing hivemind pawns regularly (once per day).
+
+The sync node displays a hivemind tooltip in the pawn stats menu, at the very bottom. You can also see the number of pawns in the hivemind there.
+
+This gene also allows you to manually synchronize the hivemind, with a cooldown of 7 days.
 
 ## Hivemind mood
 This gene gives the carrier a mood buff, the strength of which depends on the number of pawns in the hivemind.
