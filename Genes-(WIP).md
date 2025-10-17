@@ -467,6 +467,8 @@ This gene is a synchronization gene. Although hivemind synchronizes pawns quite 
 
 The sync node displays a hivemind tooltip in the pawn stats menu, at the very bottom. You can also see the number of pawns in the hivemind there.
 
+<img width="500" height="500" alt="sync_node_menu_manual_sync_v0" src="https://github.com/user-attachments/assets/b2040ef6-90f3-4565-9dbe-84305b6225e5" />
+
 This gene also allows you to manually synchronize the hivemind, with a cooldown of 7 days.
 
 ## Hivemind mood
