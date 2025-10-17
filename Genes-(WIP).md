@@ -432,6 +432,8 @@ This series of genes allows them to be overridden at any time. Furthermore, they
 (Work In Progress)
 
 # Hivemind
+<img width="928" height="236" alt="hivemind_all_genes_beta_v0" src="https://github.com/user-attachments/assets/3ce28be3-8773-41d7-85e4-fa7df92b1bb8" />
+
 These genes allow a pawn to join a hivemind. A pawn is considered a hive member if it has any hivemind gene. However, psi-deaf pawns are an exception and do not participate in hivemind.
 
 The effectiveness of most hivemind genes depends on the number of pawns with these genes. This means that to increase the hivemind's synchronization (gene) frequency, more pawns are needed with genes that synchronize (gene) certain stats. Otherwise, the frequency will decrease as the hivemind (pawns) grows.
@@ -449,7 +451,7 @@ This is a feature.
 
 Synchronization also occurs after loading a save, which is due to how Rimworld works. It's not an unaddressed issue, as synchronization is random anyway.
 
-(pic)
+<img width="950" height="760" alt="sync_node_text_and_tip_v0" src="https://github.com/user-attachments/assets/cb6b9106-8ae1-4d9a-858b-13118b2e3e5c" />
 
 **It's also worth mentioning** that hivemind pawn synchronization and gene synchronization are different.
 
