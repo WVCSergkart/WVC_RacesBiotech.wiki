@@ -64,9 +64,13 @@ Their genes can be duplicated and used as [genepacks](https://github.com/WVCSerg
 ## Ferrkind (WIP)
 ![Xenotype_Ferrkind_v0](https://github.com/user-attachments/assets/9ec39de1-218e-4f5d-8eb9-c8767707a8d6)
 
+**Ferrkind** - sub-xenotype of Metalkin with a focus on more exploratory gameplay.
+
 https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#chimera
 https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#ageless
 https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#sub-genes-1
+
+**Dev comment**: --
 
 # Duplicator
 ![Xenotype_Duplicator_v0](https://github.com/user-attachments/assets/37b09225-e6ce-49ef-9efe-02fc2b6faf51)
@@ -329,13 +333,19 @@ The genes are chosen randomly, but identical inputs will produce the same result
 # Reaperkind (WIP)
 ![Xenotype_Reaperkind_v0](https://github.com/user-attachments/assets/f9c068f8-9324-461d-b9bd-c6975ae6d2cb)
 
+**Reaperkind** - xenotype of skeletal collectors who collect pawns. (req. Anomaly DLC)
+
 https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#chimera
 https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#archiver-anomaly-dlc
 https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#dead-stomach
 https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#sub-genes-1
 
+**Dev comment**: --
+
 ## Ripperkind (WIP)
 ![Xenotype_Ripperkind_v0](https://github.com/user-attachments/assets/37810303-775e-42e0-a5cc-31a8ad6b6275)
+
+**Ripperkind** - xenotype of evil lich on a quest to create an undead army.
 
 https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#chimera
 https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#thrall-master-and-thrall
@@ -343,8 +353,12 @@ https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#eternal-hunger
 https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#sub-genes-1
 https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#hemogenic-scarless
 
+**Dev comment**: --
+
 # Overrider (WIP)
 ![Xenotype_Overrider_v0](https://github.com/user-attachments/assets/26061c6e-ae7a-471b-997e-696132e8ae4f)
+
+**Overrider** - xenotype of fleshmass-hivemind. (req. Anomaly DLC)
 
 https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#chimera
 https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#genelines
@@ -355,8 +369,12 @@ https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#telepath
 https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#overrider
 https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#hivemind
 
+**Dev comment**: --
+
 # Fleshkind (WIP)
 ![Xenotype_Fleshkind_v0](https://github.com/user-attachments/assets/0daff4a3-3195-4749-b2f7-1a019e40d7cb)
+
+**Fleshkind** - xenotype of versalite hivemind-duplicator. (Some xenotype genes are only available with the Anomaly DLC.)
 
 https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#chimera
 https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#genelines
@@ -364,3 +382,5 @@ https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#hivemind
 https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#duplicator
 https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#outcomes
 https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#flesh-eye-skin
+
+**Dev comment**: --
