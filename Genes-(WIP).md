@@ -303,6 +303,13 @@ Packharvest - copies 1 random gene from the target genepack and destroys it. Has
 ### Rare tools
 (WIP)
 
+### Genelines
+Chimera genelines are pre-selected collections of genes.
+
+With any of these genes, a chimera pawn loses the ability to implant collected genes and can only implant geneline genes. These genes are not considered collected and cannot be eaten or destroyed.
+
+Geneline genes are not mutually exclusive and can be combined.
+
 # Dryad queen
 ![Gene_DryadQueen_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/37e5785a-e59e-40c0-b98c-ddfe362d11b8)
 
