@@ -347,9 +347,20 @@ https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#hemogenic-scarl
 ![Xenotype_Overrider_v0](https://github.com/user-attachments/assets/26061c6e-ae7a-471b-997e-696132e8ae4f)
 
 https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#chimera
+https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#genelines
 https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#hybrid-implanter
 https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#fleshmass-anomaly
 https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#flesh-eye-skin
 https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#telepath
 https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#overrider
 https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#hivemind
+
+# Fleshkind (WIP)
+![Xenotype_Fleshkind_v0](https://github.com/user-attachments/assets/0daff4a3-3195-4749-b2f7-1a019e40d7cb)
+
+https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#chimera
+https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#genelines
+https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#hivemind
+https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#duplicator
+https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#outcomes
+https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#flesh-eye-skin
