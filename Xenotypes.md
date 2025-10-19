@@ -374,7 +374,7 @@ https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#hivemind
 # Fleshkind (WIP)
 ![Xenotype_Fleshkind_v0](https://github.com/user-attachments/assets/0daff4a3-3195-4749-b2f7-1a019e40d7cb)
 
-**Fleshkind** - xenotype of versalite hivemind-duplicator. (Some xenotype genes are only available with the Anomaly DLC.)
+**Fleshkind** - xenotype of versalite hivemind-duplicator. (Some xenotype genes (green outline) are only available with the Anomaly DLC)
 
 https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#chimera
 https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#genelines
