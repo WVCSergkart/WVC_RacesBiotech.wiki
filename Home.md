@@ -12,7 +12,8 @@ Keep this in mind. Since the _wiki is updated relative to the repository_.
 ### Recommendations
 * [True Xenotypes](https://github.com/WVCSergkart/WVC_TrueXenotypes) - Improves the logic of xenotypes and corrects minor bugs that may arise with them. And also allows you to overwrite unwanted duplicate genes with desirable ones.
 * [VRE Lycanthrope Forked](https://github.com/WVCSergkart/VRE-Lycanthrope-Forked) - Integrated version of VRE Lycanthrope mod. Recommended only for users familiar with the original version.
-* [VRE Sanguophage Forked](https://github.com/WVCSergkart/VRE-Sanguophage-Forked) - Integrated version of VRE Sanguophage mod. Recommended only for users familiar with the original version. (For the mod to work correctly, you may need the latest version of XenoGenes from the repository.)
+* [VRE Sanguophage Forked](https://github.com/WVCSergkart/VRE-Sanguophage-Forked) - Integrated version of VRE Sanguophage mod. Recommended only for users familiar with the original version.
+* [VRE Fungoid Forked](https://github.com/WVCSergkart/VRE-Fungoid-Forked) - Integrated version of VRE Fungoid mod. Recommended only for users familiar with the original version.
 * [Work Modes](https://github.com/WVCSergkart/MoreMechanoidsWorkModes) ([Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=2888380373)) - For the best experience playing with mechanoids (golems), use this mod.
 * [Tweaks and Patches](https://github.com/WVCSergkart/WVC_QualityOfLife) ([Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3107444088)) - A small collection of patches designed to make the gaming experience more enjoyable. It is recommended to use the github version.
 
