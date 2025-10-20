@@ -469,6 +469,8 @@ _Gene synchronization_, on the other hand, is more localized and occurs within t
 ## Hivemind drone
 This gene is a simple flag that marks a pawn as part of a hivemind. It has no effect on the hivemind, but it does indirectly affect the synchronization delay of some hivemind genes.
 
+**Sync- efficiency**: -non-
+
 ## Sync node
 This gene is a synchronization gene. Although hivemind synchronizes pawns quite frequently, noticeable delays can occur, which reduces hivemind's efficiency. Sync node eliminates this delay by synchronizing hivemind pawns regularly (once per day).
 
@@ -478,29 +480,63 @@ The sync node displays a hivemind tooltip in the pawn stats menu, at the very bo
 
 This gene also allows you to manually synchronize the hivemind, with a cooldown of 7 days.
 
+**Sync- efficiency**: 1 pawn with this gene is more than enough for stable synchronization.
+
 ## Hivemind mood
 This gene gives the carrier a mood buff, the strength of which depends on the number of pawns in the hivemind.
+
+**Sync- efficiency**: -non-
 
 ## Ideo sync
 This gene allows to change the ideology of hivemind pawns in a few clicks. Cooldown is 1 day.
 
+**Sync- efficiency**: -non-
+
 ## Hivemind telepathy
 This gene works similarly to the standard telepathy gene, but is limited to hivemind pawns only and is triggered significantly less frequently (about once per day).
+
+**Sync- efficiency**: -non-
 
 ## Hive maker
 This gene is a variant of the [thrall maker](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#thrall-master-and-thrall) gene, but limited to hivemind presets. Unlike the base presets, hivemind presets do not turn a pawn into a mutant.
 
 All thrall maker gene settings affect this gene as well.
 
+**Sync- efficiency**: -non-
+
 ## Shared skills
 This gene synchronizes the hivemind's skill level to a higher value. The synchronization delay depends on the hivemind's size; the larger the hivemind, the less frequently it occurs.
 
 Synchronization does not affect experience.
 
+**Sync- efficiency**: 1 pawn is enough for daily synchronization of 6-7 pawns.
+
 ## Shared needs
 Synchronizes some of hivemind pawns' needs. The synchronization delay depends on the hivemind's size; the larger the hivemind, the less frequently it occurs.
 
 Does not affect needs such as food, sleep, drugs, etc.
+
+**Sync- efficiency**: 1-2 pawn is enough for daily synchronization of 6-7 pawns.
+
+## Shared thoughts
+Periodically calculates the overall mood of hivemind pawns and applies a mood buff/debuff divided by 2.
+
+**Sync- efficiency**: 1-2 pawn is enough for daily synchronization of 6-7 pawns.
+
+## Shared nutrients
+From time to time, distributes the total nutrition of all hivemind pawns between them.
+
+**Sync- efficiency**: A 1:1 ratio may be required for effective synchronization. At a high hunger multiplier, the effectiveness will drop significantly.
+
+## Hivemind opinion
+Improves the gene carrier's relationship with hivemind pawns.
+
+**Sync- efficiency**: -non-
+
+## Hivemind regeneration
+Gives regeneration relative to the size of the hivemind * 4.
+
+**Sync- efficiency**: Depends on hivemind pawn synchronization. For example, a sync node will improve efficiency.
 
 # Fleshmass (Anomaly)
 These genes cannot be obtained through genepacks. The only way to obtain them is to defeat the fleshmass heart, and then devour the nucleus (Right-click on the nucleus, after selecting the pawn with the chimera gene) using the [chimera](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#chimera) gene.
