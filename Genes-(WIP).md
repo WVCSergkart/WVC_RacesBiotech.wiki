@@ -351,9 +351,9 @@ Undead - this gene allows the pawn to be resurrected in case of death. A pawn re
 
 The gene has 2 versions. One is classic, with an ability cooldown. And one without a cooldown, which always works until the pawn’s body is destroyed.
 
-The time until the pawn is resurrected can be found in the inspect panel. The pawn will be resurrected within 1-2 days. The time required for resurrection is longer for a gene without CD.
+The time until resurrection is not displayed anywhere. The pawn will be resurrected within 1-2 days. The time required for resurrection is longer for a gene without CD.
 
-The gene cannot resurrect rotten bodies.
+**The gene cannot resurrect rotten bodies.**
 
 ## Destined dead
 ![Gene_DestinedDead_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/6935df69-9af0-453f-94a2-92bdabd7b650)
