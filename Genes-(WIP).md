@@ -370,7 +370,6 @@ The chance of the gene triggering is 8%. In the settings you can increase this c
 ![Gene_XenotypeGestator_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/f22603d8-0a77-4963-beb8-c38489c031a5)
 
 Xenotype gestator allows the pawn to gestate any xenotype present in the game, including xenotypes from other mods.
-(With the exception of custom xenotypes, they are not considered xenotypes at all by game logic.)
 
 But this ability has a number of limitations. A pawn can only gestate xenotypes with which it matches genetically by 40% (Adjustable in settings).
 
@@ -379,10 +378,6 @@ The period spent on gestation depends directly on the complexity of the selected
 ![Gene_XenotypeGestator_MenuB_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/68c566e2-89e3-4c90-b871-1b535e49b121)
 
 If the xenotype is xenogenic and has an inherited germline xenotype, then the vanilla rule is applied and the xenotype will be double with the chance specified in xml.
-
-The color of the xenotype icon depends on the number of genes.
-
-This gene also has synergy with the shapeshifter gene, allowing the owner to gestate any xenotypes, bypassing the matching rule.
 
 ## Gestator
 The mod also contains a simpler version of the gestator. This gene simply copies the owner's set of genes.
