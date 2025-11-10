@@ -46,6 +46,7 @@ They have an innate [mechlink](https://github.com/WVCSergkart/WVC_RacesBiotech/w
 
 # Metalkin
 ![Xenotype_Metalkin_v0](https://github.com/user-attachments/assets/9c369e1d-5791-4087-a86f-db23c5c3965d)
+![Xenotype_Metalkin_v1](https://github.com/user-attachments/assets/b3acdf30-92eb-4fc2-b6e3-01e3fcfaa102)
 
 **Metalkin** - xenotype of mecha-xeno humans.
 
@@ -62,7 +63,7 @@ Their genes can be duplicated and used as [genepacks](https://github.com/WVCSerg
 **Dev comment**: This is a fairly easy xenotype to play. It is very unpretentious, doesn't need medicine, and in playthrough with mechanoids, they don't even need food. This xenotype should be suitable for relaxed playthroughs.
 
 ## Ferrkind (WIP)
-![Xenotype_Ferrkind_v0](https://github.com/user-attachments/assets/9ec39de1-218e-4f5d-8eb9-c8767707a8d6)
+![Xenotype_Ferrkind_v1](https://github.com/user-attachments/assets/ca8e33f6-e528-4d42-b32c-e06fa0363ca7)
 
 **Ferrkind** - sub-xenotype of Metalkin with a focus on more exploratory gameplay.
 
