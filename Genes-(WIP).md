@@ -41,7 +41,7 @@ You can disable this button in the mod settings. But then you won't be able to u
 ![GenesSettingsHint_IsSettingsSwitch_v1](https://github.com/user-attachments/assets/5c8dabe9-e98d-4ee0-bbda-8124d01ddb6f)
 
 # Morpher
-![Morpher_AllGenes_v0](https://github.com/user-attachments/assets/66281005-4271-40a1-a039-52dbf5c651fb)
+![Morpher_AllGenes_v1](https://github.com/user-attachments/assets/e7e216d4-55f0-4979-82c1-f61ea7df64e6)
 
 Morpher is one of the complex mechanics of the mod. It allows you to change the pawns' gene sets, according to certain conditions, allowing you to make a pawn-werewolf.
 
@@ -73,6 +73,19 @@ Like morpher, this gene allows you to save genesets and swap them at will and re
 However, in fact, archiver swaps not genesets, but pawns. Creating a duplicate, which is the reason why Anomaly DLC is required.
 
 In the settings, you can enable the transfer of armor, weapons and inventory. By default, this is disabled, since some mods that add armor can start to bug, for example VFE - Pirates, which adds wearing armor as a character trait.
+
+## Switcher
+<img width="268" height="542" alt="Gene_Switcher_v0" src="https://github.com/user-attachments/assets/dd829339-f366-43ff-bac7-a0d4766b84c9" />
+
+The Switcher is a simplified version of the Morpher. It doesn't retain the previous geneset in any form, doesn't support triggers or conditions, and can't morph into any xenotype.
+
+This gene allows you to switch a pawn's geneset between the genesets of xenotypes that share this gene. This morphing only occurs within the inheritance of the xenotype and gene; for example, a xenogeneic switcher can't switch endogenous xenotypes, and vice versa.
+
+This gene also doesn't affect genes from an "other" set. A xenogeneic switcher doesn't affect endogenous genes, and vice versa.
+
+Each switch places a gene on cooldown, which lasts relative to the number of new genes. The more new genes, the longer the cooldown. Each new gene means an additional day of cooldown. The difficulty setting also affects the cooldown, increasing the duration as a modifier.
+
+This gene supports custom xenotypes.
 
 ## Morph
 To morph, a pawn needs genesets, the so-called Forms. New Forms are created in the same way as when morphing into existing ones, by pressing the morph button.
