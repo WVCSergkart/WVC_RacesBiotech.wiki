@@ -281,6 +281,11 @@ The number of genes that can be implanted is limited. The limit takes into accou
 
 The limit can be increased with the help of special sub-genes, which are randomly given out for eating genes.
 
+### Archite limit
+(WIP)
+
+**Can be increased using archite capsules.**
+
 ## Devour (Anomaly DLC)
 Devour - This is a basic ability of the chimera gene. It allows the pawn to obtain one of the unique xenotypes, depending on the entity.
 
