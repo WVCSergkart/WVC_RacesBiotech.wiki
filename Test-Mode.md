@@ -31,8 +31,12 @@ The name is not important, in my example the folder is called **WVC_RacesBiotech
 <ModMetaData>
 	<name>WVC - TEST Tool</name>
 	<supportedVersions>
-		<li>1.4</li>
 		<li>1.5</li>
+		<li>1.6</li>
+		<li>1.7</li>
+		<li>1.8</li>
+		<li>1.9</li>
+		<li>2.0</li>
 	</supportedVersions>
 	<packageId>wvc.sergkart.test.tools</packageId>
 	<description>Unlock test mode in WVC - Xenotypes and Genes.</description>
