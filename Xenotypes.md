@@ -198,6 +198,10 @@ They are also blind and very weak physically. And they cannot [learn skills](htt
 **Dev comment**: This xenotype was not designed for a hardcore challenge. And despite the rather significant debuffs, it will greatly simplify the game if handled correctly.
 
 # Deadcat
+## 1.6
+WIP
+
+## 1.5
 ![Xenotype_Deadcat_v0](https://github.com/user-attachments/assets/f15ec937-aaf9-4264-8207-1d582b601331)
 
 **Deadcat** are cat girls with a penchant for accidental death.
