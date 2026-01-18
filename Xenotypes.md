@@ -22,6 +22,8 @@ Therefore, despite the mod's focus on xenotypes, custom xenotypes are not in foc
 
 # Blankind
 ## v1.6
+(WIP)
+
 ## v1.5
 ![Xenotype_Blankind_v0](https://github.com/user-attachments/assets/a0d4b73e-7987-4955-afe3-7cc5d1a22374)
 
