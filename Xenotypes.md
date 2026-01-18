@@ -21,6 +21,8 @@ Therefore, despite the mod's focus on xenotypes, custom xenotypes are not in foc
 [True Xenotypes](https://github.com/WVCSergkart/WVC_TrueXenotypes) - For a better experience, instead of using custom xenotypes, convert them into full ones. The mod is only available on github and is experimental, please keep that in mind.
 
 # Blankind
+## v1.6
+## v1.5
 ![Xenotype_Blankind_v0](https://github.com/user-attachments/assets/a0d4b73e-7987-4955-afe3-7cc5d1a22374)
 
 **Blankind** - a xenotype for mad scientist experiments. They do not age, their wounds heal very quickly, they very rare have nervous breakdowns and they almost never need to eat.
