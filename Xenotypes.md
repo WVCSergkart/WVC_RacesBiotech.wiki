@@ -33,7 +33,7 @@ However, they have very weak immunity, they are unable to learn skills and very 
 
 **Dev comment**: This xenotype was designed with a challenge in mind, but subsequently underwent a number of rethinking. Its current version should be the weakest of all xenotypes, but with the ability, with proper handling, to turn into a serious force.
 
-## Mechakin
+# Mechakin
 ![Xenotype_Mechakin_v0](https://github.com/user-attachments/assets/eec68eec-ac52-4714-afef-9a9ef90705be)
 
 **Mechakin** - xenotype of mecha-xeno humans.
