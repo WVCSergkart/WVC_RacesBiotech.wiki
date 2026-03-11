@@ -454,7 +454,7 @@ This series of genes allows them to be overridden at any time. Furthermore, they
 # Hivemind
 <img width="928" height="236" alt="hivemind_all_genes_beta_v0" src="https://github.com/user-attachments/assets/3ce28be3-8773-41d7-85e4-fa7df92b1bb8" />
 
-These genes allow a pawn to join a hivemind. A pawn is considered a hive member if it has any hivemind gene. However, psi-deaf pawns are an exception and do not participate in hivemind.
+These genes allow a pawn to join a hivemind. A pawn is considered a hive member if it has any hivemind gene. Psychic deaf pawns can still be part of a hivemind, but their influence is limited and they will interfere with the hivemind, worsening its synchronization.
 
 The effectiveness of most hivemind genes depends on the number of pawns with these genes. This means that to increase the hivemind's synchronization (gene) frequency, more pawns are needed with genes that synchronize (gene) certain stats. Otherwise, the frequency will decrease as the hivemind (pawns) grows.
 
