@@ -3,7 +3,7 @@ A special def that is needed for compatibility with other mods.
 
 ```
   <WVC_XenotypesAndGenes.XenotypesAndGenesListDef>
-	<defName>WVC_RacesBiotech_XenotypesAndGenes</defName>
+	<defName>NewListDef</defName>
 	<!-- List of backstories that will not be overridden by the backstory changer. Required backstory defNames -->
 	<blackListedBackstoryForChanger>
 	  <!-- <li>Newborn7999999</li> -->
