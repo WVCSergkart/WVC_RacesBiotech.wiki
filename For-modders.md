@@ -54,3 +54,26 @@ A special def that is needed for compatibility with other mods.
 	</hivemindGeneTypes>
   </WVC_XenotypesAndGenes.XenotypesAndGenesListDef>
 ```
+
+# Duplicator outcomes
+Outcomes that can be added via xml.
+
+Affects only [Duplicator gene](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#duplicator)
+
+## Gene giver
+```
+  <WVC_XenotypesAndGenes.DuplicatorOutcomeDef>
+	<defName>MySpecialOutcomeGene</defName>
+	<!-- currently not used -->
+	<label>any label name</label>
+	<!-- gene giver support any genes and can be used by xml modders -->
+	<workerClass>WVC_XenotypesAndGenes.DuplicatorOutcome_GeneGiver</workerClass>
+	<!-- this outcome chance (weight) -->
+	<basicChance>0.5</basicChance>
+	<!-- one is chosen at random from list -->
+	<geneDefs>
+	  <li>AnyGeneDef1</li>
+	  <li>AnyGeneDef2</li>
+	</geneDefs>
+  </WVC_XenotypesAndGenes.DuplicatorOutcomeDef>
+```
