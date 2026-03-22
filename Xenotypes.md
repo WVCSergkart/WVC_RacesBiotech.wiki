@@ -77,6 +77,9 @@ https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#sub-genes-1
 
 **Dev comment**: --
 
+## Rustkind (WIP)
+Work in progress
+
 # Duplicator
 ![Xenotype_Duplicator_v0](https://github.com/user-attachments/assets/37b09225-e6ce-49ef-9efe-02fc2b6faf51)
 
@@ -294,7 +297,7 @@ They also have the ability to [implant](https://github.com/WVCSergkart/WVC_Races
 
 They also slowly generate [research (WIP)](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#fleshmass-thinker-wip) points for the current non-anomaly project.
 
-**Dev comment**: This xenotype has a very "crooked" balance curve. The start of this xenotype is quite difficult, but gradually it becomes easier, until the pawn becomes almost invulnerable. Genes that give immortality do not work on this xenotype, since upon death the body is destroyed by the spawned fleshmass heart.
+**Dev comment**: This xenotype has a very "crooked" balance curve. The start of this xenotype is quite difficult, but gradually it becomes easier, until the pawn becomes almost invulnerable. Genes that give _immortality do not work_ on this xenotype, since upon death the body is destroyed by the spawned fleshmass heart.
 
 ## Nociokin
 ![Xenotype_Nociokin_v0](https://github.com/user-attachments/assets/8c034a14-4f10-4291-8fd6-f48d836fcf5c)
@@ -317,7 +320,7 @@ They have fairly high base survivability, but do not tolerate other pawns in the
 
 When they are resting or unconscious, they generate research points.
 
-**Dev comment**: This xenotype is designed for mechanitor playthrough not limited by the player's resources. And the xenotype is designed so as to motivate the player to cleverly swap deathrest pawns between themselves, while formally remaining solo. This xenotype is considered to be quite simple, but if you are not familiar with its mechanics, it will cause difficulties.
+**Dev comment**: This xenotype is designed for mechanitor playthrough not limited by the player's resources. And the xenotype is designed so as to motivate the player to cleverly swap deathrest pawns between themselves, while formally remaining solo. This xenotype is very easy to play. _It's not meant to be difficult at all._ And it can cause difficulties only due to unfamiliarity with its mechanics.
 
 # Thrall (1.5 only)
 ![Xenotype_Thrall_v0](https://github.com/user-attachments/assets/76a71eb4-bc02-4933-a689-a6dc15c2b683)
