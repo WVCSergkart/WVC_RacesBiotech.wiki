@@ -11,9 +11,13 @@ Keep this in mind. Since the _wiki is updated relative to the repository_.
 
 ### Recommendations
 * [True Xenotypes](https://github.com/WVCSergkart/WVC_TrueXenotypes) - Improves the logic of xenotypes and corrects minor bugs that may arise with them. And also allows you to overwrite unwanted duplicate genes with desirable ones.
-* [VRE Lycanthrope Forked](https://github.com/WVCSergkart/VRE-Lycanthrope-Forked), [VRE Sanguophage Forked](https://github.com/WVCSergkart/VRE-Sanguophage-Forked), [VRE Fungoid Forked](https://github.com/WVCSergkart/VRE-Fungoid-Forked) - forks with integration with XenoGenes. Please note that some mechanics may have been reworked or cut. For example, the puke gene from fungoid, which caused all pawns to puke upon interaction..
 * [Work Modes](https://github.com/WVCSergkart/MoreMechanoidsWorkModes) ([Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=2888380373)) - For the best experience playing with mechanoids (golems), use this mod.
 * [Tweaks and Patches](https://github.com/WVCSergkart/WVC_QualityOfLife) ([Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3107444088)) - A small collection of patches designed to make the gaming experience more enjoyable. It is recommended to use the github version.
+* [VRE Lycanthrope Forked](https://github.com/WVCSergkart/VRE-Lycanthrope-Forked), [VRE Sanguophage Forked](https://github.com/WVCSergkart/VRE-Sanguophage-Forked), [VRE Fungoid Forked](https://github.com/WVCSergkart/VRE-Fungoid-Forked), [VRE Saurid Forked](https://github.com/WVCSergkart/VRE-Saurid-Forked) - Forks of VRE mods with XenoGenes integration. They differ from the originals and represent my take on these mods. Changes include:
+	* Removed unnecessary content (in my opinion), such as the puke-gene (fungoids).
+	* Improved optimization; every mechanic has been updated to reduce the impact on performance.
+	* Use of asset bundles instead of textures improves startup speed, performance, and texture quality.
+	* Improved mod logic for better integration and support for custom xenotypes.
 
 ## Focus
 The main focus of the mod is on xenotypes, and only then on genes. First of all, when creating mechanics for genes, I create them for xenotypes that I plan to add.
