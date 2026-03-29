@@ -833,7 +833,7 @@ Hemogenic metabolism allows the pawn to replenish its hunger bar by increasing t
 
 The effect of a gene can be turned off at any time using the appropriate gizmo.
 
-# Dustogenic
+# Dustogenic (Legacy)
 ![Gene_Dustogenic_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/3c131ccf-3445-45ea-a440-5166a018af92)
 
 This gene somewhat changes the hunger mechanics of the pawn and largely falls under the category of [stomachs](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#stomachs-and-metabolism).
