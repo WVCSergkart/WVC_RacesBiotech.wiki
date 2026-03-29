@@ -156,12 +156,22 @@ Resurgent cells are replenished automatically and are spent either on special xe
 **Dev comment**: This xenotype was not designed for challenge. With high resource values, it becomes very easy to play. However, it is not combat-oriented at all, and encounters with the enemy can cause some difficulties.
 
 ## Feathered
-### v1.6
-(WIP)
+### v1.6 (WIP)
+![Xenotype_Featherdust_v2](https://github.com/user-attachments/assets/6eadf43c-26b2-402a-a652-8f272c025170)
+
+**Feathered** - are undead sub-xenotypes. But despite this, they almost do not inherit the strengths and weaknesses of the original.
+
+They require a lot of food and are practically unable to become satiated. To satisfy their hunger, they must either use a [charger](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#rechargeable) or [sunlight](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#photosynthetic-metabolism).
+
+They are able to [regrow](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#unnatural-wound-healing) lost limbs and have enhanced immunity.
+
+They are incredibly [beautiful](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#artificial-beauty) and will almost always be attractive to all the pawns in the colony.
+
+The last major and important mechanic of this xenotype is the [false mechlink](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#false-mechlink) gene. With the help of this gene, the colony can quickly be replenished with useful (or not so useful) mechanoids.
 
 **Dev comment**: -
 
-### v1.5
+### Featherdust v1.5
 ![Xenotype_Featherdust_v2](https://github.com/user-attachments/assets/88f5c9b8-8078-4f91-b341-4e8bdf72bcfd)
 
 **Featherdust** - This xenotype is a sub-xenotype of the undead xenotype and inherits some genes from it or variations thereof.
