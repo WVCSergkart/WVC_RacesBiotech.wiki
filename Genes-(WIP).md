@@ -1281,6 +1281,9 @@ One of the advantages of this option is that hunger does not affect regeneration
 
 This gene also protects against mechanites diseases.
 
+### Unnatural wound healing
+A weak version of machine wound healing. Regeneration is only 25 hp/day, but base wound healing is only reduced by half.
+
 ## Self-repair wound healing
 Like machine wound healing, this gene blocks normal recovery and gives regeneration, which is capable of restoring both lost body parts and healing scars.
 
