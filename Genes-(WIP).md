@@ -1226,6 +1226,9 @@ These genes do not change the opinion of pawns instantly, but have a cumulative 
 
 This mechanic was created to reduce the burden on calculating the opinions of pawns. Since, unlike instant opinions, this version is triggered only if genes are present, and only once a day.
 
+## Artificial beauty
+Gives the pawn +4 beauty and additionally increases opinion by +40 with all non-blind pawns.
+
 ## Angel beauty
 ![Gene_Opinion_Beauty_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/ebd682fd-a043-4a4a-9b82-45dee0357855)
 
