@@ -142,12 +142,13 @@ Most important stats, such as healig, immunity, hunger, work speed, etc. are ran
 
 ## Resurgent
 ![Xenotype_Resurgent_v2](https://github.com/user-attachments/assets/a6b4ceb1-b79a-49b7-b4b2-37278c1effce)
+![Xenotype_Resurgent_v0_16](https://github.com/user-attachments/assets/739805a4-ad6e-454e-abd7-abab814ce16d)
 
 **Resurgent** - This xenotype is a sub-xenotype of the undead xenotype and inherits some genes from it or variations thereof.
 
 This xenotype is based on the mechanics of [resurgent cells](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#resurgent-wip) and the difficulty of playing with this xenotype directly depends on the level of resurgent cells of the pawn.
 
-Hunger, fatigue and bleeding depend on the level of cells. The more cells, the less the pawn eats and sleeps.
+Hunger and rest depend on the level of cells. The more cells, the less the pawn eats and sleeps.
 
 Resurgent cells are replenished automatically and are spent either on special xenotype abilities (such as clotting wounds) or other effects, such as supporting [Thralls](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#thrall-master-and-thrall) (1.5 only).
 
