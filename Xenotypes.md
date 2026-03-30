@@ -250,6 +250,7 @@ Their "[beauty](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)
 
 # Sandycat
 ![Xenotype_Sandycat_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/58084cd4-cf80-426a-a3b6-8b682a53ed4a)
+![Xenotype_Sandycat_v0_16](https://github.com/user-attachments/assets/de93d383-8207-41ab-84df-1b60a54e4798)
 
 **Sandycat** - is a xenotype of cat-people vampires.
 
