@@ -158,7 +158,7 @@ Resurgent cells are replenished automatically and are spent either on special xe
 
 ## Feathered
 ### v1.6 (WIP)
-![Xenotype_Featherdust_v2](https://github.com/user-attachments/assets/6eadf43c-26b2-402a-a652-8f272c025170)
+![Xenotype_Featherdust_v2](https://github.com/user-attachments/assets/efd76396-0e93-4183-8c31-62ba0950d021)
 
 **Feathered** - are undead sub-xenotypes. But despite this, they almost do not inherit the strengths and weaknesses of the original.
 
