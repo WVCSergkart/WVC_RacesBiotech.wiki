@@ -164,7 +164,7 @@ Resurgent cells are replenished automatically and are spent either on special xe
 
 They require a lot of food and are practically unable to become satiated. To satisfy their hunger, they must either use a [charger](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#rechargeable) or [sunlight](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#photosynthetic-metabolism).
 
-They are able to [regrow](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#unnatural-wound-healing) lost limbs and have enhanced immunity.
+They are able to [regrow](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#unrealfast-wound-healing) lost limbs and have enhanced immunity.
 
 They are incredibly [beautiful](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#artificial-beauty) and will almost always be attractive to all the pawns in the colony.
 
