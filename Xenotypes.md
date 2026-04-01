@@ -158,7 +158,7 @@ Resurgent cells are replenished automatically and are spent either on special xe
 
 ## Feathered
 ### v1.6 (WIP)
-![Xenotype_Featherdust_v2](https://github.com/user-attachments/assets/efd76396-0e93-4183-8c31-62ba0950d021)
+![Xenotype_Featherdust_v2](https://github.com/user-attachments/assets/3f932886-2e14-498c-a0b8-7f08da0b7238)
 
 **Feathered** - are undead sub-xenotypes. But despite this, they almost do not inherit the strengths and weaknesses of the original.
 
@@ -168,7 +168,7 @@ They are able to [regrow](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/G
 
 They are incredibly [beautiful](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#artificial-beauty) and will almost always be attractive to all the pawns in the colony.
 
-The last major and important mechanic of this xenotype is the [false mechlink](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#false-mechlink) gene. With the help of this gene, the colony can quickly be replenished with useful (or not so useful) mechanoids.
+The xenotype also has the [destined dead](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#destined-dead) gene, which with some chance (Default 12%) in the event of the death of a pawn, will spawn its copy.
 
 **Dev comment**: -
 
@@ -185,7 +185,7 @@ However, to compensate for the debuff, they also have a gene that allows them to
 
 The genes of this xenotype completely [protect the owner from diseases](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#perfect-immunity-non-senescent-and-similar), and the mechanics of the [undead](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#undead) gene guarantee additional attempts in case of unsuccessful outcomes.
 
-The xenotype also has the [destined dead](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#destined-dead) gene, which with some chance (Default 8%) in the event of the death of a pawn, will spawn its copy.
+The xenotype also has the [destined dead](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#destined-dead) gene, which with some chance (Default 12%) in the event of the death of a pawn, will spawn its copy.
 
 The last major and important mechanic of this xenotype is the [false mechlink](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#false-mechlink) gene. With the help of this gene, the colony can quickly be replenished with useful (or not so useful) mechanoids.
 
