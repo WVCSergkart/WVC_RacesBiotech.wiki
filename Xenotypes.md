@@ -168,6 +168,8 @@ They are able to [regrow](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/G
 
 They are incredibly [beautiful](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#artificial-beauty) and will almost always be attractive to all the pawns in the colony.
 
+They can gain additional genes relative to their peers using the [feathered ageless](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#feathered-ageless) gene.
+
 The xenotype also has the [destined dead](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#destined-dead) gene, which with some chance (Default 12%) in the event of the death of a pawn, will spawn its copy.
 
 **Dev comment**: -
