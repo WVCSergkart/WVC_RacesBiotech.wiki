@@ -1166,6 +1166,13 @@ Rejuvenating ageless genes, they make the pawn young if they were simply added t
 
 To determine the limit for rejuvenation, the vanilla method of “requesting the adult stage” of a pawn is used. And may differ for different races.
 
+## Feathered ageless
+Allows the implantation of specific genes relative to the (bio/chrono)logical age of colonists with this gene, creating a sort of mini-genetic-age network.
+
+<img width="750" height="800" alt="FeatheredAgeless_Menu_v0" src="https://github.com/user-attachments/assets/2a8d136e-0dc5-4851-af58-2ca7afd065bc" />
+
+(Work in progress)
+
 # Exoskins (Furskins) and similar
 ![Gene_Exoskins_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/23798cc2-286b-4a14-ace0-ca62a0ff54cf)
 
