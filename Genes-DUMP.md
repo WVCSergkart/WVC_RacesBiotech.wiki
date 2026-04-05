@@ -785,25 +785,6 @@ Carriers of this gene have a special organ that allows them to copy genes.
 	* Geneharvest
 
 Selection weight (Genepack chance): 0.0094% or 9.4E-05
-## Genetic converter
-defName: `WVC_Chimera_Converter` | geneClass: `WVC_XenotypesAndGenes.Gene_GeneticConverter`
-
-Carriers of this gene have archites that slowly convert those around them into a likeness of the carriers.
-
-- Requires: Chimera
-- Takes effect after age: 3
-
-- Complexity: +2
-- Archite capsules: +2
-
-- Effects:
-	* The target can be any human pawn under the player's control.
-	* The target is chosen automatically.
-	* Every day, one of the pawns, with a different germline set, loses one of its old genes and gains one random caster gene.
-	* After the convert, the xenotype and all genes of the target are reset, losing the accumulated information.
-	* Ignores targets that have this gene or conflict with it.
-
-Selection weight (Genepack chance): 0% or 0
 ## Genetic database
 defName: `WVC_Chimera_GeneDatabase` | geneClass: `WVC_XenotypesAndGenes.Gene_Chimera_GeneDatabase`
 
@@ -1192,12 +1173,6 @@ Carriers of this gene are slightly smaller than baseline humans.
 Selection weight (Genepack chance): 0.3% or 0.003
 
 # Cosmetic - hair
-## Anomaly green hair
-defName: `WVC_SkinColor_Anomaly` | geneClass: `Verse.Gene`
-
-Carriers of this gene have a particular hair color. With multiple hair color genes, one is randomly selected.
-
-Selection weight (Genepack chance): 0.02% or 0.0002
 ## Bright blue hair
 defName: `WVC_HairColor_b4c8ff_HEX` | geneClass: `Verse.Gene`
 
@@ -1362,12 +1337,6 @@ defName: `WVC_SkinColor_DarkBlue` | geneClass: `Verse.Gene`
 Carriers of this gene have a unique skin color.
 
 Selection weight (Genepack chance): 0.05% or 0.0005
-## Demonic red skin
-defName: `WVC_SkinColor_DemonRed` | geneClass: `Verse.Gene`
-
-Carriers of this gene have a unique skin color.
-
-Selection weight (Genepack chance): 0.05% or 0.0005
 ## Flesh pink skin
 defName: `WVC_SkinColor_FleshPink` | geneClass: `Verse.Gene`
 
@@ -1418,12 +1387,6 @@ Carriers of this gene have a unique skin color.
 Selection weight (Genepack chance): 0.05% or 0.0005
 ## Old-metal skin
 defName: `WVC_SkinColor_Metal` | geneClass: `Verse.Gene`
-
-Carriers of this gene have a unique skin color.
-
-Selection weight (Genepack chance): 0.05% or 0.0005
-## Rusted skin
-defName: `WVC_SkinColor_Rusted` | geneClass: `Verse.Gene`
 
 Carriers of this gene have a unique skin color.
 
@@ -1971,13 +1934,6 @@ Carriers of this gene have a withered, corpse-like body.
 	* Non-ghoulskin romance chance x40%
 
 Selection weight (Genepack chance): 0.185% or 0.00185
-## Glow-haired
-defName: `WVC_Hair_GlowingHair` | geneClass: `Verse.Gene`
-
-- Complexity: +1
-- Metabolic efficiency: -1
-
-Selection weight (Genepack chance): 0.22% or 0.0022
 ## Hair colored skin
 defName: `WVC_HairColoredSkin` | geneClass: `Verse.Gene`
 
@@ -2281,20 +2237,6 @@ Carriers of this gene grow a sleek tail.
 - Complexity: +1
 
 Selection weight (Genepack chance): 0.22% or 0.0022
-## Skinshaper
-defName: `WVC_Skinshaper` | geneClass: `WVC_XenotypesAndGenes.Gene_Skinshaper`
-
-Carriers of this gene can change certain aspects of their appearance at will at any time.
-
-Tip: Use the genes settings gizmo to control the gene.
-
-- Complexity: +2
-- Archite capsules: +1
-
-- Effects:
-	* Allows to use the style menu at any time.
-
-Selection weight (Genepack chance): 0.12% or 0.0012
 ## Spiked tail
 defName: `WVC_DragonTailA` | geneClass: `Verse.Gene`
 
@@ -2306,17 +2248,6 @@ Carriers of this gene grow a long spiked tail.
 
 Selection weight (Genepack chance): 0.22% or 0.0022
 ## Spikelike ears
-defName: `WVC_Mecha_RedFormerEarsDouble` | geneClass: `Verse.Gene`
-
-Carriers of this gene have mechanoid spike-like ears. Additional audio sensors in the ears improve hearing.
-
-- Archite capsules: +1
-
-- Effects:
-	* Hearing +25%
-
-Selection weight (Genepack chance): 0.125% or 0.00125
-## Spikelike ears
 defName: `WVC_FoxEarsA` | geneClass: `Verse.Gene`
 
 Carriers of this gene have spike-like ears.
@@ -2325,6 +2256,17 @@ Carriers of this gene have spike-like ears.
 
 - Effects:
 	* Hearing +2%
+
+Selection weight (Genepack chance): 0.125% or 0.00125
+## Spikelike ears
+defName: `WVC_Mecha_RedFormerEarsDouble` | geneClass: `Verse.Gene`
+
+Carriers of this gene have mechanoid spike-like ears. Additional audio sensors in the ears improve hearing.
+
+- Archite capsules: +1
+
+- Effects:
+	* Hearing +25%
 
 Selection weight (Genepack chance): 0.125% or 0.00125
 ## Stoneskin
@@ -2458,22 +2400,6 @@ Carriers of this gene can absorb the bandwidth of their duplicates.
 	* Doesn't work on duplicates.
 	* Gradually absorbs the bandwidth of duplicates, increasing the bandwidth of the carrier.
 	* Duplicates bandwidth: x0
-
-Selection weight (Genepack chance): 0% or 0
-## Duplicator psylink
-defName: `WVC_Duplicator_Psylink` | geneClass: `WVC_XenotypesAndGenes.Gene_Duplicator_Psylink`
-
-Carriers of this gene have special innate psychic abilities and can receive psyfocus from the meditation of their duplicates.
-
-- Requires: Duplicator
-
-- Complexity: +2
-- Archite capsules: +2
-
-- Effects:
-	* Doesn't work on duplicates.
-	* Guarantees psylink or forms it over time.
-	* Passively replenishes the psyfocus of relatively meditating duplicates.
 
 Selection weight (Genepack chance): 0% or 0
 ## Duplicator psy-sensitivity
@@ -2736,17 +2662,6 @@ Carriers of this gene have archites that regenerate wounds and lost organs, but 
 	* Sensory mechanites
 
 Selection weight (Genepack chance): 0.22% or 0.0022
-## Metabolism network
-defName: `WVC_SharedMetabolism` | geneClass: `WVC_XenotypesAndGenes.Gene_SharedMetabolism`
-
-Carriers of this gene have archites that connect with other carriers of this gene via micro skip gates and jointly improve the carriers' metabolism.
-
-- Archite capsules: +3
-
-- Effects:
-	* The metabolism of a gene depends on the number of pawns with this gene.
-
-Selection weight (Genepack chance): 0.025% or 0.00025
 ## Overall adaptation
 defName: `WVC_MecaBodyParts_Lung` | geneClass: `WVC_XenotypesAndGenes.Gene_OverOverridable`
 
@@ -2842,25 +2757,6 @@ Tip: Use the genes settings gizmo to control the gene.
 
 - Aging factors curve:
 	* 0 years: x800%
-
-Selection weight (Genepack chance): 0% or 0
-## Overrided deathrest
-defName: `WVC_Deathrest_Overrider` | geneClass: `WVC_XenotypesAndGenes.Gene_SelfOverrider_Deathrest`
-
-Carriers of this gene have archites that remove toxins from the brain, allowing the carrier to not sleep, but form the deathrest gene.
-
-Tip: Use the genes settings gizmo to control the gene.
-
-- Requires: Overrider
-- Takes effect after age: 3
-
-- Metabolic efficiency: -4
-- Archite capsules: +1
-
-- Effects:
-	* Implant deathrest gene.
-	* This gene is not mutually exclusive with similar genes.
-	* Disables need: Sleep
 
 Selection weight (Genepack chance): 0% or 0
 ## Overrided healing
@@ -4424,28 +4320,6 @@ Carriers of this gene have a small implantation organ in their mouth. By biting 
 	* Implanter fangs mark
 
 Selection weight (Genepack chance): 0.07% or 0.0007
-## Infected fangs
-defName: `WVC_ImplanterFangs_NonRemove` | geneClass: `WVC_XenotypesAndGenes.Gene_ImplanterFang_NonRemove`
-
-Carriers of this gene have a small implantation organ in their mouth. By biting a victim, with some chance they can implant their set of genes into it.
-
-- Requires: Hemogenic
-- Takes effect after age: 3
-
-- Complexity: +1
-- Archite capsules: +2
-
-- Effects:
-	* Using the bloodfeed (and similar) ability has some chance of implanting genes into the target.
-	* The target's immunity directly affects the chance of gene implantation. The higher the immunity, the lower the chance.
-	* Combines target genes and caster genes.
-	* If endogene, then all old target genes become xenogenes, and the target gets only caster endogenes. Reverse for xenogene.
-	* Hemogen: +6 per day.
-
-- Immune to:
-	* Implanter fangs mark
-
-Selection weight (Genepack chance): 0.07% or 0.0007
 ## Mechfeeder
 defName: `WVC_Mechfeeder` | geneClass: `Verse.Gene`
 
@@ -4518,38 +4392,6 @@ Carriers of this gene are dormant hivemind drones. If the hivemind calls them, t
 	* Does not trigger hivemind synchronization.
 
 Selection weight (Genepack chance): 0% or 0
-## Dormant immunity
-defName: `WVC_Hivemind_DormantImmunity` | geneClass: `WVC_XenotypesAndGenes.Gene_Hivemind_Dependant`
-
-Carriers of this gene have an immune system that draws information about diseases from other hivemind drones. The larger the hivemind, the more effective the immune system.
-
-- Complexity: +1
-- Metabolic efficiency: -2
-
-- Effects:
-	* Immunity gain speed +5% (hivemind size >= 2)
-	* Immunity gain speed +5% (hivemind size >= 4)
-	* Immunity gain speed +10% (hivemind size >= 8)
-	* After hivemind synchronization, it may disconnect from hivemind. A drone resynchronizer is required for stabilization.
-	* Requires being part of a hivemind.
-
-Selection weight (Genepack chance): 0% or 0
-## Dormant wound healing
-defName: `WVC_Hivemind_DormantHealing` | geneClass: `WVC_XenotypesAndGenes.Gene_Hivemind_Dependant`
-
-Carriers of this gene heal from wounds faster the larger their hivemind.
-
-- Complexity: +1
-- Metabolic efficiency: -2
-
-- Effects:
-	* Injury healing factor +25% (hivemind size >= 2)
-	* Injury healing factor +25% (hivemind size >= 4)
-	* Injury healing factor +25% (hivemind size >= 8)
-	* After hivemind synchronization, it may disconnect from hivemind. A drone resynchronizer is required for stabilization.
-	* Requires being part of a hivemind.
-
-Selection weight (Genepack chance): 0% or 0
 ## Efficiency node
 defName: `WVC_Hivemind_EfficiencyNode` | geneClass: `WVC_XenotypesAndGenes.Gene_Hivemind_EfficiencyNode`
 
@@ -4611,19 +4453,6 @@ Carriers of this gene are dependent on the hivemind; without the hive, their gen
 	* Carrier falls into a coma every 9-15 days if not part of the hivemind.
 
 Selection weight (Genepack chance): 0% or 0
-## Hivemind depression
-defName: `WVC_Hivemind_Depression` | geneClass: `WVC_XenotypesAndGenes.Gene_Hivemind_Mood`
-
-Carriers of this gene experience the negative emotions of the hivemind; the more drones there are, the worse their mood.
-
-- Complexity: +1
-- Metabolic efficiency: +2
-
-- Effects:
-	* Mood depends on the hivemind size (-3 * size).
-	* Pawns with this gene are considered part of the Hivemind.
-
-Selection weight (Genepack chance): 0% or 0
 ## Hivemind drone
 defName: `WVC_HiveMind_Drone` | geneClass: `WVC_XenotypesAndGenes.Gene_Hivemind_Drone`
 
@@ -4633,19 +4462,6 @@ Carriers of this gene are part of the hivemind, but do not contribute any specia
 - Archite capsules: +1
 
 - Effects:
-	* Pawns with this gene are considered part of the Hivemind.
-
-Selection weight (Genepack chance): 0% or 0
-## Hivemind metabolism
-defName: `WVC_Hivemind_Metabolism` | geneClass: `WVC_XenotypesAndGenes.Gene_Hivemind_Metabolism`
-
-Carriers of this gene have archites that improve overall metabolism relative to hivemind size.
-
-- Complexity: +5
-- Archite capsules: +3
-
-- Effects:
-	* Gene metabolism varies with hivemind size.
 	* Pawns with this gene are considered part of the Hivemind.
 
 Selection weight (Genepack chance): 0% or 0
@@ -5407,22 +5223,6 @@ Carriers of this gene have archites that enhance hearing and, by analyzing sound
 	* Removes: Darkness: -5
 
 Selection weight (Genepack chance): 0.125% or 0.00125
-## Stasis study
-defName: `WVC_Learning_Stasis` | geneClass: `Verse.Gene`
-
-Carriers of this gene cannot learn skills, but they also do not lose their knowledge of them.
-
-- Complexity: +1
-- Metabolic efficiency: -1
-- Archite capsules: +1
-
-- Forced traits:
-	* Perfect memory
-
-- Effects:
-	* Global learning factor x0%
-
-Selection weight (Genepack chance): 0.172% or 0.00172
 ## Stone stomach
 defName: `WVC_StoneStomach` | geneClass: `WVC_XenotypesAndGenes.Gene_AddOrRemoveHediff`
 
@@ -6692,27 +6492,6 @@ Carriers of this gene are able to merge their geneset with the geneset of the ta
 
 Selection weight (Genepack chance): 0.125% or 0.00125
 ## Post endo-implanter
-defName: `WVC_ReimplanterArchite_RiseEndogenes` | geneClass: `WVC_XenotypesAndGenes.Gene_PostImplanter`
-
-Carriers of this gene can reimplant their genes into a corpse through a somewhat gross-looking injector organ. As a result, the dead man comes to life and receives a caster xenotype and a copy of the genes.
-
-- Takes effect after age: 3
-
-- Complexity: +3
-- Archite capsules: +1
-
-- Effects:
-	* The target can only be a human corpse.
-	* Can't be absorbed forcly.
-	* Сhanges the endogenes of the target pawn to the endogenes of the caster.
-	* Does not affect xenogenes.
-	* Support post-implanter sub-genes.
-
-- Gives ability:
-	* Implant germline (corpse)
-
-Selection weight (Genepack chance): 0.12% or 0.0012
-## Post endo-implanter
 defName: `WVC_ReimplanterNatural_RiseEndogenes` | geneClass: `WVC_XenotypesAndGenes.Gene_PostImplanter`
 
 Carriers of this gene can reimplant their genes into a corpse through a somewhat gross-looking injector organ. As a result, the dead man comes to life and receives a caster xenotype and a copy of the genes.
@@ -6733,8 +6512,8 @@ Carriers of this gene can reimplant their genes into a corpse through a somewhat
 	* Implant germline (corpse)
 
 Selection weight (Genepack chance): 0.12% or 0.0012
-## Post reimplanter
-defName: `WVC_Reimplanter_RiseFromTheDead` | geneClass: `WVC_XenotypesAndGenes.Gene_PostImplanter`
+## Post endo-implanter
+defName: `WVC_ReimplanterArchite_RiseEndogenes` | geneClass: `WVC_XenotypesAndGenes.Gene_PostImplanter`
 
 Carriers of this gene can reimplant their genes into a corpse through a somewhat gross-looking injector organ. As a result, the dead man comes to life and receives a caster xenotype and a copy of the genes.
 
@@ -6746,11 +6525,12 @@ Carriers of this gene can reimplant their genes into a corpse through a somewhat
 - Effects:
 	* The target can only be a human corpse.
 	* Can't be absorbed forcly.
-	* Completely changes the genes of the target pawn to the genes of the caster.
+	* Сhanges the endogenes of the target pawn to the endogenes of the caster.
+	* Does not affect xenogenes.
 	* Support post-implanter sub-genes.
 
 - Gives ability:
-	* Implant genes (corpse)
+	* Implant germline (corpse)
 
 Selection weight (Genepack chance): 0.12% or 0.0012
 ## Post reimplanter
@@ -6773,8 +6553,8 @@ Carriers of this gene can reimplant their genes into a corpse through a somewhat
 	* Implant genes (corpse)
 
 Selection weight (Genepack chance): 0.12% or 0.0012
-## Post xeno-implanter
-defName: `WVC_ReimplanterArchite_RiseXenogenes` | geneClass: `WVC_XenotypesAndGenes.Gene_PostImplanter`
+## Post reimplanter
+defName: `WVC_Reimplanter_RiseFromTheDead` | geneClass: `WVC_XenotypesAndGenes.Gene_PostImplanter`
 
 Carriers of this gene can reimplant their genes into a corpse through a somewhat gross-looking injector organ. As a result, the dead man comes to life and receives a caster xenotype and a copy of the genes.
 
@@ -6782,6 +6562,26 @@ Carriers of this gene can reimplant their genes into a corpse through a somewhat
 
 - Complexity: +3
 - Archite capsules: +1
+
+- Effects:
+	* The target can only be a human corpse.
+	* Can't be absorbed forcly.
+	* Completely changes the genes of the target pawn to the genes of the caster.
+	* Support post-implanter sub-genes.
+
+- Gives ability:
+	* Implant genes (corpse)
+
+Selection weight (Genepack chance): 0.12% or 0.0012
+## Post xeno-implanter
+defName: `WVC_ReimplanterNatural_RiseXenogenes` | geneClass: `WVC_XenotypesAndGenes.Gene_PostImplanter`
+
+Carriers of this gene can reimplant their genes into a corpse through a somewhat gross-looking injector organ. As a result, the dead man comes to life and receives a caster xenotype and a copy of the genes.
+
+- Takes effect after age: 3
+
+- Complexity: +3
+- Metabolic efficiency: -2
 
 - Effects:
 	* The target can only be a human corpse.
@@ -6795,14 +6595,14 @@ Carriers of this gene can reimplant their genes into a corpse through a somewhat
 
 Selection weight (Genepack chance): 0.12% or 0.0012
 ## Post xeno-implanter
-defName: `WVC_ReimplanterNatural_RiseXenogenes` | geneClass: `WVC_XenotypesAndGenes.Gene_PostImplanter`
+defName: `WVC_ReimplanterArchite_RiseXenogenes` | geneClass: `WVC_XenotypesAndGenes.Gene_PostImplanter`
 
 Carriers of this gene can reimplant their genes into a corpse through a somewhat gross-looking injector organ. As a result, the dead man comes to life and receives a caster xenotype and a copy of the genes.
 
 - Takes effect after age: 3
 
 - Complexity: +3
-- Metabolic efficiency: -2
+- Archite capsules: +1
 
 - Effects:
 	* The target can only be a human corpse.
@@ -6859,14 +6659,14 @@ Tip: Use the genes settings gizmo to control the gene.
 
 Selection weight (Genepack chance): 0.02% or 0.0002
 ## Reimplanter
-defName: `WVC_NaturalReimplanter` | geneClass: `WVC_XenotypesAndGenes.Gene_Implanter`
+defName: `WVC_EndogermReimplanter` | geneClass: `WVC_XenotypesAndGenes.Gene_Implanter`
 
 Carriers of this gene can implant a copy of their endo/xenogerm into another person through a somewhat gross-looking injector organ. Their own genetic material will then regrow very slowly. If they implant while their genes are regrowing, they will die.
 
 - Takes effect after age: 3
 
 - Complexity: +3
-- Metabolic efficiency: -2
+- Archite capsules: +1
 
 - Effects:
 	* Completely changes the genes of the target pawn to the genes of the caster.
@@ -6877,14 +6677,14 @@ Carriers of this gene can implant a copy of their endo/xenogerm into another per
 
 Selection weight (Genepack chance): 0.12% or 0.0012
 ## Reimplanter
-defName: `WVC_EndogermReimplanter` | geneClass: `WVC_XenotypesAndGenes.Gene_Implanter`
+defName: `WVC_NaturalReimplanter` | geneClass: `WVC_XenotypesAndGenes.Gene_Implanter`
 
 Carriers of this gene can implant a copy of their endo/xenogerm into another person through a somewhat gross-looking injector organ. Their own genetic material will then regrow very slowly. If they implant while their genes are regrowing, they will die.
 
 - Takes effect after age: 3
 
 - Complexity: +3
-- Archite capsules: +1
+- Metabolic efficiency: -2
 
 - Effects:
 	* Completely changes the genes of the target pawn to the genes of the caster.
@@ -7490,12 +7290,12 @@ Carriers of this gene are less susceptible to mild pain, and pain itself is noth
 
 Selection weight (Genepack chance): 0.125% or 0.00125
 ## Perfect senescent
-defName: `WVC_ArchitePerfectImmunity_DiseaseFree` | geneClass: `Verse.Gene`
+defName: `WVC_PerfectImmunity_DiseaseFree` | geneClass: `Verse.Gene`
 
 Carriers of this gene have almost perfect immunity and they never get chronic age-related diseases like cancer, bad back, cataracts, or dementia.
 
 - Complexity: +6
-- Archite capsules: +2
+- Metabolic efficiency: -6
 
 - Effects:
 	* Scarifier scars +2.0
@@ -7525,12 +7325,12 @@ Carriers of this gene have almost perfect immunity and they never get chronic ag
 
 Selection weight (Genepack chance): 0.025% or 0.00025
 ## Perfect senescent
-defName: `WVC_PerfectImmunity_DiseaseFree` | geneClass: `Verse.Gene`
+defName: `WVC_ArchitePerfectImmunity_DiseaseFree` | geneClass: `Verse.Gene`
 
 Carriers of this gene have almost perfect immunity and they never get chronic age-related diseases like cancer, bad back, cataracts, or dementia.
 
 - Complexity: +6
-- Metabolic efficiency: -6
+- Archite capsules: +2
 
 - Effects:
 	* Scarifier scars +2.0
@@ -7650,12 +7450,13 @@ Carriers of this gene become stronger when they receive scars.
 
 Selection weight (Genepack chance): 0.125% or 0.00125
 ## Scarstomach
-defName: `WVC_Scarifier_Scarstomach` | geneClass: `WVC_XenotypesAndGenes.Gene_SuperMetabolism_AddOrRemoveHediff`
+defName: `WVC_Scarifier_ArchiteScarstomach` | geneClass: `WVC_XenotypesAndGenes.Gene_SuperMetabolism_AddOrRemoveHediff`
 
 Carriers of this gene receive more nutrients when ingesting, and they can get full from almost anything.
 
 - Complexity: +3
-- Metabolic efficiency: -6
+- Metabolic efficiency: -1
+- Archite capsules: +1
 
 - Effects:
 	* Scarifier scars -2.0
@@ -7672,13 +7473,12 @@ Carriers of this gene receive more nutrients when ingesting, and they can get fu
 
 Selection weight (Genepack chance): 0.025% or 0.00025
 ## Scarstomach
-defName: `WVC_Scarifier_ArchiteScarstomach` | geneClass: `WVC_XenotypesAndGenes.Gene_SuperMetabolism_AddOrRemoveHediff`
+defName: `WVC_Scarifier_Scarstomach` | geneClass: `WVC_XenotypesAndGenes.Gene_SuperMetabolism_AddOrRemoveHediff`
 
 Carriers of this gene receive more nutrients when ingesting, and they can get full from almost anything.
 
 - Complexity: +3
-- Metabolic efficiency: -1
-- Archite capsules: +1
+- Metabolic efficiency: -6
 
 - Effects:
 	* Scarifier scars -2.0
