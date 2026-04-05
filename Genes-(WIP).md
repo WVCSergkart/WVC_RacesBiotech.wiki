@@ -16,6 +16,9 @@ _For more convenient search use the combination CTRL + F._ I tried to write down
 
 Genes marked _**(TEST MODE)**_ either require the test mode to be enabled, or some of their functionality is only available in this mode. Keep this in mind.
 
+### DUMP
+Since the wiki is still a work in progress, a huge amount of information has not yet been added. To search for information on genes for which there's no information, you can use [DUMP](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP), but keep in mind that it's not handwritten, but generated.
+
 ## Collapse button
 Some gene gizmos can be collapsed to take up less space. But this hides some of their buttons and information that may be important if you are not familiar with the gene or mod itself.
 
