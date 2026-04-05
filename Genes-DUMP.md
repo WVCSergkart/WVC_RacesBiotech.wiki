@@ -1,6 +1,8 @@
 # Main
 This page is a dump of all genes from the mod. The information about the genes presented here may not be complete, as it only provides general features and introductory information, while other parts of the mechanics are explained as you use the gene.
 
+Use ctrl+f for navigation.
+
 This information is relevant for version: [v2.2.6_ScenariosHatred](https://github.com/WVCSergkart/WVC_RacesBiotech/releases/tag/v2.2.6_ScenariosHatred)
 
 # Cosmetic - skin
