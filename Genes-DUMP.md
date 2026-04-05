@@ -11,151 +11,151 @@ defName: `WVC_SkinColor_Rusted` | geneClass: `Verse.Gene`
 
 Carriers of this gene have a unique skin color.
 
-Selection weight (Genepack chance): 0.0005
+Selection weight (Genepack chance): 0.05% or 0.0005
 ## Demonic red skin
 defName: `WVC_SkinColor_DemonRed` | geneClass: `Verse.Gene`
 
 Carriers of this gene have a unique skin color.
 
-Selection weight (Genepack chance): 0.0005
+Selection weight (Genepack chance): 0.05% or 0.0005
 ## Bright blue skin
 defName: `WVC_SkinColor_b4c8ff_HEX` | geneClass: `Verse.Gene`
 
 Carriers of this gene have a unique skin color.
 
-Selection weight (Genepack chance): 0.0005
+Selection weight (Genepack chance): 0.05% or 0.0005
 ## Bright purple skin
 defName: `WVC_SkinColor_c8b4ff_HEX` | geneClass: `Verse.Gene`
 
 Carriers of this gene have a unique skin color.
 
-Selection weight (Genepack chance): 0.0005
+Selection weight (Genepack chance): 0.05% or 0.0005
 ## Bright green skin
 defName: `WVC_SkinColor_c8ffb4_HEX` | geneClass: `Verse.Gene`
 
 Carriers of this gene have a unique skin color.
 
-Selection weight (Genepack chance): 0.0005
+Selection weight (Genepack chance): 0.05% or 0.0005
 ## Bright red skin
 defName: `WVC_SkinColor_ffb4b4_HEX` | geneClass: `Verse.Gene`
 
 Carriers of this gene have a unique skin color.
 
-Selection weight (Genepack chance): 0.0005
+Selection weight (Genepack chance): 0.05% or 0.0005
 ## Bright yellow skin
 defName: `WVC_SkinColor_fffab4_HEX` | geneClass: `Verse.Gene`
 
 Carriers of this gene have a unique skin color.
 
-Selection weight (Genepack chance): 0.0005
+Selection weight (Genepack chance): 0.05% or 0.0005
 ## Bright cian skin
 defName: `WVC_SkinColor_b4fff0_HEX` | geneClass: `Verse.Gene`
 
 Carriers of this gene have a unique skin color.
 
-Selection weight (Genepack chance): 0.0005
+Selection weight (Genepack chance): 0.05% or 0.0005
 ## Bright orange skin
 defName: `WVC_SkinColor_ffdcb4_HEX` | geneClass: `Verse.Gene`
 
 Carriers of this gene have a unique skin color.
 
-Selection weight (Genepack chance): 0.0005
+Selection weight (Genepack chance): 0.05% or 0.0005
 ## Bright pink skin
 defName: `WVC_SkinColor_ffb4dc_HEX` | geneClass: `Verse.Gene`
 
 Carriers of this gene have a unique skin color.
 
-Selection weight (Genepack chance): 0.0005
+Selection weight (Genepack chance): 0.05% or 0.0005
 ## Slate skin
 defName: `WVC_SkinColor_Slate` | geneClass: `Verse.Gene`
 
 Carriers of this gene have a unique skin color.
 
-Selection weight (Genepack chance): 0.0005
+Selection weight (Genepack chance): 0.05% or 0.0005
 ## Limestone skin
 defName: `WVC_SkinColor_Limestone` | geneClass: `Verse.Gene`
 
 Carriers of this gene have a unique skin color.
 
-Selection weight (Genepack chance): 0.0005
+Selection weight (Genepack chance): 0.05% or 0.0005
 ## Granite skin
 defName: `WVC_SkinColor_Granite` | geneClass: `Verse.Gene`
 
 Carriers of this gene have a unique skin color.
 
-Selection weight (Genepack chance): 0.0005
+Selection weight (Genepack chance): 0.05% or 0.0005
 ## Sandstone skin
 defName: `WVC_SkinColor_Sandstone` | geneClass: `Verse.Gene`
 
 Carriers of this gene have a unique skin color.
 
-Selection weight (Genepack chance): 0.0005
+Selection weight (Genepack chance): 0.05% or 0.0005
 ## Marble skin
 defName: `WVC_SkinColor_Marble` | geneClass: `Verse.Gene`
 
 Carriers of this gene have a unique skin color.
 
-Selection weight (Genepack chance): 0.0005
+Selection weight (Genepack chance): 0.05% or 0.0005
 ## Coral skin
 defName: `WVC_SkinColor_Coral` | geneClass: `Verse.Gene`
 
 Carriers of this gene have a unique skin color.
 
-Selection weight (Genepack chance): 0.0005
+Selection weight (Genepack chance): 0.05% or 0.0005
 ## Glacial skin
 defName: `WVC_SkinColor_GlacialIce` | geneClass: `Verse.Gene`
 
 Carriers of this gene have a unique skin color.
 
-Selection weight (Genepack chance): 0.0005
+Selection weight (Genepack chance): 0.05% or 0.0005
 ## Sand skin
 defName: `WVC_SkinColor_Sand` | geneClass: `Verse.Gene`
 
 Carriers of this gene have a unique skin color.
 
-Selection weight (Genepack chance): 0.0005
+Selection weight (Genepack chance): 0.05% or 0.0005
 ## Undead skin
 defName: `WVC_SkinColor_Undead` | geneClass: `Verse.Gene`
 
 Carriers of this gene have a unique skin color.
 
-Selection weight (Genepack chance): 0.0005
+Selection weight (Genepack chance): 0.05% or 0.0005
 ## Old-metal skin
 defName: `WVC_SkinColor_Metal` | geneClass: `Verse.Gene`
 
 Carriers of this gene have a unique skin color.
 
-Selection weight (Genepack chance): 0.0005
+Selection weight (Genepack chance): 0.05% or 0.0005
 ## Dark blue skin
 defName: `WVC_SkinColor_DarkBlue` | geneClass: `Verse.Gene`
 
 Carriers of this gene have a unique skin color.
 
-Selection weight (Genepack chance): 0.0005
+Selection weight (Genepack chance): 0.05% or 0.0005
 ## Flesh red skin
 defName: `WVC_SkinColor_FleshRed` | geneClass: `Verse.Gene`
 
 Carriers of this gene have a unique skin color.
 
-Selection weight (Genepack chance): 0.0005
+Selection weight (Genepack chance): 0.05% or 0.0005
 ## Flesh pink skin
 defName: `WVC_SkinColor_FleshPink` | geneClass: `Verse.Gene`
 
 Carriers of this gene have a unique skin color.
 
-Selection weight (Genepack chance): 0.0005
+Selection weight (Genepack chance): 0.05% or 0.0005
 ## Milk white skin
 defName: `WVC_SkinColor_MilkWhite` | geneClass: `Verse.Gene`
 
 Carriers of this gene have a unique skin color.
 
-Selection weight (Genepack chance): 0.0005
+Selection weight (Genepack chance): 0.05% or 0.0005
 ## Old bones
 defName: `WVC_SkinColor_OldBones` | geneClass: `Verse.Gene`
 
 Carriers of this gene have a unique skin color.
 
-Selection weight (Genepack chance): 0.0005
+Selection weight (Genepack chance): 0.05% or 0.0005
 
 # Cosmetic - hair
 ## Anomaly green hair
@@ -163,109 +163,109 @@ defName: `WVC_SkinColor_Anomaly` | geneClass: `Verse.Gene`
 
 Carriers of this gene have a particular hair color. With multiple hair color genes, one is randomly selected.
 
-Selection weight (Genepack chance): 0.0002
+Selection weight (Genepack chance): 0.02% or 0.0002
 ## Bright blue hair
 defName: `WVC_HairColor_b4c8ff_HEX` | geneClass: `Verse.Gene`
 
 Carriers of this gene have a particular hair color. With multiple hair color genes, one is randomly selected.
 
-Selection weight (Genepack chance): 0.0002
+Selection weight (Genepack chance): 0.02% or 0.0002
 ## Bright purple hair
 defName: `WVC_HairColor_c8b4ff_HEX` | geneClass: `Verse.Gene`
 
 Carriers of this gene have a particular hair color. With multiple hair color genes, one is randomly selected.
 
-Selection weight (Genepack chance): 0.0002
+Selection weight (Genepack chance): 0.02% or 0.0002
 ## Bright green hair
 defName: `WVC_HairColor_c8ffb4_HEX` | geneClass: `Verse.Gene`
 
 Carriers of this gene have a particular hair color. With multiple hair color genes, one is randomly selected.
 
-Selection weight (Genepack chance): 0.0002
+Selection weight (Genepack chance): 0.02% or 0.0002
 ## Bright red hair
 defName: `WVC_HairColor_ffb4b4_HEX` | geneClass: `Verse.Gene`
 
 Carriers of this gene have a particular hair color. With multiple hair color genes, one is randomly selected.
 
-Selection weight (Genepack chance): 0.0002
+Selection weight (Genepack chance): 0.02% or 0.0002
 ## Bright yellow hair
 defName: `WVC_HairColor_fffab4_HEX` | geneClass: `Verse.Gene`
 
 Carriers of this gene have a particular hair color. With multiple hair color genes, one is randomly selected.
 
-Selection weight (Genepack chance): 0.0002
+Selection weight (Genepack chance): 0.02% or 0.0002
 ## Bright cian hair
 defName: `WVC_HairColor_b4fff0_HEX` | geneClass: `Verse.Gene`
 
 Carriers of this gene have a particular hair color. With multiple hair color genes, one is randomly selected.
 
-Selection weight (Genepack chance): 0.0002
+Selection weight (Genepack chance): 0.02% or 0.0002
 ## Bright orange hair
 defName: `WVC_HairColor_ffdcb4_HEX` | geneClass: `Verse.Gene`
 
 Carriers of this gene have a particular hair color. With multiple hair color genes, one is randomly selected.
 
-Selection weight (Genepack chance): 0.0002
+Selection weight (Genepack chance): 0.02% or 0.0002
 ## Bright pink hair
 defName: `WVC_HairColor_ffb4dc_HEX` | geneClass: `Verse.Gene`
 
 Carriers of this gene have a particular hair color. With multiple hair color genes, one is randomly selected.
 
-Selection weight (Genepack chance): 0.0002
+Selection weight (Genepack chance): 0.02% or 0.0002
 ## Slate hair
 defName: `WVC_HairColor_Slate` | geneClass: `Verse.Gene`
 
 Carriers of this gene have a particular hair color. With multiple hair color genes, one is randomly selected.
 
-Selection weight (Genepack chance): 0.0002
+Selection weight (Genepack chance): 0.02% or 0.0002
 ## Limestone hair
 defName: `WVC_HairColor_Limestone` | geneClass: `Verse.Gene`
 
 Carriers of this gene have a particular hair color. With multiple hair color genes, one is randomly selected.
 
-Selection weight (Genepack chance): 0.0002
+Selection weight (Genepack chance): 0.02% or 0.0002
 ## Granite hair
 defName: `WVC_HairColor_Granite` | geneClass: `Verse.Gene`
 
 Carriers of this gene have a particular hair color. With multiple hair color genes, one is randomly selected.
 
-Selection weight (Genepack chance): 0.0002
+Selection weight (Genepack chance): 0.02% or 0.0002
 ## Sandstone hair
 defName: `WVC_HairColor_Sandstone` | geneClass: `Verse.Gene`
 
 Carriers of this gene have a particular hair color. With multiple hair color genes, one is randomly selected.
 
-Selection weight (Genepack chance): 0.0002
+Selection weight (Genepack chance): 0.02% or 0.0002
 ## Marble hair
 defName: `WVC_HairColor_Marble` | geneClass: `Verse.Gene`
 
 Carriers of this gene have a particular hair color. With multiple hair color genes, one is randomly selected.
 
-Selection weight (Genepack chance): 0.0002
+Selection weight (Genepack chance): 0.02% or 0.0002
 ## Coral hair
 defName: `WVC_HairColor_Coral` | geneClass: `Verse.Gene`
 
 Carriers of this gene have a particular hair color. With multiple hair color genes, one is randomly selected.
 
-Selection weight (Genepack chance): 0.0002
+Selection weight (Genepack chance): 0.02% or 0.0002
 ## Glacial hair
 defName: `WVC_HairColor_GlacialIce` | geneClass: `Verse.Gene`
 
 Carriers of this gene have a particular hair color. With multiple hair color genes, one is randomly selected.
 
-Selection weight (Genepack chance): 0.0002
+Selection weight (Genepack chance): 0.02% or 0.0002
 ## Sand hair
 defName: `WVC_HairColor_Sand` | geneClass: `Verse.Gene`
 
 Carriers of this gene have a particular hair color. With multiple hair color genes, one is randomly selected.
 
-Selection weight (Genepack chance): 0.0002
+Selection weight (Genepack chance): 0.02% or 0.0002
 ## Undead hair
 defName: `WVC_HairColor_Undead` | geneClass: `Verse.Gene`
 
 Carriers of this gene have a particular hair color. With multiple hair color genes, one is randomly selected.
 
-Selection weight (Genepack chance): 0.0002
+Selection weight (Genepack chance): 0.02% or 0.0002
 
 # Archite
 ## Death refusal
@@ -279,7 +279,7 @@ Carriers of this gene have archites capable of slowly generating seeds of nanosc
 Effects:
   - Every 6 days gives 1 death refusal attempt up to a maximum of 2.
 
-Selection weight (Genepack chance): 0.00022
+Selection weight (Genepack chance): 0.022% or 0.00022
 ## Invisibility
 defName: `WVC_Invisibility` | geneClass: `WVC_XenotypesAndGenes.Gene_Invisibility`
 
@@ -292,7 +292,7 @@ Effects:
   - In invisibility, the carrier gets tired and hungry very quickly.
   - Allows to toggle invisibility.
 
-Selection weight (Genepack chance): 0.00025
+Selection weight (Genepack chance): 0.025% or 0.00025
 ## Archite blood
 defName: `WVC_MechaPowerSource_Vanometric` | geneClass: `Verse.Gene`
 
@@ -302,7 +302,7 @@ Carriers of this gene have archites in their blood, which improve blood circulat
  - Metabolic efficiency: +5
  - Archite capsules: +2
 
-Selection weight (Genepack chance): 0.00075
+Selection weight (Genepack chance): 0.075% or 0.00075
 ## Mecha-network
 defName: `WVC_MechaAI_MechanitorNetwork` | geneClass: `Verse.Gene`
 
@@ -326,7 +326,7 @@ Effects:
   - Mech repair speed +50% (colony mechs >= 30)
   - Mech gestation speed +50% (colony mechs >= 30)
 
-Selection weight (Genepack chance): 0.00125
+Selection weight (Genepack chance): 0.125% or 0.00125
 ## Undead
 defName: `WVC_Undead` | geneClass: `WVC_XenotypesAndGenes.Gene_Undead`
 
@@ -342,7 +342,7 @@ Effects:
   - If the carrier's body has rotted at the time of resurrection, it will be resurrected as a shambler of the owner's faction.
   - Cooldown between resurrections will take 2-12 days.
 
-Selection weight (Genepack chance): 0.00032
+Selection weight (Genepack chance): 0.032% or 0.00032
 ## Never dead
 defName: `WVC_NeverDead` | geneClass: `WVC_XenotypesAndGenes.Gene_Undead`
 
@@ -357,7 +357,7 @@ Effects:
   - Cannot resurrect rotten bodies.
   - If the carrier's body has rotted at the time of resurrection, it will be resurrected as a shambler of the owner's faction.
 
-Selection weight (Genepack chance): 0.00032
+Selection weight (Genepack chance): 0.032% or 0.00032
 ## Destined dead
 defName: `WVC_Dustogenic_Reincarnation` | geneClass: `WVC_XenotypesAndGenes.Gene_Reincarnation`
 
@@ -374,7 +374,7 @@ Effects:
   - Descendant inherits xenotype, genes, backstory, skills, traits and apperance of the carrier.
   - Chrono age must be above 200 years.
 
-Selection weight (Genepack chance): 0.00032
+Selection weight (Genepack chance): 0.032% or 0.00032
 ## Fleet connected
 defName: `WVC_ArchiteFleetConnected` | geneClass: `Verse.Gene`
 
@@ -394,7 +394,7 @@ Effects:
   - Mech gestation speed +100%
   - Mech repair speed +100%
 
-Selection weight (Genepack chance): 0.00125
+Selection weight (Genepack chance): 0.125% or 0.00125
 ## Dead stomach
 defName: `WVC_DeadStomach` | geneClass: `WVC_XenotypesAndGenes.Gene_HungerlessStomach`
 
@@ -415,7 +415,7 @@ Immune to:
 Mood:
   - Removes: Ate low-class food: -8
 
-Selection weight (Genepack chance): 0.00025
+Selection weight (Genepack chance): 0.025% or 0.00025
 ## Total healing
 defName: `WVC_MechaHidden_ArchiteForge` | geneClass: `WVC_XenotypesAndGenes.Gene_RestoreMissingBodyParts`
 
@@ -427,7 +427,7 @@ Carriers of this gene have archites that regenerate lost limbs or heal scars.
 Effects:
   - Restores a missing body part or heals scars every 15-30 days.
 
-Selection weight (Genepack chance): 0.00125
+Selection weight (Genepack chance): 0.125% or 0.00125
 ## Repair skin
 defName: `WVC_RepairSkin` | geneClass: `WVC_XenotypesAndGenes.Gene_ArchiteSkin`
 
@@ -440,7 +440,7 @@ Effects:
   - Very slowly regenerates external wounds and scars
   - If there are no wounds or scars, repairs the clothes worn by the owner.
 
-Selection weight (Genepack chance): 0.00025
+Selection weight (Genepack chance): 0.025% or 0.00025
 ## Incrementer
 defName: `WVC_Incrementer` | geneClass: `Verse.Gene`
 
@@ -452,7 +452,7 @@ Carriers of this gene have archites that can instantly install any standard impl
 Gives ability:
   - Incrementer
 
-Selection weight (Genepack chance): 0.00025
+Selection weight (Genepack chance): 0.025% or 0.00025
 
 # Special abilities
 ## Mech longjump
@@ -472,7 +472,7 @@ Effects:
 Gives ability:
   - Longjump
 
-Selection weight (Genepack chance): 0.00125
+Selection weight (Genepack chance): 0.125% or 0.00125
 ## Mech smokepop
 defName: `WVC_SmokepopMech` | geneClass: `Verse.Gene`
 
@@ -493,7 +493,7 @@ Effects:
 Gives ability:
   - Smokepop
 
-Selection weight (Genepack chance): 0.00125
+Selection weight (Genepack chance): 0.125% or 0.00125
 ## Firefoam pop
 defName: `WVC_FirefoampopMech` | geneClass: `Verse.Gene`
 
@@ -514,7 +514,7 @@ Effects:
 Gives ability:
   - Firefoam pop
 
-Selection weight (Genepack chance): 0.00125
+Selection weight (Genepack chance): 0.125% or 0.00125
 ## Resurrect mech
 defName: `WVC_ResurrectionMech` | geneClass: `Verse.Gene`
 
@@ -532,7 +532,7 @@ Effects:
 Gives ability:
   - Resurrect mech
 
-Selection weight (Genepack chance): 0.00125
+Selection weight (Genepack chance): 0.125% or 0.00125
 ## Light mech summon
 defName: `WVC_MechSummon_Light` | geneClass: `WVC_XenotypesAndGenes.Gene_MechsSummon`
 
@@ -550,7 +550,7 @@ Effects:
   - After activating the ability, summons from 1 to 5 light class mechanoids.
   - Cooldown 15 days.
 
-Selection weight (Genepack chance): 0.00125
+Selection weight (Genepack chance): 0.125% or 0.00125
 ## Medium mech summon
 defName: `WVC_MechSummon_Medium` | geneClass: `WVC_XenotypesAndGenes.Gene_MechsSummon`
 
@@ -568,7 +568,7 @@ Effects:
   - After activating the ability, summons from 1 to 2 medium class mechanoids.
   - Cooldown 15 days.
 
-Selection weight (Genepack chance): 0.00125
+Selection weight (Genepack chance): 0.125% or 0.00125
 ## Heavy mech summon
 defName: `WVC_MechSummon_Heavy` | geneClass: `WVC_XenotypesAndGenes.Gene_MechsSummon`
 
@@ -587,7 +587,7 @@ Effects:
   - After activating the ability, summons 1 heavy class mechanoid.
   - Cooldown 15 days.
 
-Selection weight (Genepack chance): 0.00125
+Selection weight (Genepack chance): 0.125% or 0.00125
 ## Ultra mech summon
 defName: `WVC_MechSummon_UltraHeavy` | geneClass: `WVC_XenotypesAndGenes.Gene_MechsSummon`
 
@@ -606,7 +606,7 @@ Effects:
   - After activating the ability, summons 1 ultra heavy class mechanoid.
   - Cooldown 30 days.
 
-Selection weight (Genepack chance): 0.00125
+Selection weight (Genepack chance): 0.125% or 0.00125
 ## Mechlink
 defName: `WVC_ArchiteMechlink` | geneClass: `WVC_XenotypesAndGenes.Gene_Mechlink`
 
@@ -618,7 +618,7 @@ Carriers of this gene have a natural tendency to overseer mechanoid-like life fo
 Effects:
   - Carriers of this gene have a chance of forming a mechlink permanently.
 
-Selection weight (Genepack chance): 0.00125
+Selection weight (Genepack chance): 0.125% or 0.00125
 ## Natural mechlink
 defName: `WVC_NaturalMechlink` | geneClass: `WVC_XenotypesAndGenes.Gene_Mechlink`
 
@@ -633,7 +633,7 @@ Effects:
   - Mech control groups -1
   - Carriers of this gene have a chance of forming a mechlink permanently.
 
-Selection weight (Genepack chance): 0.003
+Selection weight (Genepack chance): 0.3% or 0.003
 ## Golem mechlink
 defName: `WVC_SwarmConnection_Golems` | geneClass: `WVC_XenotypesAndGenes.Gene_Golemlink`
 
@@ -654,7 +654,7 @@ Effects:
   - If there are no chunks, it summons golems instead. Summoned golems are limited to simple types.
   - A overseer can reproduce with the help of medicoroid golem.
 
-Selection weight (Genepack chance): 0.002
+Selection weight (Genepack chance): 0.2% or 0.002
 ## Natural psylink
 defName: `WVC_NaturalPsylink` | geneClass: `WVC_XenotypesAndGenes.Gene_SimplePsylink`
 
@@ -666,7 +666,7 @@ Carriers of this gene have a natural tendency towards psychic abilities.
 Effects:
   - Carriers of this gene have a chance of forming a psylink permanently.
 
-Selection weight (Genepack chance): 0.003
+Selection weight (Genepack chance): 0.3% or 0.003
 ## Archite psylink
 defName: `WVC_ArchitePsylink` | geneClass: `WVC_XenotypesAndGenes.Gene_Psylink`
 
@@ -681,7 +681,7 @@ Effects:
   - Carriers of this gene have a chance of forming a psylink permanently.
   - Psyfocus is passively replenished relative to the psylink's level.
 
-Selection weight (Genepack chance): 0.00125
+Selection weight (Genepack chance): 0.125% or 0.00125
 ## Frenzy heart
 defName: `WVC_GeneFrenzy` | geneClass: `Verse.Gene`
 
@@ -693,7 +693,7 @@ Carriers of this gene can, at will, saturate the bloodstream with adrenaline, al
 Gives ability:
   - Frenzy
 
-Selection weight (Genepack chance): 0.0022
+Selection weight (Genepack chance): 0.22% or 0.0022
 ## Sharp feathers
 defName: `WVC_Dustogenic_FeatherBlades` | geneClass: `Verse.Gene`
 
@@ -708,7 +708,7 @@ Carriers of this gene have sharp feathers with which they can throw them at a di
 Gives ability:
   - Hardened feathers
 
-Selection weight (Genepack chance): 0.0009
+Selection weight (Genepack chance): 0.09% or 0.0009
 
 # Hemogen
 ## Hemofeeder
@@ -725,7 +725,7 @@ Carriers of this gene have small retractable fangs and an organ on the roof of t
 Gives ability:
   - Hemofeed
 
-Selection weight (Genepack chance): 0.0007
+Selection weight (Genepack chance): 0.07% or 0.0007
 ## Corpsefeeder
 defName: `WVC_Corpsefeeder` | geneClass: `Verse.Gene`
 
@@ -740,7 +740,7 @@ Carriers of this gene have small retractable fangs and an organ on the roof of t
 Gives ability:
   - Corpsefeed
 
-Selection weight (Genepack chance): 0.0007
+Selection weight (Genepack chance): 0.07% or 0.0007
 ## Animalfeeder
 defName: `WVC_Animalfeeder` | geneClass: `WVC_XenotypesAndGenes.Gene_Animalfeeder`
 
@@ -758,7 +758,7 @@ Effects:
 Gives ability:
   - Animalfeed
 
-Selection weight (Genepack chance): 0.0007
+Selection weight (Genepack chance): 0.07% or 0.0007
 ## Infected fangs
 defName: `WVC_ImplanterFangs_NonRemove` | geneClass: `WVC_XenotypesAndGenes.Gene_ImplanterFang_NonRemove`
 
@@ -780,7 +780,7 @@ Effects:
 Immune to:
   - Implanter fangs mark
 
-Selection weight (Genepack chance): 0.0007
+Selection weight (Genepack chance): 0.07% or 0.0007
 ## Blood psylink
 defName: `WVC_HemogenPsylink` | geneClass: `WVC_XenotypesAndGenes.Gene_HemogenDrain_Psylink`
 
@@ -799,7 +799,7 @@ Effects:
   - Bloodfeeding replenishes psyfocus.
   - Hemogen: -10 per day.
 
-Selection weight (Genepack chance): 0.0007
+Selection weight (Genepack chance): 0.07% or 0.0007
 ## Hemogen gain
 defName: `WVC_HemogenGain` | geneClass: `WVC_XenotypesAndGenes.Gene_HemogenOffset`
 
@@ -814,7 +814,7 @@ Carriers gain an 12 hemogen per day from biological recovery.
 Effects:
   - Hemogen: +12 per day.
 
-Selection weight (Genepack chance): 0.0007
+Selection weight (Genepack chance): 0.07% or 0.0007
 ## Deathrest immunization
 defName: `WVC_Deathrest_Immunization` | geneClass: `WVC_XenotypesAndGenes.Gene_Deathrest_Immunization`
 
@@ -829,7 +829,7 @@ Carriers of this gene quickly develop immunity while in deathrest.
 Effects:
   - Deathrest immunization: 100 sv/day
 
-Selection weight (Genepack chance): 0.0007
+Selection weight (Genepack chance): 0.07% or 0.0007
 ## Deathrest healing
 defName: `WVC_Deathrest_Healing` | geneClass: `WVC_XenotypesAndGenes.Gene_Deathrest_Healing`
 
@@ -845,7 +845,7 @@ Carriers of this gene, while in deathrest, regenerate wounds and regrow lost lim
 Effects:
   - Deathrest healing: 100 hp/day
 
-Selection weight (Genepack chance): 0.0007
+Selection weight (Genepack chance): 0.07% or 0.0007
 ## Deathrest faster safely
 defName: `WVC_Deathrest_FastRest` | geneClass: `WVC_XenotypesAndGenes.Gene_Deathrest_FastRest`
 
@@ -861,7 +861,7 @@ Effects:
   - Speeds up safe wake-up during deathrest.
   - Slows down the accumulation of bonuses from deathrest buildings.
 
-Selection weight (Genepack chance): 0.0007
+Selection weight (Genepack chance): 0.07% or 0.0007
 ## Deathrest hemogen gain
 defName: `WVC_Deathrest_HemogenGain` | geneClass: `WVC_XenotypesAndGenes.Gene_Deathrest_HemogenGain`
 
@@ -877,7 +877,7 @@ Effects:
   - Deathrest hemogen gain: 10 per day.
   - Does not stack with standard hemogen gain\loss.
 
-Selection weight (Genepack chance): 0.0007
+Selection weight (Genepack chance): 0.07% or 0.0007
 ## Mechfeeder
 defName: `WVC_Mechfeeder` | geneClass: `Verse.Gene`
 
@@ -892,7 +892,7 @@ Carriers of this gene have small retractable fangs and an organ on the roof of t
 Gives ability:
   - Mechfeed
 
-Selection weight (Genepack chance): 0.0007
+Selection weight (Genepack chance): 0.07% or 0.0007
 ## Psyfeeder
 defName: `WVC_Psyfeeder` | geneClass: `WVC_XenotypesAndGenes.Gene_Psyfeeder`
 
@@ -910,7 +910,7 @@ Effects:
   - The target can only be a non-hemogenic colony pawn without blood loss and with psychic sensitivity.
   - The effect is triggered automatically if the carrier lacks hemogen and if hemogen auto ingestion disabled.
 
-Selection weight (Genepack chance): 0.0007
+Selection weight (Genepack chance): 0.07% or 0.0007
 ## Eternal hunger
 defName: `WVC_EternalHunger` | geneClass: `WVC_XenotypesAndGenes.Gene_EternalHunger`
 
@@ -937,7 +937,7 @@ Mood:
   - Removes: Ate raw food: -7
   - Removes: Ate low-class food: -8
 
-Selection weight (Genepack chance): 0.0007
+Selection weight (Genepack chance): 0.07% or 0.0007
 ## Bloodeater
 defName: `WVC_Bloodeater` | geneClass: `WVC_XenotypesAndGenes.Gene_Bloodeater`
 
@@ -960,7 +960,7 @@ Effects:
 Mood:
   - Removes: Ate low-class food: -8
 
-Selection weight (Genepack chance): 0.0007
+Selection weight (Genepack chance): 0.07% or 0.0007
 ## Bloodcells
 defName: `WVC_Bloodcells` | geneClass: `WVC_XenotypesAndGenes.Gene_Bloodcells`
 
@@ -976,7 +976,7 @@ Effects:
   - Using the bloodfeed ability also replenishes resurgent cells.
   - Hemogen: -8 per day.
 
-Selection weight (Genepack chance): 0.0007
+Selection weight (Genepack chance): 0.07% or 0.0007
 ## Hemogenic metabolism
 defName: `WVC_HemogenicMetabolism` | geneClass: `WVC_XenotypesAndGenes.Gene_HemogenicMetabolism`
 
@@ -993,7 +993,7 @@ Effects:
   - The effect of the gene can be switched at any time.
   - Hemogen: -100 per day.
 
-Selection weight (Genepack chance): 0.0007
+Selection weight (Genepack chance): 0.07% or 0.0007
 ## Hemogenic scarless
 defName: `WVC_HemogenScarless` | geneClass: `WVC_XenotypesAndGenes.Gene_HemogenScarless`
 
@@ -1010,7 +1010,7 @@ Effects:
   - Hemogen is only consumed when the effect is triggered.
   - Hemogen: -8 per day.
 
-Selection weight (Genepack chance): 0.0007
+Selection weight (Genepack chance): 0.07% or 0.0007
 ## Implanter fangs
 defName: `WVC_ImplanterFangs` | geneClass: `WVC_XenotypesAndGenes.Gene_ImplanterFang`
 
@@ -1031,7 +1031,7 @@ Effects:
 Immune to:
   - Implanter fangs mark
 
-Selection weight (Genepack chance): 0.0007
+Selection weight (Genepack chance): 0.07% or 0.0007
 ## Implanter fang
 defName: `WVC_ImplanterFang` | geneClass: `WVC_XenotypesAndGenes.Gene_ImplanterFang`
 
@@ -1051,7 +1051,7 @@ Effects:
 Immune to:
   - Implanter fangs mark
 
-Selection weight (Genepack chance): 0.0007
+Selection weight (Genepack chance): 0.07% or 0.0007
 ## Blood harvester
 defName: `WVC_BloodHarvester` | geneClass: `WVC_XenotypesAndGenes.Gene_BloodHarvester`
 
@@ -1067,7 +1067,7 @@ Effects:
   - All psi-sensitive non-hemogene pawns that are on the same map as the carrier spawns 1 hemogen pack every 3-5 days, but they lose blood.
   - The effect is triggered automatically if hemogen auto ingestion enabled.
 
-Selection weight (Genepack chance): 0.0007
+Selection weight (Genepack chance): 0.07% or 0.0007
 ## Bloody growths
 defName: `WVC_BloodyGrowths` | geneClass: `WVC_XenotypesAndGenes.Gene_BloodyGrowths`
 
@@ -1085,7 +1085,7 @@ Effects:
   - Hemogen levels are checked once a day.
   - Hemogen: -2 per day.
 
-Selection weight (Genepack chance): 0.0007
+Selection weight (Genepack chance): 0.07% or 0.0007
 ## Hemogen wound healing
 defName: `WVC_WoundHealing_Hemogen` | geneClass: `WVC_XenotypesAndGenes.Gene_HemogenRegeneration`
 
@@ -1102,7 +1102,7 @@ Effects:
   - Regen rate depends on the hemogen level.
   - Each regeneration tick consumes 1 hemogen.
 
-Selection weight (Genepack chance): 0.0022
+Selection weight (Genepack chance): 0.22% or 0.0022
 ## Void hunger
 defName: `WVC_VoidHunger` | geneClass: `WVC_XenotypesAndGenes.Gene_VoidHunger`
 
@@ -1126,7 +1126,7 @@ Effects:
 Gives ability:
   - Void hunger
 
-Selection weight (Genepack chance): 0.0007
+Selection weight (Genepack chance): 0.07% or 0.0007
 
 # Health
 ## Archite mute
@@ -1140,7 +1140,7 @@ Carriers of this gene cannot talk, but have increased metabolic efficiency.
 Effects:
   - Talking Max: 0%
 
-Selection weight (Genepack chance): 0.00125
+Selection weight (Genepack chance): 0.125% or 0.00125
 ## Speech inability
 defName: `WVC_AgeDebuff_Social` | geneClass: `Verse.Gene`
 
@@ -1152,7 +1152,7 @@ Carriers of this gene are completely and irreversibly mute.
 Effects:
   - Talking Max: 0%
 
-Selection weight (Genepack chance): 0.0002
+Selection weight (Genepack chance): 0.02% or 0.0002
 ## Archite-clotting
 defName: `WVC_MecaBodyParts_Heart` | geneClass: `WVC_XenotypesAndGenes.Gene_ClottingWithHediff`
 
@@ -1168,7 +1168,7 @@ Effects:
 Immune to:
   - Infection
 
-Selection weight (Genepack chance): 0.00125
+Selection weight (Genepack chance): 0.125% or 0.00125
 ## Perfect immunity
 defName: `WVC_NaturalImmunity_PerfectImmunity` | geneClass: `Verse.Gene`
 
@@ -1189,7 +1189,7 @@ Immune to:
   - Organ decay
   - Implanter fangs mark
 
-Selection weight (Genepack chance): 0.0022
+Selection weight (Genepack chance): 0.22% or 0.0022
 ## Non-senescent
 defName: `WVC_NaturalDisease_DiseaseFree` | geneClass: `Verse.Gene`
 
@@ -1209,7 +1209,7 @@ Immune to:
   - Asthma
   - Artery blockage
 
-Selection weight (Genepack chance): 0.0022
+Selection weight (Genepack chance): 0.22% or 0.0022
 ## Genetic stability
 defName: `WVC_GeneticStability` | geneClass: `WVC_XenotypesAndGenes.Gene_GeneticStability`
 
@@ -1221,7 +1221,7 @@ Carriers of this gene have a remarkably stable genetic code.
 Effects:
   - Occasionally removes the xenogerm replication effects from the carrier.
 
-Selection weight (Genepack chance): 0.00012
+Selection weight (Genepack chance): 0.012% or 0.00012
 ## No wound healing
 defName: `WVC_WoundHealing_NoHealing` | geneClass: `Verse.Gene`
 
@@ -1233,7 +1233,7 @@ Carriers of this gene can die from any injury, as their wounds do not heal.
 Effects:
   - Injury healing factor x1%
 
-Selection weight (Genepack chance): 0.0022
+Selection weight (Genepack chance): 0.22% or 0.0022
 ## Superslow wound healing
 defName: `WVC_WoundHealing_SuperSlowHealing` | geneClass: `Verse.Gene`
 
@@ -1245,7 +1245,7 @@ Carriers of this gene heal from wounds five times slower as normal.
 Effects:
   - Injury healing factor x20%
 
-Selection weight (Genepack chance): 0.0022
+Selection weight (Genepack chance): 0.22% or 0.0022
 ## Extremefast wound healing
 defName: `WVC_WoundHealing_ExtremeFast` | geneClass: `Verse.Gene`
 
@@ -1257,7 +1257,7 @@ Carriers of this gene heal from wounds six times as fast as normal.
 Effects:
   - Injury healing factor x600%
 
-Selection weight (Genepack chance): 0.0022
+Selection weight (Genepack chance): 0.22% or 0.0022
 ## Unrealfast wound healing
 defName: `WVC_WoundHealing_UnrealFast` | geneClass: `WVC_XenotypesAndGenes.Gene_UnrealFastHealing`
 
@@ -1270,7 +1270,7 @@ Effects:
   - Injury healing factor x800%
   - Regenerates limbs, organs and wounds.
 
-Selection weight (Genepack chance): 0.0022
+Selection weight (Genepack chance): 0.22% or 0.0022
 ## No immunity
 defName: `WVC_Immunity_Non` | geneClass: `Verse.Gene`
 
@@ -1282,7 +1282,7 @@ Carriers of this gene have no immunity at all.
 Effects:
   - Immunity gain speed x1%
 
-Selection weight (Genepack chance): 0.0022
+Selection weight (Genepack chance): 0.22% or 0.0022
 ## Natural ageless
 defName: `WVC_NaturalAgeless` | geneClass: `WVC_XenotypesAndGenes.Gene_Ageless`
 
@@ -1298,7 +1298,7 @@ Aging factors:
   - 13 years: x100%
   - 18 years: x0%
 
-Selection weight (Genepack chance): 0.0022
+Selection weight (Genepack chance): 0.22% or 0.0022
 ## Fast growing
 defName: `WVC_NaturalFastGrowing` | geneClass: `Verse.Gene`
 
@@ -1312,7 +1312,7 @@ Aging factors:
   - 13 years: x400%
   - 13 years: x100%
 
-Selection weight (Genepack chance): 0.0022
+Selection weight (Genepack chance): 0.22% or 0.0022
 ## Fast aging
 defName: `WVC_NaturalFastAging` | geneClass: `Verse.Gene`
 
@@ -1324,7 +1324,7 @@ Carriers of this gene age faster.
 Aging factors:
   - 0 years: x200%
 
-Selection weight (Genepack chance): 0.0022
+Selection weight (Genepack chance): 0.22% or 0.0022
 ## Slow aging
 defName: `WVC_NaturalSlowAging` | geneClass: `Verse.Gene`
 
@@ -1336,7 +1336,7 @@ Carriers of this gene age more slowly.
 Aging factors:
   - 0 years: x50%
 
-Selection weight (Genepack chance): 0.0022
+Selection weight (Genepack chance): 0.22% or 0.0022
 ## Very slow aging
 defName: `WVC_ForeverYoung` | geneClass: `Verse.Gene`
 
@@ -1348,7 +1348,7 @@ Carriers of this gene mature very slowly, which is why they remain young for a v
 Aging factors:
   - 0 years: x20%
 
-Selection weight (Genepack chance): 0.0022
+Selection weight (Genepack chance): 0.22% or 0.0022
 ## Blindness
 defName: `WVC_NaturalBlindness` | geneClass: `Verse.Gene`
 
@@ -1361,7 +1361,7 @@ Effects:
   - Psychic sensitivity +20%
   - Sight Max: 0%
 
-Selection weight (Genepack chance): 0.0022
+Selection weight (Genepack chance): 0.22% or 0.0022
 ## Feathered ageless
 defName: `WVC_Dustogenic_Ageless` | geneClass: `WVC_XenotypesAndGenes.Gene_FeatheredAgeless`
 
@@ -1383,7 +1383,7 @@ Aging factors:
   - 13 years: x100%
   - 18 years: x0%
 
-Selection weight (Genepack chance): 0.0012
+Selection weight (Genepack chance): 0.12% or 0.0012
 ## Downed clotting
 defName: `WVC_Dustogenic_Clotting` | geneClass: `WVC_XenotypesAndGenes.Gene_DownedClotting`
 
@@ -1395,7 +1395,7 @@ Effects:
   - If a pawn is downed/sleep, its wounds will be automatically treated.
   - Quality varies from 20% to 100%.
 
-Selection weight (Genepack chance): 0.0012
+Selection weight (Genepack chance): 0.12% or 0.0012
 ## Bleed stopper
 defName: `WVC_BleedStopper` | geneClass: `WVC_XenotypesAndGenes.Gene_BleedStopper`
 
@@ -1407,7 +1407,7 @@ Carriers of this gene recover very quickly from bleeding wounds. Wounds from cut
 Effects:
   - All bleeding wounds stop bleeding quite quickly, as if they had existed for 15 days.
 
-Selection weight (Genepack chance): 0.0022
+Selection weight (Genepack chance): 0.22% or 0.0022
 
 # Psychics
 ## Telepath
@@ -1423,7 +1423,7 @@ Carriers of this gene can communicate with others over a distance through psychi
 Effects:
   - Carrier can enter into social interaction with any psi-sensitive pawn on the map, at any distance.
 
-Selection weight (Genepack chance): 0.0012
+Selection weight (Genepack chance): 0.12% or 0.0012
 ## Telepath
 defName: `WVC_ArchiteTelepathy` | geneClass: `WVC_XenotypesAndGenes.Gene_Telepathy`
 
@@ -1437,7 +1437,7 @@ Carriers of this gene can communicate with others over a distance through psychi
 Effects:
   - Carrier can enter into social interaction with any psi-sensitive pawn on the map, at any distance.
 
-Selection weight (Genepack chance): 0.0012
+Selection weight (Genepack chance): 0.12% or 0.0012
 ## Enchanced bandwidth
 defName: `WVC_MechBandwidth_Enchanced` | geneClass: `Verse.Gene`
 
@@ -1450,7 +1450,7 @@ Effects:
   - Mech bandwidth +4.0
   - Mech control groups +1
 
-Selection weight (Genepack chance): 0.003
+Selection weight (Genepack chance): 0.3% or 0.003
 ## Extreme bandwidth
 defName: `WVC_MechBandwidth_Extreme` | geneClass: `Verse.Gene`
 
@@ -1463,7 +1463,7 @@ Effects:
   - Mech bandwidth +8.0
   - Mech control groups +2
 
-Selection weight (Genepack chance): 0.003
+Selection weight (Genepack chance): 0.3% or 0.003
 ## Enchanced golem-sensitive
 defName: `WVC_GolemSensetivity_Enchanced` | geneClass: `Verse.Gene`
 
@@ -1475,7 +1475,7 @@ Carriers of this gene control golems better.
 Effects:
   - Golembond +8.0
 
-Selection weight (Genepack chance): 0.003
+Selection weight (Genepack chance): 0.3% or 0.003
 ## Extreme golem-sensitive
 defName: `WVC_GolemSensetivity_Extreme` | geneClass: `Verse.Gene`
 
@@ -1487,7 +1487,7 @@ Carriers of this gene control golems much better.
 Effects:
   - Golembond +16.0
 
-Selection weight (Genepack chance): 0.003
+Selection weight (Genepack chance): 0.3% or 0.003
 ## Low mecha-sensitive
 defName: `WVC_MechSensetivity_Low` | geneClass: `Verse.Gene`
 
@@ -1499,7 +1499,7 @@ Carriers of this gene control mechanoids are much worse.
 Effects:
   - Mech work speed offset -25%
 
-Selection weight (Genepack chance): 0.003
+Selection weight (Genepack chance): 0.3% or 0.003
 ## Enchanced mecha-sensitive
 defName: `WVC_MechSensetivity_Enchanced` | geneClass: `Verse.Gene`
 
@@ -1511,7 +1511,7 @@ Carriers of this gene control mechanoids better.
 Effects:
   - Mech work speed offset +25%
 
-Selection weight (Genepack chance): 0.003
+Selection weight (Genepack chance): 0.3% or 0.003
 ## Extreme mecha-sensitive
 defName: `WVC_MechSensetivity_Extreme` | geneClass: `Verse.Gene`
 
@@ -1523,7 +1523,7 @@ Carriers of this gene control mechanoids much better.
 Effects:
   - Mech work speed offset +50%
 
-Selection weight (Genepack chance): 0.003
+Selection weight (Genepack chance): 0.3% or 0.003
 ## Psychic UV sensitivity
 defName: `WVC_UVSensitivity_Psychic` | geneClass: `Verse.Gene`
 
@@ -1535,7 +1535,7 @@ Carriers of this gene have increased psi sensitivity when they are in sunlight.
 Effects:
   - Psychic sensitivity +50% (in sunlight)
 
-Selection weight (Genepack chance): 0.003
+Selection weight (Genepack chance): 0.3% or 0.003
 ## Psychic dark sensitivity
 defName: `WVC_NoUVSensitivity_Psychic` | geneClass: `Verse.Gene`
 
@@ -1547,7 +1547,7 @@ Carriers of this gene have increased psi sensitivity when they are out of sunlig
 Effects:
   - Psychic sensitivity +50% (no sunlight)
 
-Selection weight (Genepack chance): 0.003
+Selection weight (Genepack chance): 0.3% or 0.003
 ## UV psychically dull
 defName: `WVC_DebuffUV_StrongPsychicSensitivity` | geneClass: `Verse.Gene`
 
@@ -1559,7 +1559,7 @@ Carriers of this gene partially lose psi-sensitivity when exposed to the sun.
 Effects:
   - Psychic sensitivity x50% (in sunlight)
 
-Selection weight (Genepack chance): 0.003
+Selection weight (Genepack chance): 0.3% or 0.003
 ## UV psychically deaf
 defName: `WVC_DebuffUV_ExtremePsychicSensitivity` | geneClass: `Verse.Gene`
 
@@ -1571,7 +1571,7 @@ Carriers of this gene lose psi-sensitivity when exposed to the sun.
 Effects:
   - Psychic sensitivity x0% (in sunlight)
 
-Selection weight (Genepack chance): 0.003
+Selection weight (Genepack chance): 0.3% or 0.003
 ## UV psy-dependency dull
 defName: `WVC_DebuffNoUV_StrongPsychicSensitivity` | geneClass: `Verse.Gene`
 
@@ -1583,7 +1583,7 @@ Carriers of this gene partially lose psi-sensitivity when not under the sun.
 Effects:
   - Psychic sensitivity x50% (no sunlight)
 
-Selection weight (Genepack chance): 0.003
+Selection weight (Genepack chance): 0.3% or 0.003
 ## UV psy-dependency deaf
 defName: `WVC_DebuffNoUV_ExtremePsychicSensitivity` | geneClass: `Verse.Gene`
 
@@ -1595,7 +1595,7 @@ Carriers of this gene lose psi-sensitivity when not under the sun.
 Effects:
   - Psychic sensitivity x0% (no sunlight)
 
-Selection weight (Genepack chance): 0.003
+Selection weight (Genepack chance): 0.3% or 0.003
 ## Psychically deaf
 defName: `WVC_PsychicAbility_Deaf` | geneClass: `Verse.Gene`
 
@@ -1607,7 +1607,7 @@ Carriers of this gene are deaf to all psychic energy and influence outside their
 Effects:
   - Psychic sensitivity x0%
 
-Selection weight (Genepack chance): 0.0025
+Selection weight (Genepack chance): 0.25% or 0.0025
 ## Psychically dull
 defName: `WVC_PsychicAbility_Dull` | geneClass: `Verse.Gene`
 
@@ -1619,7 +1619,7 @@ Carriers of this gene are less psychically-sensitive than others.
 Effects:
   - Psychic sensitivity x50%
 
-Selection weight (Genepack chance): 0.0025
+Selection weight (Genepack chance): 0.25% or 0.0025
 ## Archite psy-sensitive
 defName: `WVC_PsychicAbility_Archite` | geneClass: `Verse.Gene`
 
@@ -1640,7 +1640,7 @@ Effects:
 Mood:
   - Removes: Psychic soothe: +16
 
-Selection weight (Genepack chance): 0.0025
+Selection weight (Genepack chance): 0.25% or 0.0025
 ## Levitation
 defName: `WVC_Wings_Levitation` | geneClass: `WVC_XenotypesAndGenes.Gene_Wings`
 
@@ -1658,7 +1658,7 @@ Effects:
   - Move speed +0.40
   - Allows to toggle terrain ignore.
 
-Selection weight (Genepack chance): 0.0012
+Selection weight (Genepack chance): 0.12% or 0.0012
 ## Psychically almost deaf
 defName: `WVC_PsychicAbility_AlmostDeaf` | geneClass: `Verse.Gene`
 
@@ -1670,13 +1670,13 @@ Carriers of this gene are almost deaf to all psychic energy and influence outsid
 Effects:
   - Psychic sensitivity x10%
 
-Selection weight (Genepack chance): 0.0025
+Selection weight (Genepack chance): 0.25% or 0.0025
 ## Psychically human
 defName: `WVC_PsychicAbility_Baseliner` | geneClass: `Verse.Gene`
 
 Carriers of this gene are baseline psychically-sensitive.
 
-Selection weight (Genepack chance): 0.0012
+Selection weight (Genepack chance): 0.12% or 0.0012
 
 # Beauty
 ## Perfect shape
@@ -1697,7 +1697,7 @@ Effects:
   - Beauty +2.0 (clothed)
   - Beauty +4.0 (unclothed)
 
-Selection weight (Genepack chance): 0.00125
+Selection weight (Genepack chance): 0.125% or 0.00125
 ## Sunlight beauty
 defName: `WVC_SunlightBeauty_Sun` | geneClass: `Verse.Gene`
 
@@ -1709,7 +1709,7 @@ Effects:
   - Beauty +2.0 (in sunlight)
   - Beauty -2.0 (no sunlight)
 
-Selection weight (Genepack chance): 0.0009
+Selection weight (Genepack chance): 0.09% or 0.0009
 ## Moonlight beauty
 defName: `WVC_SunlightBeauty_Moon` | geneClass: `Verse.Gene`
 
@@ -1721,7 +1721,7 @@ Effects:
   - Beauty -2.0 (in sunlight)
   - Beauty +2.0 (no sunlight)
 
-Selection weight (Genepack chance): 0.0009
+Selection weight (Genepack chance): 0.09% or 0.0009
 ## Demon beauty
 defName: `WVC_DemonBeauty` | geneClass: `WVC_XenotypesAndGenes.Gene_DemonBeauty`
 
@@ -1738,7 +1738,7 @@ Effects:
   - All psychic sensitivity pawns without this gene get -40 opinion towards gene carrier.
   - All psychic sensitivity pawns with same xenotype get +40 opinion towards gene carrier.
 
-Selection weight (Genepack chance): 0.0011
+Selection weight (Genepack chance): 0.11% or 0.0011
 ## Angel beauty
 defName: `WVC_AngelBeauty` | geneClass: `WVC_XenotypesAndGenes.Gene_Opinion`
 
@@ -1755,7 +1755,7 @@ Effects:
   - Only affects colony pawns and prisoners.
   - All psychic sensitivity pawns get +40 opinion towards gene carrier.
 
-Selection weight (Genepack chance): 0.0011
+Selection weight (Genepack chance): 0.11% or 0.0011
 ## Bloodfeeder beauty
 defName: `WVC_BloodfeederBeauty` | geneClass: `WVC_XenotypesAndGenes.Gene_BloodfeederBeauty`
 
@@ -1771,7 +1771,7 @@ Effects:
   - Maximum stack per target is 4
   - The effect lasts 5 days.
 
-Selection weight (Genepack chance): 0.0007
+Selection weight (Genepack chance): 0.07% or 0.0007
 ## Metal beauty
 defName: `WVC_MechaAI_SoftwareMoving` | geneClass: `Verse.Gene`
 
@@ -1784,7 +1784,7 @@ Effects:
   - Disables need: Beauty
   - Non-metal beauty romance chance x0%
 
-Selection weight (Genepack chance): 0.0009
+Selection weight (Genepack chance): 0.09% or 0.0009
 ## Artificial beauty
 defName: `WVC_Dustogenic_AngelBeauty` | geneClass: `WVC_XenotypesAndGenes.Gene_ArtificialBeauty`
 
@@ -1798,7 +1798,7 @@ Effects:
   - Beauty +4.0
   - Adds an additional +40 opinion without taking into account beauty.
 
-Selection weight (Genepack chance): 0.0009
+Selection weight (Genepack chance): 0.09% or 0.0009
 
 # Movement
 ## Extreme slow runner
@@ -1812,7 +1812,7 @@ Carriers of this gene move more very slowly than normal.
 Effects:
   - Move speed -0.80
 
-Selection weight (Genepack chance): 0.0025
+Selection weight (Genepack chance): 0.25% or 0.0025
 
 # Mood
 ## Emotionless
@@ -1844,13 +1844,13 @@ Effects:
   - Bond chance factor x0%
   - Social impact x10%
 
-Selection weight (Genepack chance): 0.003
+Selection weight (Genepack chance): 0.3% or 0.003
 ## Human mood
 defName: `WVC_EmotionReset` | geneClass: `Verse.Gene`
 
 Carriers of this gene have the baseliner mood.
 
-Selection weight (Genepack chance): 0.0025
+Selection weight (Genepack chance): 0.25% or 0.0025
 ## Unshakable
 defName: `WVC_EmotionlessUnshakable` | geneClass: `Verse.Gene`
 
@@ -1863,7 +1863,7 @@ Carriers of this gene very rare experience nervous breakdowns.
 Effects:
   - Mental break threshold x50%
 
-Selection weight (Genepack chance): 0.00105
+Selection weight (Genepack chance): 0.105% or 0.00105
 
 # Temperature
 ## Cold super-weakness
@@ -1877,7 +1877,7 @@ Carriers of this gene are significantly less comfortable in cold temperatures.
 Effects:
   - Min comfortable temperature +20.0C
 
-Selection weight (Genepack chance): 0.00125
+Selection weight (Genepack chance): 0.125% or 0.00125
 ## Cold archite-tolerant
 defName: `WVC_MinTemp_ArchiteDecrease` | geneClass: `Verse.Gene`
 
@@ -1889,7 +1889,7 @@ Carriers of this gene are much more comfortable in very cold temperatures.
 Effects:
   - Min comfortable temperature -999.0C
 
-Selection weight (Genepack chance): 0.00125
+Selection weight (Genepack chance): 0.125% or 0.00125
 ## Heat archite-tolerant
 defName: `WVC_MaxTemp_ArchiteIncrease` | geneClass: `Verse.Gene`
 
@@ -1901,7 +1901,7 @@ Carriers of this gene are more comfortable in very hot temperatures.
 Effects:
   - Max comfortable temperature +999.0C
 
-Selection weight (Genepack chance): 0.00125
+Selection weight (Genepack chance): 0.125% or 0.00125
 ## Temperature archite-tolerant
 defName: `WVC_MinMaxTemp_Archite` | geneClass: `Verse.Gene`
 
@@ -1915,7 +1915,7 @@ Effects:
   - Max comfortable temperature +999.0C
   - Min comfortable temperature -999.0C
 
-Selection weight (Genepack chance): 0.00125
+Selection weight (Genepack chance): 0.125% or 0.00125
 ## Temperature super-tolerant
 defName: `WVC_MinMaxTemp_Natural` | geneClass: `Verse.Gene`
 
@@ -1928,7 +1928,7 @@ Effects:
   - Max comfortable temperature +222.0C
   - Min comfortable temperature -222.0C
 
-Selection weight (Genepack chance): 0.00125
+Selection weight (Genepack chance): 0.125% or 0.00125
 
 # Resistance and sensitivity
 ## Super-tox immunity
@@ -1950,7 +1950,7 @@ Mood:
   - Removes: Toxic fallout: -5
   - Removes: Acidic smog: -5
 
-Selection weight (Genepack chance): 0.0015
+Selection weight (Genepack chance): 0.15% or 0.0015
 ## Archite-tox immunity
 defName: `WVC_ToxResist_Archite` | geneClass: `Verse.Gene`
 
@@ -1970,7 +1970,7 @@ Mood:
   - Removes: Toxic fallout: -5
   - Removes: Acidic smog: -5
 
-Selection weight (Genepack chance): 0.0015
+Selection weight (Genepack chance): 0.15% or 0.0015
 ## Deadly UV sensitivity
 defName: `WVC_UVSensitivity_Deadly` | geneClass: `WVC_XenotypesAndGenes.Gene_DeadlyUVSensitivity`
 
@@ -1987,7 +1987,7 @@ Effects:
 Mood:
   - Removes: Want {TITLE_label}-specific apparel: -4
 
-Selection weight (Genepack chance): 0.0017
+Selection weight (Genepack chance): 0.17% or 0.0017
 ## Unpleasant UV sensitivity
 defName: `WVC_DebuffUV_StrongInjuryHealing` | geneClass: `Verse.Gene`
 
@@ -2000,7 +2000,7 @@ Effects:
   - Move speed x80% (in sunlight)
   - Melee cooldown +150% (in sunlight)
 
-Selection weight (Genepack chance): 0.0017
+Selection weight (Genepack chance): 0.17% or 0.0017
 ## Noctol light sensitivity
 defName: `WVC_DebuffUV_ExtremeInjuryHealing` | geneClass: `Verse.Gene`
 
@@ -2013,13 +2013,13 @@ Effects:
   - Move speed x50% (in light)
   - Melee cooldown +200% (in light)
 
-Selection weight (Genepack chance): 0.0017
+Selection weight (Genepack chance): 0.17% or 0.0017
 ## Human UV sensitivity
 defName: `WVC_UVSensitivity_Baseliner` | geneClass: `Verse.Gene`
 
 Carriers of this gene have baseliner UV sensitivity.
 
-Selection weight (Genepack chance): 0.0012
+Selection weight (Genepack chance): 0.12% or 0.0012
 
 # Violence
 ## Striking power
@@ -2032,7 +2032,7 @@ Carriers of this gene have archites that have formed special neural connections 
 Effects:
   - Melee damage factor +50%
 
-Selection weight (Genepack chance): 0.00125
+Selection weight (Genepack chance): 0.125% or 0.00125
 ## Combat mode
 defName: `WVC_MecaUpgrades_CombatMode` | geneClass: `Verse.Gene`
 
@@ -2047,7 +2047,7 @@ Effects:
   - Armor - Heat +50.0% (drafted)
   - Move speed -2.50 (drafted)
 
-Selection weight (Genepack chance): 0.00125
+Selection weight (Genepack chance): 0.125% or 0.00125
 ## Armor skin
 defName: `WVC_ClothedArmor` | geneClass: `Verse.Gene`
 
@@ -2064,7 +2064,7 @@ Effects:
   - Armor - Sharp +10.0% (unclothed)
   - Armor - Heat +10.0% (unclothed)
 
-Selection weight (Genepack chance): 0.003
+Selection weight (Genepack chance): 0.3% or 0.003
 ## Nude armor skin
 defName: `WVC_UnClothedArmor` | geneClass: `Verse.Gene`
 
@@ -2081,7 +2081,7 @@ Effects:
   - Armor - Sharp +30.0% (unclothed)
   - Armor - Heat +30.0% (unclothed)
 
-Selection weight (Genepack chance): 0.003
+Selection weight (Genepack chance): 0.3% or 0.003
 ## Light armor skin
 defName: `WVC_ArmoredSkin_Stone` | geneClass: `Verse.Gene`
 
@@ -2095,7 +2095,7 @@ Effects:
   - Armor - Sharp +7.0%
   - Armor - Heat +7.0%
 
-Selection weight (Genepack chance): 0.003
+Selection weight (Genepack chance): 0.3% or 0.003
 ## Medium armor skin
 defName: `WVC_ArmoredSkin_Steel` | geneClass: `Verse.Gene`
 
@@ -2109,7 +2109,7 @@ Effects:
   - Armor - Sharp +17.0%
   - Armor - Heat +17.0%
 
-Selection weight (Genepack chance): 0.003
+Selection weight (Genepack chance): 0.3% or 0.003
 ## Heavy armor skin
 defName: `WVC_ArmoredSkin_Plasteel` | geneClass: `Verse.Gene`
 
@@ -2123,7 +2123,7 @@ Effects:
   - Armor - Sharp +27.0%
   - Armor - Heat +27.0%
 
-Selection weight (Genepack chance): 0.003
+Selection weight (Genepack chance): 0.3% or 0.003
 ## Fortress armor skin
 defName: `WVC_ArmoredSkin_Fortress` | geneClass: `Verse.Gene`
 
@@ -2137,7 +2137,7 @@ Effects:
   - Armor - Sharp +37.0%
   - Armor - Heat +37.0%
 
-Selection weight (Genepack chance): 0.003
+Selection weight (Genepack chance): 0.3% or 0.003
 ## Slightly wild
 defName: `WVC_FurskinInstincts_LightWildness` | geneClass: `Verse.Gene`
 
@@ -2151,7 +2151,7 @@ Effects:
   - Bond chance factor x110%
   - Social impact x80%
 
-Selection weight (Genepack chance): 0.0012
+Selection weight (Genepack chance): 0.12% or 0.0012
 ## Medium wild
 defName: `WVC_FurskinInstincts_MediumWildness` | geneClass: `Verse.Gene`
 
@@ -2166,7 +2166,7 @@ Effects:
   - Social impact x60%
   - Non-medium wild romance chance x80%
 
-Selection weight (Genepack chance): 0.0012
+Selection weight (Genepack chance): 0.12% or 0.0012
 ## Very wild
 defName: `WVC_FurskinInstincts_HighWildness` | geneClass: `Verse.Gene`
 
@@ -2181,7 +2181,7 @@ Effects:
   - Social impact x40%
   - Non-very wild romance chance x60%
 
-Selection weight (Genepack chance): 0.0012
+Selection weight (Genepack chance): 0.12% or 0.0012
 ## Animal-like wild
 defName: `WVC_FurskinInstincts_ExtremeWildness` | geneClass: `Verse.Gene`
 
@@ -2196,7 +2196,7 @@ Effects:
   - Social impact x20%
   - Non-animal-like wild romance chance x40%
 
-Selection weight (Genepack chance): 0.0012
+Selection weight (Genepack chance): 0.12% or 0.0012
 ## Natural instincts
 defName: `WVC_FurskinInstincts_Base` | geneClass: `Verse.Gene`
 
@@ -2212,7 +2212,7 @@ Effects:
   - Manipulation +10%
   - Eating +20%
 
-Selection weight (Genepack chance): 0.0012
+Selection weight (Genepack chance): 0.12% or 0.0012
 ## Night hunter
 defName: `WVC_FurskinInstincts_NightHunter` | geneClass: `Verse.Gene`
 
@@ -2226,7 +2226,7 @@ Effects:
   - Melee dodge chance +5.0 (no sunlight)
   - Hunting stealth +100% (no sunlight)
 
-Selection weight (Genepack chance): 0.0012
+Selection weight (Genepack chance): 0.12% or 0.0012
 ## Predator sense
 defName: `WVC_FurskinInstincts_PredatorSense` | geneClass: `Verse.Gene`
 
@@ -2239,7 +2239,7 @@ Effects:
   - Trap spring chance x50%
   - Food poison chance x50%
 
-Selection weight (Genepack chance): 0.0012
+Selection weight (Genepack chance): 0.12% or 0.0012
 ## Keen eye
 defName: `WVC_FurskinInstincts_KeenEye` | geneClass: `Verse.Gene`
 
@@ -2252,7 +2252,7 @@ Effects:
   - Shooting accuracy +0.2
   - Aiming time -10%
 
-Selection weight (Genepack chance): 0.0012
+Selection weight (Genepack chance): 0.12% or 0.0012
 ## Restlessness
 defName: `WVC_FurskinInstincts_Restlessness` | geneClass: `Verse.Gene`
 
@@ -2268,7 +2268,7 @@ Disabled work:
   - Cook, construct, grow, mine, plant cut, smith, tailor, craft
   - Skilled labor
 
-Selection weight (Genepack chance): 0.0012
+Selection weight (Genepack chance): 0.12% or 0.0012
 ## Bad hunter
 defName: `WVC_BadHunter` | geneClass: `Verse.Gene`
 
@@ -2280,7 +2280,7 @@ Carriers of this gene are bad hunters.
 Effects:
   - Hunting stealth -25%
 
-Selection weight (Genepack chance): 0.0015
+Selection weight (Genepack chance): 0.15% or 0.0015
 ## Silent hunter
 defName: `WVC_SilentHunter` | geneClass: `Verse.Gene`
 
@@ -2292,7 +2292,7 @@ Carriers of this gene are born hunters.
 Effects:
   - Hunting stealth +25%
 
-Selection weight (Genepack chance): 0.0015
+Selection weight (Genepack chance): 0.15% or 0.0015
 ## Unruly
 defName: `WVC_SlaveSuppression_Unruly` | geneClass: `Verse.Gene`
 
@@ -2305,7 +2305,7 @@ Effects:
   - Slave suppression fall rate +50% per day
   - Prison break interval factor x20%
 
-Selection weight (Genepack chance): 0.0015
+Selection weight (Genepack chance): 0.15% or 0.0015
 ## Submissive
 defName: `WVC_SlaveSuppression_Submissive` | geneClass: `Verse.Gene`
 
@@ -2318,7 +2318,7 @@ Effects:
   - Slave suppression fall rate -50% per day
   - Will never prison break.
 
-Selection weight (Genepack chance): 0.0015
+Selection weight (Genepack chance): 0.15% or 0.0015
 
 # Sleep
 ## Never rest
@@ -2336,7 +2336,7 @@ Mood:
   - Removes: Undignified bedroom: -6
   - Removes: No personal bedroom: -6
 
-Selection weight (Genepack chance): 0.00125
+Selection weight (Genepack chance): 0.125% or 0.00125
 ## Day sleep
 defName: `WVC_DaySleep` | geneClass: `WVC_XenotypesAndGenes.Gene_DaySleep`
 
@@ -2345,7 +2345,7 @@ Carriers of this gene are unable to stay awake during the day. As soon as day co
  - Complexity: +3
  - Metabolic efficiency: +3
 
-Selection weight (Genepack chance): 0.00025
+Selection weight (Genepack chance): 0.025% or 0.00025
 
 # Pain
 ## Nullified pain
@@ -2359,7 +2359,7 @@ Carriers of this gene do not feel pain at all. This can be advantageous sometime
 Effects:
   - Pain x0%
 
-Selection weight (Genepack chance): 0.0022
+Selection weight (Genepack chance): 0.22% or 0.0022
 ## Extra pain
 defName: `WVC_Pain_Extra` | geneClass: `Verse.Gene`
 
@@ -2371,7 +2371,7 @@ Carriers of this gene feel more pain than others given the same injuries. Neuron
 Effects:
   - Pain shock threshold x50%
 
-Selection weight (Genepack chance): 0.0022
+Selection weight (Genepack chance): 0.22% or 0.0022
 ## Tough
 defName: `WVC_Tough` | geneClass: `Verse.Gene`
 
@@ -2386,7 +2386,7 @@ Suppressed traits:
 Effects:
   - Incoming damage multiplier x50%
 
-Selection weight (Genepack chance): 0.0025
+Selection weight (Genepack chance): 0.25% or 0.0025
 ## Unbreakable
 defName: `WVC_Unbreakable` | geneClass: `Verse.Gene`
 
@@ -2402,7 +2402,7 @@ Suppressed traits:
 Effects:
   - Incoming damage multiplier x30%
 
-Selection weight (Genepack chance): 0.0025
+Selection weight (Genepack chance): 0.25% or 0.0025
 ## Invulnerable
 defName: `WVC_GrayGooSkin` | geneClass: `Verse.Gene`
 
@@ -2420,7 +2420,7 @@ Suppressed traits:
 Effects:
   - Incoming damage multiplier x10%
 
-Selection weight (Genepack chance): 0.00035
+Selection weight (Genepack chance): 0.035% or 0.00035
 ## Delicate
 defName: `WVC_Delicate` | geneClass: `Verse.Gene`
 
@@ -2435,7 +2435,7 @@ Suppressed traits:
 Effects:
   - Incoming damage multiplier x120%
 
-Selection weight (Genepack chance): 0.0025
+Selection weight (Genepack chance): 0.25% or 0.0025
 ## Fragile
 defName: `WVC_Fragile` | geneClass: `Verse.Gene`
 
@@ -2451,7 +2451,7 @@ Suppressed traits:
 Effects:
   - Incoming damage multiplier x150%
 
-Selection weight (Genepack chance): 0.0025
+Selection weight (Genepack chance): 0.25% or 0.0025
 ## Very fragile
 defName: `WVC_Glass` | geneClass: `Verse.Gene`
 
@@ -2467,7 +2467,7 @@ Suppressed traits:
 Effects:
   - Incoming damage multiplier x200%
 
-Selection weight (Genepack chance): 0.0025
+Selection weight (Genepack chance): 0.25% or 0.0025
 
 # Cosmetic - body type
 ## Small size
@@ -2481,13 +2481,13 @@ Carriers of this gene are slightly smaller than baseline humans.
 Effects:
   - Move speed +0.20
 
-Selection weight (Genepack chance): 0.003
+Selection weight (Genepack chance): 0.3% or 0.003
 ## Average size
 defName: `WVC_BodySize_Average` | geneClass: `Verse.Gene`
 
 Carriers of this gene have a normal baseline human size.
 
-Selection weight (Genepack chance): 0.003
+Selection weight (Genepack chance): 0.3% or 0.003
 ## Large size
 defName: `WVC_BodySize_Large` | geneClass: `Verse.Gene`
 
@@ -2499,7 +2499,7 @@ Carriers of this gene are slightly larger than baseline humans.
 Effects:
   - Move speed -0.20
 
-Selection weight (Genepack chance): 0.003
+Selection weight (Genepack chance): 0.3% or 0.003
 ## Feminine body
 defName: `WVC_Feminine` | geneClass: `WVC_XenotypesAndGenes.Gene_Feminine`
 
@@ -2511,7 +2511,7 @@ Effects:
 Mood:
   - Removes: Wearing {0} apparel: -5
 
-Selection weight (Genepack chance): 0.005
+Selection weight (Genepack chance): 0.5% or 0.005
 
 # Reproduction
 ## Monogender (Female)
@@ -2524,7 +2524,7 @@ Carriers of this gene may only be female.
 Effects:
   - Changes the gender of a pawn to female.
 
-Selection weight (Genepack chance): 0.005
+Selection weight (Genepack chance): 0.5% or 0.005
 ## Monogender (Male)
 defName: `WVC_MaleOnly` | geneClass: `WVC_XenotypesAndGenes.Gene_Gender`
 
@@ -2535,7 +2535,7 @@ Carriers of this gene may only be male.
 Effects:
   - Changes the gender of a pawn to male.
 
-Selection weight (Genepack chance): 0.005
+Selection weight (Genepack chance): 0.5% or 0.005
 ## Monogender (Disabled)
 defName: `WVC_Monogender_Disabled` | geneClass: `Verse.Gene`
 
@@ -2545,7 +2545,7 @@ Effects:
   - Disable monogender genes.
   - In some cases, this gene may have no effect.
 
-Selection weight (Genepack chance): 0.001
+Selection weight (Genepack chance): 0.1% or 0.001
 ## Gestator
 defName: `WVC_StartGestation` | geneClass: `WVC_XenotypesAndGenes.Gene_SimpleGestator`
 
@@ -2563,7 +2563,7 @@ Effects:
   - Fertility x0%
   - Spawns a baby-pawn with similar genes 5 days after the ability is activated.
 
-Selection weight (Genepack chance): 0.0002
+Selection weight (Genepack chance): 0.02% or 0.0002
 ## Xenotype gestator
 defName: `WVC_XenotypeGestator` | geneClass: `WVC_XenotypesAndGenes.Gene_XenotypeGestator`
 
@@ -2582,7 +2582,7 @@ Effects:
   - The duration of gestation depends on the complexity of the xenotype.
   - A xenotype can be selected if carrier has at least 40% matching genes.
 
-Selection weight (Genepack chance): 0.0002
+Selection weight (Genepack chance): 0.02% or 0.0002
 ## Incest lover
 defName: `WVC_IncestLover` | geneClass: `WVC_XenotypesAndGenes.Gene_IncestLover`
 
@@ -2594,7 +2594,7 @@ Effects:
   - Significantly increases the chance of romance with blood relatives.
   - Non-incest lover romance chance x50%
 
-Selection weight (Genepack chance): 0.0011
+Selection weight (Genepack chance): 0.11% or 0.0011
 ## Extreme low fertility
 defName: `WVC_AgeDebuff_Sterile` | geneClass: `Verse.Gene`
 
@@ -2606,7 +2606,7 @@ Carriers of this gene have very low fertility.
 Effects:
   - Fertility x10%
 
-Selection weight (Genepack chance): 0.0002
+Selection weight (Genepack chance): 0.02% or 0.0002
 ## Selection
 defName: `WVC_SameBloodSameXenotype` | geneClass: `WVC_XenotypesAndGenes.Gene_Opinion`
 
@@ -2620,13 +2620,13 @@ Effects:
   - Only affects colony pawns and prisoners.
   - Slowly improves relations with any pawn of the same xenotype.
 
-Selection weight (Genepack chance): 0.0022
+Selection weight (Genepack chance): 0.22% or 0.0022
 ## Human fertility
 defName: `WVC_BaselinerFertility` | geneClass: `Verse.Gene`
 
 Carriers of this gene have a normal chance of becoming pregnant or impregnating others.
 
-Selection weight (Genepack chance): 0.0012
+Selection weight (Genepack chance): 0.12% or 0.0012
 ## Gender morph
 defName: `WVC_GenderMorph` | geneClass: `WVC_XenotypesAndGenes.Gene_GenderMorph`
 
@@ -2640,7 +2640,7 @@ Effects:
   - Allows to select preferred gender for pawn.
   - Once a day, changes the gender of the pawn if it does not match the chosen one.
 
-Selection weight (Genepack chance): 0.0022
+Selection weight (Genepack chance): 0.22% or 0.0022
 ## Ovipositor
 defName: `WVC_Ovipositor` | geneClass: `WVC_XenotypesAndGenes.Gene_Ovipositor`
 
@@ -2656,7 +2656,7 @@ Effects:
   - Destroying the egg counts as miscarriage.
   - The pawn will attempt to lay the egg in a egg box.
 
-Selection weight (Genepack chance): 0.001
+Selection weight (Genepack chance): 0.1% or 0.001
 ## Storage gestator
 defName: `WVC_StorageGestator` | geneClass: `WVC_XenotypesAndGenes.Gene_StorageGestator`
 
@@ -2674,7 +2674,7 @@ Effects:
   - Fertility x0%
   - Allows to gestate a pawn with a geneset saved by a storage implanter.
 
-Selection weight (Genepack chance): 0.0002
+Selection weight (Genepack chance): 0.02% or 0.0002
 ## Hivemind gestator
 defName: `WVC_Hivemind_Gestator` | geneClass: `WVC_XenotypesAndGenes.Gene_Hivemind_Gestator`
 
@@ -2695,7 +2695,7 @@ Effects:
   - Pawns with this gene are considered part of the Hivemind.
   - Does not trigger hivemind synchronization.
 
-Selection weight (Genepack chance): 0
+Selection weight (Genepack chance): 0% or 0
 
 # Fleshmass
 ## Fleshmass aging
@@ -2710,7 +2710,7 @@ Carriers of this gene are made up partly of a cancerous flesh mass that progress
 Aging factors:
   - 0 years: x2000%
 
-Selection weight (Genepack chance): 0
+Selection weight (Genepack chance): 0% or 0
 ## Fleshmass nucleus
 defName: `WVC_FleshmassNucleus` | geneClass: `WVC_XenotypesAndGenes.Gene_FleshmassNucleus`
 
@@ -2732,7 +2732,7 @@ Mood:
   - Removes: Flesh tentacle: -6
   - Removes: Flesh whip: -6
 
-Selection weight (Genepack chance): 0
+Selection weight (Genepack chance): 0% or 0
 ## Fleshmass immunity
 defName: `WVC_FleshmassImmunity` | geneClass: `WVC_XenotypesAndGenes.Gene_FleshmassImmunity`
 
@@ -2745,7 +2745,7 @@ Effects:
   - Forms permanent immunity to diseases some time after receiving them.
   - Does not cure an already acquired disease.
 
-Selection weight (Genepack chance): 0
+Selection weight (Genepack chance): 0% or 0
 ## Fleshmass thinker
 defName: `WVC_FleshmassBrain` | geneClass: `WVC_XenotypesAndGenes.Gene_FleshmassBrain`
 
@@ -2763,7 +2763,7 @@ Effects:
   - Each colonist over 1 reduces the effect.
   - Ignores all quest, prisoner, mutant and deathresting pawns.
 
-Selection weight (Genepack chance): 0
+Selection weight (Genepack chance): 0% or 0
 ## Fleshmass armor
 defName: `WVC_FleshmassArmor` | geneClass: `WVC_XenotypesAndGenes.Gene_FleshmassArmor`
 
@@ -2787,7 +2787,7 @@ Mood:
   - Removes: Ratty apparel: -3
   - Removes: Tainted {0}: -5
 
-Selection weight (Genepack chance): 0
+Selection weight (Genepack chance): 0% or 0
 ## Deadlife builder
 defName: `WVC_FleshmassBuilder` | geneClass: `WVC_XenotypesAndGenes.Gene_DeadlifeBuilder`
 
@@ -2812,7 +2812,7 @@ Mood:
   - Removes: Gray pall: -3
   - Removes: Deadlife dust: -4
 
-Selection weight (Genepack chance): 0
+Selection weight (Genepack chance): 0% or 0
 ## Self-devour stomach
 defName: `WVC_SelfdevourStomach` | geneClass: `WVC_XenotypesAndGenes.Gene_SelfDevourStomach`
 
@@ -2829,7 +2829,7 @@ Effects:
   - The amount of nutrition received depends on the amount of meat, the factor for raw nutrition and the maximum nutrtion of the pawn.
   - Can kill the carrier.
 
-Selection weight (Genepack chance): 0
+Selection weight (Genepack chance): 0% or 0
 ## Fleshmass regeneration
 defName: `WVC_FleshmassRegeneration` | geneClass: `WVC_XenotypesAndGenes.Gene_FleshmassRegeneration`
 
@@ -2842,7 +2842,7 @@ Carriers of this gene have cancerous mass of semi-sentient flesh that regenerate
 Effects:
   - Basic healing: 4 hp/day. This value is divided by the summary HP percentage. And then multiplied by the number of wounds, scars and lost limbs.
 
-Selection weight (Genepack chance): 0
+Selection weight (Genepack chance): 0% or 0
 ## Flycatcher skin
 defName: `WVC_FlycatcherSkin` | geneClass: `WVC_XenotypesAndGenes.Gene_FlycatcherSkin`
 
@@ -2864,7 +2864,7 @@ Immune to:
   - Infection
   - Muscle parasites
 
-Selection weight (Genepack chance): 0
+Selection weight (Genepack chance): 0% or 0
 ## Deadlife breath
 defName: `WVC_Deadlife` | geneClass: `WVC_XenotypesAndGenes.Gene_Deadlife`
 
@@ -2888,7 +2888,7 @@ Mood:
   - Removes: Gray pall: -3
   - Removes: Deadlife dust: -4
 
-Selection weight (Genepack chance): 0
+Selection weight (Genepack chance): 0% or 0
 ## Fleshmass reproduction
 defName: `WVC_FleshmassReproduction` | geneClass: `WVC_XenotypesAndGenes.Gene_FleshmassReproduction`
 
@@ -2901,7 +2901,7 @@ Carriers of this gene become pregnant on their own and completely by accident.
 Effects:
   - Carrier has a 2% chance of becoming pregnant each day. This chance is affected by fertility.
 
-Selection weight (Genepack chance): 0.0002
+Selection weight (Genepack chance): 0.02% or 0.0002
 
 # Duplicator
 ## Duplicator psylink
@@ -2919,7 +2919,7 @@ Effects:
   - Guarantees psylink or forms it over time.
   - Passively replenishes the psyfocus of relatively meditating duplicates.
 
-Selection weight (Genepack chance): 0
+Selection weight (Genepack chance): 0% or 0
 ## Duplicator bandwidth
 defName: `WVC_Duplicator_Bandwidth` | geneClass: `WVC_XenotypesAndGenes.Gene_Duplicator_Bandwidth`
 
@@ -2935,7 +2935,7 @@ Effects:
   - Gradually absorbs the bandwidth of duplicates, increasing the bandwidth of the carrier.
   - Duplicates bandwidth: x0
 
-Selection weight (Genepack chance): 0
+Selection weight (Genepack chance): 0% or 0
 ## Death chain
 defName: `WVC_Duplicator_DeathChain` | geneClass: `WVC_XenotypesAndGenes.Gene_Duplicator_DeathChain`
 
@@ -2949,7 +2949,7 @@ Carriers of this gene have a strong psychic connection with their duplicates. If
 Effects:
   - Death triggers the death of duplicates and source.
 
-Selection weight (Genepack chance): 0
+Selection weight (Genepack chance): 0% or 0
 ## Stable duplication
 defName: `WVC_Duplicator_LowOutChance` | geneClass: `WVC_XenotypesAndGenes.Gene_Duplicator_MeSource`
 
@@ -2964,7 +2964,7 @@ Effects:
   - Duplicator outcome factor x75%
   - Doesn't work on duplicates.
 
-Selection weight (Genepack chance): 0
+Selection weight (Genepack chance): 0% or 0
 ## Fail-proof duplication
 defName: `WVC_Duplicator_ZeroOutChance` | geneClass: `WVC_XenotypesAndGenes.Gene_Duplicator_MeSource`
 
@@ -2979,7 +2979,7 @@ Effects:
   - Duplicator outcome factor x0%
   - Doesn't work on duplicates.
 
-Selection weight (Genepack chance): 0
+Selection weight (Genepack chance): 0% or 0
 ## Duplicator psy-sensitivity
 defName: `WVC_Duplicator_PsychicSensitivity` | geneClass: `WVC_XenotypesAndGenes.Gene_Duplicator_PsychicSensitivity`
 
@@ -2996,7 +2996,7 @@ Effects:
   - For duplicates created by the obelisk, the update takes longer.
   - The effect increases gradually.
 
-Selection weight (Genepack chance): 0
+Selection weight (Genepack chance): 0% or 0
 ## Duplicates library
 defName: `WVC_Duplicator_SkillsSync` | geneClass: `WVC_XenotypesAndGenes.Gene_Duplicator_Skills`
 
@@ -3013,7 +3013,7 @@ Effects:
   - Synchronizes the skill level of duplicates and the original.
   - If the skill level increases, the experience is reset.
 
-Selection weight (Genepack chance): 0
+Selection weight (Genepack chance): 0% or 0
 ## Duplicator
 defName: `WVC_Duplicator` | geneClass: `WVC_XenotypesAndGenes.Gene_Duplicator`
 
@@ -3033,7 +3033,7 @@ Effects:
 Gives ability:
   - Duplicator
 
-Selection weight (Genepack chance): 4.4E-05
+Selection weight (Genepack chance): 0.0044% or 4.4E-05
 
 # Gauranlen
 ## Gauranlen connection
@@ -3051,7 +3051,7 @@ Effects:
   - Dryadbond +1
   - Passively replenishes the connection level with all connected gauranlen trees.
 
-Selection weight (Genepack chance): 0.0001
+Selection weight (Genepack chance): 0.01% or 0.0001
 ## Dryads clotting
 defName: `WVC_GauranlenDryads_Clotting` | geneClass: `WVC_XenotypesAndGenes.Gene_GauranlenDryads_Clotting`
 
@@ -3069,7 +3069,7 @@ Effects:
   - Dryad wounds are treated automatically every couple of hours.
   - Affects only gestated dryads.
 
-Selection weight (Genepack chance): 0.0001
+Selection weight (Genepack chance): 0.01% or 0.0001
 ## Dryads healing
 defName: `WVC_GauranlenDryads_TotalHealing` | geneClass: `WVC_XenotypesAndGenes.Gene_GauranlenDryads_TotalHealing`
 
@@ -3087,7 +3087,7 @@ Effects:
   - Restores a missing body parts or heals scars every 2-5 days.
   - Affects only gestated dryads.
 
-Selection weight (Genepack chance): 0.0001
+Selection weight (Genepack chance): 0.01% or 0.0001
 ## Dryads tough
 defName: `WVC_GauranlenDryads_Tough` | geneClass: `WVC_XenotypesAndGenes.Gene_GauranlenDryads_AddPermanentHediff`
 
@@ -3104,7 +3104,7 @@ Effects:
   - Dryadbond +1
   - Gestated dryads incoming damage multiplier x50%
 
-Selection weight (Genepack chance): 0.0001
+Selection weight (Genepack chance): 0.01% or 0.0001
 ## Dryads armor skin
 defName: `WVC_GauranlenDryads_ArmorSkin` | geneClass: `WVC_XenotypesAndGenes.Gene_GauranlenDryads_AddPermanentHediff`
 
@@ -3121,7 +3121,7 @@ Effects:
   - Dryadbond +1
   - Gestated dryads blunt and sharp armor +25%
 
-Selection weight (Genepack chance): 0.0001
+Selection weight (Genepack chance): 0.01% or 0.0001
 ## Waste dryads
 defName: `WVC_GauranlenDryads_WasteDryads` | geneClass: `WVC_XenotypesAndGenes.Gene_GauranlenDryads_AddPermanentHediff`
 
@@ -3138,7 +3138,7 @@ Effects:
   - Dryadbond +1
   - Gestated dryads spawns 2 wastepacks each 6-12 days.
 
-Selection weight (Genepack chance): 0.0001
+Selection weight (Genepack chance): 0.01% or 0.0001
 ## Dryads damage
 defName: `WVC_GauranlenDryads_MeleeDamageFactor` | geneClass: `WVC_XenotypesAndGenes.Gene_GauranlenDryads_AddPermanentHediff`
 
@@ -3155,7 +3155,7 @@ Effects:
   - Dryadbond +1
   - Gestated dryads melee damage factor +50%
 
-Selection weight (Genepack chance): 0.0001
+Selection weight (Genepack chance): 0.01% or 0.0001
 ## Dryadbond enchanced
 defName: `WVC_GauranlenDryads_DryadbondEnchanced` | geneClass: `Verse.Gene`
 
@@ -3171,7 +3171,7 @@ Effects:
   - Pruning speed +10%
   - Dryadbond +6
 
-Selection weight (Genepack chance): 0.0001
+Selection weight (Genepack chance): 0.01% or 0.0001
 ## Dryadbond extreme
 defName: `WVC_GauranlenDryads_DryadbondExtreme` | geneClass: `Verse.Gene`
 
@@ -3187,7 +3187,7 @@ Effects:
   - Pruning speed +10%
   - Dryadbond +12
 
-Selection weight (Genepack chance): 0.0001
+Selection weight (Genepack chance): 0.01% or 0.0001
 ## Dryad queen
 defName: `WVC_DryadQueen` | geneClass: `WVC_XenotypesAndGenes.Gene_DryadQueen`
 
@@ -3208,7 +3208,7 @@ Effects:
   - Dryads do not require food, and each dryad increases max nutrition and hunger rate by 0.1
   - Dryads always follow their queen.
 
-Selection weight (Genepack chance): 0.0001
+Selection weight (Genepack chance): 0.01% or 0.0001
 ## Dryad petrifier
 defName: `WVC_Golemlink_DryadPetrifier` | geneClass: `WVC_XenotypesAndGenes.Gene_Golemlink_DryadPetrifier`
 
@@ -3226,7 +3226,7 @@ Effects:
   - Unlocks additional golem types for golemlink.
   - Slowly transforms gestated dryads into golems.
 
-Selection weight (Genepack chance): 0.0001
+Selection weight (Genepack chance): 0.01% or 0.0001
 
 # Reimplanters - Xenotypes and Genes
 ## Reimplanter
@@ -3246,7 +3246,7 @@ Effects:
 Gives ability:
   - Implant genes
 
-Selection weight (Genepack chance): 0.0012
+Selection weight (Genepack chance): 0.12% or 0.0012
 ## Reimplanter
 defName: `WVC_NaturalReimplanter` | geneClass: `WVC_XenotypesAndGenes.Gene_Implanter`
 
@@ -3264,7 +3264,7 @@ Effects:
 Gives ability:
   - Implant genes
 
-Selection weight (Genepack chance): 0.0012
+Selection weight (Genepack chance): 0.12% or 0.0012
 ## Post reimplanter
 defName: `WVC_Reimplanter_RiseFromTheDead` | geneClass: `WVC_XenotypesAndGenes.Gene_PostImplanter`
 
@@ -3284,7 +3284,7 @@ Effects:
 Gives ability:
   - Implant genes (corpse)
 
-Selection weight (Genepack chance): 0.0012
+Selection weight (Genepack chance): 0.12% or 0.0012
 ## Post reimplanter
 defName: `WVC_NaturalReimplanter_RiseFromTheDead` | geneClass: `WVC_XenotypesAndGenes.Gene_PostImplanter`
 
@@ -3304,7 +3304,7 @@ Effects:
 Gives ability:
   - Implant genes (corpse)
 
-Selection weight (Genepack chance): 0.0012
+Selection weight (Genepack chance): 0.12% or 0.0012
 ## Delayed implanter
 defName: `WVC_Hands_Angel` | geneClass: `Verse.Gene`
 
@@ -3320,7 +3320,7 @@ Effects:
 Gives ability:
   - Delayed implant
 
-Selection weight (Genepack chance): 0.0008
+Selection weight (Genepack chance): 0.08% or 0.0008
 ## Germline implanter
 defName: `WVC_ReimplanterNatural_Endogenes` | geneClass: `WVC_XenotypesAndGenes.Gene_Implanter`
 
@@ -3339,7 +3339,7 @@ Effects:
 Gives ability:
   - Implant germline
 
-Selection weight (Genepack chance): 0.0012
+Selection weight (Genepack chance): 0.12% or 0.0012
 ## Germline implanter
 defName: `WVC_ReimplanterArchite_Endogenes` | geneClass: `WVC_XenotypesAndGenes.Gene_Implanter`
 
@@ -3358,7 +3358,7 @@ Effects:
 Gives ability:
   - Implant germline
 
-Selection weight (Genepack chance): 0.0012
+Selection weight (Genepack chance): 0.12% or 0.0012
 ## Post endo-implanter
 defName: `WVC_ReimplanterNatural_RiseEndogenes` | geneClass: `WVC_XenotypesAndGenes.Gene_PostImplanter`
 
@@ -3379,7 +3379,7 @@ Effects:
 Gives ability:
   - Implant germline (corpse)
 
-Selection weight (Genepack chance): 0.0012
+Selection weight (Genepack chance): 0.12% or 0.0012
 ## Post endo-implanter
 defName: `WVC_ReimplanterArchite_RiseEndogenes` | geneClass: `WVC_XenotypesAndGenes.Gene_PostImplanter`
 
@@ -3400,7 +3400,7 @@ Effects:
 Gives ability:
   - Implant germline (corpse)
 
-Selection weight (Genepack chance): 0.0012
+Selection weight (Genepack chance): 0.12% or 0.0012
 ## Xenogerm implanter
 defName: `WVC_ReimplanterNatural_Xenogenes` | geneClass: `WVC_XenotypesAndGenes.Gene_Implanter`
 
@@ -3419,7 +3419,7 @@ Effects:
 Gives ability:
   - Implant xenogerm
 
-Selection weight (Genepack chance): 0.0012
+Selection weight (Genepack chance): 0.12% or 0.0012
 ## Xenogerm implanter
 defName: `WVC_ReimplanterArchite_Xenogenes` | geneClass: `WVC_XenotypesAndGenes.Gene_Implanter`
 
@@ -3438,7 +3438,7 @@ Effects:
 Gives ability:
   - Implant xenogerm
 
-Selection weight (Genepack chance): 0.0012
+Selection weight (Genepack chance): 0.12% or 0.0012
 ## Post xeno-implanter
 defName: `WVC_ReimplanterNatural_RiseXenogenes` | geneClass: `WVC_XenotypesAndGenes.Gene_PostImplanter`
 
@@ -3459,7 +3459,7 @@ Effects:
 Gives ability:
   - Implant xenogerm (corpse)
 
-Selection weight (Genepack chance): 0.0012
+Selection weight (Genepack chance): 0.12% or 0.0012
 ## Post xeno-implanter
 defName: `WVC_ReimplanterArchite_RiseXenogenes` | geneClass: `WVC_XenotypesAndGenes.Gene_PostImplanter`
 
@@ -3480,7 +3480,7 @@ Effects:
 Gives ability:
   - Implant xenogerm (corpse)
 
-Selection weight (Genepack chance): 0.0012
+Selection weight (Genepack chance): 0.12% or 0.0012
 ## Storage implanter
 defName: `WVC_StorageImplanter` | geneClass: `WVC_XenotypesAndGenes.Gene_StorageImplanter`
 
@@ -3499,7 +3499,7 @@ Effects:
 Gives ability:
   - Storage implanter
 
-Selection weight (Genepack chance): 0.00125
+Selection weight (Genepack chance): 0.125% or 0.00125
 ## Post-recruit
 defName: `WVC_PostImplanterBrainwash` | geneClass: `WVC_XenotypesAndGenes.Gene_Implanter_Recruit`
 
@@ -3513,7 +3513,7 @@ Tip: Use the genes settings gizmo to control the gene.
 Effects:
   - Using a post-implanter or implanter is guaranteed to recruit the target.
 
-Selection weight (Genepack chance): 0.0022
+Selection weight (Genepack chance): 0.22% or 0.0022
 ## Post-convert
 defName: `WVC_PostImplanter_Convert` | geneClass: `WVC_XenotypesAndGenes.Gene_Implanter_Convert`
 
@@ -3527,7 +3527,7 @@ Tip: Use the genes settings gizmo to control the gene.
 Effects:
   - Using a post-implanter or implanter is guaranteed to convert the target.
 
-Selection weight (Genepack chance): 0.0022
+Selection weight (Genepack chance): 0.22% or 0.0022
 ## Thrall maker
 defName: `WVC_ReimplanterThrallMaker` | geneClass: `WVC_XenotypesAndGenes.Gene_ThrallMaker`
 
@@ -3545,7 +3545,7 @@ Effects:
 Gives ability:
   - Thrall maker
 
-Selection weight (Genepack chance): 0.0012
+Selection weight (Genepack chance): 0.12% or 0.0012
 ## Hybrid implanter
 defName: `WVC_HybridImplanter` | geneClass: `WVC_XenotypesAndGenes.Gene_HybridImplanter`
 
@@ -3566,7 +3566,7 @@ Effects:
 Gives ability:
   - Hybrid implanter
 
-Selection weight (Genepack chance): 0.00125
+Selection weight (Genepack chance): 0.125% or 0.00125
 ## Merge implanter
 defName: `WVC_MergeImplanter` | geneClass: `WVC_XenotypesAndGenes.Gene_MergeImplanter`
 
@@ -3586,7 +3586,7 @@ Effects:
 Gives ability:
   - Merge implanter
 
-Selection weight (Genepack chance): 0.00125
+Selection weight (Genepack chance): 0.125% or 0.00125
 ## Post-regrow
 defName: `WVC_PostImplanterInstantRegrow` | geneClass: `WVC_XenotypesAndGenes.Gene_Implanter_InstantRegrow`
 
@@ -3601,7 +3601,7 @@ Tip: Use the genes settings gizmo to control the gene.
 Effects:
   - Using a post-implanter or implanter removes genes regrowing, but increases the target's genes regrowing for the same amount of time.
 
-Selection weight (Genepack chance): 0.0002
+Selection weight (Genepack chance): 0.02% or 0.0002
 ## Hive maker
 defName: `WVC_Reimplanter_HiveMaker` | geneClass: `WVC_XenotypesAndGenes.Gene_HivemindMaker`
 
@@ -3620,7 +3620,7 @@ Effects:
 Gives ability:
   - Hive maker
 
-Selection weight (Genepack chance): 0
+Selection weight (Genepack chance): 0% or 0
 
 # Hivemind
 ## Dormant immunity
@@ -3638,7 +3638,7 @@ Effects:
   - After hivemind synchronization, it may disconnect from hivemind. A drone resynchronizer is required for stabilization.
   - Requires being part of a hivemind.
 
-Selection weight (Genepack chance): 0
+Selection weight (Genepack chance): 0% or 0
 ## Dormant wound healing
 defName: `WVC_Hivemind_DormantHealing` | geneClass: `WVC_XenotypesAndGenes.Gene_Hivemind_Dependant`
 
@@ -3654,7 +3654,7 @@ Effects:
   - After hivemind synchronization, it may disconnect from hivemind. A drone resynchronizer is required for stabilization.
   - Requires being part of a hivemind.
 
-Selection weight (Genepack chance): 0
+Selection weight (Genepack chance): 0% or 0
 ## Hivemind metabolism
 defName: `WVC_Hivemind_Metabolism` | geneClass: `WVC_XenotypesAndGenes.Gene_Hivemind_Metabolism`
 
@@ -3667,7 +3667,7 @@ Effects:
   - Gene metabolism varies with hivemind size.
   - Pawns with this gene are considered part of the Hivemind.
 
-Selection weight (Genepack chance): 0
+Selection weight (Genepack chance): 0% or 0
 ## Hivemind depression
 defName: `WVC_Hivemind_Depression` | geneClass: `WVC_XenotypesAndGenes.Gene_Hivemind_Mood`
 
@@ -3680,7 +3680,7 @@ Effects:
   - Mood depends on the hivemind size (-3 * size).
   - Pawns with this gene are considered part of the Hivemind.
 
-Selection weight (Genepack chance): 0
+Selection weight (Genepack chance): 0% or 0
 ## Dormant drone
 defName: `WVC_Hivemind_DormantDrone` | geneClass: `WVC_XenotypesAndGenes.Gene_DormantDrone`
 
@@ -3693,7 +3693,7 @@ Effects:
   - Pawns with this gene are considered part of the Hivemind.
   - Does not trigger hivemind synchronization.
 
-Selection weight (Genepack chance): 0
+Selection weight (Genepack chance): 0% or 0
 ## Hivemind resyncer
 defName: `WVC_Hivemind_Resyncer` | geneClass: `WVC_XenotypesAndGenes.Gene_Hivemind_Resyncer`
 
@@ -3707,7 +3707,7 @@ Effects:
   - Pawns with this gene are considered part of the Hivemind.
   - Does not trigger hivemind synchronization.
 
-Selection weight (Genepack chance): 0
+Selection weight (Genepack chance): 0% or 0
 ## Hivemind dependency
 defName: `WVC_HivemindDependency` | geneClass: `WVC_XenotypesAndGenes.Gene_HivemindDependency`
 
@@ -3723,7 +3723,7 @@ Effects:
   - After hivemind synchronization, it may disconnect from hivemind. A drone resynchronizer is required for stabilization.
   - Carrier falls into a coma every 9-15 days if not part of the hivemind.
 
-Selection weight (Genepack chance): 0
+Selection weight (Genepack chance): 0% or 0
 ## Hivemind drone
 defName: `WVC_HiveMind_Drone` | geneClass: `WVC_XenotypesAndGenes.Gene_Hivemind_Drone`
 
@@ -3735,7 +3735,7 @@ Carriers of this gene are part of the hivemind, but do not contribute any specia
 Effects:
   - Pawns with this gene are considered part of the Hivemind.
 
-Selection weight (Genepack chance): 0
+Selection weight (Genepack chance): 0% or 0
 ## Shared skills
 defName: `WVC_HiveMind_Skills` | geneClass: `WVC_XenotypesAndGenes.Gene_HiveMind_Skills`
 
@@ -3753,7 +3753,7 @@ Effects:
   - Synchronizes to the higher value.
   - Pawns with this gene are considered part of the Hivemind.
 
-Selection weight (Genepack chance): 0
+Selection weight (Genepack chance): 0% or 0
 ## Shared thoughts
 defName: `WVC_Hivemind_Thoughts` | geneClass: `WVC_XenotypesAndGenes.Gene_Hivemind_Thoughts`
 
@@ -3770,7 +3770,7 @@ Effects:
   - Mood offset and duration depends on the psy-sensitivity of the entire hivemind.
   - Pawns with this gene are considered part of the Hivemind.
 
-Selection weight (Genepack chance): 0
+Selection weight (Genepack chance): 0% or 0
 ## Shared needs
 defName: `WVC_HiveMind_Needs` | geneClass: `WVC_XenotypesAndGenes.Gene_HiveMind_Needs`
 
@@ -3788,7 +3788,7 @@ Effects:
   - Synchronizes to the higher value.
   - Pawns with this gene are considered part of the Hivemind.
 
-Selection weight (Genepack chance): 0
+Selection weight (Genepack chance): 0% or 0
 ## Shared nutrients
 defName: `WVC_Hivemind_SharedFood` | geneClass: `WVC_XenotypesAndGenes.Gene_Hivemind_SharedFood`
 
@@ -3806,7 +3806,7 @@ Effects:
   - Final nutrients depends on the psy-sensitivity of the entire hivemind.
   - Pawns with this gene are considered part of the Hivemind.
 
-Selection weight (Genepack chance): 0
+Selection weight (Genepack chance): 0% or 0
 ## Hivemind opinion
 defName: `WVC_Hivemind_Opinion` | geneClass: `WVC_XenotypesAndGenes.Gene_HiveMind_Opinion`
 
@@ -3821,7 +3821,7 @@ Effects:
   - Affects the hive's opinion with the carrier and the carrier's opinion with the hive, without affecting the opinion between other pawns of the hive.
   - Pawns with this gene are considered part of the Hivemind.
 
-Selection weight (Genepack chance): 0
+Selection weight (Genepack chance): 0% or 0
 ## Hivemind mood
 defName: `WVC_Hivemind_Mood` | geneClass: `WVC_XenotypesAndGenes.Gene_Hivemind_Mood`
 
@@ -3835,7 +3835,7 @@ Effects:
   - Mood depends on the hivemind size.
   - Pawns with this gene are considered part of the Hivemind.
 
-Selection weight (Genepack chance): 0
+Selection weight (Genepack chance): 0% or 0
 ## Sync node
 defName: `WVC_Hivemind_SyncNode` | geneClass: `WVC_XenotypesAndGenes.Gene_Hivemind_SyncNode`
 
@@ -3850,7 +3850,7 @@ Effects:
   - Displays the number of pawns in the hivemind in stats.
   - Pawns with this gene are considered part of the Hivemind.
 
-Selection weight (Genepack chance): 0
+Selection weight (Genepack chance): 0% or 0
 ## Ideo sync
 defName: `WVC_Hivemind_IdeoSync` | geneClass: `WVC_XenotypesAndGenes.Gene_Hivemind_Ideo`
 
@@ -3868,7 +3868,7 @@ Effects:
   - Cooldown: 1 day.
   - Pawns with this gene are considered part of the Hivemind.
 
-Selection weight (Genepack chance): 0
+Selection weight (Genepack chance): 0% or 0
 ## Efficiency node
 defName: `WVC_Hivemind_EfficiencyNode` | geneClass: `WVC_XenotypesAndGenes.Gene_Hivemind_EfficiencyNode`
 
@@ -3882,7 +3882,7 @@ Effects:
   - Affects all hivemind pawns.
   - Pawns with this gene are considered part of the Hivemind.
 
-Selection weight (Genepack chance): 0
+Selection weight (Genepack chance): 0% or 0
 ## Hivemind regeneration
 defName: `WVC_Hivemind_Regeneration` | geneClass: `WVC_XenotypesAndGenes.Gene_Hivemind_Regeneration`
 
@@ -3896,7 +3896,7 @@ Effects:
   - Healing: 4 hp/day * hivemind pawns.
   - Pawns with this gene are considered part of the Hivemind.
 
-Selection weight (Genepack chance): 0
+Selection weight (Genepack chance): 0% or 0
 ## Hivemind chain
 defName: `WVC_Hivemind_DeathChain` | geneClass: `WVC_XenotypesAndGenes.Gene_Hivemind_DeathChain`
 
@@ -3910,7 +3910,7 @@ Effects:
   - Death kills all hivemind pawns.
   - Pawns with this gene are considered part of the Hivemind.
 
-Selection weight (Genepack chance): 0
+Selection weight (Genepack chance): 0% or 0
 ## Traits copy
 defName: `WVC_Hivemind_Traits` | geneClass: `WVC_XenotypesAndGenes.Gene_Hivemind_Traits`
 
@@ -3926,7 +3926,7 @@ Effects:
   - Traits that have 0 commonality are ignored.
   - Pawns with this gene are considered part of the Hivemind.
 
-Selection weight (Genepack chance): 0
+Selection weight (Genepack chance): 0% or 0
 ## Hivemind telepathy
 defName: `WVC_Hivemind_Telepathy` | geneClass: `WVC_XenotypesAndGenes.Gene_Hivemind_Telepathy`
 
@@ -3940,7 +3940,7 @@ Effects:
   - Carrier can enter into random social interaction with any hivemind pawn on the map, at any distance.
   - Pawns with this gene are considered part of the Hivemind.
 
-Selection weight (Genepack chance): 0
+Selection weight (Genepack chance): 0% or 0
 ## Hivemind study
 defName: `WVC_Hivemind_Learning` | geneClass: `WVC_XenotypesAndGenes.Gene_Hivemind_Hediff`
 
@@ -3957,7 +3957,7 @@ Effects:
   - Pawns with this gene are considered part of the Hivemind.
   - Does not trigger hivemind synchronization.
 
-Selection weight (Genepack chance): 0
+Selection weight (Genepack chance): 0% or 0
 ## Hivemind beauty
 defName: `WVC_Hivemind_Beauty` | geneClass: `WVC_XenotypesAndGenes.Gene_Hivemind_Hediff`
 
@@ -3974,7 +3974,7 @@ Effects:
   - Pawns with this gene are considered part of the Hivemind.
   - Does not trigger hivemind synchronization.
 
-Selection weight (Genepack chance): 0
+Selection weight (Genepack chance): 0% or 0
 ## Shared genes
 defName: `WVC_Hivemind_ChimeraGenes` | geneClass: `WVC_XenotypesAndGenes.Gene_Chimera_HiveGeneline`
 
@@ -3991,7 +3991,7 @@ Effects:
   - Pawns with this gene are considered part of the Hivemind.
   - Does not trigger hivemind synchronization.
 
-Selection weight (Genepack chance): 0
+Selection weight (Genepack chance): 0% or 0
 ## Psychically hivemind
 defName: `WVC_PsychicAbility_Hivemind` | geneClass: `WVC_XenotypesAndGenes.Gene_Hivemind_Drone`
 
@@ -4010,7 +4010,7 @@ Effects:
 Mood:
   - Removes: Psychic soothe: +16
 
-Selection weight (Genepack chance): 0
+Selection weight (Genepack chance): 0% or 0
 
 # Chimera
 ## Genetic converter
@@ -4031,7 +4031,7 @@ Effects:
   - After the convert, the xenotype and all genes of the target are reset, losing the accumulated information.
   - Ignores targets that have this gene or conflict with it.
 
-Selection weight (Genepack chance): 0
+Selection weight (Genepack chance): 0% or 0
 ## Fleshmass geneline
 defName: `WVC_Chimera_GenelineFleshmass` | geneClass: `WVC_XenotypesAndGenes.Gene_ChimeraGeneline`
 
@@ -4048,7 +4048,7 @@ Effects:
   - Only geneline genes can be implanted.
   - Geneline genes are always available.
 
-Selection weight (Genepack chance): 0
+Selection weight (Genepack chance): 0% or 0
 ## Bandwidth xeno-increased
 defName: `WVC_Chimera_BandwidthLimit` | geneClass: `WVC_XenotypesAndGenes.Gene_ChimeraBandwidth`
 
@@ -4067,7 +4067,7 @@ Effects:
   - Xenogenes limit increases depending on the bandwidth.
   - Bandwidth spent on mechanoids is not taken into account.
 
-Selection weight (Genepack chance): 0
+Selection weight (Genepack chance): 0% or 0
 ## Chimera
 defName: `WVC_Chimera` | geneClass: `WVC_XenotypesAndGenes.Gene_Chimera`
 
@@ -4086,7 +4086,7 @@ Effects:
   - Allows to devour some entities.
   - Exceeding metabolic limits increases or decreases hunger.
 
-Selection weight (Genepack chance): 4.4E-05
+Selection weight (Genepack chance): 0.0044% or 4.4E-05
 ## Geneharvest
 defName: `WVC_Chimera_Geneharvest` | geneClass: `Verse.Gene`
 
@@ -4106,7 +4106,7 @@ Effects:
 Gives ability:
   - Geneharvest
 
-Selection weight (Genepack chance): 9.4E-05
+Selection weight (Genepack chance): 0.0094% or 9.4E-05
 ## Packharvest
 defName: `WVC_Chimera_Packharvest` | geneClass: `Verse.Gene`
 
@@ -4125,7 +4125,7 @@ Effects:
 Gives ability:
   - Packharvest
 
-Selection weight (Genepack chance): 9.4E-05
+Selection weight (Genepack chance): 0.0094% or 9.4E-05
 ## Gene digestor
 defName: `WVC_Chimera_GeneDigestor` | geneClass: `WVC_XenotypesAndGenes.Gene_ChimeraDigestorGen`
 
@@ -4142,7 +4142,7 @@ Effects:
   - Destroyed genes cannot be re-obtained or re-eaten.
   - With some chance, for each destroyed gene it can give a random not received gene.
 
-Selection weight (Genepack chance): 9.4E-05
+Selection weight (Genepack chance): 0.0094% or 9.4E-05
 ## Chimera purifier
 defName: `WVC_Chimera_GenePurifier` | geneClass: `WVC_XenotypesAndGenes.Gene_ChimeraDestroyGen`
 
@@ -4159,7 +4159,7 @@ Effects:
   - Purifies genes destroyed by the chimera every 2-3 days, allowing the chimera to gain them again.
   - With a small chance, during purification for every 20 genes it can (5%) produce one non-archite gene.
 
-Selection weight (Genepack chance): 0
+Selection weight (Genepack chance): 0% or 0
 ## Chimera beautician
 defName: `WVC_Chimera_CosmeticGen` | geneClass: `WVC_XenotypesAndGenes.Gene_ChimeraCosmeticGen`
 
@@ -4174,7 +4174,7 @@ Carriers of this gene have archites that generate cosmetic genes for the chimera
 Effects:
   - Sometimes gives a random gene without gene stats.
 
-Selection weight (Genepack chance): 0
+Selection weight (Genepack chance): 0% or 0
 ## Chimera genefier
 defName: `WVC_Chimera_RandomGenesGen` | geneClass: `WVC_XenotypesAndGenes.Gene_ChimeraGenesGen`
 
@@ -4189,7 +4189,7 @@ Carriers of this gene have archites that generate random non-archite genes from 
 Effects:
   - Sometimes gives a random non-archite gene.
 
-Selection weight (Genepack chance): 0
+Selection weight (Genepack chance): 0% or 0
 ## Chimera cooldown
 defName: `WVC_Chimera_Cooldown` | geneClass: `WVC_XenotypesAndGenes.Gene_ChimeraCooldown`
 
@@ -4205,7 +4205,7 @@ Carriers of this gene require time to restore the chimera's abilities.
 Effects:
   - Chimera requires a cooldown.
 
-Selection weight (Genepack chance): 9.4E-05
+Selection weight (Genepack chance): 0.0094% or 9.4E-05
 ## Death mark harvest
 defName: `WVC_Chimera_DeathMarkHarvest` | geneClass: `Verse.Gene`
 
@@ -4227,7 +4227,7 @@ Effects:
 Gives ability:
   - Death mark
 
-Selection weight (Genepack chance): 9.4E-05
+Selection weight (Genepack chance): 0.0094% or 9.4E-05
 ## Devourer
 defName: `WVC_Chimera_Devourer` | geneClass: `Verse.Gene`
 
@@ -4249,7 +4249,7 @@ Effects:
 Gives ability:
   - Devourer
 
-Selection weight (Genepack chance): 0
+Selection weight (Genepack chance): 0% or 0
 ## Genetic database
 defName: `WVC_Chimera_GeneDatabase` | geneClass: `WVC_XenotypesAndGenes.Gene_Chimera_GeneDatabase`
 
@@ -4265,7 +4265,7 @@ Carriers of this gene can implant any genes they wish.
 Effects:
   - Unlocks all genes for the chimera, without restrictions.
 
-Selection weight (Genepack chance): 0
+Selection weight (Genepack chance): 0% or 0
 ## Hivemind geneline
 defName: `WVC_Chimera_GenelineHiveMind` | geneClass: `WVC_XenotypesAndGenes.Gene_ChimeraGeneline`
 
@@ -4281,7 +4281,7 @@ Effects:
   - Only geneline genes can be implanted.
   - Geneline genes are always available.
 
-Selection weight (Genepack chance): 0
+Selection weight (Genepack chance): 0% or 0
 ## Gene ripper
 defName: `WVC_Chimera_GeneRipper` | geneClass: `Verse.Gene`
 
@@ -4301,7 +4301,7 @@ Effects:
 Gives ability:
   - Gene ripper
 
-Selection weight (Genepack chance): 0
+Selection weight (Genepack chance): 0% or 0
 ## Xenoharvest
 defName: `WVC_Chimera_Xenoharvest` | geneClass: `Verse.Gene`
 
@@ -4320,7 +4320,7 @@ Effects:
 Gives ability:
   - Xenoharvest
 
-Selection weight (Genepack chance): 0
+Selection weight (Genepack chance): 0% or 0
 ## Corpseharvest
 defName: `WVC_Chimera_Corpseharvest` | geneClass: `Verse.Gene`
 
@@ -4340,7 +4340,7 @@ Effects:
 Gives ability:
   - Corpseharvest
 
-Selection weight (Genepack chance): 0
+Selection weight (Genepack chance): 0% or 0
 ## Chimera implanter
 defName: `WVC_Chimera_Implanter` | geneClass: `Verse.Gene`
 
@@ -4359,7 +4359,7 @@ Effects:
 Gives ability:
   - Chimera implanter
 
-Selection weight (Genepack chance): 0
+Selection weight (Genepack chance): 0% or 0
 ## Xeno-increase
 defName: `WVC_Chimera_IncreasedLimit` | geneClass: `Verse.Gene`
 
@@ -4375,7 +4375,7 @@ Carriers of this gene have increased genetic efficiency of the chimera.
 Effects:
   - Chimera xenogenes +4
 
-Selection weight (Genepack chance): 0
+Selection weight (Genepack chance): 0% or 0
 ## Huge xeno-increased
 defName: `WVC_Chimera_HugeIncreasedLimit` | geneClass: `Verse.Gene`
 
@@ -4391,7 +4391,7 @@ Carriers of this gene have huge increased genetic efficiency of the chimera.
 Effects:
   - Chimera xenogenes +8
 
-Selection weight (Genepack chance): 0
+Selection weight (Genepack chance): 0% or 0
 ## Great xeno-increased
 defName: `WVC_Chimera_GreatlyIncreasedLimit` | geneClass: `Verse.Gene`
 
@@ -4407,7 +4407,7 @@ Carriers of this gene have greatly increased genetic efficiency of the chimera.
 Effects:
   - Chimera xenogenes +12
 
-Selection weight (Genepack chance): 0
+Selection weight (Genepack chance): 0% or 0
 ## Xeno-decrease
 defName: `WVC_Chimera_DecreasedLimit` | geneClass: `Verse.Gene`
 
@@ -4423,7 +4423,7 @@ Carriers of this gene have decreased genetic efficiency of the chimera.
 Effects:
   - Chimera xenogenes -7
 
-Selection weight (Genepack chance): 0
+Selection weight (Genepack chance): 0% or 0
 ## Great xeno-decrease
 defName: `WVC_Chimera_GreatlyDecreasedLimit` | geneClass: `Verse.Gene`
 
@@ -4439,7 +4439,7 @@ Carriers of this gene have greatly decreased genetic efficiency of the chimera.
 Effects:
   - Chimera xenogenes -14
 
-Selection weight (Genepack chance): 0
+Selection weight (Genepack chance): 0% or 0
 ## Xeno-nullify
 defName: `WVC_Chimera_NullifiedLimit` | geneClass: `Verse.Gene`
 
@@ -4456,7 +4456,7 @@ Effects:
   - Chimera xenogenes x0%
   - Blocks chimera implantation.
 
-Selection weight (Genepack chance): 0
+Selection weight (Genepack chance): 0% or 0
 ## Mark harvest
 defName: `WVC_Chimera_MarkHarvest` | geneClass: `Verse.Gene`
 
@@ -4478,7 +4478,7 @@ Effects:
 Gives ability:
   - Gene mark
 
-Selection weight (Genepack chance): 0
+Selection weight (Genepack chance): 0% or 0
 ## Low met-limit
 defName: `WVC_Chimera_LowMetLimit` | geneClass: `WVC_XenotypesAndGenes.Gene_ChimeraMetabolismLimit`
 
@@ -4494,7 +4494,7 @@ Carriers of this gene cannot implant a geneset with a positive metabolism.
 Effects:
   - Chimera req. total metabolism from -5 to 0.
 
-Selection weight (Genepack chance): 0
+Selection weight (Genepack chance): 0% or 0
 ## Zero met-limit
 defName: `WVC_Chimera_ZeroMetLimit` | geneClass: `WVC_XenotypesAndGenes.Gene_ChimeraMetabolismLimit`
 
@@ -4510,7 +4510,7 @@ Carriers of this gene cannot implant a geneset with non-zero metabolism.
 Effects:
   - Chimera req. total metabolism from 0 to 0.
 
-Selection weight (Genepack chance): 0
+Selection weight (Genepack chance): 0% or 0
 ## High met-limit
 defName: `WVC_Chimera_HighMetLimit` | geneClass: `WVC_XenotypesAndGenes.Gene_ChimeraMetabolismLimit`
 
@@ -4526,7 +4526,7 @@ Carriers of this gene cannot implant a geneset with a negative metabolism.
 Effects:
   - Chimera req. total metabolism from 0 to +5.
 
-Selection weight (Genepack chance): 0
+Selection weight (Genepack chance): 0% or 0
 ## Gene network
 defName: `WVC_Chimera_GeneNetwork` | geneClass: `WVC_XenotypesAndGenes.Gene_ChimeraNetwork`
 
@@ -4543,7 +4543,7 @@ Effects:
   - Every day one random collected gene is shared or copied.
   - Replaces genes eating with genes share.
 
-Selection weight (Genepack chance): 9.4E-05
+Selection weight (Genepack chance): 0.0094% or 9.4E-05
 ## Psychic geneharvest (lover)
 defName: `WVC_Chimera_PsychicHarvester_Lover` | geneClass: `WVC_XenotypesAndGenes.Gene_ChimeraPsychicHarvester_Lover`
 
@@ -4560,7 +4560,7 @@ Effects:
   - With a 7% chance, it can copy a random gene of pawns with whom the carrier has a love relationship.
   - Supported relations: Lover, fiance, spouse. And any other reflexive relationships.
 
-Selection weight (Genepack chance): 9.4E-05
+Selection weight (Genepack chance): 0.0094% or 9.4E-05
 ## Psychic geneharvest (friend)
 defName: `WVC_Chimera_PsychicHarvester_Friend` | geneClass: `WVC_XenotypesAndGenes.Gene_ChimeraPsychicHarvester_Friend`
 
@@ -4577,7 +4577,7 @@ Effects:
   - With a 4% chance, it can copy a random gene of pawns with whom the carrier has a friend relationship.
   - Supported relationships with opnion +40 for both sides
 
-Selection weight (Genepack chance): 9.4E-05
+Selection weight (Genepack chance): 0.0094% or 9.4E-05
 ## Psychic geneharvest (rival)
 defName: `WVC_Chimera_PsychicHarvester_Rival` | geneClass: `WVC_XenotypesAndGenes.Gene_ChimeraPsychicHarvester_Rival`
 
@@ -4594,7 +4594,7 @@ Effects:
   - With a 33% chance, it can copy a random gene of pawns with whom the carrier has a rival relationship.
   - Supported relationships with opnion -40 for both sides
 
-Selection weight (Genepack chance): 9.4E-05
+Selection weight (Genepack chance): 0.0094% or 9.4E-05
 ## Psychic geneharvest (family)
 defName: `WVC_Chimera_PsychicHarvester_Family` | geneClass: `WVC_XenotypesAndGenes.Gene_ChimeraPsychicHarvester_Family`
 
@@ -4611,7 +4611,7 @@ Effects:
   - With a 50% chance, it can copy a random gene of pawns with whom the carrier has a family relationship.
   - Supported any blood family relationships.
 
-Selection weight (Genepack chance): 9.4E-05
+Selection weight (Genepack chance): 0.0094% or 9.4E-05
 ## Chimera self-copying
 defName: `WVC_Chimera_SelfCopy` | geneClass: `WVC_XenotypesAndGenes.Gene_ChimeraSelfCopy`
 
@@ -4626,7 +4626,7 @@ Carriers of this gene have archites that allow the chimera to copy the carrier's
 Effects:
   - Every 3 days the chimera copies one random gene from the carrier.
 
-Selection weight (Genepack chance): 0
+Selection weight (Genepack chance): 0% or 0
 ## Germharvest
 defName: `WVC_Chimera_Germharvest` | geneClass: `Verse.Gene`
 
@@ -4645,7 +4645,7 @@ Effects:
 Gives ability:
   - Germharvest
 
-Selection weight (Genepack chance): 0
+Selection weight (Genepack chance): 0% or 0
 ## Hive xeno-increased
 defName: `WVC_HiveMind_ChimeraLimit` | geneClass: `WVC_XenotypesAndGenes.Gene_HiveMind_ChimeraLimit`
 
@@ -4663,7 +4663,7 @@ Effects:
   - Pawns with this gene are considered part of the Hivemind.
   - Does not trigger hivemind synchronization.
 
-Selection weight (Genepack chance): 0
+Selection weight (Genepack chance): 0% or 0
 
 # Morpher
 ## Monolith trigger
@@ -4678,7 +4678,7 @@ Carriers of this gene can only morph when the monolith is embraced.
 Effects:
   - Allows morph when monolith is embraced.
 
-Selection weight (Genepack chance): 0
+Selection weight (Genepack chance): 0% or 0
 ## Death refusal trigger
 defName: `WVC_MorphCondition_DeathRefusal` | geneClass: `WVC_XenotypesAndGenes.Gene_DeathRefusalMorph`
 
@@ -4692,7 +4692,7 @@ Effects:
   - Allows morph using death refusal attempts.
   - Morph consumes 1 attempt per use.
 
-Selection weight (Genepack chance): 4.4E-05
+Selection weight (Genepack chance): 0.0044% or 4.4E-05
 ## Mutation morph
 defName: `WVC_MorphEffects_Mutations` | geneClass: `WVC_XenotypesAndGenes.Gene_MorphMutations`
 
@@ -4705,7 +4705,7 @@ Carriers of this gene are subject to flesh mutations during morph.
 Effects:
   - After morph causes a random mutation.
 
-Selection weight (Genepack chance): 4.4E-05
+Selection weight (Genepack chance): 0.0044% or 4.4E-05
 ## Integrator
 defName: `WVC_Archiver_Integrator` | geneClass: `Verse.Gene`
 
@@ -4724,7 +4724,7 @@ Effects:
 Gives ability:
   - Integrator
 
-Selection weight (Genepack chance): 0
+Selection weight (Genepack chance): 0% or 0
 ## Minds connection
 defName: `WVC_Archiver_MindsConnection` | geneClass: `WVC_XenotypesAndGenes.Gene_ArchiverMindsConnection`
 
@@ -4739,7 +4739,7 @@ Effects:
   - Triggers random social interactions with archiver forms.
   - Each such interaction increases recreation and has a small chance of giving a little experience for a random skill.
 
-Selection weight (Genepack chance): 0
+Selection weight (Genepack chance): 0% or 0
 ## Skills archive
 defName: `WVC_Archiver_Skills` | geneClass: `WVC_XenotypesAndGenes.Gene_Archiver_SkillsSync`
 
@@ -4756,7 +4756,7 @@ Effects:
   - If the skill level increases, the experience is reset.
   - Synchronizes to the higher value.
 
-Selection weight (Genepack chance): 0
+Selection weight (Genepack chance): 0% or 0
 ## Archiver
 defName: `WVC_Archiver` | geneClass: `WVC_XenotypesAndGenes.Gene_Archiver`
 
@@ -4774,7 +4774,7 @@ Effects:
   - For each form, all genes, clothing, relationships, etc. are separate.
   - Removing kills all saved duplicates.
 
-Selection weight (Genepack chance): 4.4E-05
+Selection weight (Genepack chance): 0.0044% or 4.4E-05
 ## Archiver research
 defName: `WVC_Archiver_AutoResearch` | geneClass: `WVC_XenotypesAndGenes.Gene_ArchiverResearch`
 
@@ -4790,7 +4790,7 @@ Effects:
   - Passively generates research points.
   - Efficiency depends on the number of forms of the archiver gene.
 
-Selection weight (Genepack chance): 0
+Selection weight (Genepack chance): 0% or 0
 ## Chimera form-copying
 defName: `WVC_Chimera_ArchiverCopy` | geneClass: `WVC_XenotypesAndGenes.Gene_ChimeraArchiverCopy`
 
@@ -4805,7 +4805,7 @@ Carriers of this gene can passively copy the genes of forms preserved by the arc
 Effects:
   - Every 3 days the chimera copies one random gene from random archiver form.
 
-Selection weight (Genepack chance): 0
+Selection weight (Genepack chance): 0% or 0
 ## Morpher
 defName: `WVC_Morpher` | geneClass: `WVC_XenotypesAndGenes.Gene_Morpher`
 
@@ -4820,7 +4820,7 @@ Effects:
   - Morph is triggered only by sub-genes.
   - Sets are stored in the gene's memory and are called forms.
 
-Selection weight (Genepack chance): 4.4E-05
+Selection weight (Genepack chance): 0.0044% or 4.4E-05
 ## Hivemind trigger
 defName: `WVC_MorphCondition_Hivemind` | geneClass: `WVC_XenotypesAndGenes.Gene_HivemindMorph`
 
@@ -4833,7 +4833,7 @@ Carriers of this gene can morph if they are part of a hivemind.
 Effects:
   - Allows morph if the pawn is in a hivemind and the hivemind is synchronized.
 
-Selection weight (Genepack chance): 4.4E-05
+Selection weight (Genepack chance): 0.0044% or 4.4E-05
 ## Targeted morph (hivemind)
 defName: `WVC_MorphTargeter_Hivemind` | geneClass: `WVC_XenotypesAndGenes.Gene_MorpherXenotypeTargeter_Hivemind`
 
@@ -4847,7 +4847,7 @@ Carriers of this gene can only morph into xenotypes that are present in the hive
 Effects:
   - Limits the morph to current hivemind xenotypes.
 
-Selection weight (Genepack chance): 4.4E-05
+Selection weight (Genepack chance): 0.0044% or 4.4E-05
 ## Ability trigger
 defName: `WVC_MorphCondition_Ability` | geneClass: `WVC_XenotypesAndGenes.Gene_AbilityMorph`
 
@@ -4861,7 +4861,7 @@ Carriers of this gene can morph at will.
 Effects:
   - Allows morph in any time.
 
-Selection weight (Genepack chance): 4.4E-05
+Selection weight (Genepack chance): 0.0044% or 4.4E-05
 ## Nocturnal trigger
 defName: `WVC_MorphCondition_Nocturnal` | geneClass: `WVC_XenotypesAndGenes.Gene_NocturnalMorph`
 
@@ -4875,7 +4875,7 @@ Carriers of this gene are subject to morphing in nocturnal time.
 Effects:
   - Allows morph in nocturnal time.
 
-Selection weight (Genepack chance): 4.4E-05
+Selection weight (Genepack chance): 0.0044% or 4.4E-05
 ## Diurnal trigger
 defName: `WVC_MorphCondition_Diurnal` | geneClass: `WVC_XenotypesAndGenes.Gene_DiurnalMorph`
 
@@ -4889,7 +4889,7 @@ Carriers of this gene are subject to morphing in diurnal time.
 Effects:
   - Allows morph in diurnal time.
 
-Selection weight (Genepack chance): 4.4E-05
+Selection weight (Genepack chance): 0.0044% or 4.4E-05
 ## Seasonal trigger
 defName: `WVC_MorphCondition_Seasonal` | geneClass: `WVC_XenotypesAndGenes.Gene_SeasonalMorph`
 
@@ -4903,7 +4903,7 @@ Carriers of this gene are subject to morphing with the changing seasons.
 Effects:
   - Allows morph after season change.
 
-Selection weight (Genepack chance): 4.4E-05
+Selection weight (Genepack chance): 0.0044% or 4.4E-05
 ## Damage trigger
 defName: `WVC_MorphCondition_Damage` | geneClass: `WVC_XenotypesAndGenes.Gene_DamageMorph`
 
@@ -4917,7 +4917,7 @@ Carriers of this gene are susceptible to morphing when injured.
 Effects:
   - Allows morph if the pawn's health drops below 80%
 
-Selection weight (Genepack chance): 4.4E-05
+Selection weight (Genepack chance): 0.0044% or 4.4E-05
 ## Deathless trigger
 defName: `WVC_MorphCondition_Deathless` | geneClass: `WVC_XenotypesAndGenes.Gene_DeathlessMorph`
 
@@ -4932,7 +4932,7 @@ Effects:
   - Morph heals all wounds and illnesses. Including restoring lost organs and limbs.
   - Does not take into account other death-protective conditions.
 
-Selection weight (Genepack chance): 4.4E-05
+Selection weight (Genepack chance): 0.0044% or 4.4E-05
 ## Hemogen trigger
 defName: `WVC_MorphCondition_Hemogen` | geneClass: `WVC_XenotypesAndGenes.Gene_HemogenMorph`
 
@@ -4946,7 +4946,7 @@ Effects:
   - Allows morph if the pawn's hemogen over 80%
   - Morphing consumes hemogen, dropping it to 10%.
 
-Selection weight (Genepack chance): 4.4E-05
+Selection weight (Genepack chance): 0.0044% or 4.4E-05
 ## Deathrest trigger
 defName: `WVC_MorphCondition_Deathrest` | geneClass: `WVC_XenotypesAndGenes.Gene_DeathrestMorph`
 
@@ -4960,7 +4960,7 @@ Effects:
   - Allows morph if the pawn's need for deathrest over 80%
   - Morphing consumes deathrest need, dropping it to 10%.
 
-Selection weight (Genepack chance): 4.4E-05
+Selection weight (Genepack chance): 0.0044% or 4.4E-05
 ## Psyfocus trigger
 defName: `WVC_MorphCondition_Psyfocus` | geneClass: `WVC_XenotypesAndGenes.Gene_PsyfocusMorph`
 
@@ -4974,7 +4974,7 @@ Effects:
   - Allows morph if the pawn's psyfocus over 80%
   - Morphing consumes all psyfocus.
 
-Selection weight (Genepack chance): 4.4E-05
+Selection weight (Genepack chance): 0.0044% or 4.4E-05
 ## Undead trigger
 defName: `WVC_MorphCondition_Undead` | geneClass: `WVC_XenotypesAndGenes.Gene_UndeadMorph`
 
@@ -4988,7 +4988,7 @@ Effects:
   - Allows morph after resurrection during resurrection sickness.
   - After morphing, extends resurrection sickness by 10 days.
 
-Selection weight (Genepack chance): 4.4E-05
+Selection weight (Genepack chance): 0.0044% or 4.4E-05
 ## One time morph
 defName: `WVC_MorphEffects_OneTimeUse` | geneClass: `WVC_XenotypesAndGenes.Gene_MorpherOneTimeUse`
 
@@ -5002,7 +5002,7 @@ Carriers of this gene can morph only once.
 Effects:
   - Morph removes the morpher and its subgenes after using the trigger gene.
 
-Selection weight (Genepack chance): 4.4E-05
+Selection weight (Genepack chance): 0.0044% or 4.4E-05
 ## Targeted morph (undead)
 defName: `WVC_MorphTargeter_Undead` | geneClass: `WVC_XenotypesAndGenes.Gene_MorpherXenotypeTargeter`
 
@@ -5016,7 +5016,7 @@ Carriers of this gene can only morph into undead sub-xenotypes.
 Effects:
   - Limits the morph to 3 possible xenotypes: Resurgent, Feathered and Ashen.
 
-Selection weight (Genepack chance): 4.4E-05
+Selection weight (Genepack chance): 0.0044% or 4.4E-05
 ## Targeted morph (by match)
 defName: `WVC_MorphTargeter_ByMatch` | geneClass: `WVC_XenotypesAndGenes.Gene_MorpherXenotypeTargeter_WithMatch`
 
@@ -5030,7 +5030,7 @@ Carriers of this gene can only morph into matched xenotypes.
 Effects:
   - Limits the morph to 60% matched xenotypes.
 
-Selection weight (Genepack chance): 4.4E-05
+Selection weight (Genepack chance): 0.0044% or 4.4E-05
 ## Switcher
 defName: `WVC_Switcher` | geneClass: `WVC_XenotypesAndGenes.Gene_Switcher`
 
@@ -5049,7 +5049,7 @@ Effects:
   - Can only switch within its own heredity type (endogene/xenogene).
   - Does not store information about previous genes in any form.
 
-Selection weight (Genepack chance): 0
+Selection weight (Genepack chance): 0% or 0
 ## Switched implanter
 defName: `WVC_Switcher_Implanter` | geneClass: `WVC_XenotypesAndGenes.Gene_PostImplanter`
 
@@ -5069,7 +5069,7 @@ Effects:
 Gives ability:
   - Switched implanter
 
-Selection weight (Genepack chance): 0
+Selection weight (Genepack chance): 0% or 0
 
 # Scarifier
 ## Scarifier study
@@ -5095,7 +5095,7 @@ Immune to:
   - Dementia
   - Alzheimer's
 
-Selection weight (Genepack chance): 0.00172
+Selection weight (Genepack chance): 0.172% or 0.00172
 ## Perfect senescent
 defName: `WVC_PerfectImmunity_DiseaseFree` | geneClass: `Verse.Gene`
 
@@ -5130,7 +5130,7 @@ Immune to:
   - Asthma
   - Artery blockage
 
-Selection weight (Genepack chance): 0.00025
+Selection weight (Genepack chance): 0.025% or 0.00025
 ## Perfect senescent
 defName: `WVC_ArchitePerfectImmunity_DiseaseFree` | geneClass: `Verse.Gene`
 
@@ -5165,7 +5165,7 @@ Immune to:
   - Asthma
   - Artery blockage
 
-Selection weight (Genepack chance): 0.00025
+Selection weight (Genepack chance): 0.025% or 0.00025
 ## Scarifier
 defName: `WVC_Scarifier` | geneClass: `WVC_XenotypesAndGenes.Gene_Scarifier`
 
@@ -5178,7 +5178,7 @@ Effects:
   - Scarifier scars +6.0
   - Adds a scarification every 4 days
 
-Selection weight (Genepack chance): 0.00125
+Selection weight (Genepack chance): 0.125% or 0.00125
 ## Scarifier stability
 defName: `WVC_Scarifier_GeneticStability` | geneClass: `WVC_XenotypesAndGenes.Gene_ScarifierStability`
 
@@ -5190,7 +5190,7 @@ Effects:
   - Scarifier scars -2.0
   - Removes xenogerm replication effects after scarification with a scarifier or similar triggers.
 
-Selection weight (Genepack chance): 0.00125
+Selection weight (Genepack chance): 0.125% or 0.00125
 ## Habitual pain
 defName: `WVC_Scarifier_Pain` | geneClass: `Verse.Gene`
 
@@ -5205,7 +5205,7 @@ Effects:
 Mood:
   - Removes: Minor pain: -5
 
-Selection weight (Genepack chance): 0.00125
+Selection weight (Genepack chance): 0.125% or 0.00125
 ## Scarifier clotting
 defName: `WVC_Scarifier_Clotting` | geneClass: `WVC_XenotypesAndGenes.Gene_ScarifierClotting`
 
@@ -5218,7 +5218,7 @@ Effects:
   - Wounds will be automatically treated, but treating each wound has a 20% scar appearance.
   - With the "Scarifier" gene, the number of scars will be limited.
 
-Selection weight (Genepack chance): 0.00125
+Selection weight (Genepack chance): 0.125% or 0.00125
 ## Scarshield
 defName: `WVC_Scarifier_Scarshield` | geneClass: `WVC_XenotypesAndGenes.Gene_AddOrRemoveHediff`
 
@@ -5232,7 +5232,7 @@ Effects:
   - Incoming damage -15% per scar
   - Only ideological scars count.
 
-Selection weight (Genepack chance): 0.00125
+Selection weight (Genepack chance): 0.125% or 0.00125
 ## Scarstomach
 defName: `WVC_Scarifier_Scarstomach` | geneClass: `WVC_XenotypesAndGenes.Gene_SuperMetabolism_AddOrRemoveHediff`
 
@@ -5254,7 +5254,7 @@ Mood:
   - Removes: Ate raw food: -7
   - Removes: Ate low-class food: -8
 
-Selection weight (Genepack chance): 0.00025
+Selection weight (Genepack chance): 0.025% or 0.00025
 ## Scarstomach
 defName: `WVC_Scarifier_ArchiteScarstomach` | geneClass: `WVC_XenotypesAndGenes.Gene_SuperMetabolism_AddOrRemoveHediff`
 
@@ -5277,7 +5277,7 @@ Mood:
   - Removes: Ate raw food: -7
   - Removes: Ate low-class food: -8
 
-Selection weight (Genepack chance): 0.00025
+Selection weight (Genepack chance): 0.025% or 0.00025
 ## Scarifier melee
 defName: `WVC_Scarifier_StrongMelee` | geneClass: `WVC_XenotypesAndGenes.Gene_AddOrRemoveHediff`
 
@@ -5291,7 +5291,7 @@ Effects:
   - Scarifier scars -2.0
   - Melee damage +5% per scar
 
-Selection weight (Genepack chance): 0.00125
+Selection weight (Genepack chance): 0.125% or 0.00125
 ## Temperature scarifier-tolerant
 defName: `WVC_MinMaxTemp_Scarifier` | geneClass: `Verse.Gene`
 
@@ -5305,7 +5305,7 @@ Effects:
   - Min comfortable temperature -56.0C
   - Scarifier scars -2.0
 
-Selection weight (Genepack chance): 0.00025
+Selection weight (Genepack chance): 0.025% or 0.00025
 
 # Resurgent
 ## Resurgent immunity
@@ -5334,7 +5334,7 @@ Immune to:
   - Organ decay
   - Implanter fangs mark
 
-Selection weight (Genepack chance): 5E-05
+Selection weight (Genepack chance): 0.005% or 5E-05
 ## Resurgent senescent
 defName: `WVC_ResurgentDisease_DiseaseFree` | geneClass: `WVC_XenotypesAndGenes.Gene_ResurgentCellsGain`
 
@@ -5360,7 +5360,7 @@ Immune to:
   - Asthma
   - Artery blockage
 
-Selection weight (Genepack chance): 5E-05
+Selection weight (Genepack chance): 0.005% or 5E-05
 ## Resurgent
 defName: `WVC_ResurgentCells` | geneClass: `WVC_XenotypesAndGenes.Gene_Resurgent`
 
@@ -5373,7 +5373,7 @@ Effects:
   - Gives resurgent cells supply.
   - Cells: +1 per day.
 
-Selection weight (Genepack chance): 0.0011
+Selection weight (Genepack chance): 0.11% or 0.0011
 ## Resurgent genetic
 defName: `WVC_ResurgentCells_GeneticStability` | geneClass: `WVC_XenotypesAndGenes.Gene_ResurgentStability`
 
@@ -5389,7 +5389,7 @@ Effects:
   - Occasionally removes the xenogerm replication effects from the carrier if cells level is 100%
   - Cells: +1 per day.
 
-Selection weight (Genepack chance): 0.0009
+Selection weight (Genepack chance): 0.09% or 0.0009
 ## Resurgent fungus
 defName: `WVC_ResurgentCellsGain` | geneClass: `WVC_XenotypesAndGenes.Gene_ResurgentFungus`
 
@@ -5409,7 +5409,7 @@ Effects:
 Immune to:
   - Lung rot
 
-Selection weight (Genepack chance): 0.0009
+Selection weight (Genepack chance): 0.09% or 0.0009
 ## Resurgent healing
 defName: `WVC_ResurgentCells_TotalHealing` | geneClass: `WVC_XenotypesAndGenes.Gene_ResurgentTotalHealing`
 
@@ -5425,7 +5425,7 @@ Effects:
   - Restores a lost organ or heals scars every 5-15 days.
   - Requires 79 resurgent cells.
 
-Selection weight (Genepack chance): 0.0009
+Selection weight (Genepack chance): 0.09% or 0.0009
 ## Resurgent ageless
 defName: `WVC_ResurgentCells_Ageless` | geneClass: `WVC_XenotypesAndGenes.Gene_ResurgentAgeless`
 
@@ -5446,7 +5446,7 @@ Aging factors:
   - 13 years: x100%
   - 18 years: x0%
 
-Selection weight (Genepack chance): 0.0009
+Selection weight (Genepack chance): 0.09% or 0.0009
 ## Resurgent clotting
 defName: `WVC_ResurgentCells_Clotting` | geneClass: `WVC_XenotypesAndGenes.Gene_ResurgentClotting`
 
@@ -5465,7 +5465,7 @@ Effects:
 Immune to:
   - Infection
 
-Selection weight (Genepack chance): 0.0009
+Selection weight (Genepack chance): 0.09% or 0.0009
 ## Resurgent bleeding
 defName: `WVC_ResurgentCells_Blood` | geneClass: `WVC_XenotypesAndGenes.Gene_AddOrRemoveHediff`
 
@@ -5483,7 +5483,7 @@ Effects:
 Immune to:
   - Blood rot
 
-Selection weight (Genepack chance): 0.0009
+Selection weight (Genepack chance): 0.09% or 0.0009
 ## Resurgent stomach
 defName: `WVC_ResurgentCells_Stomach` | geneClass: `WVC_XenotypesAndGenes.Gene_AddOrRemoveHediff`
 
@@ -5501,7 +5501,7 @@ Effects:
 Immune to:
   - Gut worms
 
-Selection weight (Genepack chance): 0.0009
+Selection weight (Genepack chance): 0.09% or 0.0009
 ## Resurgent sleep
 defName: `WVC_ResurgentCells_Sleep` | geneClass: `WVC_XenotypesAndGenes.Gene_AddOrRemoveHediff`
 
@@ -5516,7 +5516,7 @@ Carriers of this gene have resurgent cells that prevent the buildup of fatigue t
 Effects:
   - Rest fall rate factor depends on the amount of accumulated resurgent cells.
 
-Selection weight (Genepack chance): 0.0009
+Selection weight (Genepack chance): 0.09% or 0.0009
 ## Resurgent skeleton
 defName: `WVC_ResurgentCells_Skeleton` | geneClass: `WVC_XenotypesAndGenes.Gene_ResurgentOffset`
 
@@ -5533,7 +5533,7 @@ Effects:
   - Moving Max: 100%
   - Cells: +2 per day.
 
-Selection weight (Genepack chance): 0.0009
+Selection weight (Genepack chance): 0.09% or 0.0009
 
 # Shapeshifter
 ## Generemover
@@ -5552,7 +5552,7 @@ Effects:
   - Scarifier scars -1.0
   - Allows to remove any genes from the current geneset.
 
-Selection weight (Genepack chance): 0
+Selection weight (Genepack chance): 0% or 0
 ## Skillshifter
 defName: `WVC_Skillshifter` | geneClass: `WVC_XenotypesAndGenes.Gene_Skillshifter`
 
@@ -5569,7 +5569,7 @@ Effects:
   - Scarifier scars -3.0
   - Allows to redistribute experience in skills.
 
-Selection weight (Genepack chance): 0
+Selection weight (Genepack chance): 0% or 0
 ## Traitshifter
 defName: `WVC_Traitshifter` | geneClass: `WVC_XenotypesAndGenes.Gene_Traitshifter`
 
@@ -5586,7 +5586,7 @@ Effects:
   - Scarifier scars -2.0
   - Allows to change traits.
 
-Selection weight (Genepack chance): 0
+Selection weight (Genepack chance): 0% or 0
 ## Shapeshifter
 defName: `WVC_Shapeshifter` | geneClass: `WVC_XenotypesAndGenes.Gene_Shapeshifter`
 
@@ -5604,7 +5604,7 @@ Effects:
   - Birth quality offset: +25%
   - Exceeding metabolic limits increases or decreases hunger.
 
-Selection weight (Genepack chance): 4.4E-05
+Selection weight (Genepack chance): 0.0044% or 4.4E-05
 ## Preserved chimera
 defName: `WVC_Shapeshifter_SaveChimera` | geneClass: `WVC_XenotypesAndGenes.Gene_Shapeshifter_PreservedGenes`
 
@@ -5620,7 +5620,7 @@ Carriers of this gene always retain the chimera gene when shapeshifted.
 Effects:
   - Shapeshifter will not remove the chimera gene when used.
 
-Selection weight (Genepack chance): 0
+Selection weight (Genepack chance): 0% or 0
 ## Preserved archiver
 defName: `WVC_Shapeshifter_SaveArchiver` | geneClass: `WVC_XenotypesAndGenes.Gene_Shapeshifter_PreservedGenes`
 
@@ -5636,7 +5636,7 @@ Carriers of this gene always retain the archiver gene when shapeshifted.
 Effects:
   - Shapeshifter will not remove the archiver gene when used.
 
-Selection weight (Genepack chance): 0
+Selection weight (Genepack chance): 0% or 0
 ## Preserved cellular
 defName: `WVC_Shapeshifter_SaveCellular` | geneClass: `WVC_XenotypesAndGenes.Gene_Shapeshifter_PreservedGenes`
 
@@ -5652,7 +5652,7 @@ Carriers of this gene always retain the cellular gene when shapeshifted.
 Effects:
   - Shapeshifter will not remove the cellular gene when used.
 
-Selection weight (Genepack chance): 0
+Selection weight (Genepack chance): 0% or 0
 ## Postshift recovery
 defName: `WVC_PostShapeshift_Recovery` | geneClass: `WVC_XenotypesAndGenes.Gene_PostShapeshift_Recovery`
 
@@ -5673,7 +5673,7 @@ Effects:
   - Disables genes regrowing hediff when shapeshifting.
   - Completely blocks the shapeshifter gene from receiving genetic material.
 
-Selection weight (Genepack chance): 0
+Selection weight (Genepack chance): 0% or 0
 ## Preshift healing
 defName: `WVC_PostShapeshift_Regeneration` | geneClass: `WVC_XenotypesAndGenes.Gene_PostShapeshift_Regeneration`
 
@@ -5691,7 +5691,7 @@ Effects:
   - Scarifier scars +1.0
   - If a pawn has this gene, it is guaranteed to heal all scars and regrow missing parts when using the shapeshfit ability.
 
-Selection weight (Genepack chance): 9.4E-05
+Selection weight (Genepack chance): 0.0094% or 9.4E-05
 ## Postshift metabolism
 defName: `WVC_PostShapeshift_Metabolism` | geneClass: `WVC_XenotypesAndGenes.Gene_PostShapeshift_GiveHediff`
 
@@ -5709,7 +5709,7 @@ Effects:
   - Scarifier scars +1.0
   - If, after using the shapeshift ability, a pawn receives this gene, then for some time its hunger is significantly reduced.
 
-Selection weight (Genepack chance): 0
+Selection weight (Genepack chance): 0% or 0
 ## Postshift scarred
 defName: `WVC_PostShapeshift_Scarred` | geneClass: `WVC_XenotypesAndGenes.Gene_PostShapeshift_Scarred`
 
@@ -5729,7 +5729,7 @@ Effects:
   - When shapeshifting to a form without this gene, the pawn loses all scars.
   - Pain x80%
 
-Selection weight (Genepack chance): 0
+Selection weight (Genepack chance): 0% or 0
 ## Shift form
 defName: `WVC_Shapeshift_TrueForm` | geneClass: `WVC_XenotypesAndGenes.Gene_Shapeshift_TrueForm`
 
@@ -5747,7 +5747,7 @@ Effects:
   - Shapeshift into a xenotype with this gene does not require cd.
   - If at the moment of shapeshift the pawn was in recovery state, then bonuses from postshift genes will not be received.
 
-Selection weight (Genepack chance): 0
+Selection weight (Genepack chance): 0% or 0
 ## Cellular
 defName: `WVC_Shapeshift_Deathless` | geneClass: `WVC_XenotypesAndGenes.Gene_Cellular`
 
@@ -5765,7 +5765,7 @@ Effects:
   - Carrier cannot be killed by direct damage.
   - Healing: 1 hp/day
 
-Selection weight (Genepack chance): 1E-05
+Selection weight (Genepack chance): 0.0009999999% or 1E-05
 
 # Energy
 ## Metabolism network
@@ -5778,7 +5778,7 @@ Carriers of this gene have archites that connect with other carriers of this gen
 Effects:
   - The metabolism of a gene depends on the number of pawns with this gene.
 
-Selection weight (Genepack chance): 0.00025
+Selection weight (Genepack chance): 0.025% or 0.00025
 ## Overrided deathrest
 defName: `WVC_Deathrest_Overrider` | geneClass: `WVC_XenotypesAndGenes.Gene_SelfOverrider_Deathrest`
 
@@ -5797,7 +5797,7 @@ Effects:
   - This gene is not mutually exclusive with similar genes.
   - Disables need: Sleep
 
-Selection weight (Genepack chance): 0
+Selection weight (Genepack chance): 0% or 0
 ## Void mechlink
 defName: `WVC_VoidMechlink` | geneClass: `WVC_XenotypesAndGenes.Gene_Voidlink`
 
@@ -5820,7 +5820,7 @@ Effects:
   - Instead of mech, a nociosphere can be skipped. Each controlled mech increases this chance by 1%. Nociosphere will be immediately activated.
   - Any nociosphere presence prevent skipping.
 
-Selection weight (Genepack chance): 0
+Selection weight (Genepack chance): 0% or 0
 ## Increased void limit
 defName: `WVC_IncreasedVoidLimit` | geneClass: `WVC_XenotypesAndGenes.Gene_VoidlinkDependant`
 
@@ -5836,7 +5836,7 @@ Effects:
   - Void mechs limit +10.0
   - Void damage chance +25%
 
-Selection weight (Genepack chance): 0
+Selection weight (Genepack chance): 0% or 0
 ## Decreased void limit
 defName: `WVC_DecreasedVoidLimit` | geneClass: `WVC_XenotypesAndGenes.Gene_VoidlinkDependant`
 
@@ -5852,7 +5852,7 @@ Effects:
   - Void mechs limit -6.0
   - Void damage chance -20%
 
-Selection weight (Genepack chance): 0
+Selection weight (Genepack chance): 0% or 0
 ## Void enery gain
 defName: `WVC_VoidResourceGain` | geneClass: `WVC_XenotypesAndGenes.Gene_VoidlinkOffset`
 
@@ -5867,7 +5867,7 @@ Carriers of this gene are better at accumulating the void energy needed to summo
 Effects:
   - Generates an additional 4 energy per day.
 
-Selection weight (Genepack chance): 0
+Selection weight (Genepack chance): 0% or 0
 ## Accurate summon
 defName: `WVC_MaxVoidEnergy_AccurateSummon` | geneClass: `WVC_XenotypesAndGenes.Gene_VoidlinkDependant`
 
@@ -5883,7 +5883,7 @@ Effects:
   - Max voidlink resource x20%
   - Void mechs limit +16.0
 
-Selection weight (Genepack chance): 0
+Selection weight (Genepack chance): 0% or 0
 ## Void charger
 defName: `WVC_Voidlink_MechCharging` | geneClass: `WVC_XenotypesAndGenes.Gene_Voidlink_MechCharging`
 
@@ -5900,7 +5900,7 @@ Tip: Use the genes settings gizmo to control the gene.
 Effects:
   - Charges each controlled mechanoid by 20% per day, spending the same amount of voidsence resource.
 
-Selection weight (Genepack chance): 0
+Selection weight (Genepack chance): 0% or 0
 ## Void voice
 defName: `WVC_VoidVoice` | geneClass: `WVC_XenotypesAndGenes.Gene_VoidVoice`
 
@@ -5915,7 +5915,7 @@ Forced traits:
 Effects:
   - When interacting, it has a chance to inhumanize the target.
 
-Selection weight (Genepack chance): 0.00125
+Selection weight (Genepack chance): 0.125% or 0.00125
 ## False mechlink
 defName: `WVC_Dustogenic_Blesslink` | geneClass: `WVC_XenotypesAndGenes.Gene_Falselink`
 
@@ -5938,7 +5938,7 @@ Effects:
   - Summon mechs from 1 to 6 every 8-16 days.
   - Increases the gestation time of mechs by x20
 
-Selection weight (Genepack chance): 0.002
+Selection weight (Genepack chance): 0.2% or 0.002
 ## Sleep research
 defName: `WVC_SleepResearch` | geneClass: `WVC_XenotypesAndGenes.Gene_SleepResearch`
 
@@ -5955,7 +5955,7 @@ Effects:
   - Each colonist over 1 reduces the effect.
   - Ignores all quest, prisoner, mutant and deathresting pawns.
 
-Selection weight (Genepack chance): 0.00125
+Selection weight (Genepack chance): 0.125% or 0.00125
 ## Rechargeable
 defName: `WVC_MechaPowerSource_Stable` | geneClass: `WVC_XenotypesAndGenes.Gene_Rechargeable`
 
@@ -5977,7 +5977,7 @@ Effects:
 Mood:
   - Removes: Ate low-class food: -8
 
-Selection weight (Genepack chance): 0.00025
+Selection weight (Genepack chance): 0.025% or 0.00025
 ## Faulty rechargeable
 defName: `WVC_MechaPowerSource_Unstable` | geneClass: `WVC_XenotypesAndGenes.Gene_Rechargeable`
 
@@ -5997,7 +5997,7 @@ Effects:
   - Charging in this way generates wastepacks.
   - Charging rate is lower than that of similar genes.
 
-Selection weight (Genepack chance): 0.00025
+Selection weight (Genepack chance): 0.025% or 0.00025
 ## Rechargeable stomach
 defName: `WVC_MechaPowerSource_Tox` | geneClass: `WVC_XenotypesAndGenes.Gene_Rechargeable`
 
@@ -6018,7 +6018,7 @@ Effects:
   - Downed carrier slowly replenishes nutrition to half.
   - Carrier gets food poisoning from any food sources.
 
-Selection weight (Genepack chance): 0.00025
+Selection weight (Genepack chance): 0.025% or 0.00025
 ## Hemogenic charge
 defName: `WVC_HemogenicCharge` | geneClass: `WVC_XenotypesAndGenes.Gene_HemogenRecharge`
 
@@ -6039,7 +6039,7 @@ Effects:
   - Any corresponding recharge gene is required for recharge.
   - Hemogen: -6 per day.
 
-Selection weight (Genepack chance): 0.0007
+Selection weight (Genepack chance): 0.07% or 0.0007
 ## Sweet voice
 defName: `WVC_MecaBodyParts_Jaw` | geneClass: `WVC_XenotypesAndGenes.Gene_SweetVoice`
 
@@ -6058,7 +6058,7 @@ Effects:
   - Target must be psi-sensitive.
   - Opinion lasts 2 days and stacks up to 4 times.
 
-Selection weight (Genepack chance): 0.00125
+Selection weight (Genepack chance): 0.125% or 0.00125
 ## Binary voice
 defName: `WVC_MechaAI_SoftwareNaturalEnemy` | geneClass: `WVC_XenotypesAndGenes.Gene_BinaryVoice`
 
@@ -6073,7 +6073,7 @@ Effects:
   - Carriers can initiate only random social interactions, and only with carriers of the gene.
   - Ignores distance and has a small chance of attempting to recruit a prisoner with this gene.
 
-Selection weight (Genepack chance): 0.00125
+Selection weight (Genepack chance): 0.125% or 0.00125
 ## Telepathy network
 defName: `WVC_MechaAI_PsychicDull` | geneClass: `WVC_XenotypesAndGenes.Gene_PsychicNetwork`
 
@@ -6097,7 +6097,7 @@ Effects:
 Mood:
   - Removes: Psychic soothe: +16
 
-Selection weight (Genepack chance): 0.00125
+Selection weight (Genepack chance): 0.125% or 0.00125
 ## Overall adaptation
 defName: `WVC_MecaBodyParts_Lung` | geneClass: `WVC_XenotypesAndGenes.Gene_OverOverridable`
 
@@ -6123,7 +6123,7 @@ Mood:
   - Removes: Toxic fallout: -5
   - Removes: Acidic smog: -5
 
-Selection weight (Genepack chance): 0.0015
+Selection weight (Genepack chance): 0.15% or 0.0015
 ## Machine senescent
 defName: `WVC_MecaBodyParts_Liver` | geneClass: `WVC_XenotypesAndGenes.Gene_MachineSenescent`
 
@@ -6154,7 +6154,7 @@ Immune to:
 Mood:
   - Removes: Sick: -5
 
-Selection weight (Genepack chance): 0.0022
+Selection weight (Genepack chance): 0.22% or 0.0022
 ## Regeneration sleep
 defName: `WVC_MecaUpgrades_EnergySavingMode` | geneClass: `WVC_XenotypesAndGenes.Gene_RegenerationSleep`
 
@@ -6174,7 +6174,7 @@ Effects:
 Immune to:
   - Sleeping sickness
 
-Selection weight (Genepack chance): 0.00125
+Selection weight (Genepack chance): 0.125% or 0.00125
 ## Self-repair wound healing
 defName: `WVC_WoundHealing_SelfRepair` | geneClass: `WVC_XenotypesAndGenes.Gene_SelfRepair`
 
@@ -6195,7 +6195,7 @@ Immune to:
   - Fibrous mechanites
   - Sensory mechanites
 
-Selection weight (Genepack chance): 0.0022
+Selection weight (Genepack chance): 0.22% or 0.0022
 ## Unnatural wound healing
 defName: `WVC_WoundHealing_Unnatural` | geneClass: `WVC_XenotypesAndGenes.Gene_MachineWoundHealing`
 
@@ -6213,7 +6213,7 @@ Immune to:
   - Fibrous mechanites
   - Sensory mechanites
 
-Selection weight (Genepack chance): 0.0022
+Selection weight (Genepack chance): 0.22% or 0.0022
 ## Machine wound healing
 defName: `WVC_MecaBodyParts_Kidney` | geneClass: `WVC_XenotypesAndGenes.Gene_MachineWoundHealing`
 
@@ -6231,7 +6231,7 @@ Immune to:
   - Fibrous mechanites
   - Sensory mechanites
 
-Selection weight (Genepack chance): 0.0022
+Selection weight (Genepack chance): 0.22% or 0.0022
 ## Horror plating
 defName: `WVC_MechaAI_SoftwareManipulation` | geneClass: `WVC_XenotypesAndGenes.Gene_HorrorPlating`
 
@@ -6249,7 +6249,7 @@ Effects:
   - Manipulation +20%
   - Upon death, it spawns metalhorror and some bioferrite.
 
-Selection weight (Genepack chance): 0.00125
+Selection weight (Genepack chance): 0.125% or 0.00125
 ## Genemaker
 defName: `WVC_Genemaker` | geneClass: `WVC_XenotypesAndGenes.Gene_Genemaker`
 
@@ -6266,7 +6266,7 @@ Effects:
   - After spawning, the carrier receives 4-6 days of genes regrowing.
   - Turns on manually.
 
-Selection weight (Genepack chance): 0.00125
+Selection weight (Genepack chance): 0.125% or 0.00125
 ## Rejuvenator
 defName: `WVC_Rejuvenator` | geneClass: `WVC_XenotypesAndGenes.Gene_Rejuvenator`
 
@@ -6284,7 +6284,7 @@ Aging factors:
   - 13 years: x100%
   - 18 years: x0%
 
-Selection weight (Genepack chance): 0.00125
+Selection weight (Genepack chance): 0.125% or 0.00125
 ## Shielded drone
 defName: `WVC_Hivemind_DeafDrone` | geneClass: `WVC_XenotypesAndGenes.Gene_Hivemind_Drone`
 
@@ -6300,7 +6300,7 @@ Effects:
   - Psychic sensitivity x0%
   - Pawns with this gene are considered part of the Hivemind.
 
-Selection weight (Genepack chance): 0
+Selection weight (Genepack chance): 0% or 0
 ## Overrided hivemind
 defName: `WVC_Hivemind_Overrider` | geneClass: `WVC_XenotypesAndGenes.Gene_Hivemind_Overrider`
 
@@ -6318,7 +6318,7 @@ Effects:
   - Cooldown: 12 days
   - Pawns with this gene are considered part of the Hivemind.
 
-Selection weight (Genepack chance): 0
+Selection weight (Genepack chance): 0% or 0
 ## Overrider
 defName: `WVC_Overrider` | geneClass: `WVC_XenotypesAndGenes.Gene_Overrider`
 
@@ -6336,7 +6336,7 @@ Effects:
   - Allows shapeshifter to implant a series of overrided genes.
   - Exceeding metabolic limits increases or decreases hunger.
 
-Selection weight (Genepack chance): 0
+Selection weight (Genepack chance): 0% or 0
 ## Overrided pain
 defName: `WVC_Pain_Overrider` | geneClass: `WVC_XenotypesAndGenes.Gene_OverriderDependant`
 
@@ -6355,7 +6355,7 @@ Effects:
   - This gene is not mutually exclusive with similar genes.
   - Pain x0%
 
-Selection weight (Genepack chance): 0
+Selection weight (Genepack chance): 0% or 0
 ## Overrided healing
 defName: `WVC_WoundHealing_Overrider` | geneClass: `WVC_XenotypesAndGenes.Gene_SelfOverrider_Healing`
 
@@ -6374,7 +6374,7 @@ Effects:
   - Healing: 40 hp/day
   - This gene is not mutually exclusive with similar genes.
 
-Selection weight (Genepack chance): 0
+Selection weight (Genepack chance): 0% or 0
 ## Overrided immunity
 defName: `WVC_PerfectImmunity_Overrider` | geneClass: `WVC_XenotypesAndGenes.Gene_OverriderDependant`
 
@@ -6415,7 +6415,7 @@ Immune to:
   - Asthma
   - Artery blockage
 
-Selection weight (Genepack chance): 0
+Selection weight (Genepack chance): 0% or 0
 ## Overrided health
 defName: `WVC_Health_Overrider` | geneClass: `WVC_XenotypesAndGenes.Gene_OverriderDependant`
 
@@ -6434,7 +6434,7 @@ Effects:
   - Injury healing factor x0%
   - This gene is not mutually exclusive with similar genes.
 
-Selection weight (Genepack chance): 0
+Selection weight (Genepack chance): 0% or 0
 ## Overrided adaptation
 defName: `WVC_OverallAdaptation_Overrider` | geneClass: `WVC_XenotypesAndGenes.Gene_OverriderDependant`
 
@@ -6460,7 +6460,7 @@ Immune to:
   - Lung rot
   - Rot stink exposure
 
-Selection weight (Genepack chance): 0
+Selection weight (Genepack chance): 0% or 0
 ## Overrided stomach
 defName: `WVC_Stomach_Overrider` | geneClass: `WVC_XenotypesAndGenes.Gene_SelfOverrider_Stomach`
 
@@ -6483,7 +6483,7 @@ Effects:
 Immune to:
   - Gut worms
 
-Selection weight (Genepack chance): 0
+Selection weight (Genepack chance): 0% or 0
 ## Overrided tough
 defName: `WVC_Tough_Overrider` | geneClass: `WVC_XenotypesAndGenes.Gene_OverriderDependant`
 
@@ -6504,7 +6504,7 @@ Effects:
   - Armor - Heat +33.0%
   - This gene is not mutually exclusive with similar genes.
 
-Selection weight (Genepack chance): 0
+Selection weight (Genepack chance): 0% or 0
 ## Overrided wimp
 defName: `WVC_Wimp_Overrider` | geneClass: `WVC_XenotypesAndGenes.Gene_OverriderDependant`
 
@@ -6525,7 +6525,7 @@ Effects:
   - Incoming damage multiplier +50%
   - This gene is not mutually exclusive with similar genes.
 
-Selection weight (Genepack chance): 0
+Selection weight (Genepack chance): 0% or 0
 ## Overrided learning
 defName: `WVC_Learning_Overrider` | geneClass: `WVC_XenotypesAndGenes.Gene_SelfOverrider_Learning`
 
@@ -6546,7 +6546,7 @@ Effects:
   - Guaranteed to teach 1 level in each skill every 12 days.
   - This gene is not mutually exclusive with similar genes.
 
-Selection weight (Genepack chance): 0
+Selection weight (Genepack chance): 0% or 0
 ## Overrided no-learning
 defName: `WVC_NoLearning_Overrider` | geneClass: `WVC_XenotypesAndGenes.Gene_SelfOverrider_NoLearning`
 
@@ -6565,7 +6565,7 @@ Effects:
   - Recreation: 33 %/day
   - This gene is not mutually exclusive with similar genes.
 
-Selection weight (Genepack chance): 0
+Selection weight (Genepack chance): 0% or 0
 ## Overrided ageless
 defName: `WVC_Ageless_Overrider` | geneClass: `WVC_XenotypesAndGenes.Gene_SelfOverrider_Ageless`
 
@@ -6587,7 +6587,7 @@ Aging factors:
   - 13 years: x100%
   - 18 years: x0%
 
-Selection weight (Genepack chance): 0
+Selection weight (Genepack chance): 0% or 0
 ## Overrided aging
 defName: `WVC_Aging_Overrider` | geneClass: `WVC_XenotypesAndGenes.Gene_OverriderDependant`
 
@@ -6610,7 +6610,7 @@ Effects:
 Aging factors:
   - 0 years: x800%
 
-Selection weight (Genepack chance): 0
+Selection weight (Genepack chance): 0% or 0
 ## Overrided solar
 defName: `WVC_Solar_Overrider` | geneClass: `WVC_XenotypesAndGenes.Gene_SelfOverrider_Solar`
 
@@ -6629,7 +6629,7 @@ Effects:
   - Triggers subgenes of charger genes, as when using chargers.
   - This gene is not mutually exclusive with similar genes.
 
-Selection weight (Genepack chance): 0
+Selection weight (Genepack chance): 0% or 0
 ## Overrided scars
 defName: `WVC_Scars_Overrider` | geneClass: `WVC_XenotypesAndGenes.Gene_OverriderDependant`
 
@@ -6647,7 +6647,7 @@ Effects:
   - Scarifier scars +6.0
   - This gene is not mutually exclusive with similar genes.
 
-Selection weight (Genepack chance): 0
+Selection weight (Genepack chance): 0% or 0
 
 # Random
 ## Genetic speciality
@@ -6675,7 +6675,7 @@ Effects:
   - Hemogen gain factor +100%
   - Psychic sensitivity +100%
 
-Selection weight (Genepack chance): 0.00022
+Selection weight (Genepack chance): 0.022% or 0.00022
 ## Unstable metabolism
 defName: `WVC_RandomMetabolism` | geneClass: `WVC_XenotypesAndGenes.Gene_SeverityHediff`
 
@@ -6690,7 +6690,7 @@ Effects:
   - Hunger rate factor x150%
   - Hunger rate factor x200%
 
-Selection weight (Genepack chance): 0.0012
+Selection weight (Genepack chance): 0.12% or 0.0012
 ## Unstable immunity
 defName: `WVC_RandomImmunity` | geneClass: `WVC_XenotypesAndGenes.Gene_SeverityHediff`
 
@@ -6705,7 +6705,7 @@ Effects:
   - Immunity gain speed x150%
   - Immunity gain speed x200%
 
-Selection weight (Genepack chance): 0.0012
+Selection weight (Genepack chance): 0.12% or 0.0012
 ## Unstable wound healing
 defName: `WVC_RandomWoundHealing` | geneClass: `WVC_XenotypesAndGenes.Gene_SeverityHediff`
 
@@ -6720,7 +6720,7 @@ Effects:
   - Injury healing factor x150%
   - Injury healing factor x200%
 
-Selection weight (Genepack chance): 0.0012
+Selection weight (Genepack chance): 0.12% or 0.0012
 ## Unstable hands
 defName: `WVC_RandomHands` | geneClass: `WVC_XenotypesAndGenes.Gene_SeverityHediff`
 
@@ -6735,7 +6735,7 @@ Effects:
   - Work speed global x112%
   - Work speed global x125%
 
-Selection weight (Genepack chance): 0.0012
+Selection weight (Genepack chance): 0.12% or 0.0012
 ## Unstable learning
 defName: `WVC_RandomLearning` | geneClass: `WVC_XenotypesAndGenes.Gene_SeverityHediff`
 
@@ -6750,7 +6750,7 @@ Effects:
   - Global learning factor x125%
   - Global learning factor x150%
 
-Selection weight (Genepack chance): 0.0012
+Selection weight (Genepack chance): 0.12% or 0.0012
 ## Unstable runner
 defName: `WVC_RandomMoveSpeed` | geneClass: `WVC_XenotypesAndGenes.Gene_SeverityHediff`
 
@@ -6765,7 +6765,7 @@ Effects:
   - Move speed +0.2
   - Move speed +0.4
 
-Selection weight (Genepack chance): 0.0012
+Selection weight (Genepack chance): 0.12% or 0.0012
 ## Unstable psychic sensitivity
 defName: `WVC_RandomPsychicAbility` | geneClass: `WVC_XenotypesAndGenes.Gene_SeverityHediff`
 
@@ -6780,7 +6780,7 @@ Effects:
   - Psychic sensitivity x150%
   - Psychic sensitivity x200%
 
-Selection weight (Genepack chance): 0.0012
+Selection weight (Genepack chance): 0.12% or 0.0012
 
 # Aptitudes - archite and overbalanced
 ## Great equalizer
@@ -6793,7 +6793,7 @@ Carriers of this gene have archites which nullify all aptitudes. Aptitude acts l
 Effects:
   - Nullifying all aptitudes.
 
-Selection weight (Genepack chance): 0.00025
+Selection weight (Genepack chance): 0.025% or 0.00025
 
 # Aptitudes - pattern
 ## Pattern aptitude (creator)
@@ -6818,7 +6818,7 @@ Aptitudes:
   - Social -16
   - Medical +6
 
-Selection weight (Genepack chance): 0.00125
+Selection weight (Genepack chance): 0.125% or 0.00125
 ## Pattern aptitude (war)
 defName: `WVC_MechaAI_FirmwareWarMachine` | geneClass: `Verse.Gene`
 
@@ -6841,7 +6841,7 @@ Aptitudes:
   - Social -12
   - Medical +6
 
-Selection weight (Genepack chance): 0.00125
+Selection weight (Genepack chance): 0.125% or 0.00125
 ## Pattern aptitude (green)
 defName: `WVC_MechaAI_FirmwareGreenMachine` | geneClass: `Verse.Gene`
 
@@ -6864,7 +6864,7 @@ Aptitudes:
   - Social +12
   - Medical +6
 
-Selection weight (Genepack chance): 0.00125
+Selection weight (Genepack chance): 0.125% or 0.00125
 ## Pattern aptitude (rogue)
 defName: `WVC_MechaAI_FirmwareRogueMachine` | geneClass: `Verse.Gene`
 
@@ -6887,7 +6887,7 @@ Aptitudes:
   - Social +8
   - Medical +6
 
-Selection weight (Genepack chance): 0.00125
+Selection weight (Genepack chance): 0.125% or 0.00125
 ## Pattern aptitude (propaganda)
 defName: `WVC_MechaAI_FirmwarePropagandaMachine` | geneClass: `Verse.Gene`
 
@@ -6910,7 +6910,7 @@ Aptitudes:
   - Social +18
   - Medical +6
 
-Selection weight (Genepack chance): 0.00125
+Selection weight (Genepack chance): 0.125% or 0.00125
 ## Pattern aptitude (mechanitor)
 defName: `WVC_MechaAI_FirmwareMechanitorMachine` | geneClass: `Verse.Gene`
 
@@ -6933,7 +6933,7 @@ Aptitudes:
   - Social -16
   - Medical +6
 
-Selection weight (Genepack chance): 0.00125
+Selection weight (Genepack chance): 0.125% or 0.00125
 ## Pattern aptitude (shapeshifter)
 defName: `WVC_PatternAptitude_Shapeshifter` | geneClass: `Verse.Gene`
 
@@ -6960,7 +6960,7 @@ Aptitudes:
 Effects:
   - Scarifier scars +4.0
 
-Selection weight (Genepack chance): 0.00125
+Selection weight (Genepack chance): 0.125% or 0.00125
 
 # Cosmetic - Xenotypes and Genes
 ## Glow-haired
@@ -6969,7 +6969,7 @@ defName: `WVC_Hair_GlowingHair` | geneClass: `Verse.Gene`
  - Complexity: +1
  - Metabolic efficiency: -1
 
-Selection weight (Genepack chance): 0.0022
+Selection weight (Genepack chance): 0.22% or 0.0022
 ## Skinshaper
 defName: `WVC_Skinshaper` | geneClass: `WVC_XenotypesAndGenes.Gene_Skinshaper`
 
@@ -6983,7 +6983,7 @@ Tip: Use the genes settings gizmo to control the gene.
 Effects:
   - Allows to use the style menu at any time.
 
-Selection weight (Genepack chance): 0.0012
+Selection weight (Genepack chance): 0.12% or 0.0012
 ## Flesh-eye skin
 defName: `WVC_FleshmassSkin` | geneClass: `WVC_XenotypesAndGenes.Gene_FleshEyesSkin`
 
@@ -7006,7 +7006,7 @@ Effects:
 Mood:
   - Removes: Darkness: -5
 
-Selection weight (Genepack chance): 0
+Selection weight (Genepack chance): 0% or 0
 ## Ghoulskin
 defName: `WVC_GhoulSkin` | geneClass: `WVC_XenotypesAndGenes.Gene_Exoskin`
 
@@ -7018,7 +7018,7 @@ Effects:
   - Meat amount x80%
   - Non-ghoulskin romance chance x40%
 
-Selection weight (Genepack chance): 0.00185
+Selection weight (Genepack chance): 0.185% or 0.00185
 ## Cat ears
 defName: `WVC_CatEarsA` | geneClass: `Verse.Gene`
 
@@ -7029,7 +7029,7 @@ Carriers of this gene have cat-like ears.
 Effects:
   - Hearing +2%
 
-Selection weight (Genepack chance): 0.00125
+Selection weight (Genepack chance): 0.125% or 0.00125
 ## Spikelike ears
 defName: `WVC_FoxEarsA` | geneClass: `Verse.Gene`
 
@@ -7040,7 +7040,7 @@ Carriers of this gene have spike-like ears.
 Effects:
   - Hearing +2%
 
-Selection weight (Genepack chance): 0.00125
+Selection weight (Genepack chance): 0.125% or 0.00125
 ## Cat ears
 defName: `WVC_Mecha_EarsCat` | geneClass: `Verse.Gene`
 
@@ -7051,7 +7051,7 @@ Carriers of this gene have mechanoid cat-like ears. Additional audio sensors in 
 Effects:
   - Hearing +25%
 
-Selection weight (Genepack chance): 0.00125
+Selection weight (Genepack chance): 0.125% or 0.00125
 ## Spikelike ears
 defName: `WVC_Mecha_RedFormerEarsDouble` | geneClass: `Verse.Gene`
 
@@ -7062,7 +7062,7 @@ Carriers of this gene have mechanoid spike-like ears. Additional audio sensors i
 Effects:
   - Hearing +25%
 
-Selection weight (Genepack chance): 0.00125
+Selection weight (Genepack chance): 0.125% or 0.00125
 ## Headspikes
 defName: `WVC_Mecha_RedFormerSpikesDouble` | geneClass: `WVC_XenotypesAndGenes.Gene_SelfOverrider`
 
@@ -7077,7 +7077,7 @@ Tip: Use the genes settings gizmo to control the gene.
 Effects:
   - Armor - Heat +27.0%
 
-Selection weight (Genepack chance): 0.00125
+Selection weight (Genepack chance): 0.125% or 0.00125
 ## Head antenna
 defName: `WVC_Mecha_YellowFormerAntennaDouble` | geneClass: `WVC_XenotypesAndGenes.Gene_SelfOverrider`
 
@@ -7092,7 +7092,7 @@ Tip: Use the genes settings gizmo to control the gene.
 Effects:
   - Mech control groups +4
 
-Selection weight (Genepack chance): 0.00125
+Selection weight (Genepack chance): 0.125% or 0.00125
 ## Colorful eyes
 defName: `WVC_Eyes_Colorful` | geneClass: `WVC_XenotypesAndGenes.Gene_Eyes`
 
@@ -7101,19 +7101,19 @@ Carriers of this gene have a special iris in the eye that can change color in re
 Effects:
   - Eyes can be recolored using eyedye pills.
 
-Selection weight (Genepack chance): 1E-05
+Selection weight (Genepack chance): 0.0009999999% or 1E-05
 ## Punk-haired
 defName: `WVC_Hair_PunkOnly` | geneClass: `Verse.Gene`
 
 Carriers of this gene grow hair on the head is a bit weird.
 
-Selection weight (Genepack chance): 0.0022
+Selection weight (Genepack chance): 0.22% or 0.0022
 ## Tribal-haired
 defName: `WVC_Hair_TribalOnly` | geneClass: `Verse.Gene`
 
 Carriers of this gene grow hair on the head is a bit weird.
 
-Selection weight (Genepack chance): 0.0022
+Selection weight (Genepack chance): 0.22% or 0.0022
 ## Never bald
 defName: `WVC_Hair_NonBald` | geneClass: `Verse.Gene`
 
@@ -7122,13 +7122,13 @@ Carriers of this gene never go bald.
 Effects:
   - Pawn can have any hairstyle except bald and balding.
 
-Selection weight (Genepack chance): 0.0022
+Selection weight (Genepack chance): 0.22% or 0.0022
 ## Human tailbone
 defName: `WVC_Mecha_NoTail` | geneClass: `Verse.Gene`
 
 Carriers of this gene have regular human tailbone.
 
-Selection weight (Genepack chance): 0.0022
+Selection weight (Genepack chance): 0.22% or 0.0022
 ## Demon tail
 defName: `WVC_DemonTailA` | geneClass: `Verse.Gene`
 
@@ -7138,7 +7138,7 @@ Carriers of this gene grow a sleek long tail.
 
  - Complexity: +1
 
-Selection weight (Genepack chance): 0.0022
+Selection weight (Genepack chance): 0.22% or 0.0022
 ## Skinny tail
 defName: `WVC_SkinnyTailA` | geneClass: `Verse.Gene`
 
@@ -7148,7 +7148,7 @@ Carriers of this gene grow a sleek tail.
 
  - Complexity: +1
 
-Selection weight (Genepack chance): 0.0022
+Selection weight (Genepack chance): 0.22% or 0.0022
 ## Cat-like tail
 defName: `WVC_CatTailA` | geneClass: `Verse.Gene`
 
@@ -7158,7 +7158,7 @@ Carriers of this gene grow a catlike tail.
 
  - Complexity: +1
 
-Selection weight (Genepack chance): 0.0022
+Selection weight (Genepack chance): 0.22% or 0.0022
 ## Short spiked tail
 defName: `WVC_LizardTailA` | geneClass: `Verse.Gene`
 
@@ -7168,7 +7168,7 @@ Carriers of this gene grow a short spiked tail.
 
  - Complexity: +1
 
-Selection weight (Genepack chance): 0.0022
+Selection weight (Genepack chance): 0.22% or 0.0022
 ## Spiked tail
 defName: `WVC_DragonTailA` | geneClass: `Verse.Gene`
 
@@ -7178,7 +7178,7 @@ Carriers of this gene grow a long spiked tail.
 
  - Complexity: +1
 
-Selection weight (Genepack chance): 0.0022
+Selection weight (Genepack chance): 0.22% or 0.0022
 ## Segmented tail
 defName: `WVC_Mecha_AntennaTail` | geneClass: `WVC_XenotypesAndGenes.Gene_SegmentedTail`
 
@@ -7192,7 +7192,7 @@ Effects:
   - Mech bandwidth +12.0
   - Has a small chance of occasionally summoning a random light mechanoid.
 
-Selection weight (Genepack chance): 0.00125
+Selection weight (Genepack chance): 0.125% or 0.00125
 ## Scythe tail
 defName: `WVC_Mecha_ScytheTail` | geneClass: `WVC_XenotypesAndGenes.Gene_AddOrRemoveHediff`
 
@@ -7210,7 +7210,7 @@ Effects:
   - Plant work speed +50%
   - Adds a deadly tail attack.
 
-Selection weight (Genepack chance): 0.00125
+Selection weight (Genepack chance): 0.125% or 0.00125
 ## Connector tail
 defName: `WVC_Mecha_ConnectorTail` | geneClass: `Verse.Gene`
 
@@ -7227,7 +7227,7 @@ Effects:
   - Mech bandwidth +2.0
   - Mech repair speed +100%
 
-Selection weight (Genepack chance): 0.00125
+Selection weight (Genepack chance): 0.125% or 0.00125
 ## Feathered wings
 defName: `WVC_Wings_FeatheredWings` | geneClass: `WVC_XenotypesAndGenes.Gene_Wings`
 
@@ -7248,7 +7248,7 @@ Effects:
 Gives ability:
   - Wing jump
 
-Selection weight (Genepack chance): 0.0012
+Selection weight (Genepack chance): 0.12% or 0.0012
 ## Membranous wings
 defName: `WVC_Wings_MembranousWings` | geneClass: `WVC_XenotypesAndGenes.Gene_Wings`
 
@@ -7270,7 +7270,7 @@ Effects:
 Gives ability:
   - Wing jump
 
-Selection weight (Genepack chance): 0.0012
+Selection weight (Genepack chance): 0.12% or 0.0012
 ## Chest fur
 defName: `WVC_ChestFur` | geneClass: `Verse.Gene`
 
@@ -7283,7 +7283,7 @@ Carriers of this gene grow fur on their chest.
 Effects:
   - Min comfortable temperature -5.0C
 
-Selection weight (Genepack chance): 0.0022
+Selection weight (Genepack chance): 0.22% or 0.0022
 ## Toughspike
 defName: `WVC_Toughspike` | geneClass: `Verse.Gene`
 
@@ -7296,19 +7296,19 @@ Carriers of this gene grow two spiked limbs that help a little in combat.
 Effects:
   - Melee damage factor +5%
 
-Selection weight (Genepack chance): 0.0012
+Selection weight (Genepack chance): 0.12% or 0.0012
 ## Elf ears
 defName: `WVC_Ears_PointedA` | geneClass: `Verse.Gene`
 
 Carriers of this gene have short elf ears.
 
-Selection weight (Genepack chance): 0.00125
+Selection weight (Genepack chance): 0.125% or 0.00125
 ## Short elf ears
 defName: `WVC_Ears_PointedB` | geneClass: `Verse.Gene`
 
 Carriers of this gene have short elf ears.
 
-Selection weight (Genepack chance): 0.00125
+Selection weight (Genepack chance): 0.125% or 0.00125
 ## Double ears
 defName: `WVC_Ears_DoublePointedA` | geneClass: `Verse.Gene`
 
@@ -7317,7 +7317,7 @@ Carriers of this gene have short double ears.
 Effects:
   - Hearing +2%
 
-Selection weight (Genepack chance): 0.00125
+Selection weight (Genepack chance): 0.125% or 0.00125
 ## Holoeyes
 defName: `WVC_Eyes_Holoeyes` | geneClass: `WVC_XenotypesAndGenes.Gene_Holoface`
 
@@ -7330,7 +7330,7 @@ Tip: Use the genes settings gizmo to control the gene.
 Effects:
   - Social impact +10.00%
 
-Selection weight (Genepack chance): 1E-05
+Selection weight (Genepack chance): 0.0009999999% or 1E-05
 ## Runeskin
 defName: `WVC_RuneSkin` | geneClass: `WVC_XenotypesAndGenes.Gene_Exoskin`
 
@@ -7344,7 +7344,7 @@ Effects:
   - Armor - Blunt +22.0%
   - Non-runeskin romance chance x65%
 
-Selection weight (Genepack chance): 0.00185
+Selection weight (Genepack chance): 0.185% or 0.00185
 ## Stoneskin
 defName: `WVC_StoneSkin` | geneClass: `WVC_XenotypesAndGenes.Gene_Exoskin`
 
@@ -7362,7 +7362,7 @@ Effects:
   - Disable tattoos.
   - Non-stoneskin romance chance x10%
 
-Selection weight (Genepack chance): 0.00185
+Selection weight (Genepack chance): 0.185% or 0.00185
 ## Patchskin
 defName: `WVC_PatchSkin` | geneClass: `WVC_XenotypesAndGenes.Gene_Exoskin`
 
@@ -7373,7 +7373,7 @@ Carriers of this gene have unevenly developed skin. Some areas are younger, some
 Effects:
   - Non-patchskin romance chance x85%
 
-Selection weight (Genepack chance): 0.00185
+Selection weight (Genepack chance): 0.185% or 0.00185
 ## Shiftskin
 defName: `WVC_ShapeshiftSkin` | geneClass: `WVC_XenotypesAndGenes.Gene_ScarsSkin`
 
@@ -7386,7 +7386,7 @@ Effects:
   - Scarifications of the scarifier provide genetic material for the shapeshifter.
   - Non-shiftskin romance chance x60%
 
-Selection weight (Genepack chance): 0.00185
+Selection weight (Genepack chance): 0.185% or 0.00185
 ## Transkin
 defName: `WVC_TransparentSkin` | geneClass: `WVC_XenotypesAndGenes.Gene_Exoskin`
 
@@ -7398,7 +7398,7 @@ Effects:
   - Beauty -1.0
   - Non-transkin romance chance x10%
 
-Selection weight (Genepack chance): 0.00185
+Selection weight (Genepack chance): 0.185% or 0.00185
 ## Eyeless
 defName: `WVC_NodeSkin` | geneClass: `WVC_XenotypesAndGenes.Gene_Eyeless`
 
@@ -7409,7 +7409,7 @@ Carriers of this gene have a translucent organic plate on their face. This plate
 Effects:
   - Non-eyeless romance chance x50%
 
-Selection weight (Genepack chance): 0.00185
+Selection weight (Genepack chance): 0.185% or 0.00185
 ## Gauntskin
 defName: `WVC_GauntSkin` | geneClass: `WVC_XenotypesAndGenes.Gene_GauntSkin`
 
@@ -7423,7 +7423,7 @@ Effects:
   - Standard and thin bodies only.
   - Non-gauntskin romance chance x80%
 
-Selection weight (Genepack chance): 0.00185
+Selection weight (Genepack chance): 0.185% or 0.00185
 ## Semifurskin
 defName: `WVC_SemifurSkin` | geneClass: `WVC_XenotypesAndGenes.Gene_Exoskin`
 
@@ -7448,7 +7448,7 @@ Mood:
   - Removes: Uncovered any body part: -4
   - Removes: Uncovered any body part: -4
 
-Selection weight (Genepack chance): 0.00185
+Selection weight (Genepack chance): 0.185% or 0.00185
 ## Dryadskin
 defName: `WVC_DryadSkin` | geneClass: `WVC_XenotypesAndGenes.Gene_Feminine`
 
@@ -7468,7 +7468,7 @@ Effects:
 Mood:
   - Removes: Wearing {0} apparel: -5
 
-Selection weight (Genepack chance): 0.00185
+Selection weight (Genepack chance): 0.185% or 0.00185
 ## Horns
 defName: `WVC_HeadBoneHorns` | geneClass: `Verse.Gene`
 
@@ -7476,7 +7476,7 @@ Carriers of this gene grow two horns protruding from the forehead.
 
  - Takes effect after age: 3
 
-Selection weight (Genepack chance): 0.0012
+Selection weight (Genepack chance): 0.12% or 0.0012
 ## Skin horns
 defName: `WVC_HeadSkinHorns` | geneClass: `Verse.Gene`
 
@@ -7484,7 +7484,7 @@ Carriers of this gene grow two large horns the color of their skin.
 
  - Takes effect after age: 3
 
-Selection weight (Genepack chance): 0.0012
+Selection weight (Genepack chance): 0.12% or 0.0012
 ## Double horn
 defName: `WVC_HeadBoneDoubleHorn` | geneClass: `Verse.Gene`
 
@@ -7492,7 +7492,7 @@ Carriers of this gene grow two horns protruding from the forehead.
 
  - Takes effect after age: 3
 
-Selection weight (Genepack chance): 0.0012
+Selection weight (Genepack chance): 0.12% or 0.0012
 ## Curved horns
 defName: `WVC_HeadBoneCurveHorns` | geneClass: `Verse.Gene`
 
@@ -7500,7 +7500,7 @@ Carriers of this gene grow two horns protruding from the forehead.
 
  - Takes effect after age: 3
 
-Selection weight (Genepack chance): 0.0012
+Selection weight (Genepack chance): 0.12% or 0.0012
 ## Chameleon
 defName: `WVC_Chameleon` | geneClass: `WVC_XenotypesAndGenes.Gene_Chameleon`
 
@@ -7513,13 +7513,13 @@ Tip: Use the genes settings gizmo to control the gene.
 Effects:
   - Allows to use the style menu at any time.
 
-Selection weight (Genepack chance): 0.0012
+Selection weight (Genepack chance): 0.12% or 0.0012
 ## Hair colored skin
 defName: `WVC_HairColoredSkin` | geneClass: `Verse.Gene`
 
 Carriers of this gene have skin the color of their hair.
 
-Selection weight (Genepack chance): 0.0012
+Selection weight (Genepack chance): 0.12% or 0.0012
 ## Double cat tail
 defName: `WVC_CatTailB` | geneClass: `Verse.Gene`
 
@@ -7529,7 +7529,7 @@ Carriers of this gene grow a double cat tail.
 
  - Complexity: +1
 
-Selection weight (Genepack chance): 0.0022
+Selection weight (Genepack chance): 0.22% or 0.0022
 ## Tentacle tail
 defName: `WVC_TentacleTail` | geneClass: `Verse.Gene`
 
@@ -7544,7 +7544,7 @@ Effects:
   - Melee damage factor +5%
   - Manipulation +20%
 
-Selection weight (Genepack chance): 0.0022
+Selection weight (Genepack chance): 0.22% or 0.0022
 ## Long tentacle tail
 defName: `WVC_LongTentacleTail` | geneClass: `Verse.Gene`
 
@@ -7559,7 +7559,7 @@ Effects:
   - Melee damage factor +10%
   - Manipulation +25%
 
-Selection weight (Genepack chance): 0.0022
+Selection weight (Genepack chance): 0.22% or 0.0022
 ## Body tentacles
 defName: `WVC_BodyTentacles` | geneClass: `WVC_XenotypesAndGenes.Gene_TentacleSkin`
 
@@ -7576,7 +7576,7 @@ Effects:
   - Regenerates missing arms.
   - Non-body tentacles romance chance x12%
 
-Selection weight (Genepack chance): 0
+Selection weight (Genepack chance): 0% or 0
 ## Feathers
 defName: `WVC_FeatherSkin` | geneClass: `Verse.Gene`
 
@@ -7591,7 +7591,7 @@ Effects:
   - Min comfortable temperature -4.0C
   - Non-feathers romance chance x95%
 
-Selection weight (Genepack chance): 0.00185
+Selection weight (Genepack chance): 0.185% or 0.00185
 ## Halfbone
 defName: `WVC_HalfBone` | geneClass: `WVC_XenotypesAndGenes.Gene_BoneSkin`
 
@@ -7607,7 +7607,7 @@ Effects:
   - Armor - Sharp +12.0%
   - Standard, thin and hulk bodies only.
 
-Selection weight (Genepack chance): 0.0022
+Selection weight (Genepack chance): 0.22% or 0.0022
 ## Metalskin
 defName: `WVC_MechaSkin` | geneClass: `WVC_XenotypesAndGenes.Gene_Bodyparts`
 
@@ -7638,7 +7638,7 @@ Mood:
   - Removes: Uncovered any body part: -4
   - Removes: Uncovered any body part: -4
 
-Selection weight (Genepack chance): 0.00125
+Selection weight (Genepack chance): 0.125% or 0.00125
 ## Dead eyes
 defName: `WVC_Eyes_Boneskin` | geneClass: `WVC_XenotypesAndGenes.Gene_Eyes`
 
@@ -7647,7 +7647,7 @@ Carriers of this gene have creepy glowing eyes.
 Effects:
   - Eyes can be recolored using eyedye pills.
 
-Selection weight (Genepack chance): 0
+Selection weight (Genepack chance): 0% or 0
 ## Boneskin
 defName: `WVC_BoneSkin` | geneClass: `WVC_XenotypesAndGenes.Gene_BoneSkin`
 
@@ -7664,7 +7664,7 @@ Effects:
   - Standard, thin and hulk bodies only.
   - Non-boneskin romance chance x10%
 
-Selection weight (Genepack chance): 0
+Selection weight (Genepack chance): 0% or 0
 ## Head tentacles
 defName: `WVC_HeadTentacles0c` | geneClass: `Verse.Gene`
 
@@ -7676,7 +7676,7 @@ Carriers of this gene grow tentacles on their heads instead of hair.
 Effects:
   - Manipulation +10%
 
-Selection weight (Genepack chance): 0.0022
+Selection weight (Genepack chance): 0.22% or 0.0022
 ## Bighorns
 defName: `WVC_HeadBoneBighorns` | geneClass: `Verse.Gene`
 
@@ -7684,7 +7684,7 @@ Carriers of this gene grow two horns protruding from the forehead.
 
  - Takes effect after age: 3
 
-Selection weight (Genepack chance): 0.0012
+Selection weight (Genepack chance): 0.12% or 0.0012
 ## Bone tail
 defName: `WVC_BoneTailA` | geneClass: `Verse.Gene`
 
@@ -7699,7 +7699,7 @@ Effects:
   - Melee damage factor +10%
   - Non-bone tail romance chance x80%
 
-Selection weight (Genepack chance): 0
+Selection weight (Genepack chance): 0% or 0
 ## Bone wings
 defName: `WVC_Wings_BoneWings` | geneClass: `Verse.Gene`
 
@@ -7717,7 +7717,7 @@ Effects:
   - Melee damage factor +15%
   - Non-bone wings romance chance x80%
 
-Selection weight (Genepack chance): 0
+Selection weight (Genepack chance): 0% or 0
 
 # Cosmetic - voices
 ## Basic dryad voice
@@ -7725,181 +7725,181 @@ defName: `WVC_VoiceDryadBasic` | geneClass: `Verse.Gene`
 
 Carriers of this gene have animal-like vocal chords.
 
-Selection weight (Genepack chance): 3E-05
+Selection weight (Genepack chance): 0.003% or 3E-05
 ## Barkskin voice
 defName: `WVC_VoiceDryadBarkskin` | geneClass: `Verse.Gene`
 
 Carriers of this gene have animal-like vocal chords.
 
-Selection weight (Genepack chance): 3E-05
+Selection weight (Genepack chance): 0.003% or 3E-05
 ## Woodmaker voice
 defName: `WVC_VoiceDryadWoodmaker` | geneClass: `Verse.Gene`
 
 Carriers of this gene have animal-like vocal chords.
 
-Selection weight (Genepack chance): 3E-05
+Selection weight (Genepack chance): 0.003% or 3E-05
 ## Berrymaker voice
 defName: `WVC_VoiceDryadBerrymaker` | geneClass: `Verse.Gene`
 
 Carriers of this gene have animal-like vocal chords.
 
-Selection weight (Genepack chance): 3E-05
+Selection weight (Genepack chance): 0.003% or 3E-05
 ## Medicinemaker voice
 defName: `WVC_VoiceDryadMedicinemaker` | geneClass: `Verse.Gene`
 
 Carriers of this gene have animal-like vocal chords.
 
-Selection weight (Genepack chance): 3E-05
+Selection weight (Genepack chance): 0.003% or 3E-05
 ## Gaumaker voice
 defName: `WVC_VoiceDryadGaumaker` | geneClass: `Verse.Gene`
 
 Carriers of this gene have animal-like vocal chords.
 
-Selection weight (Genepack chance): 3E-05
+Selection weight (Genepack chance): 0.003% or 3E-05
 ## Carrier voice
 defName: `WVC_VoiceDryadCarrier` | geneClass: `Verse.Gene`
 
 Carriers of this gene have animal-like vocal chords.
 
-Selection weight (Genepack chance): 3E-05
+Selection weight (Genepack chance): 0.003% or 3E-05
 ## Clawer voice
 defName: `WVC_VoiceDryadClawer` | geneClass: `Verse.Gene`
 
 Carriers of this gene have animal-like vocal chords.
 
-Selection weight (Genepack chance): 3E-05
+Selection weight (Genepack chance): 0.003% or 3E-05
 ## Cat voice
 defName: `WVC_VoiceAnimals_Cat` | geneClass: `Verse.Gene`
 
 Carriers of this gene have animal-like vocal chords.
 
-Selection weight (Genepack chance): 3E-05
+Selection weight (Genepack chance): 0.003% or 3E-05
 ## Big cat voice
 defName: `WVC_VoiceAnimals_BigCat` | geneClass: `Verse.Gene`
 
 Carriers of this gene have animal-like vocal chords.
 
-Selection weight (Genepack chance): 3E-05
+Selection weight (Genepack chance): 0.003% or 3E-05
 ## Militor voice
 defName: `WVC_VoiceMechaMilitor` | geneClass: `Verse.Gene`
 
 Carriers of this gene have cool mechanoid-like voice.
 
-Selection weight (Genepack chance): 0.00075
+Selection weight (Genepack chance): 0.075% or 0.00075
 ## Lifter voice
 defName: `WVC_VoiceMechaLifter` | geneClass: `Verse.Gene`
 
 Carriers of this gene have cool mechanoid-like voice.
 
-Selection weight (Genepack chance): 0.00075
+Selection weight (Genepack chance): 0.075% or 0.00075
 ## Constructoid voice
 defName: `WVC_VoiceMechaConstructoid` | geneClass: `Verse.Gene`
 
 Carriers of this gene have cool mechanoid-like voice.
 
-Selection weight (Genepack chance): 0.00075
+Selection weight (Genepack chance): 0.075% or 0.00075
 ## Agrihand voice
 defName: `WVC_VoiceMechaAgrihand` | geneClass: `Verse.Gene`
 
 Carriers of this gene have cool mechanoid-like voice.
 
-Selection weight (Genepack chance): 0.00075
+Selection weight (Genepack chance): 0.075% or 0.00075
 ## Fabricor voice
 defName: `WVC_VoiceMechaFabricor` | geneClass: `Verse.Gene`
 
 Carriers of this gene have cool mechanoid-like voice.
 
-Selection weight (Genepack chance): 0.00075
+Selection weight (Genepack chance): 0.075% or 0.00075
 ## Cleansweeper voice
 defName: `WVC_VoiceMechaCleansweeper` | geneClass: `Verse.Gene`
 
 Carriers of this gene have cool mechanoid-like voice.
 
-Selection weight (Genepack chance): 0.00075
+Selection weight (Genepack chance): 0.075% or 0.00075
 ## Urchin voice
 defName: `WVC_VoiceMechaUrchin` | geneClass: `Verse.Gene`
 
 Carriers of this gene have cool mechanoid-like voice.
 
-Selection weight (Genepack chance): 0.00075
+Selection weight (Genepack chance): 0.075% or 0.00075
 ## Paramedic voice
 defName: `WVC_VoiceMechaParamedic` | geneClass: `Verse.Gene`
 
 Carriers of this gene have cool mechanoid-like voice.
 
-Selection weight (Genepack chance): 0.00075
+Selection weight (Genepack chance): 0.075% or 0.00075
 ## Legionary voice
 defName: `WVC_VoiceMechaLegionary` | geneClass: `Verse.Gene`
 
 Carriers of this gene have cool mechanoid-like voice.
 
-Selection weight (Genepack chance): 0.00075
+Selection weight (Genepack chance): 0.075% or 0.00075
 ## Tesseron voice
 defName: `WVC_VoiceMechaTesseron` | geneClass: `Verse.Gene`
 
 Carriers of this gene have cool mechanoid-like voice.
 
-Selection weight (Genepack chance): 0.00075
+Selection weight (Genepack chance): 0.075% or 0.00075
 ## Scorcher voice
 defName: `WVC_VoiceMechaScorcher` | geneClass: `Verse.Gene`
 
 Carriers of this gene have cool mechanoid-like voice.
 
-Selection weight (Genepack chance): 0.00075
+Selection weight (Genepack chance): 0.075% or 0.00075
 ## Apocriton voice
 defName: `WVC_VoiceMechaApocriton` | geneClass: `Verse.Gene`
 
 Carriers of this gene have cool mechanoid-like voice.
 
-Selection weight (Genepack chance): 0.00075
+Selection weight (Genepack chance): 0.075% or 0.00075
 ## Scyther voice
 defName: `WVC_VoiceMechaScyther` | geneClass: `Verse.Gene`
 
 Carriers of this gene have cool mechanoid-like voice.
 
-Selection weight (Genepack chance): 0.00075
+Selection weight (Genepack chance): 0.075% or 0.00075
 ## Pikeman voice
 defName: `WVC_VoiceMechaPikeman` | geneClass: `Verse.Gene`
 
 Carriers of this gene have cool mechanoid-like voice.
 
-Selection weight (Genepack chance): 0.00075
+Selection weight (Genepack chance): 0.075% or 0.00075
 ## Tunneler voice
 defName: `WVC_VoiceMechaTunneler` | geneClass: `Verse.Gene`
 
 Carriers of this gene have cool mechanoid-like voice.
 
-Selection weight (Genepack chance): 0.00075
+Selection weight (Genepack chance): 0.075% or 0.00075
 ## Centipede voice
 defName: `WVC_VoiceMechaCentipede` | geneClass: `Verse.Gene`
 
 Carriers of this gene have cool mechanoid-like voice.
 
-Selection weight (Genepack chance): 0.00075
+Selection weight (Genepack chance): 0.075% or 0.00075
 ## Termite voice
 defName: `WVC_VoiceMechaTermite` | geneClass: `Verse.Gene`
 
 Carriers of this gene have cool mechanoid-like voice.
 
-Selection weight (Genepack chance): 0.00075
+Selection weight (Genepack chance): 0.075% or 0.00075
 ## Centurion voice
 defName: `WVC_VoiceMechaCenturion` | geneClass: `Verse.Gene`
 
 Carriers of this gene have cool mechanoid-like voice.
 
-Selection weight (Genepack chance): 0.00075
+Selection weight (Genepack chance): 0.075% or 0.00075
 ## Queen voice
 defName: `WVC_VoiceMechaWarqueen` | geneClass: `Verse.Gene`
 
 Carriers of this gene have cool mechanoid-like voice.
 
-Selection weight (Genepack chance): 0.00075
+Selection weight (Genepack chance): 0.075% or 0.00075
 ## Diabolus voice
 defName: `WVC_VoiceMechaDiabolus` | geneClass: `Verse.Gene`
 
 Carriers of this gene have cool mechanoid-like voice.
 
-Selection weight (Genepack chance): 0.00075
+Selection weight (Genepack chance): 0.075% or 0.00075
 
 # Miscellaneous - Xenotypes and Genes
 ## Stasis study
@@ -7917,7 +7917,7 @@ Forced traits:
 Effects:
   - Global learning factor x0%
 
-Selection weight (Genepack chance): 0.00172
+Selection weight (Genepack chance): 0.172% or 0.00172
 ## Inhuman
 defName: `WVC_Inhumanized` | geneClass: `WVC_XenotypesAndGenes.Gene_Inhumanized`
 
@@ -7925,7 +7925,7 @@ Carriers of this gene are dominated by the psychic patterns of the void. They ar
 
  - Complexity: +1
 
-Selection weight (Genepack chance): 0.00022
+Selection weight (Genepack chance): 0.022% or 0.00022
 ## Rehuman
 defName: `WVC_Rehumanized` | geneClass: `WVC_XenotypesAndGenes.Gene_Inhumanized_Switch`
 
@@ -7938,7 +7938,7 @@ Tip: Use the genes settings gizmo to control the gene.
 Effects:
   - Allows to inhumanize/rehumanize at any time.
 
-Selection weight (Genepack chance): 2E-05
+Selection weight (Genepack chance): 0.002% or 2E-05
 ## Ghoul metabolism
 defName: `WVC_ResurgentCells_AnomalyStability` | geneClass: `WVC_XenotypesAndGenes.Gene_GhoulMetabolism`
 
@@ -7955,7 +7955,7 @@ Effects:
   - Immunity gain speed x120%
   - Carriers of this gene turn into ghouls upon death.
 
-Selection weight (Genepack chance): 0.0002
+Selection weight (Genepack chance): 0.02% or 0.0002
 ## Bioferrite tentacles
 defName: `WVC_BioferriteGrowths` | geneClass: `WVC_XenotypesAndGenes.Gene_Spawner`
 
@@ -7973,7 +7973,7 @@ Effects:
   - Manipulation +2%
   - Spawns 32 (xMet) biofferite every 8 days.
 
-Selection weight (Genepack chance): 0.0002
+Selection weight (Genepack chance): 0.02% or 0.0002
 ## Darkness adaptation
 defName: `WVC_DarknessExposure` | geneClass: `WVC_XenotypesAndGenes.Gene_DarknessExposure`
 
@@ -7988,7 +7988,7 @@ Effects:
 Mood:
   - Removes: Swallowed by darkness: -10
 
-Selection weight (Genepack chance): 0.00022
+Selection weight (Genepack chance): 0.022% or 0.00022
 ## Slate molt
 defName: `WVC_StoneChunkSpawner_Slate` | geneClass: `WVC_XenotypesAndGenes.Gene_Spawner`
 
@@ -8002,7 +8002,7 @@ Effects:
   - Golembond +6.0
   - Spawns stonechunk every 10-15 days.
 
-Selection weight (Genepack chance): 0.0041
+Selection weight (Genepack chance): 0.41% or 0.0041
 ## Limestone molt
 defName: `WVC_StoneChunkSpawner_Limestone` | geneClass: `WVC_XenotypesAndGenes.Gene_Spawner`
 
@@ -8016,7 +8016,7 @@ Effects:
   - Golembond +6.0
   - Spawns stonechunk every 10-15 days.
 
-Selection weight (Genepack chance): 0.0041
+Selection weight (Genepack chance): 0.41% or 0.0041
 ## Granite molt
 defName: `WVC_StoneChunkSpawner_Granite` | geneClass: `WVC_XenotypesAndGenes.Gene_Spawner`
 
@@ -8030,7 +8030,7 @@ Effects:
   - Golembond +6.0
   - Spawns stonechunk every 10-15 days.
 
-Selection weight (Genepack chance): 0.0041
+Selection weight (Genepack chance): 0.41% or 0.0041
 ## Sandstone molt
 defName: `WVC_StoneChunkSpawner_Sandstone` | geneClass: `WVC_XenotypesAndGenes.Gene_Spawner`
 
@@ -8044,7 +8044,7 @@ Effects:
   - Golembond +6.0
   - Spawns stonechunk every 10-15 days.
 
-Selection weight (Genepack chance): 0.0041
+Selection weight (Genepack chance): 0.41% or 0.0041
 ## Marble molt
 defName: `WVC_StoneChunkSpawner_Marble` | geneClass: `WVC_XenotypesAndGenes.Gene_Spawner`
 
@@ -8058,7 +8058,7 @@ Effects:
   - Golembond +6.0
   - Spawns stonechunk every 10-15 days.
 
-Selection weight (Genepack chance): 0.0041
+Selection weight (Genepack chance): 0.41% or 0.0041
 ## Chemical analyzer
 defName: `WVC_MecaBodyParts_Nose` | geneClass: `Verse.Gene`
 
@@ -8074,7 +8074,7 @@ Effects:
 Mood:
   - Removes: Darkness: -5
 
-Selection weight (Genepack chance): 0.00125
+Selection weight (Genepack chance): 0.125% or 0.00125
 ## Sound analyzer
 defName: `WVC_MecaBodyParts_Ear` | geneClass: `Verse.Gene`
 
@@ -8093,7 +8093,7 @@ Immune to:
 Mood:
   - Removes: Darkness: -5
 
-Selection weight (Genepack chance): 0.00125
+Selection weight (Genepack chance): 0.125% or 0.00125
 ## Visual analyzer
 defName: `WVC_MecaBodyParts_Eye` | geneClass: `Verse.Gene`
 
@@ -8112,7 +8112,7 @@ Immune to:
 Mood:
   - Removes: Darkness: -5
 
-Selection weight (Genepack chance): 0.00125
+Selection weight (Genepack chance): 0.125% or 0.00125
 ## Super endurance
 defName: `WVC_MecaBodyParts_Spine` | geneClass: `Verse.Gene`
 
@@ -8125,7 +8125,7 @@ Effects:
   - Carrying capacity x150%
   - Armor - Blunt +15.0%
 
-Selection weight (Genepack chance): 0.00125
+Selection weight (Genepack chance): 0.125% or 0.00125
 ## Lightweight
 defName: `WVC_MecaBodyParts_Leg` | geneClass: `Verse.Gene`
 
@@ -8140,7 +8140,7 @@ Effects:
   - Mass x80%
   - Move speed +0.10
 
-Selection weight (Genepack chance): 0.00125
+Selection weight (Genepack chance): 0.125% or 0.00125
 ## Mechabolism
 defName: `WVC_MecaBodyParts_Stomach` | geneClass: `Verse.Gene`
 
@@ -8160,7 +8160,7 @@ Immune to:
 Mood:
   - Removes: Ate raw food: -7
 
-Selection weight (Genepack chance): 0.00125
+Selection weight (Genepack chance): 0.125% or 0.00125
 ## Very weak hands
 defName: `WVC_AgeDebuff_Manipulation` | geneClass: `Verse.Gene`
 
@@ -8172,7 +8172,7 @@ Carriers of this gene have very weak hands, which makes it difficult for them to
 Effects:
   - Manipulation x50%
 
-Selection weight (Genepack chance): 0.00025
+Selection weight (Genepack chance): 0.025% or 0.00025
 ## Extreme weak hands
 defName: `WVC_AgeDebuff_Armless` | geneClass: `Verse.Gene`
 
@@ -8184,7 +8184,7 @@ Carriers of this gene have very weak hands, which makes it difficult for them to
 Effects:
   - Manipulation x10%
 
-Selection weight (Genepack chance): 0.00025
+Selection weight (Genepack chance): 0.025% or 0.00025
 ## Archite claws
 defName: `WVC_MecaBodyParts_Claws` | geneClass: `WVC_XenotypesAndGenes.Gene_AddOrRemoveHediff`
 
@@ -8194,7 +8194,7 @@ Carriers of this gene grow sharp claws that can serve as natural weapons.
  - Metabolic efficiency: -2
  - Archite capsules: +1
 
-Selection weight (Genepack chance): 0.0005
+Selection weight (Genepack chance): 0.05% or 0.0005
 ## Kitty claws
 defName: `WVC_NaturalBodyParts_Claws` | geneClass: `WVC_XenotypesAndGenes.Gene_AddOrRemoveHediff`
 
@@ -8203,7 +8203,7 @@ Carriers of this gene grow sharp claws that can serve as natural weapons.
  - Complexity: +2
  - Metabolic efficiency: -1
 
-Selection weight (Genepack chance): 0.0022
+Selection weight (Genepack chance): 0.22% or 0.0022
 ## Stubborn study
 defName: `WVC_Learning_SlowNoSkillDecay` | geneClass: `WVC_XenotypesAndGenes.Gene_Learning`
 
@@ -8225,7 +8225,7 @@ Immune to:
   - Dementia
   - Alzheimer's
 
-Selection weight (Genepack chance): 0.00172
+Selection weight (Genepack chance): 0.172% or 0.00172
 ## Excellent memory
 defName: `WVC_MechaAI_Base` | geneClass: `WVC_XenotypesAndGenes.Gene_Learning`
 
@@ -8243,7 +8243,7 @@ Immune to:
   - Alzheimer's
   - Trauma savant
 
-Selection weight (Genepack chance): 0.00125
+Selection weight (Genepack chance): 0.125% or 0.00125
 ## Meaningless study
 defName: `WVC_Learning_ExtremeSlow` | geneClass: `WVC_XenotypesAndGenes.Gene_BackstoryChanger`
 
@@ -8256,7 +8256,7 @@ Effects:
   - Global learning factor x20%
   - Childhood and adulthood background will be unknown. Does not work if the carrier is spawned.
 
-Selection weight (Genepack chance): 0.00172
+Selection weight (Genepack chance): 0.172% or 0.00172
 ## Arrested study
 defName: `WVC_NoLearning` | geneClass: `WVC_XenotypesAndGenes.Gene_BackstoryChanger`
 
@@ -8269,7 +8269,7 @@ Effects:
   - Global learning factor x1%
   - Childhood and adulthood background will be unknown. Does not work if the carrier is spawned.
 
-Selection weight (Genepack chance): 0.00172
+Selection weight (Genepack chance): 0.172% or 0.00172
 ## Telepath study
 defName: `WVC_Learning_Telepath` | geneClass: `WVC_XenotypesAndGenes.Gene_LearningTelepath`
 
@@ -8291,7 +8291,7 @@ Effects:
   - If the carrier's skill level is higher than, equal to, or 1 level lower than the target's skill level, no experience will be gained.
   - Aptitude is taken into account for the carrier, but not for the target.
 
-Selection weight (Genepack chance): 0.00122
+Selection weight (Genepack chance): 0.122% or 0.00122
 ## Dangerous cell instability
 defName: `WVC_AgeDebuff_Timeless` | geneClass: `Verse.Gene`
 
@@ -8305,7 +8305,7 @@ Effects:
   - Cancer rate factor x700%
   - Immunity gain speed x88%
 
-Selection weight (Genepack chance): 0.0002
+Selection weight (Genepack chance): 0.02% or 0.0002
 ## Not tasty
 defName: `WVC_PredatorPrey_NotTasty` | geneClass: `WVC_XenotypesAndGenes.Gene_PredatorRepellent`
 
@@ -8317,7 +8317,7 @@ Effects:
   - Meat amount x20%
   - Predators do not prey on carriers of this gene.
 
-Selection weight (Genepack chance): 0.0005
+Selection weight (Genepack chance): 0.05% or 0.0005
 ## Tasty
 defName: `WVC_PredatorPrey_Tasty` | geneClass: `Verse.Gene`
 
@@ -8328,7 +8328,7 @@ Carriers of this gene have very nutritious flesh.
 Effects:
   - Meat amount x160%
 
-Selection weight (Genepack chance): 0.0005
+Selection weight (Genepack chance): 0.05% or 0.0005
 ## By blood
 defName: `WVC_FamilyByBlood_Basic` | geneClass: `WVC_XenotypesAndGenes.Gene_Opinion`
 
@@ -8342,7 +8342,7 @@ Effects:
   - Only affects colony pawns and prisoners.
   - Cumulative +5 opinion about family members.
 
-Selection weight (Genepack chance): 0.0011
+Selection weight (Genepack chance): 0.11% or 0.0011
 ## Super stomach
 defName: `WVC_SuperStomach` | geneClass: `WVC_XenotypesAndGenes.Gene_SuperMetabolism`
 
@@ -8362,7 +8362,7 @@ Mood:
   - Removes: Ate raw food: -7
   - Removes: Ate low-class food: -8
 
-Selection weight (Genepack chance): 0.00025
+Selection weight (Genepack chance): 0.025% or 0.00025
 ## Sleepy stomach
 defName: `WVC_SleepyStomach` | geneClass: `WVC_XenotypesAndGenes.Gene_AddOrRemoveHediff`
 
@@ -8376,7 +8376,7 @@ Effects:
   - Rest rate multiplier x50%
   - Hunger rate factor x20%
 
-Selection weight (Genepack chance): 0.00025
+Selection weight (Genepack chance): 0.025% or 0.00025
 ## Stone stomach
 defName: `WVC_StoneStomach` | geneClass: `WVC_XenotypesAndGenes.Gene_AddOrRemoveHediff`
 
@@ -8391,7 +8391,7 @@ Effects:
   - Moving Max: 100%
   - Hunger rate factor x20%
 
-Selection weight (Genepack chance): 0.00025
+Selection weight (Genepack chance): 0.025% or 0.00025
 ## Random endotype
 defName: `WVC_XenotypesAndGenes_RandomEndotypeForcer` | geneClass: `WVC_XenotypesAndGenes.Gene_XenotypeForcer`
 
@@ -8399,7 +8399,7 @@ Carriers of this gene are guaranteed to receive a random hybrid mutation.
 
  - Archite capsules: +4
 
-Selection weight (Genepack chance): 5.6E-05
+Selection weight (Genepack chance): 0.0056% or 5.6E-05
 ## Random xenotype
 defName: `WVC_XenotypesAndGenes_RandomXenotypeForcer` | geneClass: `WVC_XenotypesAndGenes.Gene_XenotypeForcer`
 
@@ -8407,7 +8407,7 @@ Carriers of this gene are guaranteed to receive a random hybrid mutation.
 
  - Archite capsules: +4
 
-Selection weight (Genepack chance): 5.6E-05
+Selection weight (Genepack chance): 0.0056% or 5.6E-05
 ## Tentacle hands
 defName: `WVC_TentacleHands` | geneClass: `Verse.Gene`
 
@@ -8419,7 +8419,7 @@ Carriers of this gene have flexible, tentacle-like fingers that they can dextero
 Effects:
   - Manipulation x120%
 
-Selection weight (Genepack chance): 0.0008
+Selection weight (Genepack chance): 0.08% or 0.0008
 ## Cyclically self-learning
 defName: `WVC_CyclicallySelfLearning` | geneClass: `WVC_XenotypesAndGenes.Gene_CyclicallySelfLearning`
 
@@ -8433,7 +8433,7 @@ Effects:
   - Every 2 days increases the experience of one random skill by 60%.
   - Skills related to passion have a higher priority regardless of aptitudes.
 
-Selection weight (Genepack chance): 0.00122
+Selection weight (Genepack chance): 0.122% or 0.00122
 ## One-man army
 defName: `WVC_OneManArmy` | geneClass: `WVC_XenotypesAndGenes.Gene_Recluse`
 
@@ -8445,7 +8445,7 @@ Effects:
   - Decreases mood if there is more than 1 pawn in the colony.
   - Ignores all quest, prisoner, mutant and deathresting pawns.
 
-Selection weight (Genepack chance): 0.00022
+Selection weight (Genepack chance): 0.022% or 0.00022
 ## Human-centric
 defName: `WVC_HumanCentric` | geneClass: `WVC_XenotypesAndGenes.Gene_Recluse`
 
@@ -8457,7 +8457,7 @@ Effects:
   - Decreases mood if there is any non-humans (ex: animals, mutants, mechs) in the colony.
   - Ignores quest pawns.
 
-Selection weight (Genepack chance): 0.00022
+Selection weight (Genepack chance): 0.022% or 0.00022
 ## Savant
 defName: `WVC_GeneSavant` | geneClass: `WVC_XenotypesAndGenes.Gene_AddOrRemoveHediff`
 
@@ -8466,7 +8466,7 @@ Carriers of this gene has an exceptional condition. The brain has developed extr
  - Complexity: +1
  - Metabolic efficiency: +2
 
-Selection weight (Genepack chance): 0.0022
+Selection weight (Genepack chance): 0.22% or 0.0022
 ## Healing stomach
 defName: `WVC_HealingStomach` | geneClass: `WVC_XenotypesAndGenes.Gene_HealingStomach`
 
@@ -8479,7 +8479,7 @@ Effects:
   - Slowly regenerates wounds regardless of the pawn's healing factor.
   - For each wound and each regenerated point, replenishes the hunger bar by 0.01
 
-Selection weight (Genepack chance): 0.00025
+Selection weight (Genepack chance): 0.025% or 0.00025
 ## Experience equalizer
 defName: `WVC_ExpEqualizer` | geneClass: `WVC_XenotypesAndGenes.Gene_ExpEqualizer`
 
@@ -8491,7 +8491,7 @@ Carriers of this gene have archites that average out the experience gained throu
 Effects:
   - Every few hours, transfers 10%  of experience from the highest skill to the lowest.
 
-Selection weight (Genepack chance): 0.0012
+Selection weight (Genepack chance): 0.12% or 0.0012
 ## Bottomless belly
 defName: `WVC_Dustogenic` | geneClass: `WVC_XenotypesAndGenes.Gene_BottomlessBelly`
 
@@ -8509,7 +8509,7 @@ Mood:
   - Removes: Ate low-class food: -8
   - Removes: Ingested dustogenic food: -5
 
-Selection weight (Genepack chance): 0.0012
+Selection weight (Genepack chance): 0.12% or 0.0012
 ## Photosynthetic metabolism
 defName: `WVC_Dustogenic_Metabolism` | geneClass: `WVC_XenotypesAndGenes.Gene_Photosynthesis`
 
@@ -8529,7 +8529,7 @@ Effects:
 Mood:
   - Removes: Want {TITLE_label}-specific apparel: -4
 
-Selection weight (Genepack chance): 0.0009
+Selection weight (Genepack chance): 0.09% or 0.0009
 ## Parthenogenesis
 defName: `WVC_Dustogenic_ImmaculateConception` | geneClass: `WVC_XenotypesAndGenes.Gene_Parthenogenesis`
 
@@ -8547,7 +8547,7 @@ Effects:
   - Childs always receive all mother germline genes.
   - Birth quality offset: +10%
 
-Selection weight (Genepack chance): 0.0009
+Selection weight (Genepack chance): 0.09% or 0.0009
 ## Traitless
 defName: `WVC_Traitless` | geneClass: `WVC_XenotypesAndGenes.Gene_Traitless`
 
@@ -8558,7 +8558,7 @@ Carriers of this gene do not have any distinctive character traits; they are all
 Effects:
   - All non-genetic traits will fade over time.
 
-Selection weight (Genepack chance): 0.0022
+Selection weight (Genepack chance): 0.22% or 0.0022
 ## Pack mentality
 defName: `WVC_PackMentality` | geneClass: `WVC_XenotypesAndGenes.Gene_PackMentality`
 
@@ -8572,7 +8572,7 @@ Effects:
   - Each carrier get a bonus to mood, the size of which is the number of pawns in the pack.
   - Updated once a day or when a new pawn is added to the pack.
 
-Selection weight (Genepack chance): 0.001
+Selection weight (Genepack chance): 0.1% or 0.001
 ## Rest stomach
 defName: `WVC_RestStomach` | geneClass: `WVC_XenotypesAndGenes.Gene_RestStomach`
 
@@ -8586,4 +8586,4 @@ Effects:
   - Food bar is a percentage dependent on the rest bar.
   - If the food bar or rest bar is off, the gene is disabled.
 
-Selection weight (Genepack chance): 0.00025
+Selection weight (Genepack chance): 0.025% or 0.00025
