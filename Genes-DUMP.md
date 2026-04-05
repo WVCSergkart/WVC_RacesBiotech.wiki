@@ -11,10 +11,10 @@ defName: `WVC_Aptitudes_GreatEqualizer` | geneClass: `Verse.Gene`
 
 Carriers of this gene have archites which nullify all aptitudes. Aptitude acts like an offset on skill level.
 
- - Archite capsules: +1
+- Archite capsules: +1
 
-Effects:
-  - Nullifying all aptitudes.
+- Effects:
+	* Nullifying all aptitudes.
 
 Selection weight (Genepack chance): 0.025% or 0.00025
 
@@ -24,22 +24,22 @@ defName: `WVC_MechaAI_FirmwareCreatorMachine` | geneClass: `Verse.Gene`
 
 Carriers of this gene have a predetermined pattern aptitude. Pattern aptitude acts like an offset on all skills, giving significant advantages in some skills and disadvantages in others. Does not affect passion.
 
- - Complexity: +2
- - Archite capsules: +1
+- Complexity: +2
+- Archite capsules: +1
 
-Aptitudes:
-  - Construction +8
-  - Intellectual +16
-  - Crafting +14
-  - Artistic +4
-  - Mining -16
-  - Shooting -10
-  - Melee -6
-  - Plants -10
-  - Cooking -6
-  - Animals -14
-  - Social -16
-  - Medical +6
+- Aptitudes:
+	* Construction +8
+	* Intellectual +16
+	* Crafting +14
+	* Artistic +4
+	* Mining -16
+	* Shooting -10
+	* Melee -6
+	* Plants -10
+	* Cooking -6
+	* Animals -14
+	* Social -16
+	* Medical +6
 
 Selection weight (Genepack chance): 0.125% or 0.00125
 ## Pattern aptitude (green)
@@ -47,22 +47,22 @@ defName: `WVC_MechaAI_FirmwareGreenMachine` | geneClass: `Verse.Gene`
 
 Carriers of this gene have a predetermined pattern aptitude. Pattern aptitude acts like an offset on all skills, giving significant advantages in some skills and disadvantages in others. Does not affect passion.
 
- - Complexity: +2
- - Archite capsules: +1
+- Complexity: +2
+- Archite capsules: +1
 
-Aptitudes:
-  - Construction -12
-  - Intellectual -16
-  - Crafting -6
-  - Artistic -16
-  - Mining -4
-  - Shooting -12
-  - Melee -12
-  - Plants +12
-  - Cooking +6
-  - Animals +12
-  - Social +12
-  - Medical +6
+- Aptitudes:
+	* Construction -12
+	* Intellectual -16
+	* Crafting -6
+	* Artistic -16
+	* Mining -4
+	* Shooting -12
+	* Melee -12
+	* Plants +12
+	* Cooking +6
+	* Animals +12
+	* Social +12
+	* Medical +6
 
 Selection weight (Genepack chance): 0.125% or 0.00125
 ## Pattern aptitude (mechanitor)
@@ -70,22 +70,22 @@ defName: `WVC_MechaAI_FirmwareMechanitorMachine` | geneClass: `Verse.Gene`
 
 Carriers of this gene have a predetermined pattern aptitude. Pattern aptitude acts like an offset on all skills, giving significant advantages in some skills and disadvantages in others. Does not affect passion.
 
- - Complexity: +2
- - Archite capsules: +1
+- Complexity: +2
+- Archite capsules: +1
 
-Aptitudes:
-  - Construction +8
-  - Intellectual +6
-  - Crafting +14
-  - Artistic -6
-  - Mining -16
-  - Shooting +6
-  - Melee +6
-  - Plants -12
-  - Cooking -12
-  - Animals -14
-  - Social -16
-  - Medical +6
+- Aptitudes:
+	* Construction +8
+	* Intellectual +6
+	* Crafting +14
+	* Artistic -6
+	* Mining -16
+	* Shooting +6
+	* Melee +6
+	* Plants -12
+	* Cooking -12
+	* Animals -14
+	* Social -16
+	* Medical +6
 
 Selection weight (Genepack chance): 0.125% or 0.00125
 ## Pattern aptitude (propaganda)
@@ -93,22 +93,22 @@ defName: `WVC_MechaAI_FirmwarePropagandaMachine` | geneClass: `Verse.Gene`
 
 Carriers of this gene have a predetermined pattern aptitude. Pattern aptitude acts like an offset on all skills, giving significant advantages in some skills and disadvantages in others. Does not affect passion.
 
- - Complexity: +2
- - Archite capsules: +1
+- Complexity: +2
+- Archite capsules: +1
 
-Aptitudes:
-  - Construction -14
-  - Intellectual +12
-  - Crafting -6
-  - Artistic -18
-  - Mining -16
-  - Shooting -12
-  - Melee -6
-  - Plants -2
-  - Cooking +6
-  - Animals +2
-  - Social +18
-  - Medical +6
+- Aptitudes:
+	* Construction -14
+	* Intellectual +12
+	* Crafting -6
+	* Artistic -18
+	* Mining -16
+	* Shooting -12
+	* Melee -6
+	* Plants -2
+	* Cooking +6
+	* Animals +2
+	* Social +18
+	* Medical +6
 
 Selection weight (Genepack chance): 0.125% or 0.00125
 ## Pattern aptitude (rogue)
@@ -116,22 +116,22 @@ defName: `WVC_MechaAI_FirmwareRogueMachine` | geneClass: `Verse.Gene`
 
 Carriers of this gene have a predetermined pattern aptitude. Pattern aptitude acts like an offset on all skills, giving significant advantages in some skills and disadvantages in others. Does not affect passion.
 
- - Complexity: +2
- - Archite capsules: +1
+- Complexity: +2
+- Archite capsules: +1
 
-Aptitudes:
-  - Construction -6
-  - Intellectual +4
-  - Crafting -4
-  - Artistic -18
-  - Mining -10
-  - Shooting 0
-  - Melee +8
-  - Plants -6
-  - Cooking -6
-  - Animals -6
-  - Social +8
-  - Medical +6
+- Aptitudes:
+	* Construction -6
+	* Intellectual +4
+	* Crafting -4
+	* Artistic -18
+	* Mining -10
+	* Shooting 0
+	* Melee +8
+	* Plants -6
+	* Cooking -6
+	* Animals -6
+	* Social +8
+	* Medical +6
 
 Selection weight (Genepack chance): 0.125% or 0.00125
 ## Pattern aptitude (shapeshifter)
@@ -139,26 +139,26 @@ defName: `WVC_PatternAptitude_Shapeshifter` | geneClass: `Verse.Gene`
 
 Carriers of this gene have a predetermined pattern aptitude. Pattern aptitude acts like an offset on all skills, giving significant advantages in some skills and disadvantages in others. Does not affect passion.
 
- - Complexity: -5
- - Metabolic efficiency: +8
- - Archite capsules: +1
+- Complexity: -5
+- Metabolic efficiency: +8
+- Archite capsules: +1
 
-Aptitudes:
-  - Construction -6
-  - Intellectual -6
-  - Crafting -6
-  - Artistic -6
-  - Mining -6
-  - Shooting -6
-  - Melee -6
-  - Plants -6
-  - Cooking -6
-  - Animals -6
-  - Social -6
-  - Medical -6
+- Aptitudes:
+	* Construction -6
+	* Intellectual -6
+	* Crafting -6
+	* Artistic -6
+	* Mining -6
+	* Shooting -6
+	* Melee -6
+	* Plants -6
+	* Cooking -6
+	* Animals -6
+	* Social -6
+	* Medical -6
 
-Effects:
-  - Scarifier scars +4.0
+- Effects:
+	* Scarifier scars +4.0
 
 Selection weight (Genepack chance): 0.125% or 0.00125
 ## Pattern aptitude (war)
@@ -166,22 +166,22 @@ defName: `WVC_MechaAI_FirmwareWarMachine` | geneClass: `Verse.Gene`
 
 Carriers of this gene have a predetermined pattern aptitude. Pattern aptitude acts like an offset on all skills, giving significant advantages in some skills and disadvantages in others. Does not affect passion.
 
- - Complexity: +2
- - Archite capsules: +1
+- Complexity: +2
+- Archite capsules: +1
 
-Aptitudes:
-  - Construction -8
-  - Intellectual -16
-  - Crafting -14
-  - Artistic -18
-  - Mining +12
-  - Shooting +16
-  - Melee +16
-  - Plants -4
-  - Cooking -6
-  - Animals -2
-  - Social -12
-  - Medical +6
+- Aptitudes:
+	* Construction -8
+	* Intellectual -16
+	* Crafting -14
+	* Artistic -18
+	* Mining +12
+	* Shooting +16
+	* Melee +16
+	* Plants -4
+	* Cooking -6
+	* Animals -2
+	* Social -12
+	* Medical +6
 
 Selection weight (Genepack chance): 0.125% or 0.00125
 
@@ -191,9 +191,9 @@ defName: `WVC_MechaPowerSource_Vanometric` | geneClass: `Verse.Gene`
 
 Carriers of this gene have archites in their blood, which improve blood circulation and optimize blood saturation with nutrients. Which improves the genetic and metabolic quality.
 
- - Complexity: +5
- - Metabolic efficiency: +5
- - Archite capsules: +2
+- Complexity: +5
+- Metabolic efficiency: +5
+- Archite capsules: +2
 
 Selection weight (Genepack chance): 0.075% or 0.00075
 ## Dead stomach
@@ -201,20 +201,20 @@ defName: `WVC_DeadStomach` | geneClass: `WVC_XenotypesAndGenes.Gene_HungerlessSt
 
 Carriers of this gene never experience hunger. They get the vitamins and nutrients the body needs differently.
 
- - Complexity: +7
- - Metabolic efficiency: -8
- - Archite capsules: +1
+- Complexity: +7
+- Metabolic efficiency: -8
+- Archite capsules: +1
 
-Effects:
-  - Hunger rate factor x10%
-  - Hunger bar is replenished over time.
-  - Efficiency depends on overall metabolism.
+- Effects:
+	* Hunger rate factor x10%
+	* Hunger bar is replenished over time.
+	* Efficiency depends on overall metabolism.
 
-Immune to:
-  - Gut worms
+- Immune to:
+	* Gut worms
 
-Mood:
-  - Removes: Ate low-class food: -8
+- Mood:
+	* Removes: Ate low-class food: -8
 
 Selection weight (Genepack chance): 0.025% or 0.00025
 ## Death refusal
@@ -222,11 +222,11 @@ defName: `WVC_DeathRefusal` | geneClass: `WVC_XenotypesAndGenes.Gene_DeathRefusa
 
 Carriers of this gene have archites capable of slowly generating seeds of nanoscale archotech machines that can recreate life.
 
- - Complexity: +7
- - Archite capsules: +1
+- Complexity: +7
+- Archite capsules: +1
 
-Effects:
-  - Every 6 days gives 1 death refusal attempt up to a maximum of 2.
+- Effects:
+	* Every 6 days gives 1 death refusal attempt up to a maximum of 2.
 
 Selection weight (Genepack chance): 0.022% or 0.00022
 ## Destined dead
@@ -234,16 +234,16 @@ defName: `WVC_Dustogenic_Reincarnation` | geneClass: `WVC_XenotypesAndGenes.Gene
 
 Carriers of this gene have a strong connection with the psychic field. Their death never happens by accident, this event is part of their destiny. And when fate takes its toll and death overtakes them, descendants will surely come to replace them.
 
- - Takes effect after age: 13
+- Takes effect after age: 13
 
- - Complexity: +3
- - Archite capsules: +1
+- Complexity: +3
+- Archite capsules: +1
 
-Effects:
-  - After death, within 15 days, a descendant may arrive.
-  - If the pawn is resurrected during this time, the descendant will not arrive.
-  - Descendant inherits xenotype, genes, backstory, skills, traits and apperance of the carrier.
-  - Chrono age must be above 200 years.
+- Effects:
+	* After death, within 15 days, a descendant may arrive.
+	* If the pawn is resurrected during this time, the descendant will not arrive.
+	* Descendant inherits xenotype, genes, backstory, skills, traits and apperance of the carrier.
+	* Chrono age must be above 200 years.
 
 Selection weight (Genepack chance): 0.032% or 0.00032
 ## Fleet connected
@@ -251,19 +251,19 @@ defName: `WVC_ArchiteFleetConnected` | geneClass: `Verse.Gene`
 
 Carriers of this gene have archites that amplify the mechlink's signal, allowing the bearer to establish a stable link with a nearby fleet of mechanoids and use their systems. This link opens up access to the almost endless possibilities of mechanoid control.
 
- - Complexity: +3
- - Archite capsules: +2
+- Complexity: +3
+- Archite capsules: +2
 
-Suppressed traits:
-  - Psychically dull
-  - Psychically deaf
+- Suppressed traits:
+	* Psychically dull
+	* Psychically deaf
 
-Effects:
-  - Mech bandwidth +74.0
-  - Mech control groups +6
-  - Mech work speed offset +100%
-  - Mech gestation speed +100%
-  - Mech repair speed +100%
+- Effects:
+	* Mech bandwidth +74.0
+	* Mech control groups +6
+	* Mech work speed offset +100%
+	* Mech gestation speed +100%
+	* Mech repair speed +100%
 
 Selection weight (Genepack chance): 0.125% or 0.00125
 ## Incrementer
@@ -271,11 +271,11 @@ defName: `WVC_Incrementer` | geneClass: `Verse.Gene`
 
 Carriers of this gene have archites that can instantly install any standard implants into the carrier.
 
- - Complexity: +1
- - Archite capsules: +1
+- Complexity: +1
+- Archite capsules: +1
 
-Gives ability:
-  - Incrementer
+- Gives ability:
+	* Incrementer
 
 Selection weight (Genepack chance): 0.025% or 0.00025
 ## Invisibility
@@ -283,12 +283,12 @@ defName: `WVC_Invisibility` | geneClass: `WVC_XenotypesAndGenes.Gene_Invisibilit
 
 Carriers of this gene can psychically influence the minds of others, becoming completely invisible to them.
 
- - Complexity: +4
- - Archite capsules: +1
+- Complexity: +4
+- Archite capsules: +1
 
-Effects:
-  - In invisibility, the carrier gets tired and hungry very quickly.
-  - Allows to toggle invisibility.
+- Effects:
+	* In invisibility, the carrier gets tired and hungry very quickly.
+	* Allows to toggle invisibility.
 
 Selection weight (Genepack chance): 0.025% or 0.00025
 ## Mecha-network
@@ -296,23 +296,23 @@ defName: `WVC_MechaAI_MechanitorNetwork` | geneClass: `Verse.Gene`
 
 Carriers of this gene have archites that enhance the owner's psychic mechanitor abilities. Thanks to this, the mechanoids distribute their load within the psychic network, which allows for increased efficiency of the mechs under the owner's control.
 
- - Takes effect after age: 3
+- Takes effect after age: 3
 
- - Archite capsules: +1
+- Archite capsules: +1
 
-Effects:
-  - Mech repair speed +50% (colony mechs >= 8)
-  - Mech gestation speed +50% (colony mechs >= 12)
-  - Mech work speed offset +50% (colony mechs >= 16)
-  - Mech work speed offset +25% (colony mechs >= 20)
-  - Mech repair speed +25% (colony mechs >= 20)
-  - Mech gestation speed +25% (colony mechs >= 20)
-  - Mech work speed offset +25% (colony mechs >= 24)
-  - Mech repair speed +25% (colony mechs >= 24)
-  - Mech gestation speed +25% (colony mechs >= 24)
-  - Mech work speed offset +50% (colony mechs >= 30)
-  - Mech repair speed +50% (colony mechs >= 30)
-  - Mech gestation speed +50% (colony mechs >= 30)
+- Effects:
+	* Mech repair speed +50% (colony mechs >= 8)
+	* Mech gestation speed +50% (colony mechs >= 12)
+	* Mech work speed offset +50% (colony mechs >= 16)
+	* Mech work speed offset +25% (colony mechs >= 20)
+	* Mech repair speed +25% (colony mechs >= 20)
+	* Mech gestation speed +25% (colony mechs >= 20)
+	* Mech work speed offset +25% (colony mechs >= 24)
+	* Mech repair speed +25% (colony mechs >= 24)
+	* Mech gestation speed +25% (colony mechs >= 24)
+	* Mech work speed offset +50% (colony mechs >= 30)
+	* Mech repair speed +50% (colony mechs >= 30)
+	* Mech gestation speed +50% (colony mechs >= 30)
 
 Selection weight (Genepack chance): 0.125% or 0.00125
 ## Never dead
@@ -320,14 +320,14 @@ defName: `WVC_NeverDead` | geneClass: `WVC_XenotypesAndGenes.Gene_Undead`
 
 Carriers of this gene cannot die. No matter how severe their wounds are, they always rise from the dead. The only way to kill them is to destroy their entire body.
 
- - Complexity: +7
- - Archite capsules: +2
+- Complexity: +7
+- Archite capsules: +2
 
-Effects:
-  - In case of death, after some time the carrier will be resurrected, completely healthy and without damage.
-  - If the carrier’s brain was destroyed, then the carrier loses all experience in skills.
-  - Cannot resurrect rotten bodies.
-  - If the carrier's body has rotted at the time of resurrection, it will be resurrected as a shambler of the owner's faction.
+- Effects:
+	* In case of death, after some time the carrier will be resurrected, completely healthy and without damage.
+	* If the carrier’s brain was destroyed, then the carrier loses all experience in skills.
+	* Cannot resurrect rotten bodies.
+	* If the carrier's body has rotted at the time of resurrection, it will be resurrected as a shambler of the owner's faction.
 
 Selection weight (Genepack chance): 0.032% or 0.00032
 ## Repair skin
@@ -335,12 +335,12 @@ defName: `WVC_RepairSkin` | geneClass: `WVC_XenotypesAndGenes.Gene_ArchiteSkin`
 
 Carriers of this gene have archites that restore skin and repair clothes.
 
- - Complexity: +4
- - Archite capsules: +1
+- Complexity: +4
+- Archite capsules: +1
 
-Effects:
-  - Very slowly regenerates external wounds and scars
-  - If there are no wounds or scars, repairs the clothes worn by the owner.
+- Effects:
+	* Very slowly regenerates external wounds and scars
+	* If there are no wounds or scars, repairs the clothes worn by the owner.
 
 Selection weight (Genepack chance): 0.025% or 0.00025
 ## Total healing
@@ -348,11 +348,11 @@ defName: `WVC_MechaHidden_ArchiteForge` | geneClass: `WVC_XenotypesAndGenes.Gene
 
 Carriers of this gene have archites that regenerate lost limbs or heal scars.
 
- - Complexity: +4
- - Archite capsules: +2
+- Complexity: +4
+- Archite capsules: +2
 
-Effects:
-  - Restores a missing body part or heals scars every 15-30 days.
+- Effects:
+	* Restores a missing body part or heals scars every 15-30 days.
 
 Selection weight (Genepack chance): 0.125% or 0.00125
 ## Undead
@@ -360,15 +360,15 @@ defName: `WVC_Undead` | geneClass: `WVC_XenotypesAndGenes.Gene_Undead`
 
 Carriers of this gene cannot die. No matter how severe their wounds are, they always rise from the dead. The only way to kill them is to destroy their entire body.
 
- - Complexity: +7
- - Archite capsules: +2
+- Complexity: +7
+- Archite capsules: +2
 
-Effects:
-  - In case of death, after some time the carrier will be resurrected, completely healthy and without damage.
-  - If the carrier’s brain was destroyed, then the carrier loses all experience in skills.
-  - Cannot resurrect rotten bodies.
-  - If the carrier's body has rotted at the time of resurrection, it will be resurrected as a shambler of the owner's faction.
-  - Cooldown between resurrections will take 2-12 days.
+- Effects:
+	* In case of death, after some time the carrier will be resurrected, completely healthy and without damage.
+	* If the carrier’s brain was destroyed, then the carrier loses all experience in skills.
+	* Cannot resurrect rotten bodies.
+	* If the carrier's body has rotted at the time of resurrection, it will be resurrected as a shambler of the owner's faction.
+	* Cooldown between resurrections will take 2-12 days.
 
 Selection weight (Genepack chance): 0.032% or 0.00032
 
@@ -378,16 +378,16 @@ defName: `WVC_AngelBeauty` | geneClass: `WVC_XenotypesAndGenes.Gene_Opinion`
 
 Carriers of this gene can unconsciously influence how others see them. Their brain emits neuronal psychic waves that cause those around them who are susceptible to psychic influence to deify them.
 
- - Complexity: +1
- - Metabolic efficiency: -2
- - Archite capsules: +1
+- Complexity: +1
+- Metabolic efficiency: -2
+- Archite capsules: +1
 
-Effects:
-  - Beauty +2.0
-  - Opinion updated every day and lasts 5 days.
-  - Opinion can stack up to 4 times.
-  - Only affects colony pawns and prisoners.
-  - All psychic sensitivity pawns get +40 opinion towards gene carrier.
+- Effects:
+	* Beauty +2.0
+	* Opinion updated every day and lasts 5 days.
+	* Opinion can stack up to 4 times.
+	* Only affects colony pawns and prisoners.
+	* All psychic sensitivity pawns get +40 opinion towards gene carrier.
 
 Selection weight (Genepack chance): 0.11% or 0.0011
 ## Artificial beauty
@@ -395,13 +395,13 @@ defName: `WVC_Dustogenic_AngelBeauty` | geneClass: `WVC_XenotypesAndGenes.Gene_A
 
 Carriers of this gene have an artificially non-human beauty. Their appearance is attractive to everyone without exception.
 
- - Complexity: +2
- - Metabolic efficiency: -1
- - Archite capsules: +1
+- Complexity: +2
+- Metabolic efficiency: -1
+- Archite capsules: +1
 
-Effects:
-  - Beauty +4.0
-  - Adds an additional +40 opinion without taking into account beauty.
+- Effects:
+	* Beauty +4.0
+	* Adds an additional +40 opinion without taking into account beauty.
 
 Selection weight (Genepack chance): 0.09% or 0.0009
 ## Bloodfeeder beauty
@@ -409,15 +409,15 @@ defName: `WVC_BloodfeederBeauty` | geneClass: `WVC_XenotypesAndGenes.Gene_Bloodf
 
 Carriers of this gene secrete a special hormone when bloodfeed. Everyone they bite begins to sympathize with them.
 
- - Requires: Bloodfeeder
+- Requires: Bloodfeeder
 
- - Complexity: +1
- - Metabolic efficiency: -2
+- Complexity: +1
+- Metabolic efficiency: -2
 
-Effects:
-  - Each bloodfeed on the same target increases the target's opinion by 10
-  - Maximum stack per target is 4
-  - The effect lasts 5 days.
+- Effects:
+	* Each bloodfeed on the same target increases the target's opinion by 10
+	* Maximum stack per target is 4
+	* The effect lasts 5 days.
 
 Selection weight (Genepack chance): 0.07% or 0.0007
 ## Demon beauty
@@ -425,16 +425,16 @@ defName: `WVC_DemonBeauty` | geneClass: `WVC_XenotypesAndGenes.Gene_DemonBeauty`
 
 Carriers of this gene can unconsciously influence how others see them. Their brain emits neuronal psychic waves that cause those around them who are susceptible to psychic influence to hate them.
 
- - Complexity: +3
- - Archite capsules: +1
+- Complexity: +3
+- Archite capsules: +1
 
-Effects:
-  - Beauty +2.0
-  - Opinion updated every day and lasts 5 days.
-  - Opinion can stack up to 4 times.
-  - Only affects colony pawns and prisoners.
-  - All psychic sensitivity pawns without this gene get -40 opinion towards gene carrier.
-  - All psychic sensitivity pawns with same xenotype get +40 opinion towards gene carrier.
+- Effects:
+	* Beauty +2.0
+	* Opinion updated every day and lasts 5 days.
+	* Opinion can stack up to 4 times.
+	* Only affects colony pawns and prisoners.
+	* All psychic sensitivity pawns without this gene get -40 opinion towards gene carrier.
+	* All psychic sensitivity pawns with same xenotype get +40 opinion towards gene carrier.
 
 Selection weight (Genepack chance): 0.11% or 0.0011
 ## Metal beauty
@@ -442,12 +442,12 @@ defName: `WVC_MechaAI_SoftwareMoving` | geneClass: `Verse.Gene`
 
 Carriers of this gene have archites that change them, creating a frightening, cold, unhuman appearance. They lose their sense of beauty, and their behavioral habits are creepy to others.
 
- - Archite capsules: +1
+- Archite capsules: +1
 
-Effects:
-  - Beauty -10.0
-  - Disables need: Beauty
-  - Non-metal beauty romance chance x0%
+- Effects:
+	* Beauty -10.0
+	* Disables need: Beauty
+	* Non-metal beauty romance chance x0%
 
 Selection weight (Genepack chance): 0.09% or 0.0009
 ## Moonlight beauty
@@ -455,11 +455,11 @@ defName: `WVC_SunlightBeauty_Moon` | geneClass: `Verse.Gene`
 
 Carriers of this gene, due to a special enzyme, lose a significant portion of their attractiveness when exposed to sunlight.
 
- - Complexity: +1
+- Complexity: +1
 
-Effects:
-  - Beauty -2.0 (in sunlight)
-  - Beauty +2.0 (no sunlight)
+- Effects:
+	* Beauty -2.0 (in sunlight)
+	* Beauty +2.0 (no sunlight)
 
 Selection weight (Genepack chance): 0.09% or 0.0009
 ## Perfect shape
@@ -467,18 +467,18 @@ defName: `WVC_MecaUpgrades_PerfectShape` | geneClass: `Verse.Gene`
 
 Archites modify the shape of the carrier, making them almost perfect.
 
- - Metabolic efficiency: -1
- - Archite capsules: +1
+- Metabolic efficiency: -1
+- Archite capsules: +1
 
-Suppressed traits:
-  - Beautiful
-  - Pretty
-  - Ugly
-  - Staggeringly ugly
+- Suppressed traits:
+	* Beautiful
+	* Pretty
+	* Ugly
+	* Staggeringly ugly
 
-Effects:
-  - Beauty +2.0 (clothed)
-  - Beauty +4.0 (unclothed)
+- Effects:
+	* Beauty +2.0 (clothed)
+	* Beauty +4.0 (unclothed)
 
 Selection weight (Genepack chance): 0.125% or 0.00125
 ## Sunlight beauty
@@ -486,11 +486,11 @@ defName: `WVC_SunlightBeauty_Sun` | geneClass: `Verse.Gene`
 
 Carriers of this gene, due to a special enzyme, are only attractive under sunlight.
 
- - Complexity: +1
+- Complexity: +1
 
-Effects:
-  - Beauty +2.0 (in sunlight)
-  - Beauty -2.0 (no sunlight)
+- Effects:
+	* Beauty +2.0 (in sunlight)
+	* Beauty -2.0 (no sunlight)
 
 Selection weight (Genepack chance): 0.09% or 0.0009
 
@@ -502,16 +502,16 @@ Carriers of this gene have increased genetic efficiency relative to their bandwi
 
 Tip: Use the genes settings gizmo to control the gene.
 
- - Requires: Chimera
- - Takes effect after age: 3
+- Requires: Chimera
+- Takes effect after age: 3
 
- - Complexity: +1
- - Archite capsules: +2
+- Complexity: +1
+- Archite capsules: +2
 
-Effects:
-  - Chimera xenogenes -21
-  - Xenogenes limit increases depending on the bandwidth.
-  - Bandwidth spent on mechanoids is not taken into account.
+- Effects:
+	* Chimera xenogenes -21
+	* Xenogenes limit increases depending on the bandwidth.
+	* Bandwidth spent on mechanoids is not taken into account.
 
 Selection weight (Genepack chance): 0% or 0
 ## Chimera
@@ -519,18 +519,18 @@ defName: `WVC_Chimera` | geneClass: `WVC_XenotypesAndGenes.Gene_Chimera`
 
 Carriers of this gene have archites that form a special organ that is capable of absorbing genetic information and then implementing it into the owner’s genetic code.
 
- - Takes effect after age: 3
+- Takes effect after age: 3
 
- - Complexity: +6
- - Archite capsules: +2
+- Complexity: +6
+- Archite capsules: +2
 
-Effects:
-  - Chimera xenogenes +21
-  - Using the bloodfeed, geneharvest and packharvest abilities, a random gene of the target is copied.
-  - Copied genes can be implanted at any time as xenogenes.
-  - When eating raw corpses, there is a small chance to receive a random gene.
-  - Allows to devour some entities.
-  - Exceeding metabolic limits increases or decreases hunger.
+- Effects:
+	* Chimera xenogenes +21
+	* Using the bloodfeed, geneharvest and packharvest abilities, a random gene of the target is copied.
+	* Copied genes can be implanted at any time as xenogenes.
+	* When eating raw corpses, there is a small chance to receive a random gene.
+	* Allows to devour some entities.
+	* Exceeding metabolic limits increases or decreases hunger.
 
 Selection weight (Genepack chance): 0.0044% or 4.4E-05
 ## Chimera beautician
@@ -538,14 +538,14 @@ defName: `WVC_Chimera_CosmeticGen` | geneClass: `WVC_XenotypesAndGenes.Gene_Chim
 
 Carriers of this gene have archites that generate cosmetic genes for the chimera.
 
- - Requires: Chimera
- - Takes effect after age: 3
+- Requires: Chimera
+- Takes effect after age: 3
 
- - Complexity: +1
- - Archite capsules: +1
+- Complexity: +1
+- Archite capsules: +1
 
-Effects:
-  - Sometimes gives a random gene without gene stats.
+- Effects:
+	* Sometimes gives a random gene without gene stats.
 
 Selection weight (Genepack chance): 0% or 0
 ## Chimera cooldown
@@ -553,15 +553,15 @@ defName: `WVC_Chimera_Cooldown` | geneClass: `WVC_XenotypesAndGenes.Gene_Chimera
 
 Carriers of this gene require time to restore the chimera's abilities.
 
- - Requires: Chimera
- - Takes effect after age: 3
+- Requires: Chimera
+- Takes effect after age: 3
 
- - Complexity: -3
- - Metabolic efficiency: +3
- - Archite capsules: +1
+- Complexity: -3
+- Metabolic efficiency: +3
+- Archite capsules: +1
 
-Effects:
-  - Chimera requires a cooldown.
+- Effects:
+	* Chimera requires a cooldown.
 
 Selection weight (Genepack chance): 0.0094% or 9.4E-05
 ## Chimera genefier
@@ -569,14 +569,14 @@ defName: `WVC_Chimera_RandomGenesGen` | geneClass: `WVC_XenotypesAndGenes.Gene_C
 
 Carriers of this gene have archites that generate random non-archite genes from time to time.
 
- - Requires: Chimera
- - Takes effect after age: 3
+- Requires: Chimera
+- Takes effect after age: 3
 
- - Complexity: +1
- - Archite capsules: +1
+- Complexity: +1
+- Archite capsules: +1
 
-Effects:
-  - Sometimes gives a random non-archite gene.
+- Effects:
+	* Sometimes gives a random non-archite gene.
 
 Selection weight (Genepack chance): 0% or 0
 ## Chimera implanter
@@ -584,18 +584,18 @@ defName: `WVC_Chimera_Implanter` | geneClass: `Verse.Gene`
 
 Carriers of this gene can implant the chimera and its subgenes into another person through a somewhat gross-looking injector organ. Their own genetic material will then regrow very slowly.
 
- - Requires: Chimera
- - Takes effect after age: 3
+- Requires: Chimera
+- Takes effect after age: 3
 
- - Complexity: +1
- - Archite capsules: +2
+- Complexity: +1
+- Archite capsules: +2
 
-Effects:
-  - Implants all of the caster's chimera genes into the target pawn.
-  - Can't be absorbed forcly.
+- Effects:
+	* Implants all of the caster's chimera genes into the target pawn.
+	* Can't be absorbed forcly.
 
-Gives ability:
-  - Chimera implanter
+- Gives ability:
+	* Chimera implanter
 
 Selection weight (Genepack chance): 0% or 0
 ## Chimera purifier
@@ -603,16 +603,16 @@ defName: `WVC_Chimera_GenePurifier` | geneClass: `WVC_XenotypesAndGenes.Gene_Chi
 
 Carriers of this gene have archites that clear the chimera's memory, allowing it to re-obtain genes.
 
- - Requires: Chimera
- - Takes effect after age: 3
+- Requires: Chimera
+- Takes effect after age: 3
 
- - Complexity: +1
- - Metabolic efficiency: -3
- - Archite capsules: +1
+- Complexity: +1
+- Metabolic efficiency: -3
+- Archite capsules: +1
 
-Effects:
-  - Purifies genes destroyed by the chimera every 2-3 days, allowing the chimera to gain them again.
-  - With a small chance, during purification for every 20 genes it can (5%) produce one non-archite gene.
+- Effects:
+	* Purifies genes destroyed by the chimera every 2-3 days, allowing the chimera to gain them again.
+	* With a small chance, during purification for every 20 genes it can (5%) produce one non-archite gene.
 
 Selection weight (Genepack chance): 0% or 0
 ## Chimera self-copying
@@ -620,14 +620,14 @@ defName: `WVC_Chimera_SelfCopy` | geneClass: `WVC_XenotypesAndGenes.Gene_Chimera
 
 Carriers of this gene have archites that allow the chimera to copy the carrier's geneset.
 
- - Requires: Chimera
- - Takes effect after age: 3
+- Requires: Chimera
+- Takes effect after age: 3
 
- - Complexity: +1
- - Archite capsules: +1
+- Complexity: +1
+- Archite capsules: +1
 
-Effects:
-  - Every 3 days the chimera copies one random gene from the carrier.
+- Effects:
+	* Every 3 days the chimera copies one random gene from the carrier.
 
 Selection weight (Genepack chance): 0% or 0
 ## Corpseharvest
@@ -635,19 +635,19 @@ defName: `WVC_Chimera_Corpseharvest` | geneClass: `Verse.Gene`
 
 Carriers of this gene can harvest genes from a dead target, resetting its xenotype to the baseliner.
 
- - Requires: Chimera
- - Takes effect after age: 3
+- Requires: Chimera
+- Takes effect after age: 3
 
- - Complexity: +1
- - Metabolic efficiency: -5
- - Archite capsules: +1
+- Complexity: +1
+- Metabolic efficiency: -5
+- Archite capsules: +1
 
-Effects:
-  - Harvest all of the target's genes and reset its xenotype to baseliner.
-  - The target can only be a human corpse.
+- Effects:
+	* Harvest all of the target's genes and reset its xenotype to baseliner.
+	* The target can only be a human corpse.
 
-Gives ability:
-  - Corpseharvest
+- Gives ability:
+	* Corpseharvest
 
 Selection weight (Genepack chance): 0% or 0
 ## Death mark harvest
@@ -655,21 +655,21 @@ defName: `WVC_Chimera_DeathMarkHarvest` | geneClass: `Verse.Gene`
 
 Carriers of this gene have archites that allow them to infect a victim with the archite virus, which gradually collects a copy of the victim's genes, and after the victim's death, sends it to the caster.
 
- - Requires: Chimera
- - Takes effect after age: 3
+- Requires: Chimera
+- Takes effect after age: 3
 
- - Complexity: +1
- - Metabolic efficiency: -4
- - Archite capsules: +1
+- Complexity: +1
+- Metabolic efficiency: -4
+- Archite capsules: +1
 
-Effects:
-  - Allows to mark a target pawn with a death mark.
-  - The death mark lasts until the target dies, but does not contribute to it in any way.
-  - The death mark slowly accumulates a copy of the target's genes, and after death sends them to the caster.
-  - The chance of receiving the genes depends only on the caster's psi-sensitivity.
+- Effects:
+	* Allows to mark a target pawn with a death mark.
+	* The death mark lasts until the target dies, but does not contribute to it in any way.
+	* The death mark slowly accumulates a copy of the target's genes, and after death sends them to the caster.
+	* The chance of receiving the genes depends only on the caster's psi-sensitivity.
 
-Gives ability:
-  - Death mark
+- Gives ability:
+	* Death mark
 
 Selection weight (Genepack chance): 0.0094% or 9.4E-05
 ## Devourer
@@ -677,21 +677,21 @@ defName: `WVC_Chimera_Devourer` | geneClass: `Verse.Gene`
 
 Carriers of this gene have corrupted archites capable of disassembling a person into atoms in seconds, absorbing the genetic code and converting the victim into reserves of nutrients.
 
- - Requires: Chimera
- - Takes effect after age: 3
+- Requires: Chimera
+- Takes effect after age: 3
 
- - Complexity: +5
- - Archite capsules: +3
+- Complexity: +5
+- Archite capsules: +3
 
-Effects:
-  - Max nutrition +2
-  - Allows to kill any human pawn, completely absorbing all genes and gaining a long-lasting hunger buff.
-  - Causes fleshmass overgrow if the fleshmass nucleus gene is present.
-  - Absorbs all accumulated experience of the victim.
-  - Using the ability can inhumanize the caster.
+- Effects:
+	* Max nutrition +2
+	* Allows to kill any human pawn, completely absorbing all genes and gaining a long-lasting hunger buff.
+	* Causes fleshmass overgrow if the fleshmass nucleus gene is present.
+	* Absorbs all accumulated experience of the victim.
+	* Using the ability can inhumanize the caster.
 
-Gives ability:
-  - Devourer
+- Gives ability:
+	* Devourer
 
 Selection weight (Genepack chance): 0% or 0
 ## Fleshmass geneline
@@ -699,16 +699,16 @@ defName: `WVC_Chimera_GenelineFleshmass` | geneClass: `WVC_XenotypesAndGenes.Gen
 
 Carriers of this gene have a rigid geneline that limits their chimera evolution.
 
- - Requires: Chimera
- - Takes effect after age: 3
+- Requires: Chimera
+- Takes effect after age: 3
 
- - Complexity: -6
- - Metabolic efficiency: +4
- - Archite capsules: +1
+- Complexity: -6
+- Metabolic efficiency: +4
+- Archite capsules: +1
 
-Effects:
-  - Only geneline genes can be implanted.
-  - Geneline genes are always available.
+- Effects:
+	* Only geneline genes can be implanted.
+	* Geneline genes are always available.
 
 Selection weight (Genepack chance): 0% or 0
 ## Gene digestor
@@ -716,16 +716,16 @@ defName: `WVC_Chimera_GeneDigestor` | geneClass: `WVC_XenotypesAndGenes.Gene_Chi
 
 Carriers of this gene have archites that slowly absorb the genes eaten by the chimera and create new ones.
 
- - Requires: Chimera
- - Takes effect after age: 3
+- Requires: Chimera
+- Takes effect after age: 3
 
- - Complexity: +2
- - Archite capsules: +1
+- Complexity: +2
+- Archite capsules: +1
 
-Effects:
-  - Destroys 1-3 eaten genes every day.
-  - Destroyed genes cannot be re-obtained or re-eaten.
-  - With some chance, for each destroyed gene it can give a random not received gene.
+- Effects:
+	* Destroys 1-3 eaten genes every day.
+	* Destroyed genes cannot be re-obtained or re-eaten.
+	* With some chance, for each destroyed gene it can give a random not received gene.
 
 Selection weight (Genepack chance): 0.0094% or 9.4E-05
 ## Gene network
@@ -733,16 +733,16 @@ defName: `WVC_Chimera_GeneNetwork` | geneClass: `WVC_XenotypesAndGenes.Gene_Chim
 
 Carriers of this gene have archites that create a genetic network, allowing the exchange of genetic information with participants.
 
- - Requires: Chimera
- - Takes effect after age: 3
+- Requires: Chimera
+- Takes effect after age: 3
 
- - Complexity: +2
- - Archite capsules: +2
+- Complexity: +2
+- Archite capsules: +2
 
-Effects:
-  - Target can be any pawn with this gene.
-  - Every day one random collected gene is shared or copied.
-  - Replaces genes eating with genes share.
+- Effects:
+	* Target can be any pawn with this gene.
+	* Every day one random collected gene is shared or copied.
+	* Replaces genes eating with genes share.
 
 Selection weight (Genepack chance): 0.0094% or 9.4E-05
 ## Gene ripper
@@ -750,19 +750,19 @@ defName: `WVC_Chimera_GeneRipper` | geneClass: `Verse.Gene`
 
 Carriers of this gene are capable of ripping a random gene out of a target, causing significant damage in the process.
 
- - Requires: Chimera
- - Takes effect after age: 3
+- Requires: Chimera
+- Takes effect after age: 3
 
- - Complexity: +2
- - Metabolic efficiency: -1
- - Archite capsules: +1
+- Complexity: +2
+- Metabolic efficiency: -1
+- Archite capsules: +1
 
-Effects:
-  - Allows to extract genes from a target, causing significant damage or killing them in the process.
-  - The target loses the gene and will be very unhappy.
+- Effects:
+	* Allows to extract genes from a target, causing significant damage or killing them in the process.
+	* The target loses the gene and will be very unhappy.
 
-Gives ability:
-  - Gene ripper
+- Gives ability:
+	* Gene ripper
 
 Selection weight (Genepack chance): 0% or 0
 ## Geneharvest
@@ -770,35 +770,54 @@ defName: `WVC_Chimera_Geneharvest` | geneClass: `Verse.Gene`
 
 Carriers of this gene have a special organ that allows them to copy genes.
 
- - Requires: Chimera
- - Takes effect after age: 3
+- Requires: Chimera
+- Takes effect after age: 3
 
- - Complexity: +2
- - Metabolic efficiency: -1
- - Archite capsules: +1
+- Complexity: +2
+- Metabolic efficiency: -1
+- Archite capsules: +1
 
-Effects:
-  - Copies a random gene from the target and adds it to the chimera.
-  - After use it has a cooldown of 9 days.
+- Effects:
+	* Copies a random gene from the target and adds it to the chimera.
+	* After use it has a cooldown of 9 days.
 
-Gives ability:
-  - Geneharvest
+- Gives ability:
+	* Geneharvest
 
 Selection weight (Genepack chance): 0.0094% or 9.4E-05
+## Genetic converter
+defName: `WVC_Chimera_Converter` | geneClass: `WVC_XenotypesAndGenes.Gene_GeneticConverter`
+
+Carriers of this gene have archites that slowly convert those around them into a likeness of the carriers.
+
+- Requires: Chimera
+- Takes effect after age: 3
+
+- Complexity: +2
+- Archite capsules: +2
+
+- Effects:
+	* The target can be any human pawn under the player's control.
+	* The target is chosen automatically.
+	* Every day, one of the pawns, with a different germline set, loses one of its old genes and gains one random caster gene.
+	* After the convert, the xenotype and all genes of the target are reset, losing the accumulated information.
+	* Ignores targets that have this gene or conflict with it.
+
+Selection weight (Genepack chance): 0% or 0
 ## Genetic database
 defName: `WVC_Chimera_GeneDatabase` | geneClass: `WVC_XenotypesAndGenes.Gene_Chimera_GeneDatabase`
 
 Carriers of this gene can implant any genes they wish.
 
- - Requires: Chimera
- - Takes effect after age: 3
+- Requires: Chimera
+- Takes effect after age: 3
 
- - Complexity: +6
- - Metabolic efficiency: -5
- - Archite capsules: +7
+- Complexity: +6
+- Metabolic efficiency: -5
+- Archite capsules: +7
 
-Effects:
-  - Unlocks all genes for the chimera, without restrictions.
+- Effects:
+	* Unlocks all genes for the chimera, without restrictions.
 
 Selection weight (Genepack chance): 0% or 0
 ## Germharvest
@@ -806,18 +825,18 @@ defName: `WVC_Chimera_Germharvest` | geneClass: `Verse.Gene`
 
 Carriers of this gene have a special organ that allows them to extract genes from xenogerms.
 
- - Requires: Chimera
- - Takes effect after age: 3
+- Requires: Chimera
+- Takes effect after age: 3
 
- - Complexity: +2
- - Metabolic efficiency: -3
- - Archite capsules: +1
+- Complexity: +2
+- Metabolic efficiency: -3
+- Archite capsules: +1
 
-Effects:
-  - Copies all genes contained in the target xenogerm. Xenogerm is destroyed in the process.
+- Effects:
+	* Copies all genes contained in the target xenogerm. Xenogerm is destroyed in the process.
 
-Gives ability:
-  - Germharvest
+- Gives ability:
+	* Germharvest
 
 Selection weight (Genepack chance): 0% or 0
 ## Great xeno-decrease
@@ -825,15 +844,15 @@ defName: `WVC_Chimera_GreatlyDecreasedLimit` | geneClass: `Verse.Gene`
 
 Carriers of this gene have greatly decreased genetic efficiency of the chimera.
 
- - Requires: Chimera
- - Takes effect after age: 3
+- Requires: Chimera
+- Takes effect after age: 3
 
- - Complexity: +1
- - Metabolic efficiency: +12
- - Archite capsules: +1
+- Complexity: +1
+- Metabolic efficiency: +12
+- Archite capsules: +1
 
-Effects:
-  - Chimera xenogenes -14
+- Effects:
+	* Chimera xenogenes -14
 
 Selection weight (Genepack chance): 0% or 0
 ## Great xeno-increased
@@ -841,15 +860,15 @@ defName: `WVC_Chimera_GreatlyIncreasedLimit` | geneClass: `Verse.Gene`
 
 Carriers of this gene have greatly increased genetic efficiency of the chimera.
 
- - Requires: Chimera
- - Takes effect after age: 3
+- Requires: Chimera
+- Takes effect after age: 3
 
- - Complexity: +1
- - Metabolic efficiency: -12
- - Archite capsules: +1
+- Complexity: +1
+- Metabolic efficiency: -12
+- Archite capsules: +1
 
-Effects:
-  - Chimera xenogenes +12
+- Effects:
+	* Chimera xenogenes +12
 
 Selection weight (Genepack chance): 0% or 0
 ## High met-limit
@@ -857,15 +876,15 @@ defName: `WVC_Chimera_HighMetLimit` | geneClass: `WVC_XenotypesAndGenes.Gene_Chi
 
 Carriers of this gene cannot implant a geneset with a negative metabolism.
 
- - Requires: Chimera
- - Takes effect after age: 3
+- Requires: Chimera
+- Takes effect after age: 3
 
- - Complexity: +1
- - Metabolic efficiency: +3
- - Archite capsules: +1
+- Complexity: +1
+- Metabolic efficiency: +3
+- Archite capsules: +1
 
-Effects:
-  - Chimera req. total metabolism from 0 to +5.
+- Effects:
+	* Chimera req. total metabolism from 0 to +5.
 
 Selection weight (Genepack chance): 0% or 0
 ## Hive xeno-increased
@@ -873,17 +892,17 @@ defName: `WVC_HiveMind_ChimeraLimit` | geneClass: `WVC_XenotypesAndGenes.Gene_Hi
 
 Carriers of this gene have increased genetic efficiency depending on the size of the hivemind.
 
- - Requires: Chimera
- - Takes effect after age: 3
+- Requires: Chimera
+- Takes effect after age: 3
 
- - Complexity: +2
- - Archite capsules: +1
+- Complexity: +2
+- Archite capsules: +1
 
-Effects:
-  - Chimera xenogenes -20
-  - Xenogenes limit increases depending on the hivemind size.
-  - Pawns with this gene are considered part of the Hivemind.
-  - Does not trigger hivemind synchronization.
+- Effects:
+	* Chimera xenogenes -20
+	* Xenogenes limit increases depending on the hivemind size.
+	* Pawns with this gene are considered part of the Hivemind.
+	* Does not trigger hivemind synchronization.
 
 Selection weight (Genepack chance): 0% or 0
 ## Hivemind geneline
@@ -891,15 +910,15 @@ defName: `WVC_Chimera_GenelineHiveMind` | geneClass: `WVC_XenotypesAndGenes.Gene
 
 Carriers of this gene have a rigid geneline that limits their chimera evolution.
 
- - Requires: Chimera
- - Takes effect after age: 3
+- Requires: Chimera
+- Takes effect after age: 3
 
- - Complexity: -6
- - Archite capsules: +2
+- Complexity: -6
+- Archite capsules: +2
 
-Effects:
-  - Only geneline genes can be implanted.
-  - Geneline genes are always available.
+- Effects:
+	* Only geneline genes can be implanted.
+	* Geneline genes are always available.
 
 Selection weight (Genepack chance): 0% or 0
 ## Huge xeno-increased
@@ -907,15 +926,15 @@ defName: `WVC_Chimera_HugeIncreasedLimit` | geneClass: `Verse.Gene`
 
 Carriers of this gene have huge increased genetic efficiency of the chimera.
 
- - Requires: Chimera
- - Takes effect after age: 3
+- Requires: Chimera
+- Takes effect after age: 3
 
- - Complexity: +1
- - Metabolic efficiency: -8
- - Archite capsules: +1
+- Complexity: +1
+- Metabolic efficiency: -8
+- Archite capsules: +1
 
-Effects:
-  - Chimera xenogenes +8
+- Effects:
+	* Chimera xenogenes +8
 
 Selection weight (Genepack chance): 0% or 0
 ## Low met-limit
@@ -923,15 +942,15 @@ defName: `WVC_Chimera_LowMetLimit` | geneClass: `WVC_XenotypesAndGenes.Gene_Chim
 
 Carriers of this gene cannot implant a geneset with a positive metabolism.
 
- - Requires: Chimera
- - Takes effect after age: 3
+- Requires: Chimera
+- Takes effect after age: 3
 
- - Complexity: +1
- - Metabolic efficiency: +2
- - Archite capsules: +1
+- Complexity: +1
+- Metabolic efficiency: +2
+- Archite capsules: +1
 
-Effects:
-  - Chimera req. total metabolism from -5 to 0.
+- Effects:
+	* Chimera req. total metabolism from -5 to 0.
 
 Selection weight (Genepack chance): 0% or 0
 ## Mark harvest
@@ -939,21 +958,21 @@ defName: `WVC_Chimera_MarkHarvest` | geneClass: `Verse.Gene`
 
 Carriers of this gene have archites that allow them to infect a victim with the archite virus, which gradually collects a copy of the victim's genes, and after copying is complete, send the genes to the caster.
 
- - Requires: Chimera
- - Takes effect after age: 3
+- Requires: Chimera
+- Takes effect after age: 3
 
- - Complexity: +2
- - Metabolic efficiency: -5
- - Archite capsules: +2
+- Complexity: +2
+- Metabolic efficiency: -5
+- Archite capsules: +2
 
-Effects:
-  - Allows to mark a target pawn with a gene mark.
-  - The gene mark slowly accumulates a copy of the target's genes, and after death sends them to the caster.
-  - The gene mark lasts until the target dies or all genes are copied.
-  - The chance of receiving the genes depends only on the caster's psi-sensitivity.
+- Effects:
+	* Allows to mark a target pawn with a gene mark.
+	* The gene mark slowly accumulates a copy of the target's genes, and after death sends them to the caster.
+	* The gene mark lasts until the target dies or all genes are copied.
+	* The chance of receiving the genes depends only on the caster's psi-sensitivity.
 
-Gives ability:
-  - Gene mark
+- Gives ability:
+	* Gene mark
 
 Selection weight (Genepack chance): 0% or 0
 ## Packharvest
@@ -961,18 +980,18 @@ defName: `WVC_Chimera_Packharvest` | geneClass: `Verse.Gene`
 
 Carriers of this gene have a special organ that allows them to extract genes from genepacks.
 
- - Requires: Chimera
- - Takes effect after age: 3
+- Requires: Chimera
+- Takes effect after age: 3
 
- - Complexity: +2
- - Metabolic efficiency: -1
- - Archite capsules: +1
+- Complexity: +2
+- Metabolic efficiency: -1
+- Archite capsules: +1
 
-Effects:
-  - Copies random gene contained in the target genepack. Genepack is destroyed in the process.
+- Effects:
+	* Copies random gene contained in the target genepack. Genepack is destroyed in the process.
 
-Gives ability:
-  - Packharvest
+- Gives ability:
+	* Packharvest
 
 Selection weight (Genepack chance): 0.0094% or 9.4E-05
 ## Psychic geneharvest (family)
@@ -980,16 +999,16 @@ defName: `WVC_Chimera_PsychicHarvester_Family` | geneClass: `WVC_XenotypesAndGen
 
 Carriers of this gene can copy the genes of those with whom they have blood ties.
 
- - Requires: Chimera
- - Takes effect after age: 3
+- Requires: Chimera
+- Takes effect after age: 3
 
- - Complexity: +1
- - Metabolic efficiency: +1
- - Archite capsules: +1
+- Complexity: +1
+- Metabolic efficiency: +1
+- Archite capsules: +1
 
-Effects:
-  - With a 50% chance, it can copy a random gene of pawns with whom the carrier has a family relationship.
-  - Supported any blood family relationships.
+- Effects:
+	* With a 50% chance, it can copy a random gene of pawns with whom the carrier has a family relationship.
+	* Supported any blood family relationships.
 
 Selection weight (Genepack chance): 0.0094% or 9.4E-05
 ## Psychic geneharvest (friend)
@@ -997,16 +1016,16 @@ defName: `WVC_Chimera_PsychicHarvester_Friend` | geneClass: `WVC_XenotypesAndGen
 
 Carriers of this gene can copy the genes of those with whom they have friendly relations.
 
- - Requires: Chimera
- - Takes effect after age: 3
+- Requires: Chimera
+- Takes effect after age: 3
 
- - Complexity: +1
- - Metabolic efficiency: -3
- - Archite capsules: +1
+- Complexity: +1
+- Metabolic efficiency: -3
+- Archite capsules: +1
 
-Effects:
-  - With a 4% chance, it can copy a random gene of pawns with whom the carrier has a friend relationship.
-  - Supported relationships with opnion +40 for both sides
+- Effects:
+	* With a 4% chance, it can copy a random gene of pawns with whom the carrier has a friend relationship.
+	* Supported relationships with opnion +40 for both sides
 
 Selection weight (Genepack chance): 0.0094% or 9.4E-05
 ## Psychic geneharvest (lover)
@@ -1014,16 +1033,16 @@ defName: `WVC_Chimera_PsychicHarvester_Lover` | geneClass: `WVC_XenotypesAndGene
 
 Carriers of this gene can copy the genes of pawns with whom they have a love affair.
 
- - Requires: Chimera
- - Takes effect after age: 3
+- Requires: Chimera
+- Takes effect after age: 3
 
- - Complexity: +1
- - Metabolic efficiency: -2
- - Archite capsules: +1
+- Complexity: +1
+- Metabolic efficiency: -2
+- Archite capsules: +1
 
-Effects:
-  - With a 7% chance, it can copy a random gene of pawns with whom the carrier has a love relationship.
-  - Supported relations: Lover, fiance, spouse. And any other reflexive relationships.
+- Effects:
+	* With a 7% chance, it can copy a random gene of pawns with whom the carrier has a love relationship.
+	* Supported relations: Lover, fiance, spouse. And any other reflexive relationships.
 
 Selection weight (Genepack chance): 0.0094% or 9.4E-05
 ## Psychic geneharvest (rival)
@@ -1031,16 +1050,16 @@ defName: `WVC_Chimera_PsychicHarvester_Rival` | geneClass: `WVC_XenotypesAndGene
 
 Carriers of this gene can copy the genes of those with whom they have a rival relationship.
 
- - Requires: Chimera
- - Takes effect after age: 3
+- Requires: Chimera
+- Takes effect after age: 3
 
- - Complexity: +1
- - Metabolic efficiency: -1
- - Archite capsules: +1
+- Complexity: +1
+- Metabolic efficiency: -1
+- Archite capsules: +1
 
-Effects:
-  - With a 33% chance, it can copy a random gene of pawns with whom the carrier has a rival relationship.
-  - Supported relationships with opnion -40 for both sides
+- Effects:
+	* With a 33% chance, it can copy a random gene of pawns with whom the carrier has a rival relationship.
+	* Supported relationships with opnion -40 for both sides
 
 Selection weight (Genepack chance): 0.0094% or 9.4E-05
 ## Xeno-decrease
@@ -1048,15 +1067,15 @@ defName: `WVC_Chimera_DecreasedLimit` | geneClass: `Verse.Gene`
 
 Carriers of this gene have decreased genetic efficiency of the chimera.
 
- - Requires: Chimera
- - Takes effect after age: 3
+- Requires: Chimera
+- Takes effect after age: 3
 
- - Complexity: +1
- - Metabolic efficiency: +6
- - Archite capsules: +1
+- Complexity: +1
+- Metabolic efficiency: +6
+- Archite capsules: +1
 
-Effects:
-  - Chimera xenogenes -7
+- Effects:
+	* Chimera xenogenes -7
 
 Selection weight (Genepack chance): 0% or 0
 ## Xenoharvest
@@ -1064,18 +1083,18 @@ defName: `WVC_Chimera_Xenoharvest` | geneClass: `Verse.Gene`
 
 Carriers of this gene can harvest the target's genes and reset its xenotype.
 
- - Requires: Chimera
- - Takes effect after age: 3
+- Requires: Chimera
+- Takes effect after age: 3
 
- - Complexity: +1
- - Metabolic efficiency: -5
- - Archite capsules: +1
+- Complexity: +1
+- Metabolic efficiency: -5
+- Archite capsules: +1
 
-Effects:
-  - Harvest all of the target's genes and reset its xenotype to baseliner.
+- Effects:
+	* Harvest all of the target's genes and reset its xenotype to baseliner.
 
-Gives ability:
-  - Xenoharvest
+- Gives ability:
+	* Xenoharvest
 
 Selection weight (Genepack chance): 0% or 0
 ## Xeno-increase
@@ -1083,15 +1102,15 @@ defName: `WVC_Chimera_IncreasedLimit` | geneClass: `Verse.Gene`
 
 Carriers of this gene have increased genetic efficiency of the chimera.
 
- - Requires: Chimera
- - Takes effect after age: 3
+- Requires: Chimera
+- Takes effect after age: 3
 
- - Complexity: +1
- - Metabolic efficiency: -4
- - Archite capsules: +1
+- Complexity: +1
+- Metabolic efficiency: -4
+- Archite capsules: +1
 
-Effects:
-  - Chimera xenogenes +4
+- Effects:
+	* Chimera xenogenes +4
 
 Selection weight (Genepack chance): 0% or 0
 ## Xeno-nullify
@@ -1099,16 +1118,16 @@ defName: `WVC_Chimera_NullifiedLimit` | geneClass: `Verse.Gene`
 
 Carriers of this gene have zero genetic efficiency.
 
- - Requires: Chimera
- - Takes effect after age: 3
+- Requires: Chimera
+- Takes effect after age: 3
 
- - Complexity: +1
- - Metabolic efficiency: +16
- - Archite capsules: +1
+- Complexity: +1
+- Metabolic efficiency: +16
+- Archite capsules: +1
 
-Effects:
-  - Chimera xenogenes x0%
-  - Blocks chimera implantation.
+- Effects:
+	* Chimera xenogenes x0%
+	* Blocks chimera implantation.
 
 Selection weight (Genepack chance): 0% or 0
 ## Zero met-limit
@@ -1116,15 +1135,15 @@ defName: `WVC_Chimera_ZeroMetLimit` | geneClass: `WVC_XenotypesAndGenes.Gene_Chi
 
 Carriers of this gene cannot implant a geneset with non-zero metabolism.
 
- - Requires: Chimera
- - Takes effect after age: 3
+- Requires: Chimera
+- Takes effect after age: 3
 
- - Complexity: +1
- - Metabolic efficiency: +4
- - Archite capsules: +1
+- Complexity: +1
+- Metabolic efficiency: +4
+- Archite capsules: +1
 
-Effects:
-  - Chimera req. total metabolism from 0 to 0.
+- Effects:
+	* Chimera req. total metabolism from 0 to 0.
 
 Selection weight (Genepack chance): 0% or 0
 
@@ -1140,11 +1159,11 @@ defName: `WVC_Feminine` | geneClass: `WVC_XenotypesAndGenes.Gene_Feminine`
 
 Carriers of this gene are all very feminine.
 
-Effects:
-  - Female body only.
+- Effects:
+	* Female body only.
 
-Mood:
-  - Removes: Wearing {0} apparel: -5
+- Mood:
+	* Removes: Wearing {0} apparel: -5
 
 Selection weight (Genepack chance): 0.5% or 0.005
 ## Large size
@@ -1152,11 +1171,11 @@ defName: `WVC_BodySize_Large` | geneClass: `Verse.Gene`
 
 Carriers of this gene are slightly larger than baseline humans.
 
- - Complexity: +1
- - Metabolic efficiency: -2
+- Complexity: +1
+- Metabolic efficiency: -2
 
-Effects:
-  - Move speed -0.20
+- Effects:
+	* Move speed -0.20
 
 Selection weight (Genepack chance): 0.3% or 0.003
 ## Small size
@@ -1164,15 +1183,21 @@ defName: `WVC_BodySize_Small` | geneClass: `Verse.Gene`
 
 Carriers of this gene are slightly smaller than baseline humans.
 
- - Complexity: +1
- - Metabolic efficiency: +2
+- Complexity: +1
+- Metabolic efficiency: +2
 
-Effects:
-  - Move speed +0.20
+- Effects:
+	* Move speed +0.20
 
 Selection weight (Genepack chance): 0.3% or 0.003
 
 # Cosmetic - hair
+## Anomaly green hair
+defName: `WVC_SkinColor_Anomaly` | geneClass: `Verse.Gene`
+
+Carriers of this gene have a particular hair color. With multiple hair color genes, one is randomly selected.
+
+Selection weight (Genepack chance): 0.02% or 0.0002
 ## Bright blue hair
 defName: `WVC_HairColor_b4c8ff_HEX` | geneClass: `Verse.Gene`
 
@@ -1337,6 +1362,12 @@ defName: `WVC_SkinColor_DarkBlue` | geneClass: `Verse.Gene`
 Carriers of this gene have a unique skin color.
 
 Selection weight (Genepack chance): 0.05% or 0.0005
+## Demonic red skin
+defName: `WVC_SkinColor_DemonRed` | geneClass: `Verse.Gene`
+
+Carriers of this gene have a unique skin color.
+
+Selection weight (Genepack chance): 0.05% or 0.0005
 ## Flesh pink skin
 defName: `WVC_SkinColor_FleshPink` | geneClass: `Verse.Gene`
 
@@ -1387,6 +1418,12 @@ Carriers of this gene have a unique skin color.
 Selection weight (Genepack chance): 0.05% or 0.0005
 ## Old-metal skin
 defName: `WVC_SkinColor_Metal` | geneClass: `Verse.Gene`
+
+Carriers of this gene have a unique skin color.
+
+Selection weight (Genepack chance): 0.05% or 0.0005
+## Rusted skin
+defName: `WVC_SkinColor_Rusted` | geneClass: `Verse.Gene`
 
 Carriers of this gene have a unique skin color.
 
@@ -1604,7 +1641,7 @@ defName: `WVC_HeadBoneBighorns` | geneClass: `Verse.Gene`
 
 Carriers of this gene grow two horns protruding from the forehead.
 
- - Takes effect after age: 3
+- Takes effect after age: 3
 
 Selection weight (Genepack chance): 0.12% or 0.0012
 ## Body tentacles
@@ -1612,16 +1649,16 @@ defName: `WVC_BodyTentacles` | geneClass: `WVC_XenotypesAndGenes.Gene_TentacleSk
 
 Carriers of this gene grow numerous tentacles all over their bodies; they greatly assist in manual work but are not capable of replacing hands.
 
- - Takes effect after age: 13
+- Takes effect after age: 13
 
- - Complexity: +1
- - Metabolic efficiency: -2
- - Archite capsules: +1
+- Complexity: +1
+- Metabolic efficiency: -2
+- Archite capsules: +1
 
-Effects:
-  - Manipulation +20%
-  - Regenerates missing arms.
-  - Non-body tentacles romance chance x12%
+- Effects:
+	* Manipulation +20%
+	* Regenerates missing arms.
+	* Non-body tentacles romance chance x12%
 
 Selection weight (Genepack chance): 0% or 0
 ## Bone tail
@@ -1629,14 +1666,14 @@ defName: `WVC_BoneTailA` | geneClass: `Verse.Gene`
 
 Carriers of this gene have archites that grow a bony tail.
 
- - Takes effect after age: 3
+- Takes effect after age: 3
 
- - Metabolic efficiency: +2
- - Archite capsules: +1
+- Metabolic efficiency: +2
+- Archite capsules: +1
 
-Effects:
-  - Melee damage factor +10%
-  - Non-bone tail romance chance x80%
+- Effects:
+	* Melee damage factor +10%
+	* Non-bone tail romance chance x80%
 
 Selection weight (Genepack chance): 0% or 0
 ## Bone wings
@@ -1644,17 +1681,17 @@ defName: `WVC_Wings_BoneWings` | geneClass: `Verse.Gene`
 
 Carriers of this gene have archites that grow bony wings.
 
- - Takes effect after age: 3
+- Takes effect after age: 3
 
- - Complexity: +1
- - Metabolic efficiency: +3
- - Archite capsules: +1
+- Complexity: +1
+- Metabolic efficiency: +3
+- Archite capsules: +1
 
-Effects:
-  - Move speed +0.07
-  - Arrest success chance +20.00%
-  - Melee damage factor +15%
-  - Non-bone wings romance chance x80%
+- Effects:
+	* Move speed +0.07
+	* Arrest success chance +20.00%
+	* Melee damage factor +15%
+	* Non-bone wings romance chance x80%
 
 Selection weight (Genepack chance): 0% or 0
 ## Boneskin
@@ -1662,16 +1699,16 @@ defName: `WVC_BoneSkin` | geneClass: `WVC_XenotypesAndGenes.Gene_BoneSkin`
 
 Carriers of this gene have disgusting skin and bone growths all over their bodies, making them look like a walking pile of bones.
 
- - Complexity: +1
- - Metabolic efficiency: +3
- - Archite capsules: +2
+- Complexity: +1
+- Metabolic efficiency: +3
+- Archite capsules: +2
 
-Effects:
-  - Meat amount x70%
-  - Armor - Blunt +7.0%
-  - Armor - Sharp +42.0%
-  - Standard, thin and hulk bodies only.
-  - Non-boneskin romance chance x10%
+- Effects:
+	* Meat amount x70%
+	* Armor - Blunt +7.0%
+	* Armor - Sharp +42.0%
+	* Standard, thin and hulk bodies only.
+	* Non-boneskin romance chance x10%
 
 Selection weight (Genepack chance): 0% or 0
 ## Cat ears
@@ -1679,10 +1716,10 @@ defName: `WVC_CatEarsA` | geneClass: `Verse.Gene`
 
 Carriers of this gene have cat-like ears.
 
- - Complexity: +1
+- Complexity: +1
 
-Effects:
-  - Hearing +2%
+- Effects:
+	* Hearing +2%
 
 Selection weight (Genepack chance): 0.125% or 0.00125
 ## Cat ears
@@ -1690,10 +1727,10 @@ defName: `WVC_Mecha_EarsCat` | geneClass: `Verse.Gene`
 
 Carriers of this gene have mechanoid cat-like ears. Additional audio sensors in the ears improve hearing.
 
- - Archite capsules: +1
+- Archite capsules: +1
 
-Effects:
-  - Hearing +25%
+- Effects:
+	* Hearing +25%
 
 Selection weight (Genepack chance): 0.125% or 0.00125
 ## Cat-like tail
@@ -1701,9 +1738,9 @@ defName: `WVC_CatTailA` | geneClass: `Verse.Gene`
 
 Carriers of this gene grow a catlike tail.
 
- - Takes effect after age: 3
+- Takes effect after age: 3
 
- - Complexity: +1
+- Complexity: +1
 
 Selection weight (Genepack chance): 0.22% or 0.0022
 ## Chameleon
@@ -1713,10 +1750,10 @@ Carriers of this gene can change certain aspects of their appearance at will at 
 
 Tip: Use the genes settings gizmo to control the gene.
 
- - Complexity: +2
+- Complexity: +2
 
-Effects:
-  - Allows to use the style menu at any time.
+- Effects:
+	* Allows to use the style menu at any time.
 
 Selection weight (Genepack chance): 0.12% or 0.0012
 ## Chest fur
@@ -1724,12 +1761,12 @@ defName: `WVC_ChestFur` | geneClass: `Verse.Gene`
 
 Carriers of this gene grow fur on their chest.
 
- - Takes effect after age: 13
+- Takes effect after age: 13
 
- - Complexity: +1
+- Complexity: +1
 
-Effects:
-  - Min comfortable temperature -5.0C
+- Effects:
+	* Min comfortable temperature -5.0C
 
 Selection weight (Genepack chance): 0.22% or 0.0022
 ## Colorful eyes
@@ -1737,8 +1774,8 @@ defName: `WVC_Eyes_Colorful` | geneClass: `WVC_XenotypesAndGenes.Gene_Eyes`
 
 Carriers of this gene have a special iris in the eye that can change color in response to certain chemical compounds.
 
-Effects:
-  - Eyes can be recolored using eyedye pills.
+- Effects:
+	* Eyes can be recolored using eyedye pills.
 
 Selection weight (Genepack chance): 0.0009999999% or 1E-05
 ## Connector tail
@@ -1746,16 +1783,16 @@ defName: `WVC_Mecha_ConnectorTail` | geneClass: `Verse.Gene`
 
 Carriers of this gene grow a sleek long tail with several connectors at the end.
 
- - Takes effect after age: 3
+- Takes effect after age: 3
 
- - Archite capsules: +1
+- Archite capsules: +1
 
-Aptitudes:
-  - Crafting +3
+- Aptitudes:
+	* Crafting +3
 
-Effects:
-  - Mech bandwidth +2.0
-  - Mech repair speed +100%
+- Effects:
+	* Mech bandwidth +2.0
+	* Mech repair speed +100%
 
 Selection weight (Genepack chance): 0.125% or 0.00125
 ## Curved horns
@@ -1763,7 +1800,7 @@ defName: `WVC_HeadBoneCurveHorns` | geneClass: `Verse.Gene`
 
 Carriers of this gene grow two horns protruding from the forehead.
 
- - Takes effect after age: 3
+- Takes effect after age: 3
 
 Selection weight (Genepack chance): 0.12% or 0.0012
 ## Dead eyes
@@ -1771,8 +1808,8 @@ defName: `WVC_Eyes_Boneskin` | geneClass: `WVC_XenotypesAndGenes.Gene_Eyes`
 
 Carriers of this gene have creepy glowing eyes.
 
-Effects:
-  - Eyes can be recolored using eyedye pills.
+- Effects:
+	* Eyes can be recolored using eyedye pills.
 
 Selection weight (Genepack chance): 0% or 0
 ## Demon tail
@@ -1780,9 +1817,9 @@ defName: `WVC_DemonTailA` | geneClass: `Verse.Gene`
 
 Carriers of this gene grow a sleek long tail.
 
- - Takes effect after age: 3
+- Takes effect after age: 3
 
- - Complexity: +1
+- Complexity: +1
 
 Selection weight (Genepack chance): 0.22% or 0.0022
 ## Double cat tail
@@ -1790,9 +1827,9 @@ defName: `WVC_CatTailB` | geneClass: `Verse.Gene`
 
 Carriers of this gene grow a double cat tail.
 
- - Takes effect after age: 3
+- Takes effect after age: 3
 
- - Complexity: +1
+- Complexity: +1
 
 Selection weight (Genepack chance): 0.22% or 0.0022
 ## Double ears
@@ -1800,8 +1837,8 @@ defName: `WVC_Ears_DoublePointedA` | geneClass: `Verse.Gene`
 
 Carriers of this gene have short double ears.
 
-Effects:
-  - Hearing +2%
+- Effects:
+	* Hearing +2%
 
 Selection weight (Genepack chance): 0.125% or 0.00125
 ## Double horn
@@ -1809,7 +1846,7 @@ defName: `WVC_HeadBoneDoubleHorn` | geneClass: `Verse.Gene`
 
 Carriers of this gene grow two horns protruding from the forehead.
 
- - Takes effect after age: 3
+- Takes effect after age: 3
 
 Selection weight (Genepack chance): 0.12% or 0.0012
 ## Dryadskin
@@ -1817,19 +1854,19 @@ defName: `WVC_DryadSkin` | geneClass: `WVC_XenotypesAndGenes.Gene_Feminine`
 
 Carriers of this gene always have very feminine appearance, and their skin resembles that of dryads.
 
- - Complexity: +1
- - Metabolic efficiency: -3
+- Complexity: +1
+- Metabolic efficiency: -3
 
-Effects:
-  - Beauty +1.0
-  - Armor - Blunt +10.0%
-  - Armor - Sharp +10.0%
-  - Dryadbond +2
-  - Female body only.
-  - Non-dryadskin romance chance x90%
+- Effects:
+	* Beauty +1.0
+	* Armor - Blunt +10.0%
+	* Armor - Sharp +10.0%
+	* Dryadbond +2
+	* Female body only.
+	* Non-dryadskin romance chance x90%
 
-Mood:
-  - Removes: Wearing {0} apparel: -5
+- Mood:
+	* Removes: Wearing {0} apparel: -5
 
 Selection weight (Genepack chance): 0.185% or 0.00185
 ## Elf ears
@@ -1843,10 +1880,10 @@ defName: `WVC_NodeSkin` | geneClass: `WVC_XenotypesAndGenes.Gene_Eyeless`
 
 Carriers of this gene have a translucent organic plate on their face. This plate closes the eyes but does not interfere with vision at all.
 
- - Complexity: +2
+- Complexity: +2
 
-Effects:
-  - Non-eyeless romance chance x50%
+- Effects:
+	* Non-eyeless romance chance x50%
 
 Selection weight (Genepack chance): 0.185% or 0.00185
 ## Feathered wings
@@ -1856,18 +1893,18 @@ Carriers of this gene grow luxurious feathered wings.
 
 Tip: Use the genes settings gizmo to control the gene.
 
- - Takes effect after age: 3
+- Takes effect after age: 3
 
- - Complexity: +1
- - Metabolic efficiency: -2
+- Complexity: +1
+- Metabolic efficiency: -2
 
-Effects:
-  - Move speed +0.15
-  - Min comfortable temperature -12.0C
-  - Allows to toggle terrain ignore.
+- Effects:
+	* Move speed +0.15
+	* Min comfortable temperature -12.0C
+	* Allows to toggle terrain ignore.
 
-Gives ability:
-  - Wing jump
+- Gives ability:
+	* Wing jump
 
 Selection weight (Genepack chance): 0.12% or 0.0012
 ## Feathers
@@ -1875,14 +1912,14 @@ defName: `WVC_FeatherSkin` | geneClass: `Verse.Gene`
 
 Carriers of this gene grow feathers on some parts of the body.
 
- - Takes effect after age: 13
+- Takes effect after age: 13
 
- - Complexity: +1
- - Metabolic efficiency: -1
+- Complexity: +1
+- Metabolic efficiency: -1
 
-Effects:
-  - Min comfortable temperature -4.0C
-  - Non-feathers romance chance x95%
+- Effects:
+	* Min comfortable temperature -4.0C
+	* Non-feathers romance chance x95%
 
 Selection weight (Genepack chance): 0.185% or 0.00185
 ## Flesh-eye skin
@@ -1890,22 +1927,22 @@ defName: `WVC_FleshmassSkin` | geneClass: `WVC_XenotypesAndGenes.Gene_FleshEyesS
 
 Carriers of this gene have a frightening, abnormal body. Their skin is covered with cancerous flesh scars and half-eyes. These eye growths are connected to the nerves of the carrier's eyes and can see with some limitations.
 
- - Complexity: +1
- - Archite capsules: +1
+- Complexity: +1
+- Archite capsules: +1
 
-Effects:
-  - Melee dodge chance +15.0 (unclothed)
-  - Melee hit chance +12.0 (unclothed)
-  - Shooting accuracy +12.0 (unclothed)
-  - Trap spring chance -90% (unclothed)
-  - Incoming damage multiplier +10% (unclothed)
-  - Sight +50%
-  - Regenerates missing eyes.
-  - Non-flesh-eye skin romance chance x5%
-  - Work speed is unaffected by darkness.
+- Effects:
+	* Melee dodge chance +15.0 (unclothed)
+	* Melee hit chance +12.0 (unclothed)
+	* Shooting accuracy +12.0 (unclothed)
+	* Trap spring chance -90% (unclothed)
+	* Incoming damage multiplier +10% (unclothed)
+	* Sight +50%
+	* Regenerates missing eyes.
+	* Non-flesh-eye skin romance chance x5%
+	* Work speed is unaffected by darkness.
 
-Mood:
-  - Removes: Darkness: -5
+- Mood:
+	* Removes: Darkness: -5
 
 Selection weight (Genepack chance): 0% or 0
 ## Gauntskin
@@ -1913,13 +1950,13 @@ defName: `WVC_GauntSkin` | geneClass: `WVC_XenotypesAndGenes.Gene_GauntSkin`
 
 Carriers of this gene do not store body fat well, which is why their bodies are very thin and anorexic.
 
- - Complexity: +1
- - Metabolic efficiency: -1
+- Complexity: +1
+- Metabolic efficiency: -1
 
-Effects:
-  - Meat amount x40%
-  - Standard and thin bodies only.
-  - Non-gauntskin romance chance x80%
+- Effects:
+	* Meat amount x40%
+	* Standard and thin bodies only.
+	* Non-gauntskin romance chance x80%
 
 Selection weight (Genepack chance): 0.185% or 0.00185
 ## Ghoulskin
@@ -1927,13 +1964,20 @@ defName: `WVC_GhoulSkin` | geneClass: `WVC_XenotypesAndGenes.Gene_Exoskin`
 
 Carriers of this gene have a withered, corpse-like body.
 
- - Complexity: +1
+- Complexity: +1
 
-Effects:
-  - Meat amount x80%
-  - Non-ghoulskin romance chance x40%
+- Effects:
+	* Meat amount x80%
+	* Non-ghoulskin romance chance x40%
 
 Selection weight (Genepack chance): 0.185% or 0.00185
+## Glow-haired
+defName: `WVC_Hair_GlowingHair` | geneClass: `Verse.Gene`
+
+- Complexity: +1
+- Metabolic efficiency: -1
+
+Selection weight (Genepack chance): 0.22% or 0.0022
 ## Hair colored skin
 defName: `WVC_HairColoredSkin` | geneClass: `Verse.Gene`
 
@@ -1945,15 +1989,15 @@ defName: `WVC_HalfBone` | geneClass: `WVC_XenotypesAndGenes.Gene_BoneSkin`
 
 Carriers of this gene have bone growths on their bodies.
 
- - Takes effect after age: 13
+- Takes effect after age: 13
 
- - Metabolic efficiency: +1
- - Archite capsules: +1
+- Metabolic efficiency: +1
+- Archite capsules: +1
 
-Effects:
-  - Meat amount x90%
-  - Armor - Sharp +12.0%
-  - Standard, thin and hulk bodies only.
+- Effects:
+	* Meat amount x90%
+	* Armor - Sharp +12.0%
+	* Standard, thin and hulk bodies only.
 
 Selection weight (Genepack chance): 0.22% or 0.0022
 ## Head antenna
@@ -1963,12 +2007,12 @@ Carriers of this gene grow 2 to 4 mechalike antenna on their heads.
 
 Tip: Use the genes settings gizmo to control the gene.
 
- - Takes effect after age: 3
+- Takes effect after age: 3
 
- - Archite capsules: +1
+- Archite capsules: +1
 
-Effects:
-  - Mech control groups +4
+- Effects:
+	* Mech control groups +4
 
 Selection weight (Genepack chance): 0.125% or 0.00125
 ## Head tentacles
@@ -1976,11 +2020,11 @@ defName: `WVC_HeadTentacles0c` | geneClass: `Verse.Gene`
 
 Carriers of this gene grow tentacles on their heads instead of hair.
 
- - Complexity: +1
- - Metabolic efficiency: -1
+- Complexity: +1
+- Metabolic efficiency: -1
 
-Effects:
-  - Manipulation +10%
+- Effects:
+	* Manipulation +10%
 
 Selection weight (Genepack chance): 0.22% or 0.0022
 ## Headspikes
@@ -1990,12 +2034,12 @@ Carriers of this gene grow 2 to 4 mechalike spikes on their heads.
 
 Tip: Use the genes settings gizmo to control the gene.
 
- - Takes effect after age: 3
+- Takes effect after age: 3
 
- - Archite capsules: +1
+- Archite capsules: +1
 
-Effects:
-  - Armor - Heat +27.0%
+- Effects:
+	* Armor - Heat +27.0%
 
 Selection weight (Genepack chance): 0.125% or 0.00125
 ## Holoeyes
@@ -2005,10 +2049,10 @@ Carriers of this gene have archites that create a holographic projection over th
 
 Tip: Use the genes settings gizmo to control the gene.
 
- - Archite capsules: +1
+- Archite capsules: +1
 
-Effects:
-  - Social impact +10.00%
+- Effects:
+	* Social impact +10.00%
 
 Selection weight (Genepack chance): 0.0009999999% or 1E-05
 ## Horns
@@ -2016,7 +2060,7 @@ defName: `WVC_HeadBoneHorns` | geneClass: `Verse.Gene`
 
 Carriers of this gene grow two horns protruding from the forehead.
 
- - Takes effect after age: 3
+- Takes effect after age: 3
 
 Selection weight (Genepack chance): 0.12% or 0.0012
 ## Human tailbone
@@ -2030,14 +2074,14 @@ defName: `WVC_LongTentacleTail` | geneClass: `Verse.Gene`
 
 Carriers of this gene grow a flexible, long, muscular tail capable of deftly manipulating objects.
 
- - Takes effect after age: 3
+- Takes effect after age: 3
 
- - Complexity: +2
- - Metabolic efficiency: -2
+- Complexity: +2
+- Metabolic efficiency: -2
 
-Effects:
-  - Melee damage factor +10%
-  - Manipulation +25%
+- Effects:
+	* Melee damage factor +10%
+	* Manipulation +25%
 
 Selection weight (Genepack chance): 0.22% or 0.0022
 ## Membranous wings
@@ -2047,19 +2091,19 @@ Carriers of this gene grow impressive membranous wings.
 
 Tip: Use the genes settings gizmo to control the gene.
 
- - Takes effect after age: 3
+- Takes effect after age: 3
 
- - Complexity: +2
- - Metabolic efficiency: -1
+- Complexity: +2
+- Metabolic efficiency: -1
 
-Effects:
-  - Move speed +0.15
-  - Max comfortable temperature +4.0C
-  - Min comfortable temperature -4.0C
-  - Allows to toggle terrain ignore.
+- Effects:
+	* Move speed +0.15
+	* Max comfortable temperature +4.0C
+	* Min comfortable temperature -4.0C
+	* Allows to toggle terrain ignore.
 
-Gives ability:
-  - Wing jump
+- Gives ability:
+	* Wing jump
 
 Selection weight (Genepack chance): 0.12% or 0.0012
 ## Metalskin
@@ -2067,30 +2111,30 @@ defName: `WVC_MechaSkin` | geneClass: `WVC_XenotypesAndGenes.Gene_Bodyparts`
 
 Carriers of this gene have archites that completely transform the external appearance of the body, making it look like a mechanoid one.
 
- - Complexity: +3
- - Archite capsules: +1
+- Complexity: +3
+- Archite capsules: +1
 
-Effects:
-  - Max comfortable temperature +14.0C
-  - Min comfortable temperature -46.0C
-  - Armor - Blunt +17.0%
-  - Armor - Sharp +17.0%
-  - Armor - Heat +21.0%
-  - Non-metalskin romance chance x75%
+- Effects:
+	* Max comfortable temperature +14.0C
+	* Min comfortable temperature -46.0C
+	* Armor - Blunt +17.0%
+	* Armor - Sharp +17.0%
+	* Armor - Heat +21.0%
+	* Non-metalskin romance chance x75%
 
-Immune to:
-  - Muscle parasites
+- Immune to:
+	* Muscle parasites
 
-Mood:
-  - Removes: Naked: -6
-  - Removes: Uncovered groin: -4
-  - Removes: Uncovered groin: -4
-  - Removes: Uncovered groin/chest: -4
-  - Removes: Uncovered groin/chest: -4
-  - Removes: Uncovered groin/chest/hair: -4
-  - Removes: Uncovered groin/chest/hair: -4
-  - Removes: Uncovered any body part: -4
-  - Removes: Uncovered any body part: -4
+- Mood:
+	* Removes: Naked: -6
+	* Removes: Uncovered groin: -4
+	* Removes: Uncovered groin: -4
+	* Removes: Uncovered groin/chest: -4
+	* Removes: Uncovered groin/chest: -4
+	* Removes: Uncovered groin/chest/hair: -4
+	* Removes: Uncovered groin/chest/hair: -4
+	* Removes: Uncovered any body part: -4
+	* Removes: Uncovered any body part: -4
 
 Selection weight (Genepack chance): 0.125% or 0.00125
 ## Never bald
@@ -2098,8 +2142,8 @@ defName: `WVC_Hair_NonBald` | geneClass: `Verse.Gene`
 
 Carriers of this gene never go bald.
 
-Effects:
-  - Pawn can have any hairstyle except bald and balding.
+- Effects:
+	* Pawn can have any hairstyle except bald and balding.
 
 Selection weight (Genepack chance): 0.22% or 0.0022
 ## Patchskin
@@ -2107,10 +2151,10 @@ defName: `WVC_PatchSkin` | geneClass: `WVC_XenotypesAndGenes.Gene_Exoskin`
 
 Carriers of this gene have unevenly developed skin. Some areas are younger, some noticeably older, which makes it feel like patches sewn together.
 
- - Complexity: +1
+- Complexity: +1
 
-Effects:
-  - Non-patchskin romance chance x85%
+- Effects:
+	* Non-patchskin romance chance x85%
 
 Selection weight (Genepack chance): 0.185% or 0.00185
 ## Punk-haired
@@ -2124,13 +2168,13 @@ defName: `WVC_RuneSkin` | geneClass: `WVC_XenotypesAndGenes.Gene_Exoskin`
 
 The body of carriers of this gene is covered with birthmarks resembling scars, these spots are hard to the touch and a bit like a stone.
 
- - Complexity: +2
- - Metabolic efficiency: -1
+- Complexity: +2
+- Metabolic efficiency: -1
 
-Effects:
-  - Golembond +6.0
-  - Armor - Blunt +22.0%
-  - Non-runeskin romance chance x65%
+- Effects:
+	* Golembond +6.0
+	* Armor - Blunt +22.0%
+	* Non-runeskin romance chance x65%
 
 Selection weight (Genepack chance): 0.185% or 0.00185
 ## Scythe tail
@@ -2138,17 +2182,17 @@ defName: `WVC_Mecha_ScytheTail` | geneClass: `WVC_XenotypesAndGenes.Gene_AddOrRe
 
 Carriers of this gene grow two tails with scythe-like blades at the end.
 
- - Takes effect after age: 3
+- Takes effect after age: 3
 
- - Complexity: +1
- - Archite capsules: +1
+- Complexity: +1
+- Archite capsules: +1
 
-Aptitudes:
-  - Plants +6
+- Aptitudes:
+	* Plants +6
 
-Effects:
-  - Plant work speed +50%
-  - Adds a deadly tail attack.
+- Effects:
+	* Plant work speed +50%
+	* Adds a deadly tail attack.
 
 Selection weight (Genepack chance): 0.125% or 0.00125
 ## Segmented tail
@@ -2156,13 +2200,13 @@ defName: `WVC_Mecha_AntennaTail` | geneClass: `WVC_XenotypesAndGenes.Gene_Segmen
 
 Carriers of this gene have archites that form a long, segmented bandwidth amplifier that resembles a tail.
 
- - Takes effect after age: 3
+- Takes effect after age: 3
 
- - Archite capsules: +1
+- Archite capsules: +1
 
-Effects:
-  - Mech bandwidth +12.0
-  - Has a small chance of occasionally summoning a random light mechanoid.
+- Effects:
+	* Mech bandwidth +12.0
+	* Has a small chance of occasionally summoning a random light mechanoid.
 
 Selection weight (Genepack chance): 0.125% or 0.00125
 ## Semifurskin
@@ -2170,24 +2214,24 @@ defName: `WVC_SemifurSkin` | geneClass: `WVC_XenotypesAndGenes.Gene_Exoskin`
 
 Carriers of this gene have short fur covering most of the body.
 
- - Complexity: +1
- - Metabolic efficiency: -1
+- Complexity: +1
+- Metabolic efficiency: -1
 
-Effects:
-  - Min comfortable temperature -6.0C
-  - Disable tattoos.
-  - Non-semifurskin romance chance x80%
+- Effects:
+	* Min comfortable temperature -6.0C
+	* Disable tattoos.
+	* Non-semifurskin romance chance x80%
 
-Mood:
-  - Removes: Naked: -6
-  - Removes: Uncovered groin: -4
-  - Removes: Uncovered groin: -4
-  - Removes: Uncovered groin/chest: -4
-  - Removes: Uncovered groin/chest: -4
-  - Removes: Uncovered groin/chest/hair: -4
-  - Removes: Uncovered groin/chest/hair: -4
-  - Removes: Uncovered any body part: -4
-  - Removes: Uncovered any body part: -4
+- Mood:
+	* Removes: Naked: -6
+	* Removes: Uncovered groin: -4
+	* Removes: Uncovered groin: -4
+	* Removes: Uncovered groin/chest: -4
+	* Removes: Uncovered groin/chest: -4
+	* Removes: Uncovered groin/chest/hair: -4
+	* Removes: Uncovered groin/chest/hair: -4
+	* Removes: Uncovered any body part: -4
+	* Removes: Uncovered any body part: -4
 
 Selection weight (Genepack chance): 0.185% or 0.00185
 ## Shiftskin
@@ -2195,12 +2239,12 @@ defName: `WVC_ShapeshiftSkin` | geneClass: `WVC_XenotypesAndGenes.Gene_ScarsSkin
 
 Carriers of this gene have unnatural-looking scars all over their bodies, as if they were cut and the wounds healed over and over again.
 
- - Complexity: +2
+- Complexity: +2
 
-Effects:
-  - Scarifier scars +3.0
-  - Scarifications of the scarifier provide genetic material for the shapeshifter.
-  - Non-shiftskin romance chance x60%
+- Effects:
+	* Scarifier scars +3.0
+	* Scarifications of the scarifier provide genetic material for the shapeshifter.
+	* Non-shiftskin romance chance x60%
 
 Selection weight (Genepack chance): 0.185% or 0.00185
 ## Short elf ears
@@ -2214,9 +2258,9 @@ defName: `WVC_LizardTailA` | geneClass: `Verse.Gene`
 
 Carriers of this gene grow a short spiked tail.
 
- - Takes effect after age: 3
+- Takes effect after age: 3
 
- - Complexity: +1
+- Complexity: +1
 
 Selection weight (Genepack chance): 0.22% or 0.0022
 ## Skin horns
@@ -2224,7 +2268,7 @@ defName: `WVC_HeadSkinHorns` | geneClass: `Verse.Gene`
 
 Carriers of this gene grow two large horns the color of their skin.
 
- - Takes effect after age: 3
+- Takes effect after age: 3
 
 Selection weight (Genepack chance): 0.12% or 0.0012
 ## Skinny tail
@@ -2232,41 +2276,55 @@ defName: `WVC_SkinnyTailA` | geneClass: `Verse.Gene`
 
 Carriers of this gene grow a sleek tail.
 
- - Takes effect after age: 3
+- Takes effect after age: 3
 
- - Complexity: +1
+- Complexity: +1
 
 Selection weight (Genepack chance): 0.22% or 0.0022
+## Skinshaper
+defName: `WVC_Skinshaper` | geneClass: `WVC_XenotypesAndGenes.Gene_Skinshaper`
+
+Carriers of this gene can change certain aspects of their appearance at will at any time.
+
+Tip: Use the genes settings gizmo to control the gene.
+
+- Complexity: +2
+- Archite capsules: +1
+
+- Effects:
+	* Allows to use the style menu at any time.
+
+Selection weight (Genepack chance): 0.12% or 0.0012
 ## Spiked tail
 defName: `WVC_DragonTailA` | geneClass: `Verse.Gene`
 
 Carriers of this gene grow a long spiked tail.
 
- - Takes effect after age: 3
+- Takes effect after age: 3
 
- - Complexity: +1
+- Complexity: +1
 
 Selection weight (Genepack chance): 0.22% or 0.0022
-## Spikelike ears
-defName: `WVC_FoxEarsA` | geneClass: `Verse.Gene`
-
-Carriers of this gene have spike-like ears.
-
- - Complexity: +1
-
-Effects:
-  - Hearing +2%
-
-Selection weight (Genepack chance): 0.125% or 0.00125
 ## Spikelike ears
 defName: `WVC_Mecha_RedFormerEarsDouble` | geneClass: `Verse.Gene`
 
 Carriers of this gene have mechanoid spike-like ears. Additional audio sensors in the ears improve hearing.
 
- - Archite capsules: +1
+- Archite capsules: +1
 
-Effects:
-  - Hearing +25%
+- Effects:
+	* Hearing +25%
+
+Selection weight (Genepack chance): 0.125% or 0.00125
+## Spikelike ears
+defName: `WVC_FoxEarsA` | geneClass: `Verse.Gene`
+
+Carriers of this gene have spike-like ears.
+
+- Complexity: +1
+
+- Effects:
+	* Hearing +2%
 
 Selection weight (Genepack chance): 0.125% or 0.00125
 ## Stoneskin
@@ -2274,17 +2332,17 @@ defName: `WVC_StoneSkin` | geneClass: `WVC_XenotypesAndGenes.Gene_Exoskin`
 
 The body of carriers of this gene is all covered with stone-like growths.
 
- - Complexity: +4
- - Metabolic efficiency: -3
+- Complexity: +4
+- Metabolic efficiency: -3
 
-Effects:
-  - Flammability x20%
-  - Golembond +12.0
-  - Armor - Blunt +22.0%
-  - Armor - Sharp +12.0%
-  - Armor - Heat +11.0%
-  - Disable tattoos.
-  - Non-stoneskin romance chance x10%
+- Effects:
+	* Flammability x20%
+	* Golembond +12.0
+	* Armor - Blunt +22.0%
+	* Armor - Sharp +12.0%
+	* Armor - Heat +11.0%
+	* Disable tattoos.
+	* Non-stoneskin romance chance x10%
 
 Selection weight (Genepack chance): 0.185% or 0.00185
 ## Tentacle tail
@@ -2292,14 +2350,14 @@ defName: `WVC_TentacleTail` | geneClass: `Verse.Gene`
 
 Carriers of this gene grow a flexible, muscular tail capable of deftly manipulating objects.
 
- - Takes effect after age: 3
+- Takes effect after age: 3
 
- - Complexity: +1
- - Metabolic efficiency: -2
+- Complexity: +1
+- Metabolic efficiency: -2
 
-Effects:
-  - Melee damage factor +5%
-  - Manipulation +20%
+- Effects:
+	* Melee damage factor +5%
+	* Manipulation +20%
 
 Selection weight (Genepack chance): 0.22% or 0.0022
 ## Toughspike
@@ -2307,12 +2365,12 @@ defName: `WVC_Toughspike` | geneClass: `Verse.Gene`
 
 Carriers of this gene grow two spiked limbs that help a little in combat.
 
- - Takes effect after age: 3
+- Takes effect after age: 3
 
- - Complexity: +2
+- Complexity: +2
 
-Effects:
-  - Melee damage factor +5%
+- Effects:
+	* Melee damage factor +5%
 
 Selection weight (Genepack chance): 0.12% or 0.0012
 ## Transkin
@@ -2320,11 +2378,11 @@ defName: `WVC_TransparentSkin` | geneClass: `WVC_XenotypesAndGenes.Gene_Exoskin`
 
 Carriers of this gene have a translucent body. Their insides and skeleton can be easily seen, which looks somewhat repulsive.
 
- - Complexity: +1
+- Complexity: +1
 
-Effects:
-  - Beauty -1.0
-  - Non-transkin romance chance x10%
+- Effects:
+	* Beauty -1.0
+	* Non-transkin romance chance x10%
 
 Selection weight (Genepack chance): 0.185% or 0.00185
 ## Tribal-haired
@@ -2340,13 +2398,13 @@ defName: `WVC_Duplicator_DeathChain` | geneClass: `WVC_XenotypesAndGenes.Gene_Du
 
 Carriers of this gene have a strong psychic connection with their duplicates. If the carrier dies, so will their duplicates.
 
- - Requires: Duplicator
+- Requires: Duplicator
 
- - Complexity: -3
- - Archite capsules: +3
+- Complexity: -3
+- Archite capsules: +3
 
-Effects:
-  - Death triggers the death of duplicates and source.
+- Effects:
+	* Death triggers the death of duplicates and source.
 
 Selection weight (Genepack chance): 0% or 0
 ## Duplicates library
@@ -2354,16 +2412,16 @@ defName: `WVC_Duplicator_SkillsSync` | geneClass: `WVC_XenotypesAndGenes.Gene_Du
 
 Carriers of this gene have a special psychic connection with their duplicates, allowing them to use knowledge in skills and share them with them.
 
- - Requires: Duplicator
+- Requires: Duplicator
 
- - Complexity: +2
- - Archite capsules: +3
+- Complexity: +2
+- Archite capsules: +3
 
-Effects:
-  - Doesn't work on duplicates.
-  - Affects only reachable duplicates of the pawn.
-  - Synchronizes the skill level of duplicates and the original.
-  - If the skill level increases, the experience is reset.
+- Effects:
+	* Doesn't work on duplicates.
+	* Affects only reachable duplicates of the pawn.
+	* Synchronizes the skill level of duplicates and the original.
+	* If the skill level increases, the experience is reset.
 
 Selection weight (Genepack chance): 0% or 0
 ## Duplicator
@@ -2371,19 +2429,19 @@ defName: `WVC_Duplicator` | geneClass: `WVC_XenotypesAndGenes.Gene_Duplicator`
 
 Carriers of this gene can create a duplicate of any human with the help of a somewhat injector organ. Upon contact with a target, corrupted archites will begin the process of replicating the target, creating an exact copy of it. This can have terrible side effects.
 
- - Takes effect after age: 3
+- Takes effect after age: 3
 
- - Complexity: +4
- - Archite capsules: +4
+- Complexity: +4
+- Archite capsules: +4
 
-Effects:
-  - Carrier can create a copy of a human target.
-  - Copy inherits the target's genes, backstory, and appearance.
-  - Target can be any human, including a caster.
-  - Ability has a 15 days cooldown (x2 for duplicates).
+- Effects:
+	* Carrier can create a copy of a human target.
+	* Copy inherits the target's genes, backstory, and appearance.
+	* Target can be any human, including a caster.
+	* Ability has a 15 days cooldown (x2 for duplicates).
 
-Gives ability:
-  - Duplicator
+- Gives ability:
+	* Duplicator
 
 Selection weight (Genepack chance): 0.0044% or 4.4E-05
 ## Duplicator bandwidth
@@ -2391,15 +2449,31 @@ defName: `WVC_Duplicator_Bandwidth` | geneClass: `WVC_XenotypesAndGenes.Gene_Dup
 
 Carriers of this gene can absorb the bandwidth of their duplicates.
 
- - Requires: Duplicator
+- Requires: Duplicator
 
- - Complexity: +2
- - Archite capsules: +1
+- Complexity: +2
+- Archite capsules: +1
 
-Effects:
-  - Doesn't work on duplicates.
-  - Gradually absorbs the bandwidth of duplicates, increasing the bandwidth of the carrier.
-  - Duplicates bandwidth: x0
+- Effects:
+	* Doesn't work on duplicates.
+	* Gradually absorbs the bandwidth of duplicates, increasing the bandwidth of the carrier.
+	* Duplicates bandwidth: x0
+
+Selection weight (Genepack chance): 0% or 0
+## Duplicator psylink
+defName: `WVC_Duplicator_Psylink` | geneClass: `WVC_XenotypesAndGenes.Gene_Duplicator_Psylink`
+
+Carriers of this gene have special innate psychic abilities and can receive psyfocus from the meditation of their duplicates.
+
+- Requires: Duplicator
+
+- Complexity: +2
+- Archite capsules: +2
+
+- Effects:
+	* Doesn't work on duplicates.
+	* Guarantees psylink or forms it over time.
+	* Passively replenishes the psyfocus of relatively meditating duplicates.
 
 Selection weight (Genepack chance): 0% or 0
 ## Duplicator psy-sensitivity
@@ -2407,16 +2481,16 @@ defName: `WVC_Duplicator_PsychicSensitivity` | geneClass: `WVC_XenotypesAndGenes
 
 Carriers of this gene have archites that enhance psy-sensitivity depending on the psy-sensitivity of duplicates.
 
- - Requires: Duplicator
+- Requires: Duplicator
 
- - Complexity: +2
- - Archite capsules: +1
+- Complexity: +2
+- Archite capsules: +1
 
-Effects:
-  - Doesn't work on duplicates.
-  - Psychic sensitivity: +10% from psy-sens of each duplicate.
-  - For duplicates created by the obelisk, the update takes longer.
-  - The effect increases gradually.
+- Effects:
+	* Doesn't work on duplicates.
+	* Psychic sensitivity: +10% from psy-sens of each duplicate.
+	* For duplicates created by the obelisk, the update takes longer.
+	* The effect increases gradually.
 
 Selection weight (Genepack chance): 0% or 0
 ## Fail-proof duplication
@@ -2424,14 +2498,14 @@ defName: `WVC_Duplicator_ZeroOutChance` | geneClass: `WVC_XenotypesAndGenes.Gene
 
 Carriers of this gene do not have any undesirable outcomes when using the duplicator gene.
 
- - Requires: Duplicator
+- Requires: Duplicator
 
- - Complexity: +3
- - Archite capsules: +3
+- Complexity: +3
+- Archite capsules: +3
 
-Effects:
-  - Duplicator outcome factor x0%
-  - Doesn't work on duplicates.
+- Effects:
+	* Duplicator outcome factor x0%
+	* Doesn't work on duplicates.
 
 Selection weight (Genepack chance): 0% or 0
 ## Stable duplication
@@ -2439,14 +2513,14 @@ defName: `WVC_Duplicator_LowOutChance` | geneClass: `WVC_XenotypesAndGenes.Gene_
 
 Carriers of this gene have a slightly lower chance of undesirable outcomes when using the duplicator gene.
 
- - Requires: Duplicator
+- Requires: Duplicator
 
- - Complexity: +1
- - Archite capsules: +1
+- Complexity: +1
+- Archite capsules: +1
 
-Effects:
-  - Duplicator outcome factor x75%
-  - Doesn't work on duplicates.
+- Effects:
+	* Duplicator outcome factor x75%
+	* Doesn't work on duplicates.
 
 Selection weight (Genepack chance): 0% or 0
 
@@ -2456,15 +2530,15 @@ defName: `WVC_MaxVoidEnergy_AccurateSummon` | geneClass: `WVC_XenotypesAndGenes.
 
 Carriers of this gene have archites that help them more accurately distinguish mechanoids from nociospheres, but because of this, carriers have a more limited choice for summoning.
 
- - Requires: Void mechlink
- - Takes effect after age: 3
+- Requires: Void mechlink
+- Takes effect after age: 3
 
- - Complexity: -3
- - Archite capsules: +1
+- Complexity: -3
+- Archite capsules: +1
 
-Effects:
-  - Max voidlink resource x20%
-  - Void mechs limit +16.0
+- Effects:
+	* Max voidlink resource x20%
+	* Void mechs limit +16.0
 
 Selection weight (Genepack chance): 0% or 0
 ## Binary voice
@@ -2472,14 +2546,14 @@ defName: `WVC_MechaAI_SoftwareNaturalEnemy` | geneClass: `WVC_XenotypesAndGenes.
 
 Carriers of this gene have a strange voice similar to binary signals, they are able to communicate with each other over a long distance, but communication with "others" and strangers is almost impossible for them.
 
- - Archite capsules: +1
+- Archite capsules: +1
 
-Effects:
-  - Trade price improvement x0%
-  - Bond chance factor x0%
-  - Talking Max: 0%
-  - Carriers can initiate only random social interactions, and only with carriers of the gene.
-  - Ignores distance and has a small chance of attempting to recruit a prisoner with this gene.
+- Effects:
+	* Trade price improvement x0%
+	* Bond chance factor x0%
+	* Talking Max: 0%
+	* Carriers can initiate only random social interactions, and only with carriers of the gene.
+	* Ignores distance and has a small chance of attempting to recruit a prisoner with this gene.
 
 Selection weight (Genepack chance): 0.125% or 0.00125
 ## Decreased void limit
@@ -2487,15 +2561,15 @@ defName: `WVC_DecreasedVoidLimit` | geneClass: `WVC_XenotypesAndGenes.Gene_Voidl
 
 Carriers of this gene have archites that make the connection with the void more stable, but less reliable. Because of this, the number of mechanoids that can be safely summoned is smaller, as is the chance of them being damaged when summoned.
 
- - Requires: Void mechlink
- - Takes effect after age: 3
+- Requires: Void mechlink
+- Takes effect after age: 3
 
- - Complexity: -2
- - Archite capsules: +1
+- Complexity: -2
+- Archite capsules: +1
 
-Effects:
-  - Void mechs limit -6.0
-  - Void damage chance -20%
+- Effects:
+	* Void mechs limit -6.0
+	* Void damage chance -20%
 
 Selection weight (Genepack chance): 0% or 0
 ## False mechlink
@@ -2505,20 +2579,20 @@ Carriers of this gene have a psychic signature that misleads mechanoids. They ca
 
 Tip: Use the genes settings gizmo to control the gene.
 
- - Takes effect after age: 3
+- Takes effect after age: 3
 
- - Complexity: +1
- - Metabolic efficiency: -3
- - Archite capsules: +1
+- Complexity: +1
+- Metabolic efficiency: -3
+- Archite capsules: +1
 
-Effects:
-  - Mech bandwidth x50%
-  - Mech gestation speed x5%
-  - Mech control groups +2
-  - Carriers of this gene have a chance of forming a mechlink permanently.
-  - Allows to toggle mechanoid summoning.
-  - Summon mechs from 1 to 6 every 8-16 days.
-  - Increases the gestation time of mechs by x20
+- Effects:
+	* Mech bandwidth x50%
+	* Mech gestation speed x5%
+	* Mech control groups +2
+	* Carriers of this gene have a chance of forming a mechlink permanently.
+	* Allows to toggle mechanoid summoning.
+	* Summon mechs from 1 to 6 every 8-16 days.
+	* Increases the gestation time of mechs by x20
 
 Selection weight (Genepack chance): 0.2% or 0.002
 ## Faulty rechargeable
@@ -2528,17 +2602,17 @@ Carriers of this gene have archites that, when given special electrical stimulat
 
 Tip: Use the genes settings gizmo to control the gene.
 
- - Takes effect after age: 3
+- Takes effect after age: 3
 
- - Complexity: +1
- - Metabolic efficiency: +3
- - Archite capsules: +1
+- Complexity: +1
+- Metabolic efficiency: +3
+- Archite capsules: +1
 
-Effects:
-  - Max nutrition +0.5
-  - Сarrier can be charged at special recharging stations to replenish nutrition.
-  - Charging in this way generates wastepacks.
-  - Charging rate is lower than that of similar genes.
+- Effects:
+	* Max nutrition +0.5
+	* Сarrier can be charged at special recharging stations to replenish nutrition.
+	* Charging in this way generates wastepacks.
+	* Charging rate is lower than that of similar genes.
 
 Selection weight (Genepack chance): 0.025% or 0.00025
 ## Genemaker
@@ -2548,14 +2622,14 @@ Carriers of this gene have archites that replicate their genetic code, and then 
 
 Tip: Use the genes settings gizmo to control the gene.
 
- - Takes effect after age: 3
+- Takes effect after age: 3
 
- - Archite capsules: +2
+- Archite capsules: +2
 
-Effects:
-  - Every 5-9 days a genepack spawns containing one random gene of the carrier or a xenotype 80% similar to it.
-  - After spawning, the carrier receives 4-6 days of genes regrowing.
-  - Turns on manually.
+- Effects:
+	* Every 5-9 days a genepack spawns containing one random gene of the carrier or a xenotype 80% similar to it.
+	* After spawning, the carrier receives 4-6 days of genes regrowing.
+	* Turns on manually.
 
 Selection weight (Genepack chance): 0.125% or 0.00125
 ## Hemogenic charge
@@ -2565,18 +2639,18 @@ Carriers of this gene have a special organ that, when stimulated by electricity,
 
 Tip: Use the genes settings gizmo to control the gene.
 
- - Requires: Hemogenic
- - Takes effect after age: 3
+- Requires: Hemogenic
+- Takes effect after age: 3
 
- - Complexity: +2
- - Metabolic efficiency: +2
- - Archite capsules: +1
+- Complexity: +2
+- Metabolic efficiency: +2
+- Archite capsules: +1
 
-Effects:
-  - Recharging generates hemogen.
-  - The carrier of the gene will automatically attempt to recharge when hemogen is low.
-  - Any corresponding recharge gene is required for recharge.
-  - Hemogen: -6 per day.
+- Effects:
+	* Recharging generates hemogen.
+	* The carrier of the gene will automatically attempt to recharge when hemogen is low.
+	* Any corresponding recharge gene is required for recharge.
+	* Hemogen: -6 per day.
 
 Selection weight (Genepack chance): 0.07% or 0.0007
 ## Horror plating
@@ -2584,17 +2658,17 @@ defName: `WVC_MechaAI_SoftwareManipulation` | geneClass: `WVC_XenotypesAndGenes.
 
 Carriers of this gene have archites that create bioferrite muscle fibers, which improve physical parameters and form plate-like growths that improve armor.
 
- - Complexity: +1
- - Metabolic efficiency: +1
- - Archite capsules: +1
+- Complexity: +1
+- Metabolic efficiency: +1
+- Archite capsules: +1
 
-Effects:
-  - Flammability x150%
-  - Armor - Sharp +22.0%
-  - Armor - Blunt +12.0%
-  - Moving +20%
-  - Manipulation +20%
-  - Upon death, it spawns metalhorror and some bioferrite.
+- Effects:
+	* Flammability x150%
+	* Armor - Sharp +22.0%
+	* Armor - Blunt +12.0%
+	* Moving +20%
+	* Manipulation +20%
+	* Upon death, it spawns metalhorror and some bioferrite.
 
 Selection weight (Genepack chance): 0.125% or 0.00125
 ## Increased void limit
@@ -2602,15 +2676,15 @@ defName: `WVC_IncreasedVoidLimit` | geneClass: `WVC_XenotypesAndGenes.Gene_Voidl
 
 Carriers of this gene have archites that make the connection with the void more reliable, but less stable. Which leads to the fact that the chance of summoning a nociosphere becomes less, but the mechanoids are more likely to receive damage when summoned.
 
- - Requires: Void mechlink
- - Takes effect after age: 3
+- Requires: Void mechlink
+- Takes effect after age: 3
 
- - Complexity: -2
- - Archite capsules: +1
+- Complexity: -2
+- Archite capsules: +1
 
-Effects:
-  - Void mechs limit +10.0
-  - Void damage chance +25%
+- Effects:
+	* Void mechs limit +10.0
+	* Void damage chance +25%
 
 Selection weight (Genepack chance): 0% or 0
 ## Machine senescent
@@ -2618,30 +2692,30 @@ defName: `WVC_MecaBodyParts_Liver` | geneClass: `WVC_XenotypesAndGenes.Gene_Mach
 
 Carriers of this gene have archites that provide them with very adaptive immunity and protect against chronic diseases.
 
- - Complexity: +4
- - Archite capsules: +2
+- Complexity: +4
+- Archite capsules: +2
 
-Effects:
-  - Immunity gain speed x800%
-  - When carrier infected with metalhorror, it will emerge after a while, preventing it from growing.
-  - This gene always overrides genes with which it is mutually exclusive.
+- Effects:
+	* Immunity gain speed x800%
+	* When carrier infected with metalhorror, it will emerge after a while, preventing it from growing.
+	* This gene always overrides genes with which it is mutually exclusive.
 
-Immune to:
-  - Organ decay
+- Immune to:
+	* Organ decay
 
-Immune to:
-  - Carcinoma
-  - Heart attack
-  - Bad back
-  - Frail
-  - Cataract
-  - Dementia
-  - Alzheimer's
-  - Asthma
-  - Artery blockage
+- Immune to:
+	* Carcinoma
+	* Heart attack
+	* Bad back
+	* Frail
+	* Cataract
+	* Dementia
+	* Alzheimer's
+	* Asthma
+	* Artery blockage
 
-Mood:
-  - Removes: Sick: -5
+- Mood:
+	* Removes: Sick: -5
 
 Selection weight (Genepack chance): 0.22% or 0.0022
 ## Machine wound healing
@@ -2649,43 +2723,54 @@ defName: `WVC_MecaBodyParts_Kidney` | geneClass: `WVC_XenotypesAndGenes.Gene_Mac
 
 Carriers of this gene have archites that regenerate wounds and lost organs, but they do not have natural regeneration.
 
- - Complexity: +1
- - Archite capsules: +2
+- Complexity: +1
+- Archite capsules: +2
 
-Effects:
-  - Injury healing factor x0%
-  - Healing: 100 hp/day
-  - This gene always overrides genes with which it is mutually exclusive.
+- Effects:
+	* Injury healing factor x0%
+	* Healing: 100 hp/day
+	* This gene always overrides genes with which it is mutually exclusive.
 
-Immune to:
-  - Fibrous mechanites
-  - Sensory mechanites
+- Immune to:
+	* Fibrous mechanites
+	* Sensory mechanites
 
 Selection weight (Genepack chance): 0.22% or 0.0022
+## Metabolism network
+defName: `WVC_SharedMetabolism` | geneClass: `WVC_XenotypesAndGenes.Gene_SharedMetabolism`
+
+Carriers of this gene have archites that connect with other carriers of this gene via micro skip gates and jointly improve the carriers' metabolism.
+
+- Archite capsules: +3
+
+- Effects:
+	* The metabolism of a gene depends on the number of pawns with this gene.
+
+Selection weight (Genepack chance): 0.025% or 0.00025
 ## Overall adaptation
 defName: `WVC_MecaBodyParts_Lung` | geneClass: `WVC_XenotypesAndGenes.Gene_OverOverridable`
 
 Carriers of this gene have complete immunity to environmental threats; they are not afraid of toxins or dangerous temperatures.
 
- - Complexity: +2
- - Archite capsules: +2
+- Complexity: +2
+- Archite capsules: +2
 
-Effects:
-  - Toxic resistance +100%
-  - Toxic environment resistance +100%
-  - Max comfortable temperature +999.0C
-  - Min comfortable temperature -999.0C
-  - Vacuum resistance +100%
-  - Tox gas immunity
-  - This gene always overrides genes with which it is mutually exclusive.
+- Effects:
+	* Toxic resistance +100%
+	* Toxic environment resistance +100%
+	* Max comfortable temperature +999.0C
+	* Min comfortable temperature -999.0C
+	* Vacuum resistance +100%
+	* Tox gas immunity
+	* This gene always overrides genes with which it is mutually exclusive.
 
-Immune to:
-  - Lung rot
-  - Rot stink exposure
+- Immune to:
+	* Lung rot
+	* Rot stink exposure
 
-Mood:
-  - Removes: Toxic fallout: -5
-  - Removes: Acidic smog: -5
+- Mood:
+	* Removes: Toxic fallout: -5
+	* Removes: Acidic smog: -5
 
 Selection weight (Genepack chance): 0.15% or 0.0015
 ## Overrided adaptation
@@ -2695,23 +2780,23 @@ Carriers of this gene have archites that completely protect the carrier from the
 
 Tip: Use the genes settings gizmo to control the gene.
 
- - Requires: Overrider
- - Takes effect after age: 3
+- Requires: Overrider
+- Takes effect after age: 3
 
- - Metabolic efficiency: -5
- - Archite capsules: +1
+- Metabolic efficiency: -5
+- Archite capsules: +1
 
-Effects:
-  - Toxic resistance +100%
-  - Toxic environment resistance +100%
-  - Max comfortable temperature +999.0C
-  - Min comfortable temperature -999.0C
-  - Vacuum resistance +100%
-  - This gene is not mutually exclusive with similar genes.
+- Effects:
+	* Toxic resistance +100%
+	* Toxic environment resistance +100%
+	* Max comfortable temperature +999.0C
+	* Min comfortable temperature -999.0C
+	* Vacuum resistance +100%
+	* This gene is not mutually exclusive with similar genes.
 
-Immune to:
-  - Lung rot
-  - Rot stink exposure
+- Immune to:
+	* Lung rot
+	* Rot stink exposure
 
 Selection weight (Genepack chance): 0% or 0
 ## Overrided ageless
@@ -2721,19 +2806,19 @@ Carriers of this gene have archites that stop aging and rejuvenate.
 
 Tip: Use the genes settings gizmo to control the gene.
 
- - Requires: Overrider
- - Takes effect after age: 3
+- Requires: Overrider
+- Takes effect after age: 3
 
- - Metabolic efficiency: -3
- - Archite capsules: +1
+- Metabolic efficiency: -3
+- Archite capsules: +1
 
-Effects:
-  - If the pawn's age is above 18, it will begin to rejuvenate by 1 year every day.
-  - This gene is not mutually exclusive with similar genes.
+- Effects:
+	* If the pawn's age is above 18, it will begin to rejuvenate by 1 year every day.
+	* This gene is not mutually exclusive with similar genes.
 
-Aging factors:
-  - 13 years: x100%
-  - 18 years: x0%
+- Aging factors curve:
+	* 13 years: x100%
+	* 18 years: x0%
 
 Selection weight (Genepack chance): 0% or 0
 ## Overrided aging
@@ -2743,20 +2828,39 @@ Carriers of this gene have archites that improve metabolism but lead to rapid ag
 
 Tip: Use the genes settings gizmo to control the gene.
 
- - Requires: Overrider
- - Takes effect after age: 3
+- Requires: Overrider
+- Takes effect after age: 3
 
- - Metabolic efficiency: +3
- - Archite capsules: +1
+- Metabolic efficiency: +3
+- Archite capsules: +1
 
-Effects:
-  - Lifespan factor x20%
-  - Cancer rate factor x800%
-  - Lovin is triggered 12 times less often.
-  - This gene is not mutually exclusive with similar genes.
+- Effects:
+	* Lifespan factor x20%
+	* Cancer rate factor x800%
+	* Lovin is triggered 12 times less often.
+	* This gene is not mutually exclusive with similar genes.
 
-Aging factors:
-  - 0 years: x800%
+- Aging factors curve:
+	* 0 years: x800%
+
+Selection weight (Genepack chance): 0% or 0
+## Overrided deathrest
+defName: `WVC_Deathrest_Overrider` | geneClass: `WVC_XenotypesAndGenes.Gene_SelfOverrider_Deathrest`
+
+Carriers of this gene have archites that remove toxins from the brain, allowing the carrier to not sleep, but form the deathrest gene.
+
+Tip: Use the genes settings gizmo to control the gene.
+
+- Requires: Overrider
+- Takes effect after age: 3
+
+- Metabolic efficiency: -4
+- Archite capsules: +1
+
+- Effects:
+	* Implant deathrest gene.
+	* This gene is not mutually exclusive with similar genes.
+	* Disables need: Sleep
 
 Selection weight (Genepack chance): 0% or 0
 ## Overrided healing
@@ -2766,16 +2870,16 @@ Carriers of this gene have archites that significantly increase natural wound he
 
 Tip: Use the genes settings gizmo to control the gene.
 
- - Requires: Overrider
- - Takes effect after age: 3
+- Requires: Overrider
+- Takes effect after age: 3
 
- - Metabolic efficiency: -6
- - Archite capsules: +1
+- Metabolic efficiency: -6
+- Archite capsules: +1
 
-Effects:
-  - Injury healing factor x400%
-  - Healing: 40 hp/day
-  - This gene is not mutually exclusive with similar genes.
+- Effects:
+	* Injury healing factor x400%
+	* Healing: 40 hp/day
+	* This gene is not mutually exclusive with similar genes.
 
 Selection weight (Genepack chance): 0% or 0
 ## Overrided health
@@ -2785,16 +2889,16 @@ Carriers of this gene have archites that significantly improve metabolism, compl
 
 Tip: Use the genes settings gizmo to control the gene.
 
- - Requires: Overrider
- - Takes effect after age: 3
+- Requires: Overrider
+- Takes effect after age: 3
 
- - Metabolic efficiency: +4
- - Archite capsules: +1
+- Metabolic efficiency: +4
+- Archite capsules: +1
 
-Effects:
-  - Immunity gain speed x0%
-  - Injury healing factor x0%
-  - This gene is not mutually exclusive with similar genes.
+- Effects:
+	* Immunity gain speed x0%
+	* Injury healing factor x0%
+	* This gene is not mutually exclusive with similar genes.
 
 Selection weight (Genepack chance): 0% or 0
 ## Overrided hivemind
@@ -2804,15 +2908,15 @@ Carriers of this gene can connect and disconnect themselves from the hivemind.
 
 Tip: Use the genes settings gizmo to control the gene.
 
- - Metabolic efficiency: -1
- - Archite capsules: +1
+- Metabolic efficiency: -1
+- Archite capsules: +1
 
-Effects:
-  - Allows itself to be overridden at any time, which causes hivemind synchronization.
-  - Self-override allows disconnecting and connecting to the hivemind.
-  - Disconnecting from the hivemind is impossible if any active hivemind genes are present.
-  - Cooldown: 12 days
-  - Pawns with this gene are considered part of the Hivemind.
+- Effects:
+	* Allows itself to be overridden at any time, which causes hivemind synchronization.
+	* Self-override allows disconnecting and connecting to the hivemind.
+	* Disconnecting from the hivemind is impossible if any active hivemind genes are present.
+	* Cooldown: 12 days
+	* Pawns with this gene are considered part of the Hivemind.
 
 Selection weight (Genepack chance): 0% or 0
 ## Overrided immunity
@@ -2822,38 +2926,38 @@ Carriers of this gene have archites that completely protect the carrier from dis
 
 Tip: Use the genes settings gizmo to control the gene.
 
- - Requires: Overrider
- - Takes effect after age: 3
+- Requires: Overrider
+- Takes effect after age: 3
 
- - Metabolic efficiency: -4
- - Archite capsules: +1
+- Metabolic efficiency: -4
+- Archite capsules: +1
 
-Effects:
-  - Immunity gain speed x400%
-  - This gene is not mutually exclusive with similar genes.
+- Effects:
+	* Immunity gain speed x400%
+	* This gene is not mutually exclusive with similar genes.
 
-Immune to:
-  - Flu
-  - Malaria
-  - Sleeping sickness
-  - Plague
-  - Infection
-  - Lung rot
-  - Gut worms
-  - Muscle parasites
-  - Organ decay
-  - Implanter fangs mark
+- Immune to:
+	* Flu
+	* Malaria
+	* Sleeping sickness
+	* Plague
+	* Infection
+	* Lung rot
+	* Gut worms
+	* Muscle parasites
+	* Organ decay
+	* Implanter fangs mark
 
-Immune to:
-  - Carcinoma
-  - Heart attack
-  - Bad back
-  - Frail
-  - Cataract
-  - Dementia
-  - Alzheimer's
-  - Asthma
-  - Artery blockage
+- Immune to:
+	* Carcinoma
+	* Heart attack
+	* Bad back
+	* Frail
+	* Cataract
+	* Dementia
+	* Alzheimer's
+	* Asthma
+	* Artery blockage
 
 Selection weight (Genepack chance): 0% or 0
 ## Overrided learning
@@ -2863,18 +2967,18 @@ Carriers of this gene have archites that comprehensively develop the carrier on 
 
 Tip: Use the genes settings gizmo to control the gene.
 
- - Requires: Overrider
- - Takes effect after age: 3
+- Requires: Overrider
+- Takes effect after age: 3
 
- - Metabolic efficiency: -6
- - Archite capsules: +1
+- Metabolic efficiency: -6
+- Archite capsules: +1
 
-Forced traits:
-  - Perfect memory
+- Forced traits:
+	* Perfect memory
 
-Effects:
-  - Guaranteed to teach 1 level in each skill every 12 days.
-  - This gene is not mutually exclusive with similar genes.
+- Effects:
+	* Guaranteed to teach 1 level in each skill every 12 days.
+	* This gene is not mutually exclusive with similar genes.
 
 Selection weight (Genepack chance): 0% or 0
 ## Overrided no-learning
@@ -2884,16 +2988,16 @@ Carriers of this gene have archites that prevent standard skill learning but inc
 
 Tip: Use the genes settings gizmo to control the gene.
 
- - Requires: Overrider
- - Takes effect after age: 3
+- Requires: Overrider
+- Takes effect after age: 3
 
- - Metabolic efficiency: +4
- - Archite capsules: +1
+- Metabolic efficiency: +4
+- Archite capsules: +1
 
-Effects:
-  - Global learning factor x0%
-  - Recreation: 33 %/day
-  - This gene is not mutually exclusive with similar genes.
+- Effects:
+	* Global learning factor x0%
+	* Recreation: 33 %/day
+	* This gene is not mutually exclusive with similar genes.
 
 Selection weight (Genepack chance): 0% or 0
 ## Overrided pain
@@ -2903,16 +3007,16 @@ Carriers of this gene have archites that are able to nullify any pain.
 
 Tip: Use the genes settings gizmo to control the gene.
 
- - Requires: Overrider
- - Takes effect after age: 3
+- Requires: Overrider
+- Takes effect after age: 3
 
- - Metabolic efficiency: -2
- - Archite capsules: +1
+- Metabolic efficiency: -2
+- Archite capsules: +1
 
-Effects:
-  - Pain shock threshold +50%
-  - This gene is not mutually exclusive with similar genes.
-  - Pain x0%
+- Effects:
+	* Pain shock threshold +50%
+	* This gene is not mutually exclusive with similar genes.
+	* Pain x0%
 
 Selection weight (Genepack chance): 0% or 0
 ## Overrided scars
@@ -2922,15 +3026,15 @@ Carriers of this gene have archites that enhance the scarifier potential.
 
 Tip: Use the genes settings gizmo to control the gene.
 
- - Requires: Overrider
- - Takes effect after age: 3
+- Requires: Overrider
+- Takes effect after age: 3
 
- - Metabolic efficiency: -3
- - Archite capsules: +1
+- Metabolic efficiency: -3
+- Archite capsules: +1
 
-Effects:
-  - Scarifier scars +6.0
-  - This gene is not mutually exclusive with similar genes.
+- Effects:
+	* Scarifier scars +6.0
+	* This gene is not mutually exclusive with similar genes.
 
 Selection weight (Genepack chance): 0% or 0
 ## Overrided solar
@@ -2940,16 +3044,16 @@ Carriers of this gene have archites that can absorb sunlight to generate nutrien
 
 Tip: Use the genes settings gizmo to control the gene.
 
- - Requires: Overrider
- - Takes effect after age: 3
+- Requires: Overrider
+- Takes effect after age: 3
 
- - Metabolic efficiency: -2
- - Archite capsules: +1
+- Metabolic efficiency: -2
+- Archite capsules: +1
 
-Effects:
-  - While in sunlight, slowly replenishes hunger bar.
-  - Triggers subgenes of charger genes, as when using chargers.
-  - This gene is not mutually exclusive with similar genes.
+- Effects:
+	* While in sunlight, slowly replenishes hunger bar.
+	* Triggers subgenes of charger genes, as when using chargers.
+	* This gene is not mutually exclusive with similar genes.
 
 Selection weight (Genepack chance): 0% or 0
 ## Overrided stomach
@@ -2959,20 +3063,20 @@ Carriers of this gene have archites that process all the nutrients accumulated b
 
 Tip: Use the genes settings gizmo to control the gene.
 
- - Requires: Overrider
- - Takes effect after age: 3
+- Requires: Overrider
+- Takes effect after age: 3
 
- - Metabolic efficiency: +4
- - Archite capsules: +1
+- Metabolic efficiency: +4
+- Archite capsules: +1
 
-Effects:
-  - Max nutrition +12
-  - If the pawn is not downed, deathrest or sleeping, then the hunger bar is spent on an additional 10% (from 10.00) per day. This happens regardless of the hunger multiplier.
-  - Any ingestibles cause food poisoning.
-  - This gene is not mutually exclusive with similar genes.
+- Effects:
+	* Max nutrition +12
+	* If the pawn is not downed, deathrest or sleeping, then the hunger bar is spent on an additional 10% (from 10.00) per day. This happens regardless of the hunger multiplier.
+	* Any ingestibles cause food poisoning.
+	* This gene is not mutually exclusive with similar genes.
 
-Immune to:
-  - Gut worms
+- Immune to:
+	* Gut worms
 
 Selection weight (Genepack chance): 0% or 0
 ## Overrided tough
@@ -2982,18 +3086,18 @@ Carriers of this gene have archites that make them more resilient.
 
 Tip: Use the genes settings gizmo to control the gene.
 
- - Requires: Overrider
- - Takes effect after age: 3
+- Requires: Overrider
+- Takes effect after age: 3
 
- - Metabolic efficiency: -6
- - Archite capsules: +1
+- Metabolic efficiency: -6
+- Archite capsules: +1
 
-Effects:
-  - Incoming damage multiplier x50%
-  - Armor - Blunt +33.0%
-  - Armor - Sharp +33.0%
-  - Armor - Heat +33.0%
-  - This gene is not mutually exclusive with similar genes.
+- Effects:
+	* Incoming damage multiplier x50%
+	* Armor - Blunt +33.0%
+	* Armor - Sharp +33.0%
+	* Armor - Heat +33.0%
+	* This gene is not mutually exclusive with similar genes.
 
 Selection weight (Genepack chance): 0% or 0
 ## Overrided wimp
@@ -3003,18 +3107,18 @@ Carriers of this gene have archites which make them fragile.
 
 Tip: Use the genes settings gizmo to control the gene.
 
- - Requires: Overrider
- - Takes effect after age: 3
+- Requires: Overrider
+- Takes effect after age: 3
 
- - Metabolic efficiency: +4
- - Archite capsules: +1
+- Metabolic efficiency: +4
+- Archite capsules: +1
 
-Effects:
-  - Armor - Blunt x50%
-  - Armor - Sharp x50%
-  - Armor - Heat x50%
-  - Incoming damage multiplier +50%
-  - This gene is not mutually exclusive with similar genes.
+- Effects:
+	* Armor - Blunt x50%
+	* Armor - Sharp x50%
+	* Armor - Heat x50%
+	* Incoming damage multiplier +50%
+	* This gene is not mutually exclusive with similar genes.
 
 Selection weight (Genepack chance): 0% or 0
 ## Overrider
@@ -3024,15 +3128,15 @@ Carriers of this gene have a wider range of metabolic possibilities.
 
 Tip: Use the genes settings gizmo to control the gene.
 
- - Takes effect after age: 3
+- Takes effect after age: 3
 
- - Archite capsules: +1
+- Archite capsules: +1
 
-Effects:
-  - Decreases or increases psychic sensitivity for each overrided gene.
-  - Allows the shapshifter to gain genetic material while charging.
-  - Allows shapeshifter to implant a series of overrided genes.
-  - Exceeding metabolic limits increases or decreases hunger.
+- Effects:
+	* Decreases or increases psychic sensitivity for each overrided gene.
+	* Allows the shapshifter to gain genetic material while charging.
+	* Allows shapeshifter to implant a series of overrided genes.
+	* Exceeding metabolic limits increases or decreases hunger.
 
 Selection weight (Genepack chance): 0% or 0
 ## Rechargeable
@@ -3042,19 +3146,19 @@ Carriers of this gene have archites that, when given special electrical stimulat
 
 Tip: Use the genes settings gizmo to control the gene.
 
- - Takes effect after age: 3
+- Takes effect after age: 3
 
- - Complexity: +2
- - Metabolic efficiency: +2
- - Archite capsules: +1
+- Complexity: +2
+- Metabolic efficiency: +2
+- Archite capsules: +1
 
-Effects:
-  - Max nutrition +0.5
-  - Сarrier can be charged at special recharging stations to replenish nutrition.
-  - Charging in this way generates wastepacks.
+- Effects:
+	* Max nutrition +0.5
+	* Сarrier can be charged at special recharging stations to replenish nutrition.
+	* Charging in this way generates wastepacks.
 
-Mood:
-  - Removes: Ate low-class food: -8
+- Mood:
+	* Removes: Ate low-class food: -8
 
 Selection weight (Genepack chance): 0.025% or 0.00025
 ## Rechargeable stomach
@@ -3064,18 +3168,18 @@ Carriers of this gene have archites that, when given special electrical stimulat
 
 Tip: Use the genes settings gizmo to control the gene.
 
- - Takes effect after age: 3
+- Takes effect after age: 3
 
- - Complexity: +1
- - Metabolic efficiency: +5
- - Archite capsules: +2
+- Complexity: +1
+- Metabolic efficiency: +5
+- Archite capsules: +2
 
-Effects:
-  - Max nutrition +1
-  - Сarrier can be charged at special recharging stations to replenish nutrition.
-  - Charging in this way generates wastepacks.
-  - Downed carrier slowly replenishes nutrition to half.
-  - Carrier gets food poisoning from any food sources.
+- Effects:
+	* Max nutrition +1
+	* Сarrier can be charged at special recharging stations to replenish nutrition.
+	* Charging in this way generates wastepacks.
+	* Downed carrier slowly replenishes nutrition to half.
+	* Carrier gets food poisoning from any food sources.
 
 Selection weight (Genepack chance): 0.025% or 0.00025
 ## Regeneration sleep
@@ -3085,17 +3189,17 @@ Carriers of this gene have archites that optimize metabolic processes, allowing 
 
 Tip: Use the genes settings gizmo to control the gene.
 
- - Complexity: +3
- - Metabolic efficiency: +2
- - Archite capsules: +1
+- Complexity: +3
+- Metabolic efficiency: +2
+- Archite capsules: +1
 
-Effects:
-  - Allows to put a pawn into or wake them up from a regeneration coma at any time.
-  - This gene always overrides genes with which it is mutually exclusive.
-  - Disables needs: Sleep, comfort
+- Effects:
+	* Allows to put a pawn into or wake them up from a regeneration coma at any time.
+	* This gene always overrides genes with which it is mutually exclusive.
+	* Disables needs: Sleep, comfort
 
-Immune to:
-  - Sleeping sickness
+- Immune to:
+	* Sleeping sickness
 
 Selection weight (Genepack chance): 0.125% or 0.00125
 ## Rejuvenator
@@ -3105,15 +3209,15 @@ Carriers of this gene have archites that stop aging and rejuvenate.
 
 Tip: Use the genes settings gizmo to control the gene.
 
- - Complexity: +3
- - Archite capsules: +2
+- Complexity: +3
+- Archite capsules: +2
 
-Effects:
-  - Passively rejuvenates to a specified age.
+- Effects:
+	* Passively rejuvenates to a specified age.
 
-Aging factors:
-  - 13 years: x100%
-  - 18 years: x0%
+- Aging factors curve:
+	* 13 years: x100%
+	* 18 years: x0%
 
 Selection weight (Genepack chance): 0.125% or 0.00125
 ## Self-repair wound healing
@@ -3121,20 +3225,20 @@ defName: `WVC_WoundHealing_SelfRepair` | geneClass: `WVC_XenotypesAndGenes.Gene_
 
 Carriers of this gene have archites that replace their body's natural regenerative system. They heal wounds and restore lost limbs and organs. However, for them to work, the carrier must focus part of their attention on their work, directing their actions.
 
- - Complexity: +1
- - Archite capsules: +1
+- Complexity: +1
+- Archite capsules: +1
 
-Effects:
-  - Injury healing factor x0%
-  - Global work speed x80%
-  - Healing: 50 hp/day
-  - If the pawn is downed, sleep or drafted the effect does not work.
-  - Mechanitors and controlled mechs can repair the carrier if it is downed.
-  - This gene always overrides genes with which it is mutually exclusive.
+- Effects:
+	* Injury healing factor x0%
+	* Global work speed x80%
+	* Healing: 50 hp/day
+	* If the pawn is downed, sleep or drafted the effect does not work.
+	* Mechanitors and controlled mechs can repair the carrier if it is downed.
+	* This gene always overrides genes with which it is mutually exclusive.
 
-Immune to:
-  - Fibrous mechanites
-  - Sensory mechanites
+- Immune to:
+	* Fibrous mechanites
+	* Sensory mechanites
 
 Selection weight (Genepack chance): 0.22% or 0.0022
 ## Shielded drone
@@ -3144,13 +3248,13 @@ Carriers of this gene are shielded hivemind drones. They have no influence on th
 
 Tip: Hivemind drones with 0% psy- sensitivity cannot influence other hivemind drones.
 
- - Complexity: +1
- - Metabolic efficiency: +2
- - Archite capsules: +1
+- Complexity: +1
+- Metabolic efficiency: +2
+- Archite capsules: +1
 
-Effects:
-  - Psychic sensitivity x0%
-  - Pawns with this gene are considered part of the Hivemind.
+- Effects:
+	* Psychic sensitivity x0%
+	* Pawns with this gene are considered part of the Hivemind.
 
 Selection weight (Genepack chance): 0% or 0
 ## Sleep research
@@ -3158,16 +3262,16 @@ defName: `WVC_SleepResearch` | geneClass: `WVC_XenotypesAndGenes.Gene_SleepResea
 
 Carriers of this gene have archites that form a special organ that allows the carrier to enter a meditative state and conduct research.
 
- - Takes effect after age: 13
+- Takes effect after age: 13
 
- - Archite capsules: +1
+- Archite capsules: +1
 
-Effects:
-  - Research speed +20%
-  - Passively generates research points.
-  - Pawn should be downed, sleep or deathresting.
-  - Each colonist over 1 reduces the effect.
-  - Ignores all quest, prisoner, mutant and deathresting pawns.
+- Effects:
+	* Research speed +20%
+	* Passively generates research points.
+	* Pawn should be downed, sleep or deathresting.
+	* Each colonist over 1 reduces the effect.
+	* Ignores all quest, prisoner, mutant and deathresting pawns.
 
 Selection weight (Genepack chance): 0.125% or 0.00125
 ## Sweet voice
@@ -3175,18 +3279,18 @@ defName: `WVC_MecaBodyParts_Jaw` | geneClass: `WVC_XenotypesAndGenes.Gene_SweetV
 
 Carriers of this gene have archites that modify their voice so that it sounds perfect to everyone.
 
- - Complexity: +3
- - Archite capsules: +1
+- Complexity: +3
+- Archite capsules: +1
 
-Suppressed traits:
-  - Annoying voice
+- Suppressed traits:
+	* Annoying voice
 
-Effects:
-  - Social impact x200%
-  - Talking +20%
-  - When interacting, it has a chance to temporarily improve the target's opinion by 100
-  - Target must be psi-sensitive.
-  - Opinion lasts 2 days and stacks up to 4 times.
+- Effects:
+	* Social impact x200%
+	* Talking +20%
+	* When interacting, it has a chance to temporarily improve the target's opinion by 100
+	* Target must be psi-sensitive.
+	* Opinion lasts 2 days and stacks up to 4 times.
 
 Selection weight (Genepack chance): 0.125% or 0.00125
 ## Telepathy network
@@ -3194,23 +3298,23 @@ defName: `WVC_MechaAI_PsychicDull` | geneClass: `WVC_XenotypesAndGenes.Gene_Psyc
 
 Carriers of this gene have archites that create a psychic-telepathic network that allows the owners of the gene to communicate and exchange skills, and also provides some psychic protection.
 
- - Metabolic efficiency: +2
- - Archite capsules: +1
+- Metabolic efficiency: +2
+- Archite capsules: +1
 
-Suppressed traits:
-  - Psychically dull
-  - Psychically deaf
-  - Psychically sensitive
-  - Psychically hypersensitive
+- Suppressed traits:
+	* Psychically dull
+	* Psychically deaf
+	* Psychically sensitive
+	* Psychically hypersensitive
 
-Effects:
-  - Psychic sensitivity x50%
-  - Bond chance factor x0%
-  - Carrier can enter into social interaction with any psi-sensitive pawn on the map, if target have same gene.
-  - Sometimes instead of social interaction, carrier can receive 10% exp from a random target skill.
+- Effects:
+	* Psychic sensitivity x50%
+	* Bond chance factor x0%
+	* Carrier can enter into social interaction with any psi-sensitive pawn on the map, if target have same gene.
+	* Sometimes instead of social interaction, carrier can receive 10% exp from a random target skill.
 
-Mood:
-  - Removes: Psychic soothe: +16
+- Mood:
+	* Removes: Psychic soothe: +16
 
 Selection weight (Genepack chance): 0.125% or 0.00125
 ## Unnatural wound healing
@@ -3218,17 +3322,17 @@ defName: `WVC_WoundHealing_Unnatural` | geneClass: `WVC_XenotypesAndGenes.Gene_M
 
 Carriers of this gene have archites that regenerate wounds and lost organs, but their natural regeneration leaves much to be desired.
 
- - Complexity: +1
- - Archite capsules: +1
+- Complexity: +1
+- Archite capsules: +1
 
-Effects:
-  - Injury healing factor x50%
-  - Healing: 25 hp/day
-  - This gene always overrides genes with which it is mutually exclusive.
+- Effects:
+	* Injury healing factor x50%
+	* Healing: 25 hp/day
+	* This gene always overrides genes with which it is mutually exclusive.
 
-Immune to:
-  - Fibrous mechanites
-  - Sensory mechanites
+- Immune to:
+	* Fibrous mechanites
+	* Sensory mechanites
 
 Selection weight (Genepack chance): 0.22% or 0.0022
 ## Void charger
@@ -3238,14 +3342,14 @@ Carriers of this gene can charge their controlled mechanoids by spending voidsen
 
 Tip: Use the genes settings gizmo to control the gene.
 
- - Requires: Void mechlink
- - Takes effect after age: 3
+- Requires: Void mechlink
+- Takes effect after age: 3
 
- - Complexity: +1
- - Archite capsules: +1
+- Complexity: +1
+- Archite capsules: +1
 
-Effects:
-  - Charges each controlled mechanoid by 20% per day, spending the same amount of voidsence resource.
+- Effects:
+	* Charges each controlled mechanoid by 20% per day, spending the same amount of voidsence resource.
 
 Selection weight (Genepack chance): 0% or 0
 ## Void enery gain
@@ -3253,14 +3357,14 @@ defName: `WVC_VoidResourceGain` | geneClass: `WVC_XenotypesAndGenes.Gene_Voidlin
 
 Carriers of this gene are better at accumulating the void energy needed to summon mechanoids.
 
- - Requires: Void mechlink
- - Takes effect after age: 3
+- Requires: Void mechlink
+- Takes effect after age: 3
 
- - Metabolic efficiency: -5
- - Archite capsules: +1
+- Metabolic efficiency: -5
+- Archite capsules: +1
 
-Effects:
-  - Generates an additional 4 energy per day.
+- Effects:
+	* Generates an additional 4 energy per day.
 
 Selection weight (Genepack chance): 0% or 0
 ## Void mechlink
@@ -3268,22 +3372,22 @@ defName: `WVC_VoidMechlink` | geneClass: `WVC_XenotypesAndGenes.Gene_Voidlink`
 
 Carriers of this gene have corrupted archites that connect them to the void. They are able to skip mechanoids from different parts of the universe and take control of them.
 
- - Takes effect after age: 3
+- Takes effect after age: 3
 
- - Complexity: -6
- - Archite capsules: +4
+- Complexity: -6
+- Archite capsules: +4
 
-Effects:
-  - Mech gestation speed x33%
-  - Void mechs limit +12.0
-  - Void damage chance +22%
-  - Carriers of this gene have a chance of forming a mechlink permanently.
-  - Allows to skip any mechanoids.
-  - Bandwidth has a relative limit and increases with the number of mechanoids.
-  - Each occupied bandwidth reduces social stats and the chance of a nervous breakdown
-  - Resource gain is increased relative to skipped mechs.
-  - Instead of mech, a nociosphere can be skipped. Each controlled mech increases this chance by 1%. Nociosphere will be immediately activated.
-  - Any nociosphere presence prevent skipping.
+- Effects:
+	* Mech gestation speed x33%
+	* Void mechs limit +12.0
+	* Void damage chance +22%
+	* Carriers of this gene have a chance of forming a mechlink permanently.
+	* Allows to skip any mechanoids.
+	* Bandwidth has a relative limit and increases with the number of mechanoids.
+	* Each occupied bandwidth reduces social stats and the chance of a nervous breakdown
+	* Resource gain is increased relative to skipped mechs.
+	* Instead of mech, a nociosphere can be skipped. Each controlled mech increases this chance by 1%. Nociosphere will be immediately activated.
+	* Any nociosphere presence prevent skipping.
 
 Selection weight (Genepack chance): 0% or 0
 ## Void voice
@@ -3291,14 +3395,14 @@ defName: `WVC_VoidVoice` | geneClass: `WVC_XenotypesAndGenes.Gene_VoidVoice`
 
 Carriers of this gene have something mysterious in their voice. Their voice penetrates into the back of the mind of the interlocutor and sows the seed of void in it.
 
- - Complexity: +1
- - Archite capsules: +1
+- Complexity: +1
+- Archite capsules: +1
 
-Forced traits:
-  - Disturbing
+- Forced traits:
+	* Disturbing
 
-Effects:
-  - When interacting, it has a chance to inhumanize the target.
+- Effects:
+	* When interacting, it has a chance to inhumanize the target.
 
 Selection weight (Genepack chance): 0.125% or 0.00125
 
@@ -3308,23 +3412,23 @@ defName: `WVC_Deadlife` | geneClass: `WVC_XenotypesAndGenes.Gene_Deadlife`
 
 Carriers of this gene have corrupted archites. Their bodies are practically woven from them, their very presence in the region leads to the raising of the dead.
 
- - Takes effect after age: 13
+- Takes effect after age: 13
 
- - Metabolic efficiency: -7
- - Archite capsules: +1
+- Metabolic efficiency: -7
+- Archite capsules: +1
 
-Effects:
-  - Passively creates deadlife gas and shamblers if there are corpses on the map.
-  - If there are no corpses, the gene goes into a cooldown of 24 hours.
-  - Shamblers only live for a few hours.
-  - Slowly accumulates death refusal attempts.
-  - Each colonist over 1 increases the cooldown and slows down the accumulation of death refusal attempts.
-  - Ignores all quest, prisoner, mutant and deathresting pawns.
+- Effects:
+	* Passively creates deadlife gas and shamblers if there are corpses on the map.
+	* If there are no corpses, the gene goes into a cooldown of 24 hours.
+	* Shamblers only live for a few hours.
+	* Slowly accumulates death refusal attempts.
+	* Each colonist over 1 increases the cooldown and slows down the accumulation of death refusal attempts.
+	* Ignores all quest, prisoner, mutant and deathresting pawns.
 
-Mood:
-  - Removes: Death pall: -4
-  - Removes: Gray pall: -3
-  - Removes: Deadlife dust: -4
+- Mood:
+	* Removes: Death pall: -4
+	* Removes: Gray pall: -3
+	* Removes: Deadlife dust: -4
 
 Selection weight (Genepack chance): 0% or 0
 ## Deadlife builder
@@ -3332,24 +3436,24 @@ defName: `WVC_FleshmassBuilder` | geneClass: `WVC_XenotypesAndGenes.Gene_Deadlif
 
 Carriers of this gene have a cancerous mass of semi-sentient flesh with nests of archites capable of performing some construction work and repairing buildings.
 
- - Takes effect after age: 13
+- Takes effect after age: 13
 
- - Complexity: +3
- - Metabolic efficiency: -5
- - Archite capsules: +2
+- Complexity: +3
+- Metabolic efficiency: -5
+- Archite capsules: +2
 
-Effects:
-  - Construction speed +20%
-  - Occasionally repairs or constructs buildings.
-  - Can only work on 3 buildings or frames at a time.
-  - Each colonist over 1 reduces the effect.
-  - Construction or repair by this gene creates deadlife gas.
-  - Does not haul resources and does not repair breakdowns.
+- Effects:
+	* Construction speed +20%
+	* Occasionally repairs or constructs buildings.
+	* Can only work on 3 buildings or frames at a time.
+	* Each colonist over 1 reduces the effect.
+	* Construction or repair by this gene creates deadlife gas.
+	* Does not haul resources and does not repair breakdowns.
 
-Mood:
-  - Removes: Death pall: -4
-  - Removes: Gray pall: -3
-  - Removes: Deadlife dust: -4
+- Mood:
+	* Removes: Death pall: -4
+	* Removes: Gray pall: -3
+	* Removes: Deadlife dust: -4
 
 Selection weight (Genepack chance): 0% or 0
 ## Fleshmass aging
@@ -3357,12 +3461,12 @@ defName: `WVC_FleshmassAging` | geneClass: `WVC_XenotypesAndGenes.Gene_Fleshmass
 
 Carriers of this gene are made up partly of a cancerous flesh mass that progresses at an incredible rate, they reach adulthood in a matter of days, but are highly likely to develop cancer if they are not immune to it.
 
- - Complexity: +1
- - Metabolic efficiency: -5
- - Archite capsules: +3
+- Complexity: +1
+- Metabolic efficiency: -5
+- Archite capsules: +3
 
-Aging factors:
-  - 0 years: x2000%
+- Aging factors curve:
+	* 0 years: x2000%
 
 Selection weight (Genepack chance): 0% or 0
 ## Fleshmass armor
@@ -3370,23 +3474,23 @@ defName: `WVC_FleshmassArmor` | geneClass: `WVC_XenotypesAndGenes.Gene_Fleshmass
 
 Carriers of this gene have a cancerous mass of semi-sentient flesh all over their skin which provides decent protection but damages clothing due to constant growths.
 
- - Complexity: +1
- - Metabolic efficiency: +1
- - Archite capsules: +2
+- Complexity: +1
+- Metabolic efficiency: +1
+- Archite capsules: +2
 
-Effects:
-  - Incoming damage multiplier x80%
-  - Flammability x120%
-  - Armor - Blunt +75.0%
-  - Armor - Sharp +63.0%
-  - Armor - Heat -12.0%
-  - Damage to apparels: 40 hp/day
-  - Damage is reduced in space.
-  - Ignores nudist clothing.
+- Effects:
+	* Incoming damage multiplier x80%
+	* Flammability x120%
+	* Armor - Blunt +75.0%
+	* Armor - Sharp +63.0%
+	* Armor - Heat -12.0%
+	* Damage to apparels: 40 hp/day
+	* Damage is reduced in space.
+	* Ignores nudist clothing.
 
-Mood:
-  - Removes: Ratty apparel: -3
-  - Removes: Tainted {0}: -5
+- Mood:
+	* Removes: Ratty apparel: -3
+	* Removes: Tainted {0}: -5
 
 Selection weight (Genepack chance): 0% or 0
 ## Fleshmass immunity
@@ -3394,12 +3498,12 @@ defName: `WVC_FleshmassImmunity` | geneClass: `WVC_XenotypesAndGenes.Gene_Fleshm
 
 Carriers of this gene have a special cancerous mass of semi-sentient flesh organ that adapts to diseases, providing permanent immunity to known diseases.
 
- - Complexity: +3
- - Archite capsules: +1
+- Complexity: +3
+- Archite capsules: +1
 
-Effects:
-  - Forms permanent immunity to diseases some time after receiving them.
-  - Does not cure an already acquired disease.
+- Effects:
+	* Forms permanent immunity to diseases some time after receiving them.
+	* Does not cure an already acquired disease.
 
 Selection weight (Genepack chance): 0% or 0
 ## Fleshmass nucleus
@@ -3407,21 +3511,21 @@ defName: `WVC_FleshmassNucleus` | geneClass: `WVC_XenotypesAndGenes.Gene_Fleshma
 
 Carriers of this gene have archites that form inside the fleshmass nucleus. It causes constant mutations. However, the death of the carrier can cause the appearance of a fleshmass heart.
 
- - Takes effect after age: 13
+- Takes effect after age: 13
 
- - Complexity: +3
- - Archite capsules: +5
+- Complexity: +3
+- Archite capsules: +5
 
-Effects:
-  - Healing: for each mutation (mutation level * 2) hp/day
-  - Death of the gene carrier spawns a fleshmass heart.
-  - Causes mutations from time to time.
-  - Mutations obtained in this way differ from the standard ones.
-  - If the mutation fails, one of the mutations progresses and becomes stronger.
+- Effects:
+	* Healing: for each mutation (mutation level * 2) hp/day
+	* Death of the gene carrier spawns a fleshmass heart.
+	* Causes mutations from time to time.
+	* Mutations obtained in this way differ from the standard ones.
+	* If the mutation fails, one of the mutations progresses and becomes stronger.
 
-Mood:
-  - Removes: Flesh tentacle: -6
-  - Removes: Flesh whip: -6
+- Mood:
+	* Removes: Flesh tentacle: -6
+	* Removes: Flesh whip: -6
 
 Selection weight (Genepack chance): 0% or 0
 ## Fleshmass regeneration
@@ -3429,12 +3533,12 @@ defName: `WVC_FleshmassRegeneration` | geneClass: `WVC_XenotypesAndGenes.Gene_Fl
 
 Carriers of this gene have cancerous mass of semi-sentient flesh that regenerate wounds and restore lost limbs depending on the number of wounds and scars.
 
- - Complexity: +4
- - Metabolic efficiency: -3
- - Archite capsules: +3
+- Complexity: +4
+- Metabolic efficiency: -3
+- Archite capsules: +3
 
-Effects:
-  - Basic healing: 4 hp/day. This value is divided by the summary HP percentage. And then multiplied by the number of wounds, scars and lost limbs.
+- Effects:
+	* Basic healing: 4 hp/day. This value is divided by the summary HP percentage. And then multiplied by the number of wounds, scars and lost limbs.
 
 Selection weight (Genepack chance): 0% or 0
 ## Fleshmass reproduction
@@ -3442,12 +3546,12 @@ defName: `WVC_FleshmassReproduction` | geneClass: `WVC_XenotypesAndGenes.Gene_Fl
 
 Carriers of this gene become pregnant on their own and completely by accident.
 
- - Takes effect after age: 13
+- Takes effect after age: 13
 
- - Archite capsules: +1
+- Archite capsules: +1
 
-Effects:
-  - Carrier has a 2% chance of becoming pregnant each day. This chance is affected by fertility.
+- Effects:
+	* Carrier has a 2% chance of becoming pregnant each day. This chance is affected by fertility.
 
 Selection weight (Genepack chance): 0.02% or 0.0002
 ## Fleshmass thinker
@@ -3455,17 +3559,17 @@ defName: `WVC_FleshmassBrain` | geneClass: `WVC_XenotypesAndGenes.Gene_Fleshmass
 
 Carriers of this gene have a cancerous mass of semi-sentient flesh in their brains, capable of some limited thought and communication with the carrier. This allows them to process information from several points of view and conduct passive research.
 
- - Takes effect after age: 13
+- Takes effect after age: 13
 
- - Complexity: +1
- - Metabolic efficiency: -2
- - Archite capsules: +1
+- Complexity: +1
+- Metabolic efficiency: -2
+- Archite capsules: +1
 
-Effects:
-  - Research speed +10%
-  - Passively generates research points.
-  - Each colonist over 1 reduces the effect.
-  - Ignores all quest, prisoner, mutant and deathresting pawns.
+- Effects:
+	* Research speed +10%
+	* Passively generates research points.
+	* Each colonist over 1 reduces the effect.
+	* Ignores all quest, prisoner, mutant and deathresting pawns.
 
 Selection weight (Genepack chance): 0% or 0
 ## Flycatcher skin
@@ -3475,19 +3579,19 @@ Carriers of this gene have a cancerous mass of semi-sentient flesh covering the 
 
 Tip: Use the genes settings gizmo to control the gene.
 
- - Complexity: +3
- - Metabolic efficiency: -1
- - Archite capsules: +1
+- Complexity: +3
+- Metabolic efficiency: -1
+- Archite capsules: +1
 
-Effects:
-  - In warm biomes with high plant density, it replenishes ~10% /day, at non-extreme temperatures.
-  - Allows to switch the eating of worn apparels.
-  - Each apparel loses 20 HP /day, restoring 2% /day.
-  - Does not work in space.
+- Effects:
+	* In warm biomes with high plant density, it replenishes ~10% /day, at non-extreme temperatures.
+	* Allows to switch the eating of worn apparels.
+	* Each apparel loses 20 HP /day, restoring 2% /day.
+	* Does not work in space.
 
-Immune to:
-  - Infection
-  - Muscle parasites
+- Immune to:
+	* Infection
+	* Muscle parasites
 
 Selection weight (Genepack chance): 0% or 0
 ## Self-devour stomach
@@ -3495,16 +3599,16 @@ defName: `WVC_SelfdevourStomach` | geneClass: `WVC_XenotypesAndGenes.Gene_SelfDe
 
 Carriers of this gene have archites that can recycle organs and limbs to satisfy the carrier's hunger.
 
- - Takes effect after age: 3
+- Takes effect after age: 3
 
- - Complexity: +2
- - Metabolic efficiency: -2
- - Archite capsules: +1
+- Complexity: +2
+- Metabolic efficiency: -2
+- Archite capsules: +1
 
-Effects:
-  - When hunger is low, destroys a random limb or organ and restores the hunger bar.
-  - The amount of nutrition received depends on the amount of meat, the factor for raw nutrition and the maximum nutrtion of the pawn.
-  - Can kill the carrier.
+- Effects:
+	* When hunger is low, destroys a random limb or organ and restores the hunger bar.
+	* The amount of nutrition received depends on the amount of meat, the factor for raw nutrition and the maximum nutrtion of the pawn.
+	* Can kill the carrier.
 
 Selection weight (Genepack chance): 0% or 0
 
@@ -3514,17 +3618,17 @@ defName: `WVC_Golemlink_DryadPetrifier` | geneClass: `WVC_XenotypesAndGenes.Gene
 
 Carriers of this gene can transform their dryads into golems.
 
- - Takes effect after age: 13
+- Takes effect after age: 13
 
- - Complexity: +2
- - Metabolic efficiency: -3
- - Archite capsules: +1
+- Complexity: +2
+- Metabolic efficiency: -3
+- Archite capsules: +1
 
-Effects:
-  - Pruning speed +10%
-  - Dryadbond +1
-  - Unlocks additional golem types for golemlink.
-  - Slowly transforms gestated dryads into golems.
+- Effects:
+	* Pruning speed +10%
+	* Dryadbond +1
+	* Unlocks additional golem types for golemlink.
+	* Slowly transforms gestated dryads into golems.
 
 Selection weight (Genepack chance): 0.01% or 0.0001
 ## Dryad queen
@@ -3532,20 +3636,20 @@ defName: `WVC_DryadQueen` | geneClass: `WVC_XenotypesAndGenes.Gene_DryadQueen`
 
 Carriers of this gene have archites which transform them into a symbiotic organism similar to the dryad queen. The body of gene carriers undergoes a number of changes so that they can gestate dryads and maintain a brood. They lose the ability to reproduce, and they develop a special organ that accumulates nutrients for the brood. With the help of a psychic connection that is formed with each gestated dryad, they can partially control them.
 
- - Takes effect after age: 13
+- Takes effect after age: 13
 
- - Complexity: +2
- - Metabolic efficiency: +7
- - Archite capsules: +2
+- Complexity: +2
+- Metabolic efficiency: +7
+- Archite capsules: +2
 
-Effects:
-  - Fertility x0%
-  - Pruning speed +50%
-  - Dryadbond +4
-  - Carrier spawns dryads every 8-10 days.
-  - Each dryad's caste is chosen manually, separately.
-  - Dryads do not require food, and each dryad increases max nutrition and hunger rate by 0.1
-  - Dryads always follow their queen.
+- Effects:
+	* Fertility x0%
+	* Pruning speed +50%
+	* Dryadbond +4
+	* Carrier spawns dryads every 8-10 days.
+	* Each dryad's caste is chosen manually, separately.
+	* Dryads do not require food, and each dryad increases max nutrition and hunger rate by 0.1
+	* Dryads always follow their queen.
 
 Selection weight (Genepack chance): 0.01% or 0.0001
 ## Dryadbond enchanced
@@ -3553,15 +3657,15 @@ defName: `WVC_GauranlenDryads_DryadbondEnchanced` | geneClass: `Verse.Gene`
 
 Carriers of this gene can gestate more dryads.
 
- - Requires: Dryad queen
- - Takes effect after age: 13
+- Requires: Dryad queen
+- Takes effect after age: 13
 
- - Complexity: +1
- - Metabolic efficiency: -2
+- Complexity: +1
+- Metabolic efficiency: -2
 
-Effects:
-  - Pruning speed +10%
-  - Dryadbond +6
+- Effects:
+	* Pruning speed +10%
+	* Dryadbond +6
 
 Selection weight (Genepack chance): 0.01% or 0.0001
 ## Dryadbond extreme
@@ -3569,15 +3673,15 @@ defName: `WVC_GauranlenDryads_DryadbondExtreme` | geneClass: `Verse.Gene`
 
 Carriers of this gene can gestate significantly more dryads.
 
- - Requires: Dryad queen
- - Takes effect after age: 13
+- Requires: Dryad queen
+- Takes effect after age: 13
 
- - Complexity: +2
- - Metabolic efficiency: -4
+- Complexity: +2
+- Metabolic efficiency: -4
 
-Effects:
-  - Pruning speed +10%
-  - Dryadbond +12
+- Effects:
+	* Pruning speed +10%
+	* Dryadbond +12
 
 Selection weight (Genepack chance): 0.01% or 0.0001
 ## Dryads armor skin
@@ -3585,16 +3689,16 @@ defName: `WVC_GauranlenDryads_ArmorSkin` | geneClass: `WVC_XenotypesAndGenes.Gen
 
 Carriers of this gene gestate dryads with armored skin.
 
- - Requires: Dryad queen
- - Takes effect after age: 13
+- Requires: Dryad queen
+- Takes effect after age: 13
 
- - Complexity: +3
- - Metabolic efficiency: -1
+- Complexity: +3
+- Metabolic efficiency: -1
 
-Effects:
-  - Pruning speed +10%
-  - Dryadbond +1
-  - Gestated dryads blunt and sharp armor +25%
+- Effects:
+	* Pruning speed +10%
+	* Dryadbond +1
+	* Gestated dryads blunt and sharp armor +25%
 
 Selection weight (Genepack chance): 0.01% or 0.0001
 ## Dryads clotting
@@ -3602,17 +3706,17 @@ defName: `WVC_GauranlenDryads_Clotting` | geneClass: `WVC_XenotypesAndGenes.Gene
 
 Carriers of this gene, with the help of psychic influences, accelerate blood clotting and healing of the wounds of their dryads.
 
- - Requires: Dryad queen
- - Takes effect after age: 13
+- Requires: Dryad queen
+- Takes effect after age: 13
 
- - Complexity: +1
- - Metabolic efficiency: -1
+- Complexity: +1
+- Metabolic efficiency: -1
 
-Effects:
-  - Pruning speed +10%
-  - Dryadbond +1
-  - Dryad wounds are treated automatically every couple of hours.
-  - Affects only gestated dryads.
+- Effects:
+	* Pruning speed +10%
+	* Dryadbond +1
+	* Dryad wounds are treated automatically every couple of hours.
+	* Affects only gestated dryads.
 
 Selection weight (Genepack chance): 0.01% or 0.0001
 ## Dryads damage
@@ -3620,16 +3724,16 @@ defName: `WVC_GauranlenDryads_MeleeDamageFactor` | geneClass: `WVC_XenotypesAndG
 
 Carriers of this gene gestate stronger dryads.
 
- - Requires: Dryad queen
- - Takes effect after age: 13
+- Requires: Dryad queen
+- Takes effect after age: 13
 
- - Complexity: +2
- - Metabolic efficiency: -2
+- Complexity: +2
+- Metabolic efficiency: -2
 
-Effects:
-  - Pruning speed +10%
-  - Dryadbond +1
-  - Gestated dryads melee damage factor +50%
+- Effects:
+	* Pruning speed +10%
+	* Dryadbond +1
+	* Gestated dryads melee damage factor +50%
 
 Selection weight (Genepack chance): 0.01% or 0.0001
 ## Dryads healing
@@ -3637,17 +3741,17 @@ defName: `WVC_GauranlenDryads_TotalHealing` | geneClass: `WVC_XenotypesAndGenes.
 
 Carriers of this gene, with the help of psychic influence, can force the restoration of lost organs and limbs of their dryads.
 
- - Requires: Dryad queen
- - Takes effect after age: 13
+- Requires: Dryad queen
+- Takes effect after age: 13
 
- - Complexity: +2
- - Metabolic efficiency: -3
+- Complexity: +2
+- Metabolic efficiency: -3
 
-Effects:
-  - Pruning speed +10%
-  - Dryadbond +1
-  - Restores a missing body parts or heals scars every 2-5 days.
-  - Affects only gestated dryads.
+- Effects:
+	* Pruning speed +10%
+	* Dryadbond +1
+	* Restores a missing body parts or heals scars every 2-5 days.
+	* Affects only gestated dryads.
 
 Selection weight (Genepack chance): 0.01% or 0.0001
 ## Dryads tough
@@ -3655,16 +3759,16 @@ defName: `WVC_GauranlenDryads_Tough` | geneClass: `WVC_XenotypesAndGenes.Gene_Ga
 
 Carriers of this gene gestate more tough dryads.
 
- - Requires: Dryad queen
- - Takes effect after age: 13
+- Requires: Dryad queen
+- Takes effect after age: 13
 
- - Complexity: +3
- - Metabolic efficiency: -1
+- Complexity: +3
+- Metabolic efficiency: -1
 
-Effects:
-  - Pruning speed +10%
-  - Dryadbond +1
-  - Gestated dryads incoming damage multiplier x50%
+- Effects:
+	* Pruning speed +10%
+	* Dryadbond +1
+	* Gestated dryads incoming damage multiplier x50%
 
 Selection weight (Genepack chance): 0.01% or 0.0001
 ## Gauranlen connection
@@ -3672,15 +3776,15 @@ defName: `WVC_GauranlenConnection` | geneClass: `WVC_XenotypesAndGenes.Gene_Gaur
 
 Carriers of this gene can passively strengthen their connection with gauranlen trees.
 
- - Takes effect after age: 13
+- Takes effect after age: 13
 
- - Complexity: +2
- - Metabolic efficiency: -3
+- Complexity: +2
+- Metabolic efficiency: -3
 
-Effects:
-  - Pruning speed +10%
-  - Dryadbond +1
-  - Passively replenishes the connection level with all connected gauranlen trees.
+- Effects:
+	* Pruning speed +10%
+	* Dryadbond +1
+	* Passively replenishes the connection level with all connected gauranlen trees.
 
 Selection weight (Genepack chance): 0.01% or 0.0001
 ## Waste dryads
@@ -3688,16 +3792,16 @@ defName: `WVC_GauranlenDryads_WasteDryads` | geneClass: `WVC_XenotypesAndGenes.G
 
 Carriers of this gene gestate dryads with toxic metabolism. These dryads produce wastepacks from time to time.
 
- - Requires: Dryad queen
- - Takes effect after age: 13
+- Requires: Dryad queen
+- Takes effect after age: 13
 
- - Complexity: +2
- - Metabolic efficiency: +3
+- Complexity: +2
+- Metabolic efficiency: +3
 
-Effects:
-  - Pruning speed +10%
-  - Dryadbond +1
-  - Gestated dryads spawns 2 wastepacks each 6-12 days.
+- Effects:
+	* Pruning speed +10%
+	* Dryadbond +1
+	* Gestated dryads spawns 2 wastepacks each 6-12 days.
 
 Selection weight (Genepack chance): 0.01% or 0.0001
 
@@ -3707,11 +3811,11 @@ defName: `WVC_MechaAI_SoftwareDisableTalking` | geneClass: `Verse.Gene`
 
 Carriers of this gene cannot talk, but have increased metabolic efficiency.
 
- - Metabolic efficiency: +8
- - Archite capsules: +1
+- Metabolic efficiency: +8
+- Archite capsules: +1
 
-Effects:
-  - Talking Max: 0%
+- Effects:
+	* Talking Max: 0%
 
 Selection weight (Genepack chance): 0.125% or 0.00125
 ## Archite-clotting
@@ -3719,15 +3823,15 @@ defName: `WVC_MecaBodyParts_Heart` | geneClass: `WVC_XenotypesAndGenes.Gene_Clot
 
 Carriers of this gene have archites that stabilize blood pressure, which helps to avoid bleeding.
 
- - Metabolic efficiency: -1
- - Archite capsules: +1
+- Metabolic efficiency: -1
+- Archite capsules: +1
 
-Effects:
-  - Prevent bleeding.
-  - Treat wounds from time to time.
+- Effects:
+	* Prevent bleeding.
+	* Treat wounds from time to time.
 
-Immune to:
-  - Infection
+- Immune to:
+	* Infection
 
 Selection weight (Genepack chance): 0.125% or 0.00125
 ## Bleed stopper
@@ -3735,11 +3839,11 @@ defName: `WVC_BleedStopper` | geneClass: `WVC_XenotypesAndGenes.Gene_BleedStoppe
 
 Carriers of this gene recover very quickly from bleeding wounds. Wounds from cuts age almost instantly, causing them to stop bleeding.
 
- - Complexity: +1
- - Metabolic efficiency: -2
+- Complexity: +1
+- Metabolic efficiency: -2
 
-Effects:
-  - All bleeding wounds stop bleeding quite quickly, as if they had existed for 15 days.
+- Effects:
+	* All bleeding wounds stop bleeding quite quickly, as if they had existed for 15 days.
 
 Selection weight (Genepack chance): 0.22% or 0.0022
 ## Blindness
@@ -3747,12 +3851,12 @@ defName: `WVC_NaturalBlindness` | geneClass: `Verse.Gene`
 
 Carriers of this gene are completely and irreversibly blind.
 
- - Complexity: +1
- - Metabolic efficiency: +2
+- Complexity: +1
+- Metabolic efficiency: +2
 
-Effects:
-  - Psychic sensitivity +20%
-  - Sight Max: 0%
+- Effects:
+	* Psychic sensitivity +20%
+	* Sight Max: 0%
 
 Selection weight (Genepack chance): 0.22% or 0.0022
 ## Downed clotting
@@ -3760,11 +3864,11 @@ defName: `WVC_Dustogenic_Clotting` | geneClass: `WVC_XenotypesAndGenes.Gene_Down
 
 Carriers of this gene have special blood cells that, when at rest or unconscious, treat wounds and stop bleeding.
 
- - Complexity: +2
+- Complexity: +2
 
-Effects:
-  - If a pawn is downed/sleep, its wounds will be automatically treated.
-  - Quality varies from 20% to 100%.
+- Effects:
+	* If a pawn is downed/sleep, its wounds will be automatically treated.
+	* Quality varies from 20% to 100%.
 
 Selection weight (Genepack chance): 0.12% or 0.0012
 ## Extremefast wound healing
@@ -3772,11 +3876,11 @@ defName: `WVC_WoundHealing_ExtremeFast` | geneClass: `Verse.Gene`
 
 Carriers of this gene heal from wounds six times as fast as normal.
 
- - Complexity: +1
- - Metabolic efficiency: -4
+- Complexity: +1
+- Metabolic efficiency: -4
 
-Effects:
-  - Injury healing factor x600%
+- Effects:
+	* Injury healing factor x600%
 
 Selection weight (Genepack chance): 0.22% or 0.0022
 ## Fast aging
@@ -3784,11 +3888,11 @@ defName: `WVC_NaturalFastAging` | geneClass: `Verse.Gene`
 
 Carriers of this gene age faster.
 
- - Complexity: +1
- - Metabolic efficiency: +2
+- Complexity: +1
+- Metabolic efficiency: +2
 
-Aging factors:
-  - 0 years: x200%
+- Aging factors curve:
+	* 0 years: x200%
 
 Selection weight (Genepack chance): 0.22% or 0.0022
 ## Fast growing
@@ -3796,13 +3900,13 @@ defName: `WVC_NaturalFastGrowing` | geneClass: `Verse.Gene`
 
 Carriers of this gene reach adulthood incredibly quickly.
 
- - Complexity: +1
- - Metabolic efficiency: +2
+- Complexity: +1
+- Metabolic efficiency: +2
 
-Aging factors:
-  - 0 years: x400%
-  - 13 years: x400%
-  - 13 years: x100%
+- Aging factors curve:
+	* 0 years: x400%
+	* 13 years: x400%
+	* 13 years: x100%
 
 Selection weight (Genepack chance): 0.22% or 0.0022
 ## Feathered ageless
@@ -3812,19 +3916,19 @@ Carriers of this gene remain eternally young and form a special psychic connecti
 
 Tip: Use the genes settings gizmo to control the gene.
 
- - Complexity: +3
- - Metabolic efficiency: -3
+- Complexity: +3
+- Metabolic efficiency: -3
 
-Effects:
-  - Decreases bio-age by 1 year every 5 days, until 18.
-  - Allows to implant health related genes from a small list.
-  - Implantation requires meeting the combined bio-chronological age requirements.
-  - All colonists with this gene are used for the calculation, regardless of psy-sensitivity.
-  - Implantation of archite genes is only possible if the pawn has archite genes.
+- Effects:
+	* Decreases bio-age by 1 year every 5 days, until 18.
+	* Allows to implant health related genes from a small list.
+	* Implantation requires meeting the combined bio-chronological age requirements.
+	* All colonists with this gene are used for the calculation, regardless of psy-sensitivity.
+	* Implantation of archite genes is only possible if the pawn has archite genes.
 
-Aging factors:
-  - 13 years: x100%
-  - 18 years: x0%
+- Aging factors curve:
+	* 13 years: x100%
+	* 18 years: x0%
 
 Selection weight (Genepack chance): 0.12% or 0.0012
 ## Genetic stability
@@ -3832,11 +3936,11 @@ defName: `WVC_GeneticStability` | geneClass: `WVC_XenotypesAndGenes.Gene_Genetic
 
 Carriers of this gene have a remarkably stable genetic code.
 
- - Complexity: +1
- - Metabolic efficiency: +2
+- Complexity: +1
+- Metabolic efficiency: +2
 
-Effects:
-  - Occasionally removes the xenogerm replication effects from the carrier.
+- Effects:
+	* Occasionally removes the xenogerm replication effects from the carrier.
 
 Selection weight (Genepack chance): 0.012% or 0.00012
 ## Natural ageless
@@ -3844,15 +3948,15 @@ defName: `WVC_NaturalAgeless` | geneClass: `WVC_XenotypesAndGenes.Gene_Ageless`
 
 Carriers of this gene completely stop aging after reaching the age of 18.
 
- - Complexity: +3
- - Metabolic efficiency: -3
+- Complexity: +3
+- Metabolic efficiency: -3
 
-Effects:
-  - If the gene is heritable, then the age of the pawn cannot be more than 18.
+- Effects:
+	* If the gene is heritable, then the age of the pawn cannot be more than 18.
 
-Aging factors:
-  - 13 years: x100%
-  - 18 years: x0%
+- Aging factors curve:
+	* 13 years: x100%
+	* 18 years: x0%
 
 Selection weight (Genepack chance): 0.22% or 0.0022
 ## No immunity
@@ -3860,11 +3964,11 @@ defName: `WVC_Immunity_Non` | geneClass: `Verse.Gene`
 
 Carriers of this gene have no immunity at all.
 
- - Complexity: +1
- - Metabolic efficiency: +6
+- Complexity: +1
+- Metabolic efficiency: +6
 
-Effects:
-  - Immunity gain speed x1%
+- Effects:
+	* Immunity gain speed x1%
 
 Selection weight (Genepack chance): 0.22% or 0.0022
 ## No wound healing
@@ -3872,11 +3976,11 @@ defName: `WVC_WoundHealing_NoHealing` | geneClass: `Verse.Gene`
 
 Carriers of this gene can die from any injury, as their wounds do not heal.
 
- - Complexity: +1
- - Metabolic efficiency: +6
+- Complexity: +1
+- Metabolic efficiency: +6
 
-Effects:
-  - Injury healing factor x1%
+- Effects:
+	* Injury healing factor x1%
 
 Selection weight (Genepack chance): 0.22% or 0.0022
 ## Non-senescent
@@ -3884,19 +3988,19 @@ defName: `WVC_NaturalDisease_DiseaseFree` | geneClass: `Verse.Gene`
 
 Carriers of this gene do not go through senescence in the normal way. They never get chronic age-related diseases like cancer, bad back, cataracts, or dementia.
 
- - Complexity: +3
- - Metabolic efficiency: -6
+- Complexity: +3
+- Metabolic efficiency: -6
 
-Immune to:
-  - Carcinoma
-  - Heart attack
-  - Bad back
-  - Frail
-  - Cataract
-  - Dementia
-  - Alzheimer's
-  - Asthma
-  - Artery blockage
+- Immune to:
+	* Carcinoma
+	* Heart attack
+	* Bad back
+	* Frail
+	* Cataract
+	* Dementia
+	* Alzheimer's
+	* Asthma
+	* Artery blockage
 
 Selection weight (Genepack chance): 0.22% or 0.0022
 ## Perfect immunity
@@ -3904,20 +4008,20 @@ defName: `WVC_NaturalImmunity_PerfectImmunity` | geneClass: `Verse.Gene`
 
 Carriers of this gene have almost perfect immunity.
 
- - Complexity: +3
- - Metabolic efficiency: -6
+- Complexity: +3
+- Metabolic efficiency: -6
 
-Immune to:
-  - Flu
-  - Malaria
-  - Sleeping sickness
-  - Plague
-  - Infection
-  - Lung rot
-  - Gut worms
-  - Muscle parasites
-  - Organ decay
-  - Implanter fangs mark
+- Immune to:
+	* Flu
+	* Malaria
+	* Sleeping sickness
+	* Plague
+	* Infection
+	* Lung rot
+	* Gut worms
+	* Muscle parasites
+	* Organ decay
+	* Implanter fangs mark
 
 Selection weight (Genepack chance): 0.22% or 0.0022
 ## Slow aging
@@ -3925,11 +4029,11 @@ defName: `WVC_NaturalSlowAging` | geneClass: `Verse.Gene`
 
 Carriers of this gene age more slowly.
 
- - Complexity: +1
- - Metabolic efficiency: -1
+- Complexity: +1
+- Metabolic efficiency: -1
 
-Aging factors:
-  - 0 years: x50%
+- Aging factors curve:
+	* 0 years: x50%
 
 Selection weight (Genepack chance): 0.22% or 0.0022
 ## Speech inability
@@ -3937,11 +4041,11 @@ defName: `WVC_AgeDebuff_Social` | geneClass: `Verse.Gene`
 
 Carriers of this gene are completely and irreversibly mute.
 
- - Complexity: +2
- - Metabolic efficiency: +3
+- Complexity: +2
+- Metabolic efficiency: +3
 
-Effects:
-  - Talking Max: 0%
+- Effects:
+	* Talking Max: 0%
 
 Selection weight (Genepack chance): 0.02% or 0.0002
 ## Superslow wound healing
@@ -3949,11 +4053,11 @@ defName: `WVC_WoundHealing_SuperSlowHealing` | geneClass: `Verse.Gene`
 
 Carriers of this gene heal from wounds five times slower as normal.
 
- - Complexity: +1
- - Metabolic efficiency: +5
+- Complexity: +1
+- Metabolic efficiency: +5
 
-Effects:
-  - Injury healing factor x20%
+- Effects:
+	* Injury healing factor x20%
 
 Selection weight (Genepack chance): 0.22% or 0.0022
 ## Unrealfast wound healing
@@ -3961,12 +4065,12 @@ defName: `WVC_WoundHealing_UnrealFast` | geneClass: `WVC_XenotypesAndGenes.Gene_
 
 Carriers of this gene heal from wounds eight times as fast as normal.
 
- - Complexity: +1
- - Metabolic efficiency: -5
+- Complexity: +1
+- Metabolic efficiency: -5
 
-Effects:
-  - Injury healing factor x800%
-  - Regenerates limbs, organs and wounds.
+- Effects:
+	* Injury healing factor x800%
+	* Regenerates limbs, organs and wounds.
 
 Selection weight (Genepack chance): 0.22% or 0.0022
 ## Very slow aging
@@ -3974,11 +4078,11 @@ defName: `WVC_ForeverYoung` | geneClass: `Verse.Gene`
 
 Carriers of this gene mature very slowly, which is why they remain young for a very long time.
 
- - Complexity: +2
- - Metabolic efficiency: +4
+- Complexity: +2
+- Metabolic efficiency: +4
 
-Aging factors:
-  - 0 years: x20%
+- Aging factors curve:
+	* 0 years: x20%
 
 Selection weight (Genepack chance): 0.22% or 0.0022
 
@@ -3988,17 +4092,17 @@ defName: `WVC_Animalfeeder` | geneClass: `WVC_XenotypesAndGenes.Gene_Animalfeede
 
 Carriers of this gene have small retractable fangs and an organ on the roof of the mouth which can extract hemogen from animal blood. They can bite an unresisting animal, suck the blood, and gain hemogen directly.
 
- - Requires: Hemogenic
- - Takes effect after age: 3
+- Requires: Hemogenic
+- Takes effect after age: 3
 
- - Complexity: +1
- - Metabolic efficiency: -2
+- Complexity: +1
+- Metabolic efficiency: -2
 
-Effects:
-  - Allows the chimera to gain random non-archite genes when using the ability.
+- Effects:
+	* Allows the chimera to gain random non-archite genes when using the ability.
 
-Gives ability:
-  - Animalfeed
+- Gives ability:
+	* Animalfeed
 
 Selection weight (Genepack chance): 0.07% or 0.0007
 ## Blood harvester
@@ -4006,15 +4110,15 @@ defName: `WVC_BloodHarvester` | geneClass: `WVC_XenotypesAndGenes.Gene_BloodHarv
 
 Carriers of this gene can, using psychic influence, extract hemogen from those around them. They crystallize hemogen in the target's blood and then use microscopic skip gates to extract it. This causes blood loss to the targets, but does not threaten their life.
 
- - Requires: Hemogenic
- - Takes effect after age: 3
+- Requires: Hemogenic
+- Takes effect after age: 3
 
- - Complexity: +4
- - Archite capsules: +2
+- Complexity: +4
+- Archite capsules: +2
 
-Effects:
-  - All psi-sensitive non-hemogene pawns that are on the same map as the carrier spawns 1 hemogen pack every 3-5 days, but they lose blood.
-  - The effect is triggered automatically if hemogen auto ingestion enabled.
+- Effects:
+	* All psi-sensitive non-hemogene pawns that are on the same map as the carrier spawns 1 hemogen pack every 3-5 days, but they lose blood.
+	* The effect is triggered automatically if hemogen auto ingestion enabled.
 
 Selection weight (Genepack chance): 0.07% or 0.0007
 ## Blood psylink
@@ -4022,18 +4126,18 @@ defName: `WVC_HemogenPsylink` | geneClass: `WVC_XenotypesAndGenes.Gene_HemogenDr
 
 Carriers of this gene have a natural tendency towards psychic abilities.
 
- - Requires: Hemogenic
- - Takes effect after age: 3
+- Requires: Hemogenic
+- Takes effect after age: 3
 
- - Complexity: +1
- - Metabolic efficiency: -3
- - Archite capsules: +1
+- Complexity: +1
+- Metabolic efficiency: -3
+- Archite capsules: +1
 
-Effects:
-  - Carriers of this gene have a chance of forming a psylink permanently.
-  - Psyfocus is passively replenished relative to the hemogen level, at low values ​​it begins to consume psyfocus replenishing hemogen.
-  - Bloodfeeding replenishes psyfocus.
-  - Hemogen: -10 per day.
+- Effects:
+	* Carriers of this gene have a chance of forming a psylink permanently.
+	* Psyfocus is passively replenished relative to the hemogen level, at low values ​​it begins to consume psyfocus replenishing hemogen.
+	* Bloodfeeding replenishes psyfocus.
+	* Hemogen: -10 per day.
 
 Selection weight (Genepack chance): 0.07% or 0.0007
 ## Bloodcells
@@ -4041,15 +4145,15 @@ defName: `WVC_Bloodcells` | geneClass: `WVC_XenotypesAndGenes.Gene_Bloodcells`
 
 Carriers of this gene can replenish resurgent cells by bloodfeed.
 
- - Requires: Hemogenic
- - Takes effect after age: 3
+- Requires: Hemogenic
+- Takes effect after age: 3
 
- - Complexity: +1
- - Metabolic efficiency: -1
+- Complexity: +1
+- Metabolic efficiency: -1
 
-Effects:
-  - Using the bloodfeed ability also replenishes resurgent cells.
-  - Hemogen: -8 per day.
+- Effects:
+	* Using the bloodfeed ability also replenishes resurgent cells.
+	* Hemogen: -8 per day.
 
 Selection weight (Genepack chance): 0.07% or 0.0007
 ## Bloodeater
@@ -4059,20 +4163,20 @@ Carriers of this gene cannot eat food; the only way for them to satisfy their hu
 
 Tip: Use the genes settings gizmo to control the gene.
 
- - Requires: Bloodfeeder
- - Takes effect after age: 3
+- Requires: Bloodfeeder
+- Takes effect after age: 3
 
- - Complexity: +2
- - Metabolic efficiency: +4
+- Complexity: +2
+- Metabolic efficiency: +4
 
-Effects:
-  - Carrier automatically uses the bloodfeeder ability when hungry.
-  - Carrier gain more nutrients using the bloodfeeder (and similar) ability.
-  - Carrier gets food poisoning from any non-fluid food sources.
-  - Hemogen: +6 per day.
+- Effects:
+	* Carrier automatically uses the bloodfeeder ability when hungry.
+	* Carrier gain more nutrients using the bloodfeeder (and similar) ability.
+	* Carrier gets food poisoning from any non-fluid food sources.
+	* Hemogen: +6 per day.
 
-Mood:
-  - Removes: Ate low-class food: -8
+- Mood:
+	* Removes: Ate low-class food: -8
 
 Selection weight (Genepack chance): 0.07% or 0.0007
 ## Bloody growths
@@ -4080,17 +4184,17 @@ defName: `WVC_BloodyGrowths` | geneClass: `WVC_XenotypesAndGenes.Gene_BloodyGrow
 
 Carriers of this gene have special sac-like growths in some parts of the body. If the amount of hemogen reaches a limit value, these growths are filled with hemogen, crystallize, and then separate.
 
- - Requires: Hemogenic
- - Takes effect after age: 3
+- Requires: Hemogenic
+- Takes effect after age: 3
 
- - Complexity: +1
- - Metabolic efficiency: +3
+- Complexity: +1
+- Metabolic efficiency: +3
 
-Effects:
-  - When a pawn's hemogen reaches 92%, there is a chance that a hemogen pack will be spawned.
-  - After the hemogen pack spawns, the owner will lose 16 hemogen.
-  - Hemogen levels are checked once a day.
-  - Hemogen: -2 per day.
+- Effects:
+	* When a pawn's hemogen reaches 92%, there is a chance that a hemogen pack will be spawned.
+	* After the hemogen pack spawns, the owner will lose 16 hemogen.
+	* Hemogen levels are checked once a day.
+	* Hemogen: -2 per day.
 
 Selection weight (Genepack chance): 0.07% or 0.0007
 ## Corpsefeeder
@@ -4098,14 +4202,14 @@ defName: `WVC_Corpsefeeder` | geneClass: `Verse.Gene`
 
 Carriers of this gene have small retractable fangs and an organ on the roof of the mouth which can extract hemogen from fresh corpses. They can bite a dead person, suck the blood, and gain hemogen directly.
 
- - Requires: Hemogenic
- - Takes effect after age: 3
+- Requires: Hemogenic
+- Takes effect after age: 3
 
- - Complexity: +1
- - Metabolic efficiency: -3
+- Complexity: +1
+- Metabolic efficiency: -3
 
-Gives ability:
-  - Corpsefeed
+- Gives ability:
+	* Corpsefeed
 
 Selection weight (Genepack chance): 0.07% or 0.0007
 ## Deathrest faster safely
@@ -4113,15 +4217,15 @@ defName: `WVC_Deathrest_FastRest` | geneClass: `WVC_XenotypesAndGenes.Gene_Death
 
 Carriers of this gene have a shorter safely deathrest than normal.
 
- - Requires: Deathrest
- - Takes effect after age: 3
+- Requires: Deathrest
+- Takes effect after age: 3
 
- - Complexity: +4
- - Metabolic efficiency: -1
+- Complexity: +4
+- Metabolic efficiency: -1
 
-Effects:
-  - Speeds up safe wake-up during deathrest.
-  - Slows down the accumulation of bonuses from deathrest buildings.
+- Effects:
+	* Speeds up safe wake-up during deathrest.
+	* Slows down the accumulation of bonuses from deathrest buildings.
 
 Selection weight (Genepack chance): 0.07% or 0.0007
 ## Deathrest healing
@@ -4129,15 +4233,15 @@ defName: `WVC_Deathrest_Healing` | geneClass: `WVC_XenotypesAndGenes.Gene_Deathr
 
 Carriers of this gene, while in deathrest, regenerate wounds and regrow lost limbs.
 
- - Requires: Deathrest
- - Takes effect after age: 3
+- Requires: Deathrest
+- Takes effect after age: 3
 
- - Complexity: +2
- - Metabolic efficiency: -3
- - Archite capsules: +1
+- Complexity: +2
+- Metabolic efficiency: -3
+- Archite capsules: +1
 
-Effects:
-  - Deathrest healing: 100 hp/day
+- Effects:
+	* Deathrest healing: 100 hp/day
 
 Selection weight (Genepack chance): 0.07% or 0.0007
 ## Deathrest hemogen gain
@@ -4145,15 +4249,15 @@ defName: `WVC_Deathrest_HemogenGain` | geneClass: `WVC_XenotypesAndGenes.Gene_De
 
 Carriers of this gene quickly restore hemogen while deathresting.
 
- - Requires: Deathrest
- - Takes effect after age: 3
+- Requires: Deathrest
+- Takes effect after age: 3
 
- - Complexity: +5
- - Metabolic efficiency: -2
+- Complexity: +5
+- Metabolic efficiency: -2
 
-Effects:
-  - Deathrest hemogen gain: 10 per day.
-  - Does not stack with standard hemogen gain\loss.
+- Effects:
+	* Deathrest hemogen gain: 10 per day.
+	* Does not stack with standard hemogen gain\loss.
 
 Selection weight (Genepack chance): 0.07% or 0.0007
 ## Deathrest immunization
@@ -4161,14 +4265,14 @@ defName: `WVC_Deathrest_Immunization` | geneClass: `WVC_XenotypesAndGenes.Gene_D
 
 Carriers of this gene quickly develop immunity while in deathrest.
 
- - Requires: Deathrest
- - Takes effect after age: 3
+- Requires: Deathrest
+- Takes effect after age: 3
 
- - Complexity: +3
- - Metabolic efficiency: -5
+- Complexity: +3
+- Metabolic efficiency: -5
 
-Effects:
-  - Deathrest immunization: 100 sv/day
+- Effects:
+	* Deathrest immunization: 100 sv/day
 
 Selection weight (Genepack chance): 0.07% or 0.0007
 ## Eternal hunger
@@ -4176,26 +4280,26 @@ defName: `WVC_EternalHunger` | geneClass: `WVC_XenotypesAndGenes.Gene_EternalHun
 
 Carriers of this gene have archites that synchronize hemogenic thirst with the body's nutrients. Because of this, carriers require a special diet or they will not be able to satisfy their hunger.
 
- - Requires: Hemogenic
- - Takes effect after age: 3
+- Requires: Hemogenic
+- Takes effect after age: 3
 
- - Complexity: +2
- - Metabolic efficiency: +6
- - Archite capsules: +1
+- Complexity: +2
+- Metabolic efficiency: +6
+- Archite capsules: +1
 
-Effects:
-  - Raw nutrition multiplier x300%
-  - Max nutrition +5
-  - Hunger rate factor 0%
-  - Hunger is synchronized with hemogen in percentage terms.
-  - Raw meat replenishes hemogen relative to nutrition.
-  - Gene hemogen drain depends on the total metabolism.
-  - Hemogen: -20 per day.
-  - Immune to food poisoning.
+- Effects:
+	* Raw nutrition multiplier x300%
+	* Max nutrition +5
+	* Hunger rate factor 0%
+	* Hunger is synchronized with hemogen in percentage terms.
+	* Raw meat replenishes hemogen relative to nutrition.
+	* Gene hemogen drain depends on the total metabolism.
+	* Hemogen: -20 per day.
+	* Immune to food poisoning.
 
-Mood:
-  - Removes: Ate raw food: -7
-  - Removes: Ate low-class food: -8
+- Mood:
+	* Removes: Ate raw food: -7
+	* Removes: Ate low-class food: -8
 
 Selection weight (Genepack chance): 0.07% or 0.0007
 ## Hemofeeder
@@ -4203,14 +4307,14 @@ defName: `WVC_Hemofeeder` | geneClass: `Verse.Gene`
 
 Carriers of this gene have small retractable fangs and an organ on the roof of the mouth which can extract hemogen from hemogenic blood. They can bite an unresisting person, suck the blood, and gain hemogen directly.
 
- - Requires: Hemogenic
- - Takes effect after age: 3
+- Requires: Hemogenic
+- Takes effect after age: 3
 
- - Complexity: +1
- - Metabolic efficiency: -1
+- Complexity: +1
+- Metabolic efficiency: -1
 
-Gives ability:
-  - Hemofeed
+- Gives ability:
+	* Hemofeed
 
 Selection weight (Genepack chance): 0.07% or 0.0007
 ## Hemogen gain
@@ -4218,14 +4322,14 @@ defName: `WVC_HemogenGain` | geneClass: `WVC_XenotypesAndGenes.Gene_HemogenOffse
 
 Carriers gain an 12 hemogen per day from biological recovery.
 
- - Requires: Hemogenic
- - Takes effect after age: 3
+- Requires: Hemogenic
+- Takes effect after age: 3
 
- - Complexity: +2
- - Metabolic efficiency: -4
+- Complexity: +2
+- Metabolic efficiency: -4
 
-Effects:
-  - Hemogen: +12 per day.
+- Effects:
+	* Hemogen: +12 per day.
 
 Selection weight (Genepack chance): 0.07% or 0.0007
 ## Hemogen wound healing
@@ -4233,16 +4337,16 @@ defName: `WVC_WoundHealing_Hemogen` | geneClass: `WVC_XenotypesAndGenes.Gene_Hem
 
 Carriers of this gene have archites that, by consuming hemogen, regenerate wounds and lost body parts of the carrier.
 
- - Requires: Hemogenic
+- Requires: Hemogenic
 
- - Complexity: +1
- - Archite capsules: +1
+- Complexity: +1
+- Archite capsules: +1
 
-Effects:
-  - Injury healing factor x0%
-  - Healing: 0-100 hp/day
-  - Regen rate depends on the hemogen level.
-  - Each regeneration tick consumes 1 hemogen.
+- Effects:
+	* Injury healing factor x0%
+	* Healing: 0-100 hp/day
+	* Regen rate depends on the hemogen level.
+	* Each regeneration tick consumes 1 hemogen.
 
 Selection weight (Genepack chance): 0.22% or 0.0022
 ## Hemogenic metabolism
@@ -4250,16 +4354,16 @@ defName: `WVC_HemogenicMetabolism` | geneClass: `WVC_XenotypesAndGenes.Gene_Hemo
 
 Carriers of this gene can synthesize nutrients from hemogen. This significantly increases the bio-entropy of the hemogen, but allows the carriers to satisfy their hunger.
 
- - Requires: Hemogenic
- - Takes effect after age: 3
+- Requires: Hemogenic
+- Takes effect after age: 3
 
- - Complexity: +2
- - Metabolic efficiency: +4
+- Complexity: +2
+- Metabolic efficiency: +4
 
-Effects:
-  - Increases hemogen consumption, but replenishes hunger.
-  - The effect of the gene can be switched at any time.
-  - Hemogen: -100 per day.
+- Effects:
+	* Increases hemogen consumption, but replenishes hunger.
+	* The effect of the gene can be switched at any time.
+	* Hemogen: -100 per day.
 
 Selection weight (Genepack chance): 0.07% or 0.0007
 ## Hemogenic scarless
@@ -4267,16 +4371,16 @@ defName: `WVC_HemogenScarless` | geneClass: `WVC_XenotypesAndGenes.Gene_HemogenS
 
 Carriers of this gene have a special type of hemogenic cell which can heal old wounds and chronic illnesses like bad back.
 
- - Requires: Hemogenic
- - Takes effect after age: 3
+- Requires: Hemogenic
+- Takes effect after age: 3
 
- - Complexity: +4
- - Metabolic efficiency: -5
+- Complexity: +4
+- Metabolic efficiency: -5
 
-Effects:
-  - Every 15-30 days, one old wound or chronic illness is healed.
-  - Hemogen is only consumed when the effect is triggered.
-  - Hemogen: -8 per day.
+- Effects:
+	* Every 15-30 days, one old wound or chronic illness is healed.
+	* Hemogen is only consumed when the effect is triggered.
+	* Hemogen: -8 per day.
 
 Selection weight (Genepack chance): 0.07% or 0.0007
 ## Implanter fang
@@ -4284,19 +4388,19 @@ defName: `WVC_ImplanterFang` | geneClass: `WVC_XenotypesAndGenes.Gene_ImplanterF
 
 Carriers of this gene have a small implantation organ in their mouth. By biting a victim, with some chance they can implant their set of genes into it.
 
- - Requires: Hemogenic
- - Takes effect after age: 3
+- Requires: Hemogenic
+- Takes effect after age: 3
 
- - Complexity: +1
- - Metabolic efficiency: +3
+- Complexity: +1
+- Metabolic efficiency: +3
 
-Effects:
-  - Using the bloodfeed (and similar) ability has some chance of implanting genes into the target.
-  - The target's immunity directly affects the chance of gene implantation. The higher the immunity, the lower the chance.
-  - Hemogen: -6 per day.
+- Effects:
+	* Using the bloodfeed (and similar) ability has some chance of implanting genes into the target.
+	* The target's immunity directly affects the chance of gene implantation. The higher the immunity, the lower the chance.
+	* Hemogen: -6 per day.
 
-Immune to:
-  - Implanter fangs mark
+- Immune to:
+	* Implanter fangs mark
 
 Selection weight (Genepack chance): 0.07% or 0.0007
 ## Implanter fangs
@@ -4304,20 +4408,42 @@ defName: `WVC_ImplanterFangs` | geneClass: `WVC_XenotypesAndGenes.Gene_Implanter
 
 Carriers of this gene have a small implantation organ in their mouth. By biting a victim, with some chance they can implant their set of genes into it.
 
- - Requires: Hemogenic
- - Takes effect after age: 3
+- Requires: Hemogenic
+- Takes effect after age: 3
 
- - Complexity: +1
- - Metabolic efficiency: +1
- - Archite capsules: +1
+- Complexity: +1
+- Metabolic efficiency: +1
+- Archite capsules: +1
 
-Effects:
-  - Using the bloodfeed (and similar) ability has some chance of implanting genes into the target.
-  - The target's immunity directly affects the chance of gene implantation. The higher the immunity, the lower the chance.
-  - Hemogen: +7 per day.
+- Effects:
+	* Using the bloodfeed (and similar) ability has some chance of implanting genes into the target.
+	* The target's immunity directly affects the chance of gene implantation. The higher the immunity, the lower the chance.
+	* Hemogen: +7 per day.
 
-Immune to:
-  - Implanter fangs mark
+- Immune to:
+	* Implanter fangs mark
+
+Selection weight (Genepack chance): 0.07% or 0.0007
+## Infected fangs
+defName: `WVC_ImplanterFangs_NonRemove` | geneClass: `WVC_XenotypesAndGenes.Gene_ImplanterFang_NonRemove`
+
+Carriers of this gene have a small implantation organ in their mouth. By biting a victim, with some chance they can implant their set of genes into it.
+
+- Requires: Hemogenic
+- Takes effect after age: 3
+
+- Complexity: +1
+- Archite capsules: +2
+
+- Effects:
+	* Using the bloodfeed (and similar) ability has some chance of implanting genes into the target.
+	* The target's immunity directly affects the chance of gene implantation. The higher the immunity, the lower the chance.
+	* Combines target genes and caster genes.
+	* If endogene, then all old target genes become xenogenes, and the target gets only caster endogenes. Reverse for xenogene.
+	* Hemogen: +6 per day.
+
+- Immune to:
+	* Implanter fangs mark
 
 Selection weight (Genepack chance): 0.07% or 0.0007
 ## Mechfeeder
@@ -4325,14 +4451,14 @@ defName: `WVC_Mechfeeder` | geneClass: `Verse.Gene`
 
 Carriers of this gene have small retractable fangs and an organ on the roof of the mouth which can extract mechanites from active mechanoids. The extracted mechanites are slowly processed into hemogen, giving a temporary noticeable increase.
 
- - Requires: Hemogenic
- - Takes effect after age: 3
+- Requires: Hemogenic
+- Takes effect after age: 3
 
- - Metabolic efficiency: -1
- - Archite capsules: +1
+- Metabolic efficiency: -1
+- Archite capsules: +1
 
-Gives ability:
-  - Mechfeed
+- Gives ability:
+	* Mechfeed
 
 Selection weight (Genepack chance): 0.07% or 0.0007
 ## Psyfeeder
@@ -4340,17 +4466,17 @@ defName: `WVC_Psyfeeder` | geneClass: `WVC_XenotypesAndGenes.Gene_Psyfeeder`
 
 Carriers of this gene can drain hemogen from the psychic field. However, it affects others, causing them to experience blood loss.
 
- - Requires: Hemogenic
- - Takes effect after age: 3
+- Requires: Hemogenic
+- Takes effect after age: 3
 
- - Complexity: +3
- - Archite capsules: +1
+- Complexity: +3
+- Archite capsules: +1
 
-Effects:
-  - Carriers can automatically, at any distance on the map, bloodfeed from other pawns in the colony.
-  - Inherits all effects of the bloodfeed ability.
-  - The target can only be a non-hemogenic colony pawn without blood loss and with psychic sensitivity.
-  - The effect is triggered automatically if the carrier lacks hemogen and if hemogen auto ingestion disabled.
+- Effects:
+	* Carriers can automatically, at any distance on the map, bloodfeed from other pawns in the colony.
+	* Inherits all effects of the bloodfeed ability.
+	* The target can only be a non-hemogenic colony pawn without blood loss and with psychic sensitivity.
+	* The effect is triggered automatically if the carrier lacks hemogen and if hemogen auto ingestion disabled.
 
 Selection weight (Genepack chance): 0.07% or 0.0007
 ## Void hunger
@@ -4358,23 +4484,23 @@ defName: `WVC_VoidHunger` | geneClass: `WVC_XenotypesAndGenes.Gene_VoidHunger`
 
 Carriers of this gene must psychically draw hemogen from victims on a regular basis, otherwise their hemogen thirst will spiral out of control.
 
- - Requires: Hemogenic
- - Takes effect after age: 3
+- Requires: Hemogenic
+- Takes effect after age: 3
 
- - Complexity: +4
- - Metabolic efficiency: +2
- - Archite capsules: +2
+- Complexity: +4
+- Metabolic efficiency: +2
+- Archite capsules: +2
 
-Effects:
-  - Target can be any pawn suitable for bloodfeeding psi-sensitive pawn.
-  - After using the ability, the target gains void drain and loses consciousness until the effect is removed.
-  - There can only be one void drain at a time; if cast again, the previous target will lose void drain.
-  - If no target was assigned, then the daily consumption of hemogen increases by 5 each day.
-  - Consumption increases without limit.
-  - After creating void drain, the debuff is replaced by a fixed buff of 100 hemogen per day.
+- Effects:
+	* Target can be any pawn suitable for bloodfeeding psi-sensitive pawn.
+	* After using the ability, the target gains void drain and loses consciousness until the effect is removed.
+	* There can only be one void drain at a time; if cast again, the previous target will lose void drain.
+	* If no target was assigned, then the daily consumption of hemogen increases by 5 each day.
+	* Consumption increases without limit.
+	* After creating void drain, the debuff is replaced by a fixed buff of 100 hemogen per day.
 
-Gives ability:
-  - Void hunger
+- Gives ability:
+	* Void hunger
 
 Selection weight (Genepack chance): 0.07% or 0.0007
 
@@ -4384,12 +4510,44 @@ defName: `WVC_Hivemind_DormantDrone` | geneClass: `WVC_XenotypesAndGenes.Gene_Do
 
 Carriers of this gene are dormant hivemind drones. If the hivemind calls them, they will respond.
 
- - Complexity: +1
+- Complexity: +1
 
-Effects:
-  - After hivemind synchronization, it may disconnect from hivemind. A drone resynchronizer is required for stabilization.
-  - Pawns with this gene are considered part of the Hivemind.
-  - Does not trigger hivemind synchronization.
+- Effects:
+	* After hivemind synchronization, it may disconnect from hivemind. A drone resynchronizer is required for stabilization.
+	* Pawns with this gene are considered part of the Hivemind.
+	* Does not trigger hivemind synchronization.
+
+Selection weight (Genepack chance): 0% or 0
+## Dormant immunity
+defName: `WVC_Hivemind_DormantImmunity` | geneClass: `WVC_XenotypesAndGenes.Gene_Hivemind_Dependant`
+
+Carriers of this gene have an immune system that draws information about diseases from other hivemind drones. The larger the hivemind, the more effective the immune system.
+
+- Complexity: +1
+- Metabolic efficiency: -2
+
+- Effects:
+	* Immunity gain speed +5% (hivemind size >= 2)
+	* Immunity gain speed +5% (hivemind size >= 4)
+	* Immunity gain speed +10% (hivemind size >= 8)
+	* After hivemind synchronization, it may disconnect from hivemind. A drone resynchronizer is required for stabilization.
+	* Requires being part of a hivemind.
+
+Selection weight (Genepack chance): 0% or 0
+## Dormant wound healing
+defName: `WVC_Hivemind_DormantHealing` | geneClass: `WVC_XenotypesAndGenes.Gene_Hivemind_Dependant`
+
+Carriers of this gene heal from wounds faster the larger their hivemind.
+
+- Complexity: +1
+- Metabolic efficiency: -2
+
+- Effects:
+	* Injury healing factor +25% (hivemind size >= 2)
+	* Injury healing factor +25% (hivemind size >= 4)
+	* Injury healing factor +25% (hivemind size >= 8)
+	* After hivemind synchronization, it may disconnect from hivemind. A drone resynchronizer is required for stabilization.
+	* Requires being part of a hivemind.
 
 Selection weight (Genepack chance): 0% or 0
 ## Efficiency node
@@ -4397,13 +4555,13 @@ defName: `WVC_Hivemind_EfficiencyNode` | geneClass: `WVC_XenotypesAndGenes.Gene_
 
 Carriers of this gene have a special organ that influences the efficiency of hivemind synchronization, optimizing it.
 
- - Metabolic efficiency: -2
- - Archite capsules: +2
+- Metabolic efficiency: -2
+- Archite capsules: +2
 
-Effects:
-  - Offsets the synchronization frequency of some hivemind genes, decreasing or increasing it.
-  - Affects all hivemind pawns.
-  - Pawns with this gene are considered part of the Hivemind.
+- Effects:
+	* Offsets the synchronization frequency of some hivemind genes, decreasing or increasing it.
+	* Affects all hivemind pawns.
+	* Pawns with this gene are considered part of the Hivemind.
 
 Selection weight (Genepack chance): 0% or 0
 ## Hivemind beauty
@@ -4411,16 +4569,16 @@ defName: `WVC_Hivemind_Beauty` | geneClass: `WVC_XenotypesAndGenes.Gene_Hivemind
 
 Carriers of this gene have archites that adjust the carrier's appearance based on information received from hivemind drones, creating a more beautiful image suitable for different tastes.
 
- - Complexity: +1
- - Metabolic efficiency: -2
- - Archite capsules: +1
+- Complexity: +1
+- Metabolic efficiency: -2
+- Archite capsules: +1
 
-Effects:
-  - Efficiency depends on hivemind synchronization.
-  - The gene's effect appears some time after connecting with the hivemind. Disconnecting will reset the effect with the same delay.
-  - Starting from -3, increases beauty by 1 for each hivemind pawn.
-  - Pawns with this gene are considered part of the Hivemind.
-  - Does not trigger hivemind synchronization.
+- Effects:
+	* Efficiency depends on hivemind synchronization.
+	* The gene's effect appears some time after connecting with the hivemind. Disconnecting will reset the effect with the same delay.
+	* Starting from -3, increases beauty by 1 for each hivemind pawn.
+	* Pawns with this gene are considered part of the Hivemind.
+	* Does not trigger hivemind synchronization.
 
 Selection weight (Genepack chance): 0% or 0
 ## Hivemind chain
@@ -4428,13 +4586,13 @@ defName: `WVC_Hivemind_DeathChain` | geneClass: `WVC_XenotypesAndGenes.Gene_Hive
 
 Carriers of this gene bind the hivemind with a strong psychic bond, their death will kill the entire hivemind.
 
- - Complexity: +1
- - Metabolic efficiency: +3
- - Archite capsules: +1
+- Complexity: +1
+- Metabolic efficiency: +3
+- Archite capsules: +1
 
-Effects:
-  - Death kills all hivemind pawns.
-  - Pawns with this gene are considered part of the Hivemind.
+- Effects:
+	* Death kills all hivemind pawns.
+	* Pawns with this gene are considered part of the Hivemind.
 
 Selection weight (Genepack chance): 0% or 0
 ## Hivemind dependency
@@ -4442,15 +4600,28 @@ defName: `WVC_HivemindDependency` | geneClass: `WVC_XenotypesAndGenes.Gene_Hivem
 
 Carriers of this gene are dependent on the hivemind; without the hive, their genetics slowly self-destruct, leading to a coma from time to time.
 
- - Complexity: +1
- - Metabolic efficiency: +3
+- Complexity: +1
+- Metabolic efficiency: +3
 
-Effects:
-  - Lifespan factor x50%
-  - Immunity gain speed x80%
-  - Psychic sensitivity x150%
-  - After hivemind synchronization, it may disconnect from hivemind. A drone resynchronizer is required for stabilization.
-  - Carrier falls into a coma every 9-15 days if not part of the hivemind.
+- Effects:
+	* Lifespan factor x50%
+	* Immunity gain speed x80%
+	* Psychic sensitivity x150%
+	* After hivemind synchronization, it may disconnect from hivemind. A drone resynchronizer is required for stabilization.
+	* Carrier falls into a coma every 9-15 days if not part of the hivemind.
+
+Selection weight (Genepack chance): 0% or 0
+## Hivemind depression
+defName: `WVC_Hivemind_Depression` | geneClass: `WVC_XenotypesAndGenes.Gene_Hivemind_Mood`
+
+Carriers of this gene experience the negative emotions of the hivemind; the more drones there are, the worse their mood.
+
+- Complexity: +1
+- Metabolic efficiency: +2
+
+- Effects:
+	* Mood depends on the hivemind size (-3 * size).
+	* Pawns with this gene are considered part of the Hivemind.
 
 Selection weight (Genepack chance): 0% or 0
 ## Hivemind drone
@@ -4458,11 +4629,24 @@ defName: `WVC_HiveMind_Drone` | geneClass: `WVC_XenotypesAndGenes.Gene_Hivemind_
 
 Carriers of this gene are part of the hivemind, but do not contribute any special effects to it.
 
- - Complexity: +1
- - Archite capsules: +1
+- Complexity: +1
+- Archite capsules: +1
 
-Effects:
-  - Pawns with this gene are considered part of the Hivemind.
+- Effects:
+	* Pawns with this gene are considered part of the Hivemind.
+
+Selection weight (Genepack chance): 0% or 0
+## Hivemind metabolism
+defName: `WVC_Hivemind_Metabolism` | geneClass: `WVC_XenotypesAndGenes.Gene_Hivemind_Metabolism`
+
+Carriers of this gene have archites that improve overall metabolism relative to hivemind size.
+
+- Complexity: +5
+- Archite capsules: +3
+
+- Effects:
+	* Gene metabolism varies with hivemind size.
+	* Pawns with this gene are considered part of the Hivemind.
 
 Selection weight (Genepack chance): 0% or 0
 ## Hivemind mood
@@ -4470,13 +4654,13 @@ defName: `WVC_Hivemind_Mood` | geneClass: `WVC_XenotypesAndGenes.Gene_Hivemind_M
 
 Carriers of this gene have a special organ that secretes the hormone of happiness relative to the size of hivemind.
 
- - Complexity: +1
- - Metabolic efficiency: -1
- - Archite capsules: +1
+- Complexity: +1
+- Metabolic efficiency: -1
+- Archite capsules: +1
 
-Effects:
-  - Mood depends on the hivemind size.
-  - Pawns with this gene are considered part of the Hivemind.
+- Effects:
+	* Mood depends on the hivemind size.
+	* Pawns with this gene are considered part of the Hivemind.
 
 Selection weight (Genepack chance): 0% or 0
 ## Hivemind opinion
@@ -4484,14 +4668,14 @@ defName: `WVC_Hivemind_Opinion` | geneClass: `WVC_XenotypesAndGenes.Gene_HiveMin
 
 Carriers of this gene have a special psychic influence on the hivemind, significantly improving their relationships with its drones.
 
- - Complexity: +1
- - Metabolic efficiency: -1
- - Archite capsules: +2
+- Complexity: +1
+- Metabolic efficiency: -1
+- Archite capsules: +2
 
-Effects:
-  - Every day the hivemind pawns gets an opinion offset lasting about a day.
-  - Affects the hive's opinion with the carrier and the carrier's opinion with the hive, without affecting the opinion between other pawns of the hive.
-  - Pawns with this gene are considered part of the Hivemind.
+- Effects:
+	* Every day the hivemind pawns gets an opinion offset lasting about a day.
+	* Affects the hive's opinion with the carrier and the carrier's opinion with the hive, without affecting the opinion between other pawns of the hive.
+	* Pawns with this gene are considered part of the Hivemind.
 
 Selection weight (Genepack chance): 0% or 0
 ## Hivemind regeneration
@@ -4499,13 +4683,13 @@ defName: `WVC_Hivemind_Regeneration` | geneClass: `WVC_XenotypesAndGenes.Gene_Hi
 
 Carriers of this gene have archites that quickly regenerate damaged tissue. The effectiveness depends on the size of the hivemind.
 
- - Complexity: +4
- - Metabolic efficiency: -6
- - Archite capsules: +2
+- Complexity: +4
+- Metabolic efficiency: -6
+- Archite capsules: +2
 
-Effects:
-  - Healing: 4 hp/day * hivemind pawns.
-  - Pawns with this gene are considered part of the Hivemind.
+- Effects:
+	* Healing: 4 hp/day * hivemind pawns.
+	* Pawns with this gene are considered part of the Hivemind.
 
 Selection weight (Genepack chance): 0% or 0
 ## Hivemind resyncer
@@ -4513,13 +4697,13 @@ defName: `WVC_Hivemind_Resyncer` | geneClass: `WVC_XenotypesAndGenes.Gene_Hivemi
 
 Carriers of this gene are able to awaken the dormant genes of potential hivemind drones.
 
- - Metabolic efficiency: -1
- - Archite capsules: +1
+- Metabolic efficiency: -1
+- Archite capsules: +1
 
-Effects:
-  - After hivemind synchronization, it awakens dormant drones, connecting them to the hivemind.
-  - Pawns with this gene are considered part of the Hivemind.
-  - Does not trigger hivemind synchronization.
+- Effects:
+	* After hivemind synchronization, it awakens dormant drones, connecting them to the hivemind.
+	* Pawns with this gene are considered part of the Hivemind.
+	* Does not trigger hivemind synchronization.
 
 Selection weight (Genepack chance): 0% or 0
 ## Hivemind study
@@ -4527,16 +4711,16 @@ defName: `WVC_Hivemind_Learning` | geneClass: `WVC_XenotypesAndGenes.Gene_Hivemi
 
 Carriers of this gene learn skills better depending on the size of the hivemind.
 
- - Complexity: +1
- - Metabolic efficiency: -2
- - Archite capsules: +1
+- Complexity: +1
+- Metabolic efficiency: -2
+- Archite capsules: +1
 
-Effects:
-  - Efficiency depends on hivemind synchronization.
-  - The gene's effect appears some time after connecting with the hivemind. Disconnecting will reset the effect with the same delay.
-  - Starting from -90%, increases learning by 18% for each hivemind pawn.
-  - Pawns with this gene are considered part of the Hivemind.
-  - Does not trigger hivemind synchronization.
+- Effects:
+	* Efficiency depends on hivemind synchronization.
+	* The gene's effect appears some time after connecting with the hivemind. Disconnecting will reset the effect with the same delay.
+	* Starting from -90%, increases learning by 18% for each hivemind pawn.
+	* Pawns with this gene are considered part of the Hivemind.
+	* Does not trigger hivemind synchronization.
 
 Selection weight (Genepack chance): 0% or 0
 ## Hivemind telepathy
@@ -4544,13 +4728,13 @@ defName: `WVC_Hivemind_Telepathy` | geneClass: `WVC_XenotypesAndGenes.Gene_Hivem
 
 Carriers of this gene can communicate telepathically with other drones of the hivemind.
 
- - Complexity: +1
- - Metabolic efficiency: -1
- - Archite capsules: +1
+- Complexity: +1
+- Metabolic efficiency: -1
+- Archite capsules: +1
 
-Effects:
-  - Carrier can enter into random social interaction with any hivemind pawn on the map, at any distance.
-  - Pawns with this gene are considered part of the Hivemind.
+- Effects:
+	* Carrier can enter into random social interaction with any hivemind pawn on the map, at any distance.
+	* Pawns with this gene are considered part of the Hivemind.
 
 Selection weight (Genepack chance): 0% or 0
 ## Ideo sync
@@ -4560,15 +4744,15 @@ Carriers of this gene can change the ideological views of the hivemind at their 
 
 Tip: Use the genes settings gizmo to control the gene.
 
- - Complexity: +1
- - Metabolic efficiency: -1
- - Archite capsules: +1
+- Complexity: +1
+- Metabolic efficiency: -1
+- Archite capsules: +1
 
-Effects:
-  - Global certainty loss factor x0%
-  - Allows to change the ideology of all hivemind pawns to any desired one.
-  - Cooldown: 1 day.
-  - Pawns with this gene are considered part of the Hivemind.
+- Effects:
+	* Global certainty loss factor x0%
+	* Allows to change the ideology of all hivemind pawns to any desired one.
+	* Cooldown: 1 day.
+	* Pawns with this gene are considered part of the Hivemind.
 
 Selection weight (Genepack chance): 0% or 0
 ## Psychically hivemind
@@ -4576,18 +4760,18 @@ defName: `WVC_PsychicAbility_Hivemind` | geneClass: `WVC_XenotypesAndGenes.Gene_
 
 Carriers of this gene are significantly more psychically sensitive than most due to their hivemind bond.
 
- - Complexity: +3
- - Metabolic efficiency: -5
- - Archite capsules: +2
+- Complexity: +3
+- Metabolic efficiency: -5
+- Archite capsules: +2
 
-Effects:
-  - Psychic sensitivity +80%
-  - Meditation psyfocus gain +40% / day
-  - Neural heat recovery rate +0.40
-  - Pawns with this gene are considered part of the Hivemind.
+- Effects:
+	* Psychic sensitivity +80%
+	* Meditation psyfocus gain +40% / day
+	* Neural heat recovery rate +0.40
+	* Pawns with this gene are considered part of the Hivemind.
 
-Mood:
-  - Removes: Psychic soothe: +16
+- Mood:
+	* Removes: Psychic soothe: +16
 
 Selection weight (Genepack chance): 0% or 0
 ## Shared genes
@@ -4595,16 +4779,16 @@ defName: `WVC_Hivemind_ChimeraGenes` | geneClass: `WVC_XenotypesAndGenes.Gene_Ch
 
 Carriers of this gene have a hivemind geneline that allows them to implant genes collected by other chimeras.
 
- - Requires: Chimera
- - Takes effect after age: 3
+- Requires: Chimera
+- Takes effect after age: 3
 
- - Complexity: +2
- - Archite capsules: +3
+- Complexity: +2
+- Archite capsules: +3
 
-Effects:
-  - Allows to implant genes collected by other chimeras.
-  - Pawns with this gene are considered part of the Hivemind.
-  - Does not trigger hivemind synchronization.
+- Effects:
+	* Allows to implant genes collected by other chimeras.
+	* Pawns with this gene are considered part of the Hivemind.
+	* Does not trigger hivemind synchronization.
 
 Selection weight (Genepack chance): 0% or 0
 ## Shared needs
@@ -4612,17 +4796,17 @@ defName: `WVC_HiveMind_Needs` | geneClass: `WVC_XenotypesAndGenes.Gene_HiveMind_
 
 Carriers of this gene have a special influence on the hivemind, they are able to synchronize some of the needs of its drones.
 
- - Complexity: +1
- - Metabolic efficiency: -2
- - Archite capsules: +1
+- Complexity: +1
+- Metabolic efficiency: -2
+- Archite capsules: +1
 
-Effects:
-  - Affects all owners of any gene of the hivemind series. Psy-deaf pawns are ignored.
-  - Efficiency of sync- depends on the size of the hive.
-  - From time to time, it synchronizes needs.
-  - Only recreation, comfort, outdoors, indoors, beauty are synchronized.
-  - Synchronizes to the higher value.
-  - Pawns with this gene are considered part of the Hivemind.
+- Effects:
+	* Affects all owners of any gene of the hivemind series. Psy-deaf pawns are ignored.
+	* Efficiency of sync- depends on the size of the hive.
+	* From time to time, it synchronizes needs.
+	* Only recreation, comfort, outdoors, indoors, beauty are synchronized.
+	* Synchronizes to the higher value.
+	* Pawns with this gene are considered part of the Hivemind.
 
 Selection weight (Genepack chance): 0% or 0
 ## Shared nutrients
@@ -4630,17 +4814,17 @@ defName: `WVC_Hivemind_SharedFood` | geneClass: `WVC_XenotypesAndGenes.Gene_Hive
 
 Carriers of this gene have archites that can transfer nutrients between hivemind drones.
 
- - Complexity: +1
- - Metabolic efficiency: -5
- - Archite capsules: +2
+- Complexity: +1
+- Metabolic efficiency: -5
+- Archite capsules: +2
 
-Effects:
-  - Affects all owners of any gene of the hivemind series. Psy-deaf pawns are ignored.
-  - Efficiency of sync- depends on the size of the hive.
-  - Synchronizes food needs between hivemind drones.
-  - Synchronization occurs to the average total value.
-  - Final nutrients depends on the psy-sensitivity of the entire hivemind.
-  - Pawns with this gene are considered part of the Hivemind.
+- Effects:
+	* Affects all owners of any gene of the hivemind series. Psy-deaf pawns are ignored.
+	* Efficiency of sync- depends on the size of the hive.
+	* Synchronizes food needs between hivemind drones.
+	* Synchronization occurs to the average total value.
+	* Final nutrients depends on the psy-sensitivity of the entire hivemind.
+	* Pawns with this gene are considered part of the Hivemind.
 
 Selection weight (Genepack chance): 0% or 0
 ## Shared skills
@@ -4648,17 +4832,17 @@ defName: `WVC_HiveMind_Skills` | geneClass: `WVC_XenotypesAndGenes.Gene_HiveMind
 
 Carriers of this gene can synchronize some of the experience accumulated by drones of the hivemind.
 
- - Complexity: +5
- - Metabolic efficiency: -4
- - Archite capsules: +3
+- Complexity: +5
+- Metabolic efficiency: -4
+- Archite capsules: +3
 
-Effects:
-  - Affects all owners of any gene of the hivemind series. Psy-deaf pawns are ignored.
-  - Efficiency of sync- depends on the size of the hive.
-  - From time to time, it synchronizes the skills levels.
-  - If the skill level increases, the experience is reset.
-  - Synchronizes to the higher value.
-  - Pawns with this gene are considered part of the Hivemind.
+- Effects:
+	* Affects all owners of any gene of the hivemind series. Psy-deaf pawns are ignored.
+	* Efficiency of sync- depends on the size of the hive.
+	* From time to time, it synchronizes the skills levels.
+	* If the skill level increases, the experience is reset.
+	* Synchronizes to the higher value.
+	* Pawns with this gene are considered part of the Hivemind.
 
 Selection weight (Genepack chance): 0% or 0
 ## Shared thoughts
@@ -4666,16 +4850,16 @@ defName: `WVC_Hivemind_Thoughts` | geneClass: `WVC_XenotypesAndGenes.Gene_Hivemi
 
 Carriers of this gene can share the thoughts of hivemind drones, thus improving or worsening the overall mood of the entire hivemind.
 
- - Complexity: +2
- - Metabolic efficiency: -1
- - Archite capsules: +1
+- Complexity: +2
+- Metabolic efficiency: -1
+- Archite capsules: +1
 
-Effects:
-  - Affects all owners of any gene of the hivemind series. Psy-deaf pawns are ignored.
-  - Efficiency of sync- depends on the size of the hive.
-  - From time to time, shifts the mood of all hivemind pawns, relative to the total mood of all hivemind pawns.
-  - Mood offset and duration depends on the psy-sensitivity of the entire hivemind.
-  - Pawns with this gene are considered part of the Hivemind.
+- Effects:
+	* Affects all owners of any gene of the hivemind series. Psy-deaf pawns are ignored.
+	* Efficiency of sync- depends on the size of the hive.
+	* From time to time, shifts the mood of all hivemind pawns, relative to the total mood of all hivemind pawns.
+	* Mood offset and duration depends on the psy-sensitivity of the entire hivemind.
+	* Pawns with this gene are considered part of the Hivemind.
 
 Selection weight (Genepack chance): 0% or 0
 ## Sync node
@@ -4685,12 +4869,12 @@ Carriers of this gene have a special psychic organ used to synchronize the hive'
 
 Tip: Use the genes settings gizmo to control the gene.
 
- - Archite capsules: +1
+- Archite capsules: +1
 
-Effects:
-  - Every day it synchronizes the hivemind and integrates new drones from among former prisoners or wanderers.
-  - Displays the number of pawns in the hivemind in stats.
-  - Pawns with this gene are considered part of the Hivemind.
+- Effects:
+	* Every day it synchronizes the hivemind and integrates new drones from among former prisoners or wanderers.
+	* Displays the number of pawns in the hivemind in stats.
+	* Pawns with this gene are considered part of the Hivemind.
 
 Selection weight (Genepack chance): 0% or 0
 ## Traits copy
@@ -4698,15 +4882,15 @@ defName: `WVC_Hivemind_Traits` | geneClass: `WVC_XenotypesAndGenes.Gene_Hivemind
 
 Carriers of this gene can receive traits from other hivemind drones.
 
- - Complexity: +1
- - Metabolic efficiency: -3
- - Archite capsules: +2
+- Complexity: +1
+- Metabolic efficiency: -3
+- Archite capsules: +2
 
-Effects:
-  - Copies the traits of all hivemind pawns from time to time.
-  - Traits are copied as is, including conflicting ones that overlap.
-  - Traits that have 0 commonality are ignored.
-  - Pawns with this gene are considered part of the Hivemind.
+- Effects:
+	* Copies the traits of all hivemind pawns from time to time.
+	* Traits are copied as is, including conflicting ones that overlap.
+	* Traits that have 0 commonality are ignored.
+	* Pawns with this gene are considered part of the Hivemind.
 
 Selection weight (Genepack chance): 0% or 0
 
@@ -4716,9 +4900,9 @@ defName: `WVC_MecaBodyParts_Claws` | geneClass: `WVC_XenotypesAndGenes.Gene_AddO
 
 Carriers of this gene grow sharp claws that can serve as natural weapons.
 
- - Complexity: +2
- - Metabolic efficiency: -2
- - Archite capsules: +1
+- Complexity: +2
+- Metabolic efficiency: -2
+- Archite capsules: +1
 
 Selection weight (Genepack chance): 0.05% or 0.0005
 ## Arrested study
@@ -4726,12 +4910,12 @@ defName: `WVC_NoLearning` | geneClass: `WVC_XenotypesAndGenes.Gene_BackstoryChan
 
 Carriers of this gene have deficient long-term memories and don't understand new ideas. They cannot learn new skills and knowledge.
 
- - Complexity: +1
- - Metabolic efficiency: +6
+- Complexity: +1
+- Metabolic efficiency: +6
 
-Effects:
-  - Global learning factor x1%
-  - Childhood and adulthood background will be unknown. Does not work if the carrier is spawned.
+- Effects:
+	* Global learning factor x1%
+	* Childhood and adulthood background will be unknown. Does not work if the carrier is spawned.
 
 Selection weight (Genepack chance): 0.172% or 0.00172
 ## Bioferrite tentacles
@@ -4739,17 +4923,17 @@ defName: `WVC_BioferriteGrowths` | geneClass: `WVC_XenotypesAndGenes.Gene_Spawne
 
 Carriers of this gene have bioferrite tentacles all over their bodies, which peel off over time, and then new ones grow.
 
- - Complexity: +1
- - Metabolic efficiency: -2
- - Archite capsules: +1
+- Complexity: +1
+- Metabolic efficiency: -2
+- Archite capsules: +1
 
-Effects:
-  - Flammability x120%
-  - Melee damage factor +2%
-  - Armor - Sharp +11.0%
-  - Armor - Blunt +6.0%
-  - Manipulation +2%
-  - Spawns 32 (xMet) biofferite every 8 days.
+- Effects:
+	* Flammability x120%
+	* Melee damage factor +2%
+	* Armor - Sharp +11.0%
+	* Armor - Blunt +6.0%
+	* Manipulation +2%
+	* Spawns 32 (xMet) biofferite every 8 days.
 
 Selection weight (Genepack chance): 0.02% or 0.0002
 ## Bottomless belly
@@ -4757,17 +4941,17 @@ defName: `WVC_Dustogenic` | geneClass: `WVC_XenotypesAndGenes.Gene_BottomlessBel
 
 Carriers of this gene cannot get full from food, no matter how much they eat, they want more.
 
- - Complexity: +1
- - Metabolic efficiency: +2
+- Complexity: +1
+- Metabolic efficiency: +2
 
-Effects:
-  - Max nutrition +3
-  - Reduces the effectiveness of food by 2 times.
-  - Immune to food poisoning.
+- Effects:
+	* Max nutrition +3
+	* Reduces the effectiveness of food by 2 times.
+	* Immune to food poisoning.
 
-Mood:
-  - Removes: Ate low-class food: -8
-  - Removes: Ingested dustogenic food: -5
+- Mood:
+	* Removes: Ate low-class food: -8
+	* Removes: Ingested dustogenic food: -5
 
 Selection weight (Genepack chance): 0.12% or 0.0012
 ## By blood
@@ -4775,13 +4959,13 @@ defName: `WVC_FamilyByBlood_Basic` | geneClass: `WVC_XenotypesAndGenes.Gene_Opin
 
 Carriers of this gene become more attached to blood relatives.
 
- - Complexity: +1
+- Complexity: +1
 
-Effects:
-  - Opinion updated every day and lasts 6 days.
-  - Opinion can stack up to 4 times.
-  - Only affects colony pawns and prisoners.
-  - Cumulative +5 opinion about family members.
+- Effects:
+	* Opinion updated every day and lasts 6 days.
+	* Opinion can stack up to 4 times.
+	* Only affects colony pawns and prisoners.
+	* Cumulative +5 opinion about family members.
 
 Selection weight (Genepack chance): 0.11% or 0.0011
 ## Chemical analyzer
@@ -4789,15 +4973,15 @@ defName: `WVC_MecaBodyParts_Nose` | geneClass: `Verse.Gene`
 
 Carriers of this gene have archites that enhance their sense of smell and analyze surrounding odors.
 
- - Archite capsules: +1
+- Archite capsules: +1
 
-Effects:
-  - Food poison chance x0%
-  - Global work speed +5%
-  - Work speed is unaffected by darkness.
+- Effects:
+	* Food poison chance x0%
+	* Global work speed +5%
+	* Work speed is unaffected by darkness.
 
-Mood:
-  - Removes: Darkness: -5
+- Mood:
+	* Removes: Darkness: -5
 
 Selection weight (Genepack chance): 0.125% or 0.00125
 ## Cyclically self-learning
@@ -4805,13 +4989,13 @@ defName: `WVC_CyclicallySelfLearning` | geneClass: `WVC_XenotypesAndGenes.Gene_C
 
 Carriers of this gene have archites that cyclically improve the carriers' skills by creating complex simulations in their minds of possible situations in which they could be used.
 
- - Complexity: +1
- - Archite capsules: +3
+- Complexity: +1
+- Archite capsules: +3
 
-Effects:
-  - Global learning factor x1%
-  - Every 2 days increases the experience of one random skill by 60%.
-  - Skills related to passion have a higher priority regardless of aptitudes.
+- Effects:
+	* Global learning factor x1%
+	* Every 2 days increases the experience of one random skill by 60%.
+	* Skills related to passion have a higher priority regardless of aptitudes.
 
 Selection weight (Genepack chance): 0.122% or 0.00122
 ## Dangerous cell instability
@@ -4819,13 +5003,13 @@ defName: `WVC_AgeDebuff_Timeless` | geneClass: `Verse.Gene`
 
 Carriers of this gene need much less metabolic energy to stay alive, at the cost of greatly-reduced stability in their cell-replication machinery.
 
- - Complexity: +1
- - Metabolic efficiency: +6
+- Complexity: +1
+- Metabolic efficiency: +6
 
-Effects:
-  - Lifespan factor x40%
-  - Cancer rate factor x700%
-  - Immunity gain speed x88%
+- Effects:
+	* Lifespan factor x40%
+	* Cancer rate factor x700%
+	* Immunity gain speed x88%
 
 Selection weight (Genepack chance): 0.02% or 0.0002
 ## Darkness adaptation
@@ -4833,14 +5017,14 @@ defName: `WVC_DarknessExposure` | geneClass: `WVC_XenotypesAndGenes.Gene_Darknes
 
 Carriers of this gene have a special organ that reacts to unnatural darkness. When exposed to darkness for a long time, it begins to produce a special smell that repels creatures hiding in it.
 
- - Complexity: +1
- - Archite capsules: +1
+- Complexity: +1
+- Archite capsules: +1
 
-Effects:
-  - Grants immunity to damage from darkness exposure.
+- Effects:
+	* Grants immunity to damage from darkness exposure.
 
-Mood:
-  - Removes: Swallowed by darkness: -10
+- Mood:
+	* Removes: Swallowed by darkness: -10
 
 Selection weight (Genepack chance): 0.022% or 0.00022
 ## Excellent memory
@@ -4848,17 +5032,17 @@ defName: `WVC_MechaAI_Base` | geneClass: `WVC_XenotypesAndGenes.Gene_Learning`
 
 Carriers of this gene never forget their skills.
 
- - Archite capsules: +1
+- Archite capsules: +1
 
-Effects:
-  - Social impact x80%
-  - Consciousness +5%
-  - Skills do not lose levels.
+- Effects:
+	* Social impact x80%
+	* Consciousness +5%
+	* Skills do not lose levels.
 
-Immune to:
-  - Dementia
-  - Alzheimer's
-  - Trauma savant
+- Immune to:
+	* Dementia
+	* Alzheimer's
+	* Trauma savant
 
 Selection weight (Genepack chance): 0.125% or 0.00125
 ## Experience equalizer
@@ -4866,11 +5050,11 @@ defName: `WVC_ExpEqualizer` | geneClass: `WVC_XenotypesAndGenes.Gene_ExpEqualize
 
 Carriers of this gene have archites that average out the experience gained through passive mini-simulations and special brain stimulation.
 
- - Complexity: +2
- - Archite capsules: +1
+- Complexity: +2
+- Archite capsules: +1
 
-Effects:
-  - Every few hours, transfers 10%  of experience from the highest skill to the lowest.
+- Effects:
+	* Every few hours, transfers 10%  of experience from the highest skill to the lowest.
 
 Selection weight (Genepack chance): 0.12% or 0.0012
 ## Extreme weak hands
@@ -4878,11 +5062,11 @@ defName: `WVC_AgeDebuff_Armless` | geneClass: `Verse.Gene`
 
 Carriers of this gene have very weak hands, which makes it difficult for them to cope with all manual work.
 
- - Complexity: +1
- - Metabolic efficiency: +6
+- Complexity: +1
+- Metabolic efficiency: +6
 
-Effects:
-  - Manipulation x10%
+- Effects:
+	* Manipulation x10%
 
 Selection weight (Genepack chance): 0.025% or 0.00025
 ## Ghoul metabolism
@@ -4890,16 +5074,16 @@ defName: `WVC_ResurgentCells_AnomalyStability` | geneClass: `WVC_XenotypesAndGen
 
 Carriers of this gene have an increased metabolism, but upon death they turn into ghouls.
 
- - Takes effect after age: 13
+- Takes effect after age: 13
 
- - Complexity: +2
- - Metabolic efficiency: +4
- - Archite capsules: +1
+- Complexity: +2
+- Metabolic efficiency: +4
+- Archite capsules: +1
 
-Effects:
-  - Fertility x120%
-  - Immunity gain speed x120%
-  - Carriers of this gene turn into ghouls upon death.
+- Effects:
+	* Fertility x120%
+	* Immunity gain speed x120%
+	* Carriers of this gene turn into ghouls upon death.
 
 Selection weight (Genepack chance): 0.02% or 0.0002
 ## Granite molt
@@ -4907,13 +5091,13 @@ defName: `WVC_StoneChunkSpawner_Granite` | geneClass: `WVC_XenotypesAndGenes.Gen
 
 Carriers of this gene have tough and rough skin, causing the carrier to shed in stone chunks.
 
- - Takes effect after age: 3
+- Takes effect after age: 3
 
- - Complexity: +2
+- Complexity: +2
 
-Effects:
-  - Golembond +6.0
-  - Spawns stonechunk every 10-15 days.
+- Effects:
+	* Golembond +6.0
+	* Spawns stonechunk every 10-15 days.
 
 Selection weight (Genepack chance): 0.41% or 0.0041
 ## Healing stomach
@@ -4921,12 +5105,12 @@ defName: `WVC_HealingStomach` | geneClass: `WVC_XenotypesAndGenes.Gene_HealingSt
 
 Carriers of this gene have archites that synthesize nutrients during the regeneration.
 
- - Complexity: +3
- - Archite capsules: +1
+- Complexity: +3
+- Archite capsules: +1
 
-Effects:
-  - Slowly regenerates wounds regardless of the pawn's healing factor.
-  - For each wound and each regenerated point, replenishes the hunger bar by 0.01
+- Effects:
+	* Slowly regenerates wounds regardless of the pawn's healing factor.
+	* For each wound and each regenerated point, replenishes the hunger bar by 0.01
 
 Selection weight (Genepack chance): 0.025% or 0.00025
 ## Human-centric
@@ -4934,11 +5118,11 @@ defName: `WVC_HumanCentric` | geneClass: `WVC_XenotypesAndGenes.Gene_Recluse`
 
 Carriers of this gene cannot get along with non-intelligent creatures; they feel disgust for everything that is not a tool or a person.
 
- - Metabolic efficiency: +4
+- Metabolic efficiency: +4
 
-Effects:
-  - Decreases mood if there is any non-humans (ex: animals, mutants, mechs) in the colony.
-  - Ignores quest pawns.
+- Effects:
+	* Decreases mood if there is any non-humans (ex: animals, mutants, mechs) in the colony.
+	* Ignores quest pawns.
 
 Selection weight (Genepack chance): 0.022% or 0.00022
 ## Inhuman
@@ -4946,7 +5130,7 @@ defName: `WVC_Inhumanized` | geneClass: `WVC_XenotypesAndGenes.Gene_Inhumanized`
 
 Carriers of this gene are dominated by the psychic patterns of the void. They are completely disconnected from human concerns of family, friendship, and love. Their experience of reality is distant and muted, guided by the psychic rhythm of a dark hyperintelligence.
 
- - Complexity: +1
+- Complexity: +1
 
 Selection weight (Genepack chance): 0.022% or 0.00022
 ## Kitty claws
@@ -4954,8 +5138,8 @@ defName: `WVC_NaturalBodyParts_Claws` | geneClass: `WVC_XenotypesAndGenes.Gene_A
 
 Carriers of this gene grow sharp claws that can serve as natural weapons.
 
- - Complexity: +2
- - Metabolic efficiency: -1
+- Complexity: +2
+- Metabolic efficiency: -1
 
 Selection weight (Genepack chance): 0.22% or 0.0022
 ## Lightweight
@@ -4963,14 +5147,14 @@ defName: `WVC_MecaBodyParts_Leg` | geneClass: `Verse.Gene`
 
 Carriers of this gene have a lighter body than baseliners.
 
- - Complexity: +2
- - Metabolic efficiency: -1
+- Complexity: +2
+- Metabolic efficiency: -1
 
-Effects:
-  - Meat amount x80%
-  - Leather amount x80%
-  - Mass x80%
-  - Move speed +0.10
+- Effects:
+	* Meat amount x80%
+	* Leather amount x80%
+	* Mass x80%
+	* Move speed +0.10
 
 Selection weight (Genepack chance): 0.125% or 0.00125
 ## Limestone molt
@@ -4978,13 +5162,13 @@ defName: `WVC_StoneChunkSpawner_Limestone` | geneClass: `WVC_XenotypesAndGenes.G
 
 Carriers of this gene have tough and rough skin, causing the carrier to shed in stone chunks.
 
- - Takes effect after age: 3
+- Takes effect after age: 3
 
- - Complexity: +2
+- Complexity: +2
 
-Effects:
-  - Golembond +6.0
-  - Spawns stonechunk every 10-15 days.
+- Effects:
+	* Golembond +6.0
+	* Spawns stonechunk every 10-15 days.
 
 Selection weight (Genepack chance): 0.41% or 0.0041
 ## Marble molt
@@ -4992,13 +5176,13 @@ defName: `WVC_StoneChunkSpawner_Marble` | geneClass: `WVC_XenotypesAndGenes.Gene
 
 Carriers of this gene have tough and rough skin, causing the carrier to shed in stone chunks.
 
- - Takes effect after age: 3
+- Takes effect after age: 3
 
- - Complexity: +2
+- Complexity: +2
 
-Effects:
-  - Golembond +6.0
-  - Spawns stonechunk every 10-15 days.
+- Effects:
+	* Golembond +6.0
+	* Spawns stonechunk every 10-15 days.
 
 Selection weight (Genepack chance): 0.41% or 0.0041
 ## Meaningless study
@@ -5006,12 +5190,12 @@ defName: `WVC_Learning_ExtremeSlow` | geneClass: `WVC_XenotypesAndGenes.Gene_Bac
 
 Carriers of this gene have deficient long-term memories and don't understand new ideas. They practically cannot learn new skills and knowledge.
 
- - Complexity: +1
- - Metabolic efficiency: +4
+- Complexity: +1
+- Metabolic efficiency: +4
 
-Effects:
-  - Global learning factor x20%
-  - Childhood and adulthood background will be unknown. Does not work if the carrier is spawned.
+- Effects:
+	* Global learning factor x20%
+	* Childhood and adulthood background will be unknown. Does not work if the carrier is spawned.
 
 Selection weight (Genepack chance): 0.172% or 0.00172
 ## Mechabolism
@@ -5019,19 +5203,19 @@ defName: `WVC_MecaBodyParts_Stomach` | geneClass: `Verse.Gene`
 
 Carriers of this gene have archites in the stomach which significantly improve metabolism.
 
- - Metabolic efficiency: +1
- - Archite capsules: +1
+- Metabolic efficiency: +1
+- Archite capsules: +1
 
-Effects:
-  - Max nutrition x200%
-  - Digestion +20%
-  - Immune to food poisoning.
+- Effects:
+	* Max nutrition x200%
+	* Digestion +20%
+	* Immune to food poisoning.
 
-Immune to:
-  - Gut worms
+- Immune to:
+	* Gut worms
 
-Mood:
-  - Removes: Ate raw food: -7
+- Mood:
+	* Removes: Ate raw food: -7
 
 Selection weight (Genepack chance): 0.125% or 0.00125
 ## Not tasty
@@ -5039,11 +5223,11 @@ defName: `WVC_PredatorPrey_NotTasty` | geneClass: `WVC_XenotypesAndGenes.Gene_Pr
 
 Carriers of this gene have very unnutritious and tasteless flesh, and the almost imperceptible smell repels most predators.
 
- - Complexity: +1
+- Complexity: +1
 
-Effects:
-  - Meat amount x20%
-  - Predators do not prey on carriers of this gene.
+- Effects:
+	* Meat amount x20%
+	* Predators do not prey on carriers of this gene.
 
 Selection weight (Genepack chance): 0.05% or 0.0005
 ## One-man army
@@ -5051,11 +5235,11 @@ defName: `WVC_OneManArmy` | geneClass: `WVC_XenotypesAndGenes.Gene_Recluse`
 
 Carriers of this gene are natural recluse. They have a hard time fitting into society and cope much better when they are completely alone.
 
- - Metabolic efficiency: +4
+- Metabolic efficiency: +4
 
-Effects:
-  - Decreases mood if there is more than 1 pawn in the colony.
-  - Ignores all quest, prisoner, mutant and deathresting pawns.
+- Effects:
+	* Decreases mood if there is more than 1 pawn in the colony.
+	* Ignores all quest, prisoner, mutant and deathresting pawns.
 
 Selection weight (Genepack chance): 0.022% or 0.00022
 ## Pack mentality
@@ -5063,13 +5247,13 @@ defName: `WVC_PackMentality` | geneClass: `WVC_XenotypesAndGenes.Gene_PackMental
 
 Carriers of this gene are capable of forming tightly knit communities, and become happier the stronger their community is.
 
- - Complexity: +1
- - Metabolic efficiency: -1
+- Complexity: +1
+- Metabolic efficiency: -1
 
-Effects:
-  - Each pawn with this gene get a +50 to opinion about carriers of this gene.
-  - Each carrier get a bonus to mood, the size of which is the number of pawns in the pack.
-  - Updated once a day or when a new pawn is added to the pack.
+- Effects:
+	* Each pawn with this gene get a +50 to opinion about carriers of this gene.
+	* Each carrier get a bonus to mood, the size of which is the number of pawns in the pack.
+	* Updated once a day or when a new pawn is added to the pack.
 
 Selection weight (Genepack chance): 0.1% or 0.001
 ## Parthenogenesis
@@ -5079,15 +5263,15 @@ Carriers of this gene do not require a partner for reproduction. Pregnancy occur
 
 Tip: Use the genes settings gizmo to control the gene.
 
- - Takes effect after age: 13
+- Takes effect after age: 13
 
- - Complexity: +3
- - Archite capsules: +1
+- Complexity: +3
+- Archite capsules: +1
 
-Effects:
-  - Allows to start pregnancy at any time.
-  - Childs always receive all mother germline genes.
-  - Birth quality offset: +10%
+- Effects:
+	* Allows to start pregnancy at any time.
+	* Childs always receive all mother germline genes.
+	* Birth quality offset: +10%
 
 Selection weight (Genepack chance): 0.09% or 0.0009
 ## Photosynthetic metabolism
@@ -5095,19 +5279,19 @@ defName: `WVC_Dustogenic_Metabolism` | geneClass: `WVC_XenotypesAndGenes.Gene_Ph
 
 Carriers of this gene can photosynthesize nutrients from sunlight, but obtain significantly less nutrients from food.
 
- - Takes effect after age: 3
+- Takes effect after age: 3
 
- - Complexity: +2
- - Metabolic efficiency: +6
+- Complexity: +2
+- Metabolic efficiency: +6
 
-Effects:
-  - Max nutrition +0.5
-  - While in sunlight, slowly replenishes hunger bar.
-  - Any non-nudist clothing blocks this effect.
-  - Decreases the nutritional value of consumed food by 30%
+- Effects:
+	* Max nutrition +0.5
+	* While in sunlight, slowly replenishes hunger bar.
+	* Any non-nudist clothing blocks this effect.
+	* Decreases the nutritional value of consumed food by 30%
 
-Mood:
-  - Removes: Want {TITLE_label}-specific apparel: -4
+- Mood:
+	* Removes: Want {TITLE_label}-specific apparel: -4
 
 Selection weight (Genepack chance): 0.09% or 0.0009
 ## Random endotype
@@ -5115,7 +5299,7 @@ defName: `WVC_XenotypesAndGenes_RandomEndotypeForcer` | geneClass: `WVC_Xenotype
 
 Carriers of this gene are guaranteed to receive a random hybrid mutation.
 
- - Archite capsules: +4
+- Archite capsules: +4
 
 Selection weight (Genepack chance): 0.0056% or 5.6E-05
 ## Random xenotype
@@ -5123,7 +5307,7 @@ defName: `WVC_XenotypesAndGenes_RandomXenotypeForcer` | geneClass: `WVC_Xenotype
 
 Carriers of this gene are guaranteed to receive a random hybrid mutation.
 
- - Archite capsules: +4
+- Archite capsules: +4
 
 Selection weight (Genepack chance): 0.0056% or 5.6E-05
 ## Rehuman
@@ -5133,10 +5317,10 @@ Carriers of this gene are able to accept the psychic patterns of the void or cut
 
 Tip: Use the genes settings gizmo to control the gene.
 
- - Archite capsules: +1
+- Archite capsules: +1
 
-Effects:
-  - Allows to inhumanize/rehumanize at any time.
+- Effects:
+	* Allows to inhumanize/rehumanize at any time.
 
 Selection weight (Genepack chance): 0.002% or 2E-05
 ## Rest stomach
@@ -5144,13 +5328,13 @@ defName: `WVC_RestStomach` | geneClass: `WVC_XenotypesAndGenes.Gene_RestStomach`
 
 Carriers of this gene have archites that generate nutrients relative to their vigor.
 
- - Complexity: +2
- - Archite capsules: +2
+- Complexity: +2
+- Archite capsules: +2
 
-Effects:
-  - Hunger rate factor x0%
-  - Food bar is a percentage dependent on the rest bar.
-  - If the food bar or rest bar is off, the gene is disabled.
+- Effects:
+	* Hunger rate factor x0%
+	* Food bar is a percentage dependent on the rest bar.
+	* If the food bar or rest bar is off, the gene is disabled.
 
 Selection weight (Genepack chance): 0.025% or 0.00025
 ## Sandstone molt
@@ -5158,13 +5342,13 @@ defName: `WVC_StoneChunkSpawner_Sandstone` | geneClass: `WVC_XenotypesAndGenes.G
 
 Carriers of this gene have tough and rough skin, causing the carrier to shed in stone chunks.
 
- - Takes effect after age: 3
+- Takes effect after age: 3
 
- - Complexity: +2
+- Complexity: +2
 
-Effects:
-  - Golembond +6.0
-  - Spawns stonechunk every 10-15 days.
+- Effects:
+	* Golembond +6.0
+	* Spawns stonechunk every 10-15 days.
 
 Selection weight (Genepack chance): 0.41% or 0.0041
 ## Savant
@@ -5172,8 +5356,8 @@ defName: `WVC_GeneSavant` | geneClass: `WVC_XenotypesAndGenes.Gene_AddOrRemoveHe
 
 Carriers of this gene has an exceptional condition. The brain has developed extreme abilities in some areas, while losing the ability to speak.
 
- - Complexity: +1
- - Metabolic efficiency: +2
+- Complexity: +1
+- Metabolic efficiency: +2
 
 Selection weight (Genepack chance): 0.22% or 0.0022
 ## Slate molt
@@ -5181,13 +5365,13 @@ defName: `WVC_StoneChunkSpawner_Slate` | geneClass: `WVC_XenotypesAndGenes.Gene_
 
 Carriers of this gene have tough and rough skin, causing the carrier to shed in stone chunks.
 
- - Takes effect after age: 3
+- Takes effect after age: 3
 
- - Complexity: +2
+- Complexity: +2
 
-Effects:
-  - Golembond +6.0
-  - Spawns stonechunk every 10-15 days.
+- Effects:
+	* Golembond +6.0
+	* Spawns stonechunk every 10-15 days.
 
 Selection weight (Genepack chance): 0.41% or 0.0041
 ## Sleepy stomach
@@ -5195,13 +5379,13 @@ defName: `WVC_SleepyStomach` | geneClass: `WVC_XenotypesAndGenes.Gene_AddOrRemov
 
 Carriers of this gene get tired very quickly due to their slow metabolism, but they require very little food.
 
- - Complexity: +1
- - Metabolic efficiency: +1
+- Complexity: +1
+- Metabolic efficiency: +1
 
-Effects:
-  - Sleep fall rate x200%
-  - Rest rate multiplier x50%
-  - Hunger rate factor x20%
+- Effects:
+	* Sleep fall rate x200%
+	* Rest rate multiplier x50%
+	* Hunger rate factor x20%
 
 Selection weight (Genepack chance): 0.025% or 0.00025
 ## Sound analyzer
@@ -5209,33 +5393,49 @@ defName: `WVC_MecaBodyParts_Ear` | geneClass: `Verse.Gene`
 
 Carriers of this gene have archites that enhance hearing and, by analyzing sounds, help carriers navigate even in complete darkness.
 
- - Archite capsules: +1
+- Archite capsules: +1
 
-Effects:
-  - Global work speed +12%
-  - Hearing +5%
-  - Work speed is unaffected by darkness.
+- Effects:
+	* Global work speed +12%
+	* Hearing +5%
+	* Work speed is unaffected by darkness.
 
-Immune to:
-  - Hearing loss
+- Immune to:
+	* Hearing loss
 
-Mood:
-  - Removes: Darkness: -5
+- Mood:
+	* Removes: Darkness: -5
 
 Selection weight (Genepack chance): 0.125% or 0.00125
+## Stasis study
+defName: `WVC_Learning_Stasis` | geneClass: `Verse.Gene`
+
+Carriers of this gene cannot learn skills, but they also do not lose their knowledge of them.
+
+- Complexity: +1
+- Metabolic efficiency: -1
+- Archite capsules: +1
+
+- Forced traits:
+	* Perfect memory
+
+- Effects:
+	* Global learning factor x0%
+
+Selection weight (Genepack chance): 0.172% or 0.00172
 ## Stone stomach
 defName: `WVC_StoneStomach` | geneClass: `WVC_XenotypesAndGenes.Gene_AddOrRemoveHediff`
 
 Carriers of this gene move extremely slowly, but they require very little food.
 
- - Complexity: +1
- - Metabolic efficiency: +1
+- Complexity: +1
+- Metabolic efficiency: +1
 
-Effects:
-  - Move speed x40%
-  - Golembond +4.0
-  - Moving Max: 100%
-  - Hunger rate factor x20%
+- Effects:
+	* Move speed x40%
+	* Golembond +4.0
+	* Moving Max: 100%
+	* Hunger rate factor x20%
 
 Selection weight (Genepack chance): 0.025% or 0.00025
 ## Stubborn study
@@ -5243,21 +5443,21 @@ defName: `WVC_Learning_SlowNoSkillDecay` | geneClass: `WVC_XenotypesAndGenes.Gen
 
 Carriers of this gene have deficient long-term memories and don't understand new ideas. But if they manage to learn something, they do not forget it.
 
- - Complexity: +1
- - Metabolic efficiency: +1
+- Complexity: +1
+- Metabolic efficiency: +1
 
-Suppressed traits:
-  - Too smart
-  - Fast learner
-  - Slow learner
+- Suppressed traits:
+	* Too smart
+	* Fast learner
+	* Slow learner
 
-Effects:
-  - Global learning factor x40%
-  - Skills do not lose levels.
+- Effects:
+	* Global learning factor x40%
+	* Skills do not lose levels.
 
-Immune to:
-  - Dementia
-  - Alzheimer's
+- Immune to:
+	* Dementia
+	* Alzheimer's
 
 Selection weight (Genepack chance): 0.172% or 0.00172
 ## Super endurance
@@ -5265,12 +5465,12 @@ defName: `WVC_MecaBodyParts_Spine` | geneClass: `Verse.Gene`
 
 Carriers of this gene have strong skeletal structure.
 
- - Complexity: +2
- - Metabolic efficiency: -1
+- Complexity: +2
+- Metabolic efficiency: -1
 
-Effects:
-  - Carrying capacity x150%
-  - Armor - Blunt +15.0%
+- Effects:
+	* Carrying capacity x150%
+	* Armor - Blunt +15.0%
 
 Selection weight (Genepack chance): 0.125% or 0.00125
 ## Super stomach
@@ -5278,19 +5478,19 @@ defName: `WVC_SuperStomach` | geneClass: `WVC_XenotypesAndGenes.Gene_SuperMetabo
 
 Carriers of this gene receive more nutrients when ingesting, and they can get full from almost anything.
 
- - Complexity: +3
- - Metabolic efficiency: -3
+- Complexity: +3
+- Metabolic efficiency: -3
 
-Effects:
-  - Increases nutrition received from food by 5 times.
-  - Immune to food poisoning.
+- Effects:
+	* Increases nutrition received from food by 5 times.
+	* Immune to food poisoning.
 
-Immune to:
-  - Gut worms
+- Immune to:
+	* Gut worms
 
-Mood:
-  - Removes: Ate raw food: -7
-  - Removes: Ate low-class food: -8
+- Mood:
+	* Removes: Ate raw food: -7
+	* Removes: Ate low-class food: -8
 
 Selection weight (Genepack chance): 0.025% or 0.00025
 ## Tasty
@@ -5298,10 +5498,10 @@ defName: `WVC_PredatorPrey_Tasty` | geneClass: `Verse.Gene`
 
 Carriers of this gene have very nutritious flesh.
 
- - Complexity: +1
+- Complexity: +1
 
-Effects:
-  - Meat amount x160%
+- Effects:
+	* Meat amount x160%
 
 Selection weight (Genepack chance): 0.05% or 0.0005
 ## Telepath study
@@ -5309,21 +5509,21 @@ defName: `WVC_Learning_Telepath` | geneClass: `WVC_XenotypesAndGenes.Gene_Learni
 
 Carriers of this gene are unable to learn on their own; instead, they gain skills from the experiences of those around them.
 
- - Complexity: +1
- - Archite capsules: +1
+- Complexity: +1
+- Archite capsules: +1
 
-Suppressed traits:
-  - Too smart
-  - Fast learner
-  - Slow learner
+- Suppressed traits:
+	* Too smart
+	* Fast learner
+	* Slow learner
 
-Effects:
-  - Global learning factor x1%
-  - Every 1-2 days, the carrier gains experience relative to the experience of other pawns in the colony.
-  - The target can be any psi-sensitive pawn.
-  - The carrier receives 20% experience from each skill of the target.
-  - If the carrier's skill level is higher than, equal to, or 1 level lower than the target's skill level, no experience will be gained.
-  - Aptitude is taken into account for the carrier, but not for the target.
+- Effects:
+	* Global learning factor x1%
+	* Every 1-2 days, the carrier gains experience relative to the experience of other pawns in the colony.
+	* The target can be any psi-sensitive pawn.
+	* The carrier receives 20% experience from each skill of the target.
+	* If the carrier's skill level is higher than, equal to, or 1 level lower than the target's skill level, no experience will be gained.
+	* Aptitude is taken into account for the carrier, but not for the target.
 
 Selection weight (Genepack chance): 0.122% or 0.00122
 ## Tentacle hands
@@ -5331,11 +5531,11 @@ defName: `WVC_TentacleHands` | geneClass: `Verse.Gene`
 
 Carriers of this gene have flexible, tentacle-like fingers that they can dexterously manipulate.
 
- - Complexity: +1
- - Metabolic efficiency: -2
+- Complexity: +1
+- Metabolic efficiency: -2
 
-Effects:
-  - Manipulation x120%
+- Effects:
+	* Manipulation x120%
 
 Selection weight (Genepack chance): 0.08% or 0.0008
 ## Traitless
@@ -5343,10 +5543,10 @@ defName: `WVC_Traitless` | geneClass: `WVC_XenotypesAndGenes.Gene_Traitless`
 
 Carriers of this gene do not have any distinctive character traits; they are all very similar to each other.
 
- - Complexity: +1
+- Complexity: +1
 
-Effects:
-  - All non-genetic traits will fade over time.
+- Effects:
+	* All non-genetic traits will fade over time.
 
 Selection weight (Genepack chance): 0.22% or 0.0022
 ## Very weak hands
@@ -5354,11 +5554,11 @@ defName: `WVC_AgeDebuff_Manipulation` | geneClass: `Verse.Gene`
 
 Carriers of this gene have very weak hands, which makes it difficult for them to cope with all manual work.
 
- - Complexity: +1
- - Metabolic efficiency: +3
+- Complexity: +1
+- Metabolic efficiency: +3
 
-Effects:
-  - Manipulation x50%
+- Effects:
+	* Manipulation x50%
 
 Selection weight (Genepack chance): 0.025% or 0.00025
 ## Visual analyzer
@@ -5366,18 +5566,18 @@ defName: `WVC_MecaBodyParts_Eye` | geneClass: `Verse.Gene`
 
 Carriers of this gene have archites that significantly enhance their vision.
 
- - Archite capsules: +1
+- Archite capsules: +1
 
-Effects:
-  - Global work speed +12%
-  - Sight +5%
-  - Work speed is unaffected by darkness.
+- Effects:
+	* Global work speed +12%
+	* Sight +5%
+	* Work speed is unaffected by darkness.
 
-Immune to:
-  - Cataract
+- Immune to:
+	* Cataract
 
-Mood:
-  - Removes: Darkness: -5
+- Mood:
+	* Removes: Darkness: -5
 
 Selection weight (Genepack chance): 0.125% or 0.00125
 
@@ -5387,29 +5587,29 @@ defName: `WVC_Emotionless` | geneClass: `Verse.Gene`
 
 Carriers of this gene do not experience emotions.
 
- - Complexity: +5
- - Metabolic efficiency: -4
+- Complexity: +5
+- Metabolic efficiency: -4
 
-Forced traits:
-  - Abrasive
+- Forced traits:
+	* Abrasive
 
-Suppressed traits:
-  - Tortured artist
-  - Gourmand
-  - Pyromaniac
-  - Greedy
-  - Jealous
-  - Iron-willed
-  - Steadfast
-  - Nervous
-  - Volatile
-  - Neurotic
-  - Very neurotic
+- Suppressed traits:
+	* Tortured artist
+	* Gourmand
+	* Pyromaniac
+	* Greedy
+	* Jealous
+	* Iron-willed
+	* Steadfast
+	* Nervous
+	* Volatile
+	* Neurotic
+	* Very neurotic
 
-Effects:
-  - Mental break threshold x50%
-  - Bond chance factor x0%
-  - Social impact x10%
+- Effects:
+	* Mental break threshold x50%
+	* Bond chance factor x0%
+	* Social impact x10%
 
 Selection weight (Genepack chance): 0.3% or 0.003
 ## Human mood
@@ -5423,12 +5623,12 @@ defName: `WVC_EmotionlessUnshakable` | geneClass: `Verse.Gene`
 
 Carriers of this gene very rare experience nervous breakdowns.
 
- - Complexity: +2
- - Metabolic efficiency: -1
- - Archite capsules: +1
+- Complexity: +2
+- Metabolic efficiency: -1
+- Archite capsules: +1
 
-Effects:
-  - Mental break threshold x50%
+- Effects:
+	* Mental break threshold x50%
 
 Selection weight (Genepack chance): 0.105% or 0.00105
 
@@ -5438,13 +5638,13 @@ defName: `WVC_MorphCondition_Ability` | geneClass: `WVC_XenotypesAndGenes.Gene_A
 
 Carriers of this gene can morph at will.
 
- - Takes effect after age: 3
+- Takes effect after age: 3
 
- - Metabolic efficiency: -6
- - Archite capsules: +3
+- Metabolic efficiency: -6
+- Archite capsules: +3
 
-Effects:
-  - Allows morph in any time.
+- Effects:
+	* Allows morph in any time.
 
 Selection weight (Genepack chance): 0.0044% or 4.4E-05
 ## Archiver
@@ -5452,17 +5652,17 @@ defName: `WVC_Archiver` | geneClass: `WVC_XenotypesAndGenes.Gene_Archiver`
 
 Carriers of this gene have archites that are capable of completely rewriting the carrier, creating an alternative version of it.
 
- - Takes effect after age: 3
+- Takes effect after age: 3
 
- - Complexity: +4
- - Archite capsules: +5
+- Complexity: +4
+- Archite capsules: +5
 
-Effects:
-  - Morph is triggered only by sub-genes.
-  - Sets are stored in the gene's memory and are called forms.
-  - Creates a duplicate that can be used as a form.
-  - For each form, all genes, clothing, relationships, etc. are separate.
-  - Removing kills all saved duplicates.
+- Effects:
+	* Morph is triggered only by sub-genes.
+	* Sets are stored in the gene's memory and are called forms.
+	* Creates a duplicate that can be used as a form.
+	* For each form, all genes, clothing, relationships, etc. are separate.
+	* Removing kills all saved duplicates.
 
 Selection weight (Genepack chance): 0.0044% or 4.4E-05
 ## Archiver research
@@ -5470,15 +5670,15 @@ defName: `WVC_Archiver_AutoResearch` | geneClass: `WVC_XenotypesAndGenes.Gene_Ar
 
 Carriers of this gene can use the minds stored by the archiver for passive research.
 
- - Requires: Archiver
- - Takes effect after age: 13
+- Requires: Archiver
+- Takes effect after age: 13
 
- - Archite capsules: +1
+- Archite capsules: +1
 
-Effects:
-  - Research speed +20%
-  - Passively generates research points.
-  - Efficiency depends on the number of forms of the archiver gene.
+- Effects:
+	* Research speed +20%
+	* Passively generates research points.
+	* Efficiency depends on the number of forms of the archiver gene.
 
 Selection weight (Genepack chance): 0% or 0
 ## Chimera form-copying
@@ -5486,14 +5686,14 @@ defName: `WVC_Chimera_ArchiverCopy` | geneClass: `WVC_XenotypesAndGenes.Gene_Chi
 
 Carriers of this gene can passively copy the genes of forms preserved by the archiver.
 
- - Requires: Chimera
- - Takes effect after age: 3
+- Requires: Chimera
+- Takes effect after age: 3
 
- - Complexity: +1
- - Archite capsules: +1
+- Complexity: +1
+- Archite capsules: +1
 
-Effects:
-  - Every 3 days the chimera copies one random gene from random archiver form.
+- Effects:
+	* Every 3 days the chimera copies one random gene from random archiver form.
 
 Selection weight (Genepack chance): 0% or 0
 ## Damage trigger
@@ -5501,13 +5701,13 @@ defName: `WVC_MorphCondition_Damage` | geneClass: `WVC_XenotypesAndGenes.Gene_Da
 
 Carriers of this gene are susceptible to morphing when injured.
 
- - Takes effect after age: 3
+- Takes effect after age: 3
 
- - Metabolic efficiency: +2
- - Archite capsules: +1
+- Metabolic efficiency: +2
+- Archite capsules: +1
 
-Effects:
-  - Allows morph if the pawn's health drops below 80%
+- Effects:
+	* Allows morph if the pawn's health drops below 80%
 
 Selection weight (Genepack chance): 0.0044% or 4.4E-05
 ## Death refusal trigger
@@ -5515,13 +5715,13 @@ defName: `WVC_MorphCondition_DeathRefusal` | geneClass: `WVC_XenotypesAndGenes.G
 
 Carriers of this gene can morph at the cost of death refusal attempts.
 
- - Takes effect after age: 3
+- Takes effect after age: 3
 
- - Archite capsules: +1
+- Archite capsules: +1
 
-Effects:
-  - Allows morph using death refusal attempts.
-  - Morph consumes 1 attempt per use.
+- Effects:
+	* Allows morph using death refusal attempts.
+	* Morph consumes 1 attempt per use.
 
 Selection weight (Genepack chance): 0.0044% or 4.4E-05
 ## Deathless trigger
@@ -5529,14 +5729,14 @@ defName: `WVC_MorphCondition_Deathless` | geneClass: `WVC_XenotypesAndGenes.Gene
 
 Carriers of this gene can only morph in a fatal state.
 
- - Takes effect after age: 3
+- Takes effect after age: 3
 
- - Archite capsules: +2
+- Archite capsules: +2
 
-Effects:
-  - Allows morph if the pawn is in a deathless state on the verge of death.
-  - Morph heals all wounds and illnesses. Including restoring lost organs and limbs.
-  - Does not take into account other death-protective conditions.
+- Effects:
+	* Allows morph if the pawn is in a deathless state on the verge of death.
+	* Morph heals all wounds and illnesses. Including restoring lost organs and limbs.
+	* Does not take into account other death-protective conditions.
 
 Selection weight (Genepack chance): 0.0044% or 4.4E-05
 ## Deathrest trigger
@@ -5544,13 +5744,13 @@ defName: `WVC_MorphCondition_Deathrest` | geneClass: `WVC_XenotypesAndGenes.Gene
 
 Carriers of this gene are only susceptible to morphing when sufficiently deathrested.
 
- - Takes effect after age: 3
+- Takes effect after age: 3
 
- - Archite capsules: +1
+- Archite capsules: +1
 
-Effects:
-  - Allows morph if the pawn's need for deathrest over 80%
-  - Morphing consumes deathrest need, dropping it to 10%.
+- Effects:
+	* Allows morph if the pawn's need for deathrest over 80%
+	* Morphing consumes deathrest need, dropping it to 10%.
 
 Selection weight (Genepack chance): 0.0044% or 4.4E-05
 ## Diurnal trigger
@@ -5558,13 +5758,13 @@ defName: `WVC_MorphCondition_Diurnal` | geneClass: `WVC_XenotypesAndGenes.Gene_D
 
 Carriers of this gene are subject to morphing in diurnal time.
 
- - Takes effect after age: 3
+- Takes effect after age: 3
 
- - Metabolic efficiency: +2
- - Archite capsules: +1
+- Metabolic efficiency: +2
+- Archite capsules: +1
 
-Effects:
-  - Allows morph in diurnal time.
+- Effects:
+	* Allows morph in diurnal time.
 
 Selection weight (Genepack chance): 0.0044% or 4.4E-05
 ## Hemogen trigger
@@ -5572,13 +5772,13 @@ defName: `WVC_MorphCondition_Hemogen` | geneClass: `WVC_XenotypesAndGenes.Gene_H
 
 Carriers of this gene can morph only with sufficient levels of hemogen.
 
- - Takes effect after age: 3
+- Takes effect after age: 3
 
- - Archite capsules: +1
+- Archite capsules: +1
 
-Effects:
-  - Allows morph if the pawn's hemogen over 80%
-  - Morphing consumes hemogen, dropping it to 10%.
+- Effects:
+	* Allows morph if the pawn's hemogen over 80%
+	* Morphing consumes hemogen, dropping it to 10%.
 
 Selection weight (Genepack chance): 0.0044% or 4.4E-05
 ## Hivemind trigger
@@ -5586,12 +5786,12 @@ defName: `WVC_MorphCondition_Hivemind` | geneClass: `WVC_XenotypesAndGenes.Gene_
 
 Carriers of this gene can morph if they are part of a hivemind.
 
- - Takes effect after age: 3
+- Takes effect after age: 3
 
- - Archite capsules: +1
+- Archite capsules: +1
 
-Effects:
-  - Allows morph if the pawn is in a hivemind and the hivemind is synchronized.
+- Effects:
+	* Allows morph if the pawn is in a hivemind and the hivemind is synchronized.
 
 Selection weight (Genepack chance): 0.0044% or 4.4E-05
 ## Integrator
@@ -5599,18 +5799,18 @@ defName: `WVC_Archiver_Integrator` | geneClass: `Verse.Gene`
 
 Carriers of this gene can "devour" other pawns, placing them in the archiver.
 
- - Requires: Archiver
- - Takes effect after age: 3
+- Requires: Archiver
+- Takes effect after age: 3
 
- - Complexity: +1
- - Archite capsules: +2
+- Complexity: +1
+- Archite capsules: +2
 
-Effects:
-  - Allows to put pawns into the archiver, ignoring the form limit.
-  - Can only target a colonist with a positive opinion of caster +40 or downed.
+- Effects:
+	* Allows to put pawns into the archiver, ignoring the form limit.
+	* Can only target a colonist with a positive opinion of caster +40 or downed.
 
-Gives ability:
-  - Integrator
+- Gives ability:
+	* Integrator
 
 Selection weight (Genepack chance): 0% or 0
 ## Minds connection
@@ -5618,14 +5818,14 @@ defName: `WVC_Archiver_MindsConnection` | geneClass: `WVC_XenotypesAndGenes.Gene
 
 Carriers of this gene have a strong connection with the minds preserved by the archiver and can communicate with them.
 
- - Requires: Archiver
- - Takes effect after age: 3
+- Requires: Archiver
+- Takes effect after age: 3
 
- - Archite capsules: +1
+- Archite capsules: +1
 
-Effects:
-  - Triggers random social interactions with archiver forms.
-  - Each such interaction increases recreation and has a small chance of giving a little experience for a random skill.
+- Effects:
+	* Triggers random social interactions with archiver forms.
+	* Each such interaction increases recreation and has a small chance of giving a little experience for a random skill.
 
 Selection weight (Genepack chance): 0% or 0
 ## Monolith trigger
@@ -5633,12 +5833,12 @@ defName: `WVC_MorphCondition_Monolith` | geneClass: `WVC_XenotypesAndGenes.Gene_
 
 Carriers of this gene can only morph when the monolith is embraced.
 
- - Takes effect after age: 3
+- Takes effect after age: 3
 
- - Archite capsules: +1
+- Archite capsules: +1
 
-Effects:
-  - Allows morph when monolith is embraced.
+- Effects:
+	* Allows morph when monolith is embraced.
 
 Selection weight (Genepack chance): 0% or 0
 ## Morpher
@@ -5646,14 +5846,14 @@ defName: `WVC_Morpher` | geneClass: `WVC_XenotypesAndGenes.Gene_Morpher`
 
 Carriers of this gene have archites, which, under certain conditions, can completely rewrite the owner's genetic code.
 
- - Takes effect after age: 3
+- Takes effect after age: 3
 
- - Complexity: +4
- - Archite capsules: +1
+- Complexity: +4
+- Archite capsules: +1
 
-Effects:
-  - Morph is triggered only by sub-genes.
-  - Sets are stored in the gene's memory and are called forms.
+- Effects:
+	* Morph is triggered only by sub-genes.
+	* Sets are stored in the gene's memory and are called forms.
 
 Selection weight (Genepack chance): 0.0044% or 4.4E-05
 ## Mutation morph
@@ -5661,12 +5861,12 @@ defName: `WVC_MorphEffects_Mutations` | geneClass: `WVC_XenotypesAndGenes.Gene_M
 
 Carriers of this gene are subject to flesh mutations during morph.
 
- - Takes effect after age: 3
+- Takes effect after age: 3
 
- - Archite capsules: +1
+- Archite capsules: +1
 
-Effects:
-  - After morph causes a random mutation.
+- Effects:
+	* After morph causes a random mutation.
 
 Selection weight (Genepack chance): 0.0044% or 4.4E-05
 ## Nocturnal trigger
@@ -5674,13 +5874,13 @@ defName: `WVC_MorphCondition_Nocturnal` | geneClass: `WVC_XenotypesAndGenes.Gene
 
 Carriers of this gene are subject to morphing in nocturnal time.
 
- - Takes effect after age: 3
+- Takes effect after age: 3
 
- - Metabolic efficiency: +2
- - Archite capsules: +1
+- Metabolic efficiency: +2
+- Archite capsules: +1
 
-Effects:
-  - Allows morph in nocturnal time.
+- Effects:
+	* Allows morph in nocturnal time.
 
 Selection weight (Genepack chance): 0.0044% or 4.4E-05
 ## One time morph
@@ -5688,13 +5888,13 @@ defName: `WVC_MorphEffects_OneTimeUse` | geneClass: `WVC_XenotypesAndGenes.Gene_
 
 Carriers of this gene can morph only once.
 
- - Requires: Morpher
- - Takes effect after age: 3
+- Requires: Morpher
+- Takes effect after age: 3
 
- - Archite capsules: +1
+- Archite capsules: +1
 
-Effects:
-  - Morph removes the morpher and its subgenes after using the trigger gene.
+- Effects:
+	* Morph removes the morpher and its subgenes after using the trigger gene.
 
 Selection weight (Genepack chance): 0.0044% or 4.4E-05
 ## Psyfocus trigger
@@ -5702,13 +5902,13 @@ defName: `WVC_MorphCondition_Psyfocus` | geneClass: `WVC_XenotypesAndGenes.Gene_
 
 Carriers of this gene can morph only with a sufficient level of psyfocus.
 
- - Takes effect after age: 3
+- Takes effect after age: 3
 
- - Archite capsules: +1
+- Archite capsules: +1
 
-Effects:
-  - Allows morph if the pawn's psyfocus over 80%
-  - Morphing consumes all psyfocus.
+- Effects:
+	* Allows morph if the pawn's psyfocus over 80%
+	* Morphing consumes all psyfocus.
 
 Selection weight (Genepack chance): 0.0044% or 4.4E-05
 ## Seasonal trigger
@@ -5716,13 +5916,13 @@ defName: `WVC_MorphCondition_Seasonal` | geneClass: `WVC_XenotypesAndGenes.Gene_
 
 Carriers of this gene are subject to morphing with the changing seasons.
 
- - Takes effect after age: 3
+- Takes effect after age: 3
 
- - Metabolic efficiency: +6
- - Archite capsules: +1
+- Metabolic efficiency: +6
+- Archite capsules: +1
 
-Effects:
-  - Allows morph after season change.
+- Effects:
+	* Allows morph after season change.
 
 Selection weight (Genepack chance): 0.0044% or 4.4E-05
 ## Skills archive
@@ -5730,16 +5930,16 @@ defName: `WVC_Archiver_Skills` | geneClass: `WVC_XenotypesAndGenes.Gene_Archiver
 
 Carriers of this gene can synchronize their skills with archived pawns.
 
- - Requires: Archiver
- - Takes effect after age: 3
+- Requires: Archiver
+- Takes effect after age: 3
 
- - Complexity: +5
- - Archite capsules: +3
+- Complexity: +5
+- Archite capsules: +3
 
-Effects:
-  - Every day it synchronizes the archived pawns skills levels.
-  - If the skill level increases, the experience is reset.
-  - Synchronizes to the higher value.
+- Effects:
+	* Every day it synchronizes the archived pawns skills levels.
+	* If the skill level increases, the experience is reset.
+	* Synchronizes to the higher value.
 
 Selection weight (Genepack chance): 0% or 0
 ## Switched implanter
@@ -5747,19 +5947,19 @@ defName: `WVC_Switcher_Implanter` | geneClass: `WVC_XenotypesAndGenes.Gene_PostI
 
 Carriers of this gene can resurrect and/or implant a xeno/germline into a person or corpse through a somewhat gross-looking injector organ.T he target gains the chosen xenotype, and the caster's genes begin to regrow.
 
- - Requires: Switcher
- - Takes effect after age: 3
+- Requires: Switcher
+- Takes effect after age: 3
 
- - Complexity: +2
- - Archite capsules: +1
+- Complexity: +2
+- Archite capsules: +1
 
-Effects:
-  - The target can only be a human or human corpse.
-  - Can't be absorbed forcly.
-  - Support post-implanter sub-genes.
+- Effects:
+	* The target can only be a human or human corpse.
+	* Can't be absorbed forcly.
+	* Support post-implanter sub-genes.
 
-Gives ability:
-  - Switched implanter
+- Gives ability:
+	* Switched implanter
 
 Selection weight (Genepack chance): 0% or 0
 ## Switcher
@@ -5769,16 +5969,16 @@ Carriers of this gene are able to rewrite their genetic code to the closest simi
 
 Tip: Use the genes settings gizmo to control the gene.
 
- - Takes effect after age: 3
+- Takes effect after age: 3
 
- - Metabolic efficiency: -2
- - Archite capsules: +2
+- Metabolic efficiency: -2
+- Archite capsules: +2
 
-Effects:
-  - Allows to switch between xenotypes that have this gene.
-  - Cooldown: ~15 days
-  - Can only switch within its own heredity type (endogene/xenogene).
-  - Does not store information about previous genes in any form.
+- Effects:
+	* Allows to switch between xenotypes that have this gene.
+	* Cooldown: ~15 days
+	* Can only switch within its own heredity type (endogene/xenogene).
+	* Does not store information about previous genes in any form.
 
 Selection weight (Genepack chance): 0% or 0
 ## Targeted morph (by match)
@@ -5786,13 +5986,13 @@ defName: `WVC_MorphTargeter_ByMatch` | geneClass: `WVC_XenotypesAndGenes.Gene_Mo
 
 Carriers of this gene can only morph into matched xenotypes.
 
- - Requires: Morpher
- - Takes effect after age: 3
+- Requires: Morpher
+- Takes effect after age: 3
 
- - Archite capsules: +1
+- Archite capsules: +1
 
-Effects:
-  - Limits the morph to 60% matched xenotypes.
+- Effects:
+	* Limits the morph to 60% matched xenotypes.
 
 Selection weight (Genepack chance): 0.0044% or 4.4E-05
 ## Targeted morph (hivemind)
@@ -5800,13 +6000,13 @@ defName: `WVC_MorphTargeter_Hivemind` | geneClass: `WVC_XenotypesAndGenes.Gene_M
 
 Carriers of this gene can only morph into xenotypes that are present in the hivemind.
 
- - Requires: Morpher
- - Takes effect after age: 3
+- Requires: Morpher
+- Takes effect after age: 3
 
- - Archite capsules: +1
+- Archite capsules: +1
 
-Effects:
-  - Limits the morph to current hivemind xenotypes.
+- Effects:
+	* Limits the morph to current hivemind xenotypes.
 
 Selection weight (Genepack chance): 0.0044% or 4.4E-05
 ## Targeted morph (undead)
@@ -5814,13 +6014,13 @@ defName: `WVC_MorphTargeter_Undead` | geneClass: `WVC_XenotypesAndGenes.Gene_Mor
 
 Carriers of this gene can only morph into undead sub-xenotypes.
 
- - Requires: Morpher
- - Takes effect after age: 3
+- Requires: Morpher
+- Takes effect after age: 3
 
- - Archite capsules: +1
+- Archite capsules: +1
 
-Effects:
-  - Limits the morph to 3 possible xenotypes: Resurgent, Feathered and Ashen.
+- Effects:
+	* Limits the morph to 3 possible xenotypes: Resurgent, Feathered and Ashen.
 
 Selection weight (Genepack chance): 0.0044% or 4.4E-05
 ## Undead trigger
@@ -5828,13 +6028,13 @@ defName: `WVC_MorphCondition_Undead` | geneClass: `WVC_XenotypesAndGenes.Gene_Un
 
 Carriers of this gene can only morph after resurrection.
 
- - Takes effect after age: 3
+- Takes effect after age: 3
 
- - Archite capsules: +1
+- Archite capsules: +1
 
-Effects:
-  - Allows morph after resurrection during resurrection sickness.
-  - After morphing, extends resurrection sickness by 10 days.
+- Effects:
+	* Allows morph after resurrection during resurrection sickness.
+	* After morphing, extends resurrection sickness by 10 days.
 
 Selection weight (Genepack chance): 0.0044% or 4.4E-05
 
@@ -5844,11 +6044,11 @@ defName: `WVC_AgeDebuff_MoveSpeed` | geneClass: `Verse.Gene`
 
 Carriers of this gene move more very slowly than normal.
 
- - Complexity: +1
- - Metabolic efficiency: +5
+- Complexity: +1
+- Metabolic efficiency: +5
 
-Effects:
-  - Move speed -0.80
+- Effects:
+	* Move speed -0.80
 
 Selection weight (Genepack chance): 0.25% or 0.0025
 
@@ -5858,14 +6058,14 @@ defName: `WVC_Delicate` | geneClass: `Verse.Gene`
 
 Carriers of this gene take greater injuries than others from the same damage. They have thin, brittle bones and less binding molecules in joints and flesh.
 
- - Complexity: +1
- - Metabolic efficiency: +3
+- Complexity: +1
+- Metabolic efficiency: +3
 
-Suppressed traits:
-  - Tough
+- Suppressed traits:
+	* Tough
 
-Effects:
-  - Incoming damage multiplier x120%
+- Effects:
+	* Incoming damage multiplier x120%
 
 Selection weight (Genepack chance): 0.25% or 0.0025
 ## Extra pain
@@ -5873,11 +6073,11 @@ defName: `WVC_Pain_Extra` | geneClass: `Verse.Gene`
 
 Carriers of this gene feel more pain than others given the same injuries. Neuron activity in the brain's nociception center is amplified, so pain feels extra-intense and fiery. This can be protective, but overall it's considered a negative and makes it hard to push through difficult situations.
 
- - Complexity: +1
- - Metabolic efficiency: +2
+- Complexity: +1
+- Metabolic efficiency: +2
 
-Effects:
-  - Pain shock threshold x50%
+- Effects:
+	* Pain shock threshold x50%
 
 Selection weight (Genepack chance): 0.22% or 0.0022
 ## Fragile
@@ -5885,15 +6085,15 @@ defName: `WVC_Fragile` | geneClass: `Verse.Gene`
 
 Carriers of this gene take greater injuries than others from the same damage. They have thin, brittle bones and less binding molecules in joints and flesh.
 
- - Complexity: +1
- - Metabolic efficiency: +4
+- Complexity: +1
+- Metabolic efficiency: +4
 
-Suppressed traits:
-  - Delicate
-  - Tough
+- Suppressed traits:
+	* Delicate
+	* Tough
 
-Effects:
-  - Incoming damage multiplier x150%
+- Effects:
+	* Incoming damage multiplier x150%
 
 Selection weight (Genepack chance): 0.25% or 0.0025
 ## Invulnerable
@@ -5901,17 +6101,17 @@ defName: `WVC_GrayGooSkin` | geneClass: `Verse.Gene`
 
 Carriers of this archite gene take much less injuries than others from the same damage. They have thickened, densified bones, nearly-solid ribcages, and strengthened binding factors in joints and flesh.
 
- - Complexity: +1
- - Metabolic efficiency: -4
- - Archite capsules: +1
+- Complexity: +1
+- Metabolic efficiency: -4
+- Archite capsules: +1
 
-Suppressed traits:
-  - Delicate
-  - Wimp
-  - Tough
+- Suppressed traits:
+	* Delicate
+	* Wimp
+	* Tough
 
-Effects:
-  - Incoming damage multiplier x10%
+- Effects:
+	* Incoming damage multiplier x10%
 
 Selection weight (Genepack chance): 0.035% or 0.00035
 ## Nullified pain
@@ -5919,11 +6119,11 @@ defName: `WVC_Pain_Nullified` | geneClass: `Verse.Gene`
 
 Carriers of this gene do not feel pain at all. This can be advantageous sometimes, and dangerous other times.
 
- - Complexity: +1
- - Metabolic efficiency: -2
+- Complexity: +1
+- Metabolic efficiency: -2
 
-Effects:
-  - Pain x0%
+- Effects:
+	* Pain x0%
 
 Selection weight (Genepack chance): 0.22% or 0.0022
 ## Tough
@@ -5931,14 +6131,14 @@ defName: `WVC_Tough` | geneClass: `Verse.Gene`
 
 Carriers of this gene take much less injuries than others from the same damage. They have thickened, densified bones, nearly-solid ribcages, and strengthened binding factors in joints and flesh.
 
- - Complexity: +1
- - Metabolic efficiency: -3
+- Complexity: +1
+- Metabolic efficiency: -3
 
-Suppressed traits:
-  - Delicate
+- Suppressed traits:
+	* Delicate
 
-Effects:
-  - Incoming damage multiplier x50%
+- Effects:
+	* Incoming damage multiplier x50%
 
 Selection weight (Genepack chance): 0.25% or 0.0025
 ## Unbreakable
@@ -5946,15 +6146,15 @@ defName: `WVC_Unbreakable` | geneClass: `Verse.Gene`
 
 Carriers of this gene take much less injuries than others from the same damage. They have thickened, densified bones, nearly-solid ribcages, and strengthened binding factors in joints and flesh.
 
- - Complexity: +1
- - Metabolic efficiency: -4
+- Complexity: +1
+- Metabolic efficiency: -4
 
-Suppressed traits:
-  - Delicate
-  - Wimp
+- Suppressed traits:
+	* Delicate
+	* Wimp
 
-Effects:
-  - Incoming damage multiplier x30%
+- Effects:
+	* Incoming damage multiplier x30%
 
 Selection weight (Genepack chance): 0.25% or 0.0025
 ## Very fragile
@@ -5962,15 +6162,15 @@ defName: `WVC_Glass` | geneClass: `Verse.Gene`
 
 Carriers of this gene take greater injuries than others from the same damage. They have thin, brittle bones and less binding molecules in joints and flesh.
 
- - Complexity: +1
- - Metabolic efficiency: +6
+- Complexity: +1
+- Metabolic efficiency: +6
 
-Suppressed traits:
-  - Delicate
-  - Tough
+- Suppressed traits:
+	* Delicate
+	* Tough
 
-Effects:
-  - Incoming damage multiplier x200%
+- Effects:
+	* Incoming damage multiplier x200%
 
 Selection weight (Genepack chance): 0.25% or 0.0025
 
@@ -5980,20 +6180,20 @@ defName: `WVC_PsychicAbility_Archite` | geneClass: `Verse.Gene`
 
 Carriers of this gene are significantly more psychically-sensitive than most.
 
- - Complexity: +3
- - Archite capsules: +1
+- Complexity: +3
+- Archite capsules: +1
 
-Suppressed traits:
-  - Psychically dull
-  - Psychically deaf
+- Suppressed traits:
+	* Psychically dull
+	* Psychically deaf
 
-Effects:
-  - Psychic sensitivity +120%
-  - Meditation psyfocus gain +60% / day
-  - Neural heat recovery rate +0.60
+- Effects:
+	* Psychic sensitivity +120%
+	* Meditation psyfocus gain +60% / day
+	* Neural heat recovery rate +0.60
 
-Mood:
-  - Removes: Psychic soothe: +16
+- Mood:
+	* Removes: Psychic soothe: +16
 
 Selection weight (Genepack chance): 0.25% or 0.0025
 ## Enchanced bandwidth
@@ -6001,12 +6201,12 @@ defName: `WVC_MechBandwidth_Enchanced` | geneClass: `Verse.Gene`
 
 Carriers of this gene control mechanoids better.
 
- - Complexity: +2
- - Metabolic efficiency: -2
+- Complexity: +2
+- Metabolic efficiency: -2
 
-Effects:
-  - Mech bandwidth +4.0
-  - Mech control groups +1
+- Effects:
+	* Mech bandwidth +4.0
+	* Mech control groups +1
 
 Selection weight (Genepack chance): 0.3% or 0.003
 ## Enchanced golem-sensitive
@@ -6014,11 +6214,11 @@ defName: `WVC_GolemSensetivity_Enchanced` | geneClass: `Verse.Gene`
 
 Carriers of this gene control golems better.
 
- - Complexity: +1
- - Metabolic efficiency: -1
+- Complexity: +1
+- Metabolic efficiency: -1
 
-Effects:
-  - Golembond +8.0
+- Effects:
+	* Golembond +8.0
 
 Selection weight (Genepack chance): 0.3% or 0.003
 ## Enchanced mecha-sensitive
@@ -6026,11 +6226,11 @@ defName: `WVC_MechSensetivity_Enchanced` | geneClass: `Verse.Gene`
 
 Carriers of this gene control mechanoids better.
 
- - Complexity: +1
- - Metabolic efficiency: -2
+- Complexity: +1
+- Metabolic efficiency: -2
 
-Effects:
-  - Mech work speed offset +25%
+- Effects:
+	* Mech work speed offset +25%
 
 Selection weight (Genepack chance): 0.3% or 0.003
 ## Extreme bandwidth
@@ -6038,12 +6238,12 @@ defName: `WVC_MechBandwidth_Extreme` | geneClass: `Verse.Gene`
 
 Carriers of this gene control mechanoids much better.
 
- - Complexity: +3
- - Metabolic efficiency: -3
+- Complexity: +3
+- Metabolic efficiency: -3
 
-Effects:
-  - Mech bandwidth +8.0
-  - Mech control groups +2
+- Effects:
+	* Mech bandwidth +8.0
+	* Mech control groups +2
 
 Selection weight (Genepack chance): 0.3% or 0.003
 ## Extreme golem-sensitive
@@ -6051,11 +6251,11 @@ defName: `WVC_GolemSensetivity_Extreme` | geneClass: `Verse.Gene`
 
 Carriers of this gene control golems much better.
 
- - Complexity: +1
- - Metabolic efficiency: -2
+- Complexity: +1
+- Metabolic efficiency: -2
 
-Effects:
-  - Golembond +16.0
+- Effects:
+	* Golembond +16.0
 
 Selection weight (Genepack chance): 0.3% or 0.003
 ## Extreme mecha-sensitive
@@ -6063,11 +6263,11 @@ defName: `WVC_MechSensetivity_Extreme` | geneClass: `Verse.Gene`
 
 Carriers of this gene control mechanoids much better.
 
- - Complexity: +2
- - Metabolic efficiency: -3
+- Complexity: +2
+- Metabolic efficiency: -3
 
-Effects:
-  - Mech work speed offset +50%
+- Effects:
+	* Mech work speed offset +50%
 
 Selection weight (Genepack chance): 0.3% or 0.003
 ## Levitation
@@ -6077,15 +6277,15 @@ Carriers of this gene have a strong psychophysical connection with the psychic f
 
 Tip: Use the genes settings gizmo to control the gene.
 
- - Takes effect after age: 3
+- Takes effect after age: 3
 
- - Metabolic efficiency: -2
- - Archite capsules: +1
+- Metabolic efficiency: -2
+- Archite capsules: +1
 
-Effects:
-  - Mass x0%
-  - Move speed +0.40
-  - Allows to toggle terrain ignore.
+- Effects:
+	* Mass x0%
+	* Move speed +0.40
+	* Allows to toggle terrain ignore.
 
 Selection weight (Genepack chance): 0.12% or 0.0012
 ## Low mecha-sensitive
@@ -6093,11 +6293,11 @@ defName: `WVC_MechSensetivity_Low` | geneClass: `Verse.Gene`
 
 Carriers of this gene control mechanoids are much worse.
 
- - Complexity: +1
- - Metabolic efficiency: +2
+- Complexity: +1
+- Metabolic efficiency: +2
 
-Effects:
-  - Mech work speed offset -25%
+- Effects:
+	* Mech work speed offset -25%
 
 Selection weight (Genepack chance): 0.3% or 0.003
 ## Psychic dark sensitivity
@@ -6105,11 +6305,11 @@ defName: `WVC_NoUVSensitivity_Psychic` | geneClass: `Verse.Gene`
 
 Carriers of this gene have increased psi sensitivity when they are out of sunlight.
 
- - Complexity: +2
- - Metabolic efficiency: -1
+- Complexity: +2
+- Metabolic efficiency: -1
 
-Effects:
-  - Psychic sensitivity +50% (no sunlight)
+- Effects:
+	* Psychic sensitivity +50% (no sunlight)
 
 Selection weight (Genepack chance): 0.3% or 0.003
 ## Psychic UV sensitivity
@@ -6117,11 +6317,11 @@ defName: `WVC_UVSensitivity_Psychic` | geneClass: `Verse.Gene`
 
 Carriers of this gene have increased psi sensitivity when they are in sunlight.
 
- - Complexity: +2
- - Metabolic efficiency: -1
+- Complexity: +2
+- Metabolic efficiency: -1
 
-Effects:
-  - Psychic sensitivity +50% (in sunlight)
+- Effects:
+	* Psychic sensitivity +50% (in sunlight)
 
 Selection weight (Genepack chance): 0.3% or 0.003
 ## Psychically almost deaf
@@ -6129,11 +6329,11 @@ defName: `WVC_PsychicAbility_AlmostDeaf` | geneClass: `Verse.Gene`
 
 Carriers of this gene are almost deaf to all psychic energy and influence outside their own minds.
 
- - Complexity: +1
- - Metabolic efficiency: +2
+- Complexity: +1
+- Metabolic efficiency: +2
 
-Effects:
-  - Psychic sensitivity x10%
+- Effects:
+	* Psychic sensitivity x10%
 
 Selection weight (Genepack chance): 0.25% or 0.0025
 ## Psychically deaf
@@ -6141,11 +6341,11 @@ defName: `WVC_PsychicAbility_Deaf` | geneClass: `Verse.Gene`
 
 Carriers of this gene are deaf to all psychic energy and influence outside their own minds. They cannot be affected by psychic influence, nor can they ever wield psychic power.
 
- - Complexity: +1
- - Metabolic efficiency: +2
+- Complexity: +1
+- Metabolic efficiency: +2
 
-Effects:
-  - Psychic sensitivity x0%
+- Effects:
+	* Psychic sensitivity x0%
 
 Selection weight (Genepack chance): 0.25% or 0.0025
 ## Psychically dull
@@ -6153,11 +6353,11 @@ defName: `WVC_PsychicAbility_Dull` | geneClass: `Verse.Gene`
 
 Carriers of this gene are less psychically-sensitive than others.
 
- - Complexity: +1
- - Metabolic efficiency: +1
+- Complexity: +1
+- Metabolic efficiency: +1
 
-Effects:
-  - Psychic sensitivity x50%
+- Effects:
+	* Psychic sensitivity x50%
 
 Selection weight (Genepack chance): 0.25% or 0.0025
 ## Psychically human
@@ -6171,13 +6371,13 @@ defName: `WVC_NaturalTelepathy` | geneClass: `WVC_XenotypesAndGenes.Gene_Telepat
 
 Carriers of this gene can communicate with others over a distance through psychic telepathy.
 
- - Takes effect after age: 3
+- Takes effect after age: 3
 
- - Complexity: +3
- - Metabolic efficiency: -2
+- Complexity: +3
+- Metabolic efficiency: -2
 
-Effects:
-  - Carrier can enter into social interaction with any psi-sensitive pawn on the map, at any distance.
+- Effects:
+	* Carrier can enter into social interaction with any psi-sensitive pawn on the map, at any distance.
 
 Selection weight (Genepack chance): 0.12% or 0.0012
 ## Telepath
@@ -6185,13 +6385,13 @@ defName: `WVC_ArchiteTelepathy` | geneClass: `WVC_XenotypesAndGenes.Gene_Telepat
 
 Carriers of this gene can communicate with others over a distance through psychic telepathy.
 
- - Takes effect after age: 3
+- Takes effect after age: 3
 
- - Complexity: +1
- - Archite capsules: +1
+- Complexity: +1
+- Archite capsules: +1
 
-Effects:
-  - Carrier can enter into social interaction with any psi-sensitive pawn on the map, at any distance.
+- Effects:
+	* Carrier can enter into social interaction with any psi-sensitive pawn on the map, at any distance.
 
 Selection weight (Genepack chance): 0.12% or 0.0012
 ## UV psychically deaf
@@ -6199,11 +6399,11 @@ defName: `WVC_DebuffUV_ExtremePsychicSensitivity` | geneClass: `Verse.Gene`
 
 Carriers of this gene lose psi-sensitivity when exposed to the sun.
 
- - Complexity: +2
- - Metabolic efficiency: +3
+- Complexity: +2
+- Metabolic efficiency: +3
 
-Effects:
-  - Psychic sensitivity x0% (in sunlight)
+- Effects:
+	* Psychic sensitivity x0% (in sunlight)
 
 Selection weight (Genepack chance): 0.3% or 0.003
 ## UV psychically dull
@@ -6211,11 +6411,11 @@ defName: `WVC_DebuffUV_StrongPsychicSensitivity` | geneClass: `Verse.Gene`
 
 Carriers of this gene partially lose psi-sensitivity when exposed to the sun.
 
- - Complexity: +1
- - Metabolic efficiency: +2
+- Complexity: +1
+- Metabolic efficiency: +2
 
-Effects:
-  - Psychic sensitivity x50% (in sunlight)
+- Effects:
+	* Psychic sensitivity x50% (in sunlight)
 
 Selection weight (Genepack chance): 0.3% or 0.003
 ## UV psy-dependency deaf
@@ -6223,11 +6423,11 @@ defName: `WVC_DebuffNoUV_ExtremePsychicSensitivity` | geneClass: `Verse.Gene`
 
 Carriers of this gene lose psi-sensitivity when not under the sun.
 
- - Complexity: +2
- - Metabolic efficiency: +3
+- Complexity: +2
+- Metabolic efficiency: +3
 
-Effects:
-  - Psychic sensitivity x0% (no sunlight)
+- Effects:
+	* Psychic sensitivity x0% (no sunlight)
 
 Selection weight (Genepack chance): 0.3% or 0.003
 ## UV psy-dependency dull
@@ -6235,11 +6435,11 @@ defName: `WVC_DebuffNoUV_StrongPsychicSensitivity` | geneClass: `Verse.Gene`
 
 Carriers of this gene partially lose psi-sensitivity when not under the sun.
 
- - Complexity: +1
- - Metabolic efficiency: +2
+- Complexity: +1
+- Metabolic efficiency: +2
 
-Effects:
-  - Psychic sensitivity x50% (no sunlight)
+- Effects:
+	* Psychic sensitivity x50% (no sunlight)
 
 Selection weight (Genepack chance): 0.3% or 0.003
 
@@ -6249,25 +6449,25 @@ defName: `WVC_RandomGeneticSpeciality` | geneClass: `WVC_XenotypesAndGenes.Gene_
 
 Carriers of this gene have a certain predisposition that can change from generation to generation.
 
- - Archite capsules: +1
+- Archite capsules: +1
 
-Effects:
-  - Mech control groups +1
-  - Mech bandwidth x2
-  - -or-
-  - Immunity gain speed +50%
-  - Injury healing factor +50%
-  - Mental break threshold x80%
-  - -or-
-  - Armor rating - Blunt +35%
-  - Armor rating - Sharp +35%
-  - Armor rating - Heat +55%
-  - -or-
-  - Incoming damage factor x50%
-  - Melee dodge chance x150%
-  - -or-
-  - Hemogen gain factor +100%
-  - Psychic sensitivity +100%
+- Effects:
+	* Mech control groups +1
+	* Mech bandwidth x2
+	* -or-
+	* Immunity gain speed +50%
+	* Injury healing factor +50%
+	* Mental break threshold x80%
+	* -or-
+	* Armor rating - Blunt +35%
+	* Armor rating - Sharp +35%
+	* Armor rating - Heat +55%
+	* -or-
+	* Incoming damage factor x50%
+	* Melee dodge chance x150%
+	* -or-
+	* Hemogen gain factor +100%
+	* Psychic sensitivity +100%
 
 Selection weight (Genepack chance): 0.022% or 0.00022
 ## Unstable hands
@@ -6275,14 +6475,14 @@ defName: `WVC_RandomHands` | geneClass: `WVC_XenotypesAndGenes.Gene_SeverityHedi
 
 Carriers of this gene have an unstable hands mutation, which can either improve or worsen over generations.
 
- - Complexity: +1
+- Complexity: +1
 
-Effects:
-  - Work speed global x75%
-  - Work speed global x84%
-  - Work speed global x100%
-  - Work speed global x112%
-  - Work speed global x125%
+- Effects:
+	* Work speed global x75%
+	* Work speed global x84%
+	* Work speed global x100%
+	* Work speed global x112%
+	* Work speed global x125%
 
 Selection weight (Genepack chance): 0.12% or 0.0012
 ## Unstable immunity
@@ -6290,14 +6490,14 @@ defName: `WVC_RandomImmunity` | geneClass: `WVC_XenotypesAndGenes.Gene_SeverityH
 
 Carriers of this gene have an unstable immunity, which can either improve or worsen over generations.
 
- - Complexity: +1
+- Complexity: +1
 
-Effects:
-  - Immunity gain speed x50%
-  - Immunity gain speed x75%
-  - Immunity gain speed x100%
-  - Immunity gain speed x150%
-  - Immunity gain speed x200%
+- Effects:
+	* Immunity gain speed x50%
+	* Immunity gain speed x75%
+	* Immunity gain speed x100%
+	* Immunity gain speed x150%
+	* Immunity gain speed x200%
 
 Selection weight (Genepack chance): 0.12% or 0.0012
 ## Unstable learning
@@ -6305,14 +6505,14 @@ defName: `WVC_RandomLearning` | geneClass: `WVC_XenotypesAndGenes.Gene_SeverityH
 
 Carriers of this gene have an unstable neural mutation, which can either improve or worsen over generations.
 
- - Complexity: +1
+- Complexity: +1
 
-Effects:
-  - Global learning factor x50%
-  - Global learning factor x75%
-  - Global learning factor x100%
-  - Global learning factor x125%
-  - Global learning factor x150%
+- Effects:
+	* Global learning factor x50%
+	* Global learning factor x75%
+	* Global learning factor x100%
+	* Global learning factor x125%
+	* Global learning factor x150%
 
 Selection weight (Genepack chance): 0.12% or 0.0012
 ## Unstable metabolism
@@ -6320,14 +6520,14 @@ defName: `WVC_RandomMetabolism` | geneClass: `WVC_XenotypesAndGenes.Gene_Severit
 
 Carriers of this gene have an unstable metabolism, which can either improve or worsen over generations.
 
- - Complexity: +1
+- Complexity: +1
 
-Effects:
-  - Hunger rate factor x50%
-  - Hunger rate factor x75%
-  - Hunger rate factor x100%
-  - Hunger rate factor x150%
-  - Hunger rate factor x200%
+- Effects:
+	* Hunger rate factor x50%
+	* Hunger rate factor x75%
+	* Hunger rate factor x100%
+	* Hunger rate factor x150%
+	* Hunger rate factor x200%
 
 Selection weight (Genepack chance): 0.12% or 0.0012
 ## Unstable psychic sensitivity
@@ -6335,14 +6535,14 @@ defName: `WVC_RandomPsychicAbility` | geneClass: `WVC_XenotypesAndGenes.Gene_Sev
 
 Carriers of this gene have an unstable neural mutation, which can either improve or worsen over generations.
 
- - Complexity: +1
+- Complexity: +1
 
-Effects:
-  - Psychic sensitivity x0%
-  - Psychic sensitivity x50%
-  - Psychic sensitivity x100%
-  - Psychic sensitivity x150%
-  - Psychic sensitivity x200%
+- Effects:
+	* Psychic sensitivity x0%
+	* Psychic sensitivity x50%
+	* Psychic sensitivity x100%
+	* Psychic sensitivity x150%
+	* Psychic sensitivity x200%
 
 Selection weight (Genepack chance): 0.12% or 0.0012
 ## Unstable runner
@@ -6350,14 +6550,14 @@ defName: `WVC_RandomMoveSpeed` | geneClass: `WVC_XenotypesAndGenes.Gene_Severity
 
 Carriers of this gene have an unstable muscule mutation, which can either improve or worsen over generations.
 
- - Complexity: +1
+- Complexity: +1
 
-Effects:
-  - Move speed -0.4
-  - Move speed -0.2
-  - Move speed +0
-  - Move speed +0.2
-  - Move speed +0.4
+- Effects:
+	* Move speed -0.4
+	* Move speed -0.2
+	* Move speed +0
+	* Move speed +0.2
+	* Move speed +0.4
 
 Selection weight (Genepack chance): 0.12% or 0.0012
 ## Unstable wound healing
@@ -6365,14 +6565,14 @@ defName: `WVC_RandomWoundHealing` | geneClass: `WVC_XenotypesAndGenes.Gene_Sever
 
 Carriers of this gene have an unstable wound healing, which can either improve or worsen over generations.
 
- - Complexity: +1
+- Complexity: +1
 
-Effects:
-  - Injury healing factor x20%
-  - Injury healing factor x50%
-  - Injury healing factor x100%
-  - Injury healing factor x150%
-  - Injury healing factor x200%
+- Effects:
+	* Injury healing factor x20%
+	* Injury healing factor x50%
+	* Injury healing factor x100%
+	* Injury healing factor x150%
+	* Injury healing factor x200%
 
 Selection weight (Genepack chance): 0.12% or 0.0012
 
@@ -6382,15 +6582,15 @@ defName: `WVC_Hands_Angel` | geneClass: `Verse.Gene`
 
 Carriers of this gene have archites that grow special glands on their palms that contain the archite virus. This virus is capable of changing the target's genes to the caster's genes.
 
- - Complexity: +1
- - Metabolic efficiency: -1
- - Archite capsules: +1
+- Complexity: +1
+- Metabolic efficiency: -1
+- Archite capsules: +1
 
-Effects:
-  - Changes the target's genes to the caster's genes some time after the ability is used.
+- Effects:
+	* Changes the target's genes to the caster's genes some time after the ability is used.
 
-Gives ability:
-  - Delayed implant
+- Gives ability:
+	* Delayed implant
 
 Selection weight (Genepack chance): 0.08% or 0.0008
 ## Germline implanter
@@ -6398,18 +6598,18 @@ defName: `WVC_ReimplanterNatural_Endogenes` | geneClass: `WVC_XenotypesAndGenes.
 
 Carriers of this gene can implant a copy of their germline into another person through a somewhat gross-looking injector organ. Their own genetic material will then regrow very slowly. If they implant while their genes are regrowing, they will die. Xenogerm genes will be unaffected.
 
- - Takes effect after age: 3
+- Takes effect after age: 3
 
- - Complexity: +3
- - Metabolic efficiency: -2
+- Complexity: +3
+- Metabolic efficiency: -2
 
-Effects:
-  - Сhanges the endogenes of the target pawn to the endogenes of the caster.
-  - Does not affect xenogenes.
-  - Support post-implanter sub-genes.
+- Effects:
+	* Сhanges the endogenes of the target pawn to the endogenes of the caster.
+	* Does not affect xenogenes.
+	* Support post-implanter sub-genes.
 
-Gives ability:
-  - Implant germline
+- Gives ability:
+	* Implant germline
 
 Selection weight (Genepack chance): 0.12% or 0.0012
 ## Germline implanter
@@ -6417,18 +6617,18 @@ defName: `WVC_ReimplanterArchite_Endogenes` | geneClass: `WVC_XenotypesAndGenes.
 
 Carriers of this gene can implant a copy of their germline into another person through a somewhat gross-looking injector organ. Their own genetic material will then regrow very slowly. If they implant while their genes are regrowing, they will die. Xenogerm genes will be unaffected.
 
- - Takes effect after age: 3
+- Takes effect after age: 3
 
- - Complexity: +3
- - Archite capsules: +1
+- Complexity: +3
+- Archite capsules: +1
 
-Effects:
-  - Сhanges the endogenes of the target pawn to the endogenes of the caster.
-  - Does not affect xenogenes.
-  - Support post-implanter sub-genes.
+- Effects:
+	* Сhanges the endogenes of the target pawn to the endogenes of the caster.
+	* Does not affect xenogenes.
+	* Support post-implanter sub-genes.
 
-Gives ability:
-  - Implant germline
+- Gives ability:
+	* Implant germline
 
 Selection weight (Genepack chance): 0.12% or 0.0012
 ## Hive maker
@@ -6436,18 +6636,18 @@ defName: `WVC_Reimplanter_HiveMaker` | geneClass: `WVC_XenotypesAndGenes.Gene_Hi
 
 Carriers of this gene can resurrect and implant a germline into a dead person through a somewhat gross-looking injector organ. The victim receives the desired set of genes, inherits some of the caster's genes, and loses skills and backstory.
 
- - Takes effect after age: 3
+- Takes effect after age: 3
 
- - Complexity: +2
- - Archite capsules: +1
+- Complexity: +2
+- Archite capsules: +1
 
-Effects:
-  - Target gets the selected geneset, caster skills, random caster genes and loses backstory.
-  - Pawns with this gene are considered part of the Hivemind.
-  - Does not trigger hivemind synchronization.
+- Effects:
+	* Target gets the selected geneset, caster skills, random caster genes and loses backstory.
+	* Pawns with this gene are considered part of the Hivemind.
+	* Does not trigger hivemind synchronization.
 
-Gives ability:
-  - Hive maker
+- Gives ability:
+	* Hive maker
 
 Selection weight (Genepack chance): 0% or 0
 ## Hybrid implanter
@@ -6455,20 +6655,20 @@ defName: `WVC_HybridImplanter` | geneClass: `WVC_XenotypesAndGenes.Gene_HybridIm
 
 Carriers of this gene can copy part of the genetic information of another person through a somewhat gross-looking injector organ, and combine it with part of their own genetic information, thus creating a hybrid.
 
- - Takes effect after age: 3
+- Takes effect after age: 3
 
- - Complexity: +1
- - Archite capsules: +2
+- Complexity: +1
+- Archite capsules: +2
 
-Effects:
-  - Genes are chosen randomly, but for each geneset they are predetermined in advance.
-  - If the total metabolism does not fit into the limit between -5 and +5, then the hybridization will fail. Some genes allow to bypass this limitation.
-  - Regardless of the result, the ability will go on a 5 days cooldown.
-  - Copies half of the target's genes and implants them as xenogenes.
-  - If the gene is not a xenogene, half of the existing xenogenes will be lost.
+- Effects:
+	* Genes are chosen randomly, but for each geneset they are predetermined in advance.
+	* If the total metabolism does not fit into the limit between -5 and +5, then the hybridization will fail. Some genes allow to bypass this limitation.
+	* Regardless of the result, the ability will go on a 5 days cooldown.
+	* Copies half of the target's genes and implants them as xenogenes.
+	* If the gene is not a xenogene, half of the existing xenogenes will be lost.
 
-Gives ability:
-  - Hybrid implanter
+- Gives ability:
+	* Hybrid implanter
 
 Selection weight (Genepack chance): 0.125% or 0.00125
 ## Merge implanter
@@ -6476,81 +6676,61 @@ defName: `WVC_MergeImplanter` | geneClass: `WVC_XenotypesAndGenes.Gene_MergeImpl
 
 Carriers of this gene are able to merge their geneset with the geneset of the target, thus creating an endogenous hybrid.
 
- - Takes effect after age: 3
+- Takes effect after age: 3
 
- - Complexity: +1
- - Archite capsules: +2
+- Complexity: +1
+- Archite capsules: +2
 
-Effects:
-  - Genes are chosen randomly, but for each geneset they are predetermined in advance.
-  - If the total metabolism does not fit into the limit between -5 and +5, then the hybridization will fail. Some genes allow to bypass this limitation.
-  - Regardless of the result, the ability will go on a 5 days cooldown.
-  - Merge the target's genes and the caster's genes, and implant the resulting geneset into the target and caster.
+- Effects:
+	* Genes are chosen randomly, but for each geneset they are predetermined in advance.
+	* If the total metabolism does not fit into the limit between -5 and +5, then the hybridization will fail. Some genes allow to bypass this limitation.
+	* Regardless of the result, the ability will go on a 5 days cooldown.
+	* Merge the target's genes and the caster's genes, and implant the resulting geneset into the target and caster.
 
-Gives ability:
-  - Merge implanter
+- Gives ability:
+	* Merge implanter
 
 Selection weight (Genepack chance): 0.125% or 0.00125
-## Post endo-implanter
-defName: `WVC_ReimplanterNatural_RiseEndogenes` | geneClass: `WVC_XenotypesAndGenes.Gene_PostImplanter`
-
-Carriers of this gene can reimplant their genes into a corpse through a somewhat gross-looking injector organ. As a result, the dead man comes to life and receives a caster xenotype and a copy of the genes.
-
- - Takes effect after age: 3
-
- - Complexity: +3
- - Metabolic efficiency: -2
-
-Effects:
-  - The target can only be a human corpse.
-  - Can't be absorbed forcly.
-  - Сhanges the endogenes of the target pawn to the endogenes of the caster.
-  - Does not affect xenogenes.
-  - Support post-implanter sub-genes.
-
-Gives ability:
-  - Implant germline (corpse)
-
-Selection weight (Genepack chance): 0.12% or 0.0012
 ## Post endo-implanter
 defName: `WVC_ReimplanterArchite_RiseEndogenes` | geneClass: `WVC_XenotypesAndGenes.Gene_PostImplanter`
 
 Carriers of this gene can reimplant their genes into a corpse through a somewhat gross-looking injector organ. As a result, the dead man comes to life and receives a caster xenotype and a copy of the genes.
 
- - Takes effect after age: 3
+- Takes effect after age: 3
 
- - Complexity: +3
- - Archite capsules: +1
+- Complexity: +3
+- Archite capsules: +1
 
-Effects:
-  - The target can only be a human corpse.
-  - Can't be absorbed forcly.
-  - Сhanges the endogenes of the target pawn to the endogenes of the caster.
-  - Does not affect xenogenes.
-  - Support post-implanter sub-genes.
+- Effects:
+	* The target can only be a human corpse.
+	* Can't be absorbed forcly.
+	* Сhanges the endogenes of the target pawn to the endogenes of the caster.
+	* Does not affect xenogenes.
+	* Support post-implanter sub-genes.
 
-Gives ability:
-  - Implant germline (corpse)
+- Gives ability:
+	* Implant germline (corpse)
 
 Selection weight (Genepack chance): 0.12% or 0.0012
-## Post reimplanter
-defName: `WVC_NaturalReimplanter_RiseFromTheDead` | geneClass: `WVC_XenotypesAndGenes.Gene_PostImplanter`
+## Post endo-implanter
+defName: `WVC_ReimplanterNatural_RiseEndogenes` | geneClass: `WVC_XenotypesAndGenes.Gene_PostImplanter`
 
 Carriers of this gene can reimplant their genes into a corpse through a somewhat gross-looking injector organ. As a result, the dead man comes to life and receives a caster xenotype and a copy of the genes.
 
- - Takes effect after age: 3
+- Takes effect after age: 3
 
- - Complexity: +3
- - Metabolic efficiency: -2
+- Complexity: +3
+- Metabolic efficiency: -2
 
-Effects:
-  - The target can only be a human corpse.
-  - Can't be absorbed forcly.
-  - Completely changes the genes of the target pawn to the genes of the caster.
-  - Support post-implanter sub-genes.
+- Effects:
+	* The target can only be a human corpse.
+	* Can't be absorbed forcly.
+	* Сhanges the endogenes of the target pawn to the endogenes of the caster.
+	* Does not affect xenogenes.
+	* Support post-implanter sub-genes.
 
-Gives ability:
-  - Implant genes (corpse)
+- Gives ability:
+	* Implant germline (corpse)
 
 Selection weight (Genepack chance): 0.12% or 0.0012
 ## Post reimplanter
@@ -6558,40 +6738,39 @@ defName: `WVC_Reimplanter_RiseFromTheDead` | geneClass: `WVC_XenotypesAndGenes.G
 
 Carriers of this gene can reimplant their genes into a corpse through a somewhat gross-looking injector organ. As a result, the dead man comes to life and receives a caster xenotype and a copy of the genes.
 
- - Takes effect after age: 3
+- Takes effect after age: 3
 
- - Complexity: +3
- - Archite capsules: +1
+- Complexity: +3
+- Archite capsules: +1
 
-Effects:
-  - The target can only be a human corpse.
-  - Can't be absorbed forcly.
-  - Completely changes the genes of the target pawn to the genes of the caster.
-  - Support post-implanter sub-genes.
+- Effects:
+	* The target can only be a human corpse.
+	* Can't be absorbed forcly.
+	* Completely changes the genes of the target pawn to the genes of the caster.
+	* Support post-implanter sub-genes.
 
-Gives ability:
-  - Implant genes (corpse)
+- Gives ability:
+	* Implant genes (corpse)
 
 Selection weight (Genepack chance): 0.12% or 0.0012
-## Post xeno-implanter
-defName: `WVC_ReimplanterNatural_RiseXenogenes` | geneClass: `WVC_XenotypesAndGenes.Gene_PostImplanter`
+## Post reimplanter
+defName: `WVC_NaturalReimplanter_RiseFromTheDead` | geneClass: `WVC_XenotypesAndGenes.Gene_PostImplanter`
 
 Carriers of this gene can reimplant their genes into a corpse through a somewhat gross-looking injector organ. As a result, the dead man comes to life and receives a caster xenotype and a copy of the genes.
 
- - Takes effect after age: 3
+- Takes effect after age: 3
 
- - Complexity: +3
- - Metabolic efficiency: -2
+- Complexity: +3
+- Metabolic efficiency: -2
 
-Effects:
-  - The target can only be a human corpse.
-  - Can't be absorbed forcly.
-  - Сhanges the xenogenes of the target pawn to the xenogenes of the caster.
-  - Does not affect endogenes.
-  - Support post-implanter sub-genes.
+- Effects:
+	* The target can only be a human corpse.
+	* Can't be absorbed forcly.
+	* Completely changes the genes of the target pawn to the genes of the caster.
+	* Support post-implanter sub-genes.
 
-Gives ability:
-  - Implant xenogerm (corpse)
+- Gives ability:
+	* Implant genes (corpse)
 
 Selection weight (Genepack chance): 0.12% or 0.0012
 ## Post xeno-implanter
@@ -6599,20 +6778,41 @@ defName: `WVC_ReimplanterArchite_RiseXenogenes` | geneClass: `WVC_XenotypesAndGe
 
 Carriers of this gene can reimplant their genes into a corpse through a somewhat gross-looking injector organ. As a result, the dead man comes to life and receives a caster xenotype and a copy of the genes.
 
- - Takes effect after age: 3
+- Takes effect after age: 3
 
- - Complexity: +3
- - Archite capsules: +1
+- Complexity: +3
+- Archite capsules: +1
 
-Effects:
-  - The target can only be a human corpse.
-  - Can't be absorbed forcly.
-  - Сhanges the xenogenes of the target pawn to the xenogenes of the caster.
-  - Does not affect endogenes.
-  - Support post-implanter sub-genes.
+- Effects:
+	* The target can only be a human corpse.
+	* Can't be absorbed forcly.
+	* Сhanges the xenogenes of the target pawn to the xenogenes of the caster.
+	* Does not affect endogenes.
+	* Support post-implanter sub-genes.
 
-Gives ability:
-  - Implant xenogerm (corpse)
+- Gives ability:
+	* Implant xenogerm (corpse)
+
+Selection weight (Genepack chance): 0.12% or 0.0012
+## Post xeno-implanter
+defName: `WVC_ReimplanterNatural_RiseXenogenes` | geneClass: `WVC_XenotypesAndGenes.Gene_PostImplanter`
+
+Carriers of this gene can reimplant their genes into a corpse through a somewhat gross-looking injector organ. As a result, the dead man comes to life and receives a caster xenotype and a copy of the genes.
+
+- Takes effect after age: 3
+
+- Complexity: +3
+- Metabolic efficiency: -2
+
+- Effects:
+	* The target can only be a human corpse.
+	* Can't be absorbed forcly.
+	* Сhanges the xenogenes of the target pawn to the xenogenes of the caster.
+	* Does not affect endogenes.
+	* Support post-implanter sub-genes.
+
+- Gives ability:
+	* Implant xenogerm (corpse)
 
 Selection weight (Genepack chance): 0.12% or 0.0012
 ## Post-convert
@@ -6622,11 +6822,11 @@ Carriers of this gene can instantly convert pawns by implanter genes.
 
 Tip: Use the genes settings gizmo to control the gene.
 
- - Complexity: +1
- - Metabolic efficiency: -1
+- Complexity: +1
+- Metabolic efficiency: -1
 
-Effects:
-  - Using a post-implanter or implanter is guaranteed to convert the target.
+- Effects:
+	* Using a post-implanter or implanter is guaranteed to convert the target.
 
 Selection weight (Genepack chance): 0.22% or 0.0022
 ## Post-recruit
@@ -6636,11 +6836,11 @@ Carriers of this gene can instantly recruit pawns by implanter genes.
 
 Tip: Use the genes settings gizmo to control the gene.
 
- - Complexity: +2
- - Metabolic efficiency: -1
+- Complexity: +2
+- Metabolic efficiency: -1
 
-Effects:
-  - Using a post-implanter or implanter is guaranteed to recruit the target.
+- Effects:
+	* Using a post-implanter or implanter is guaranteed to recruit the target.
 
 Selection weight (Genepack chance): 0.22% or 0.0022
 ## Post-regrow
@@ -6650,48 +6850,48 @@ Carriers of this gene can regrow genes instantly after using the reimplanter by 
 
 Tip: Use the genes settings gizmo to control the gene.
 
- - Complexity: +1
- - Metabolic efficiency: -2
- - Archite capsules: +2
+- Complexity: +1
+- Metabolic efficiency: -2
+- Archite capsules: +2
 
-Effects:
-  - Using a post-implanter or implanter removes genes regrowing, but increases the target's genes regrowing for the same amount of time.
+- Effects:
+	* Using a post-implanter or implanter removes genes regrowing, but increases the target's genes regrowing for the same amount of time.
 
 Selection weight (Genepack chance): 0.02% or 0.0002
-## Reimplanter
-defName: `WVC_EndogermReimplanter` | geneClass: `WVC_XenotypesAndGenes.Gene_Implanter`
-
-Carriers of this gene can implant a copy of their endo/xenogerm into another person through a somewhat gross-looking injector organ. Their own genetic material will then regrow very slowly. If they implant while their genes are regrowing, they will die.
-
- - Takes effect after age: 3
-
- - Complexity: +3
- - Archite capsules: +1
-
-Effects:
-  - Completely changes the genes of the target pawn to the genes of the caster.
-  - Support post-implanter sub-genes.
-
-Gives ability:
-  - Implant genes
-
-Selection weight (Genepack chance): 0.12% or 0.0012
 ## Reimplanter
 defName: `WVC_NaturalReimplanter` | geneClass: `WVC_XenotypesAndGenes.Gene_Implanter`
 
 Carriers of this gene can implant a copy of their endo/xenogerm into another person through a somewhat gross-looking injector organ. Their own genetic material will then regrow very slowly. If they implant while their genes are regrowing, they will die.
 
- - Takes effect after age: 3
+- Takes effect after age: 3
 
- - Complexity: +3
- - Metabolic efficiency: -2
+- Complexity: +3
+- Metabolic efficiency: -2
 
-Effects:
-  - Completely changes the genes of the target pawn to the genes of the caster.
-  - Support post-implanter sub-genes.
+- Effects:
+	* Completely changes the genes of the target pawn to the genes of the caster.
+	* Support post-implanter sub-genes.
 
-Gives ability:
-  - Implant genes
+- Gives ability:
+	* Implant genes
+
+Selection weight (Genepack chance): 0.12% or 0.0012
+## Reimplanter
+defName: `WVC_EndogermReimplanter` | geneClass: `WVC_XenotypesAndGenes.Gene_Implanter`
+
+Carriers of this gene can implant a copy of their endo/xenogerm into another person through a somewhat gross-looking injector organ. Their own genetic material will then regrow very slowly. If they implant while their genes are regrowing, they will die.
+
+- Takes effect after age: 3
+
+- Complexity: +3
+- Archite capsules: +1
+
+- Effects:
+	* Completely changes the genes of the target pawn to the genes of the caster.
+	* Support post-implanter sub-genes.
+
+- Gives ability:
+	* Implant genes
 
 Selection weight (Genepack chance): 0.12% or 0.0012
 ## Storage implanter
@@ -6699,18 +6899,18 @@ defName: `WVC_StorageImplanter` | geneClass: `WVC_XenotypesAndGenes.Gene_Storage
 
 Carriers of this gene can implant a saved xenogerm into another person through a somewhat gross-looking injector organ. Their own genetic material will then regrow very slowly. If they implant while their genes are regrowing, they will die.
 
- - Takes effect after age: 3
+- Takes effect after age: 3
 
- - Complexity: +1
- - Archite capsules: +2
+- Complexity: +1
+- Archite capsules: +2
 
-Effects:
-  - Completely changes the genes of the target pawn to the genes of the saved xenotype.
-  - To create a xenogerm, any gene capable of preserving them is required.
-  - Can't be absorbed forcly.
+- Effects:
+	* Completely changes the genes of the target pawn to the genes of the saved xenotype.
+	* To create a xenogerm, any gene capable of preserving them is required.
+	* Can't be absorbed forcly.
 
-Gives ability:
-  - Storage implanter
+- Gives ability:
+	* Storage implanter
 
 Selection weight (Genepack chance): 0.125% or 0.00125
 ## Thrall maker
@@ -6718,17 +6918,17 @@ defName: `WVC_ReimplanterThrallMaker` | geneClass: `WVC_XenotypesAndGenes.Gene_T
 
 Carriers of this gene can resurrect and implant a germline into a dead person through a somewhat gross-looking injector organ. The victim receives the desired set of genes, inherits some of the caster's genes, and loses skills and backstory. Pawns resurrected in this way become mutants and can no longer become normal.
 
- - Takes effect after age: 3
+- Takes effect after age: 3
 
- - Complexity: +2
- - Archite capsules: +1
+- Complexity: +2
+- Archite capsules: +1
 
-Effects:
-  - Target gets the selected geneset, caster skills, random caster genes and loses backstory.
-  - Target becomes a mutant, loses ideology and becomes immune to most diseases.
+- Effects:
+	* Target gets the selected geneset, caster skills, random caster genes and loses backstory.
+	* Target becomes a mutant, loses ideology and becomes immune to most diseases.
 
-Gives ability:
-  - Thrall maker
+- Gives ability:
+	* Thrall maker
 
 Selection weight (Genepack chance): 0.12% or 0.0012
 ## Xenogerm implanter
@@ -6736,18 +6936,18 @@ defName: `WVC_ReimplanterNatural_Xenogenes` | geneClass: `WVC_XenotypesAndGenes.
 
 Carriers of this gene can implant a copy of their xenogerm into another person through a somewhat gross-looking injector organ. Their own genetic material will then regrow very slowly. If they implant while their genes are regrowing, they will die. Germline genes will be unaffected.
 
- - Takes effect after age: 3
+- Takes effect after age: 3
 
- - Complexity: +3
- - Metabolic efficiency: -2
+- Complexity: +3
+- Metabolic efficiency: -2
 
-Effects:
-  - Сhanges the xenogenes of the target pawn to the xenogenes of the caster.
-  - Does not affect endogenes.
-  - Support post-implanter sub-genes.
+- Effects:
+	* Сhanges the xenogenes of the target pawn to the xenogenes of the caster.
+	* Does not affect endogenes.
+	* Support post-implanter sub-genes.
 
-Gives ability:
-  - Implant xenogerm
+- Gives ability:
+	* Implant xenogerm
 
 Selection weight (Genepack chance): 0.12% or 0.0012
 ## Xenogerm implanter
@@ -6755,18 +6955,18 @@ defName: `WVC_ReimplanterArchite_Xenogenes` | geneClass: `WVC_XenotypesAndGenes.
 
 Carriers of this gene can implant a copy of their xenogerm into another person through a somewhat gross-looking injector organ. Their own genetic material will then regrow very slowly. If they implant while their genes are regrowing, they will die. Germline genes will be unaffected.
 
- - Takes effect after age: 3
+- Takes effect after age: 3
 
- - Complexity: +3
- - Archite capsules: +1
+- Complexity: +3
+- Archite capsules: +1
 
-Effects:
-  - Сhanges the xenogenes of the target pawn to the xenogenes of the caster.
-  - Does not affect endogenes.
-  - Support post-implanter sub-genes.
+- Effects:
+	* Сhanges the xenogenes of the target pawn to the xenogenes of the caster.
+	* Does not affect endogenes.
+	* Support post-implanter sub-genes.
 
-Gives ability:
-  - Implant xenogerm
+- Gives ability:
+	* Implant xenogerm
 
 Selection weight (Genepack chance): 0.12% or 0.0012
 
@@ -6776,11 +6976,11 @@ defName: `WVC_AgeDebuff_Sterile` | geneClass: `Verse.Gene`
 
 Carriers of this gene have very low fertility.
 
- - Complexity: +1
- - Metabolic efficiency: +1
+- Complexity: +1
+- Metabolic efficiency: +1
 
-Effects:
-  - Fertility x10%
+- Effects:
+	* Fertility x10%
 
 Selection weight (Genepack chance): 0.02% or 0.0002
 ## Gender morph
@@ -6790,11 +6990,11 @@ Carriers of this gene can change their gender to their preferred one.
 
 Tip: Use the genes settings gizmo to control the gene.
 
- - Archite capsules: +1
+- Archite capsules: +1
 
-Effects:
-  - Allows to select preferred gender for pawn.
-  - Once a day, changes the gender of the pawn if it does not match the chosen one.
+- Effects:
+	* Allows to select preferred gender for pawn.
+	* Once a day, changes the gender of the pawn if it does not match the chosen one.
 
 Selection weight (Genepack chance): 0.22% or 0.0022
 ## Gestator
@@ -6804,15 +7004,15 @@ Carriers of this gene have a built-in gestator that can produce new life.
 
 Tip: Use the genes settings gizmo to control the gene.
 
- - Takes effect after age: 13
+- Takes effect after age: 13
 
- - Complexity: +3
- - Metabolic efficiency: -2
- - Archite capsules: +1
+- Complexity: +3
+- Metabolic efficiency: -2
+- Archite capsules: +1
 
-Effects:
-  - Fertility x0%
-  - Spawns a baby-pawn with similar genes 5 days after the ability is activated.
+- Effects:
+	* Fertility x0%
+	* Spawns a baby-pawn with similar genes 5 days after the ability is activated.
 
 Selection weight (Genepack chance): 0.02% or 0.0002
 ## Hivemind gestator
@@ -6822,18 +7022,18 @@ Carriers of this gene can gestate a child of any xenotype as a hivemind drone.
 
 Tip: Use the genes settings gizmo to control the gene.
 
- - Takes effect after age: 13
+- Takes effect after age: 13
 
- - Complexity: +3
- - Archite capsules: +1
+- Complexity: +3
+- Archite capsules: +1
 
-Effects:
-  - Fertility x0%
-  - Can gestate a baby of any xenotype as hivemind drone.
-  - The duration of gestation depends on the complexity of the xenotype.
-  - A xenotype can be selected if total hivemind pawns genes has 100% matching.
-  - Pawns with this gene are considered part of the Hivemind.
-  - Does not trigger hivemind synchronization.
+- Effects:
+	* Fertility x0%
+	* Can gestate a baby of any xenotype as hivemind drone.
+	* The duration of gestation depends on the complexity of the xenotype.
+	* A xenotype can be selected if total hivemind pawns genes has 100% matching.
+	* Pawns with this gene are considered part of the Hivemind.
+	* Does not trigger hivemind synchronization.
 
 Selection weight (Genepack chance): 0% or 0
 ## Human fertility
@@ -6847,11 +7047,11 @@ defName: `WVC_IncestLover` | geneClass: `WVC_XenotypesAndGenes.Gene_IncestLover`
 
 Carriers of this gene have a strange attraction to their blood relatives.
 
- - Complexity: +1
+- Complexity: +1
 
-Effects:
-  - Significantly increases the chance of romance with blood relatives.
-  - Non-incest lover romance chance x50%
+- Effects:
+	* Significantly increases the chance of romance with blood relatives.
+	* Non-incest lover romance chance x50%
 
 Selection weight (Genepack chance): 0.11% or 0.0011
 ## Monogender (Disabled)
@@ -6859,9 +7059,9 @@ defName: `WVC_Monogender_Disabled` | geneClass: `Verse.Gene`
 
 Carriers of this gene can be either male or female.
 
-Effects:
-  - Disable monogender genes.
-  - In some cases, this gene may have no effect.
+- Effects:
+	* Disable monogender genes.
+	* In some cases, this gene may have no effect.
 
 Selection weight (Genepack chance): 0.1% or 0.001
 ## Monogender (Female)
@@ -6869,10 +7069,10 @@ defName: `WVC_FemaleOnly` | geneClass: `WVC_XenotypesAndGenes.Gene_Gender`
 
 Carriers of this gene may only be female.
 
- - Metabolic efficiency: +1
+- Metabolic efficiency: +1
 
-Effects:
-  - Changes the gender of a pawn to female.
+- Effects:
+	* Changes the gender of a pawn to female.
 
 Selection weight (Genepack chance): 0.5% or 0.005
 ## Monogender (Male)
@@ -6880,10 +7080,10 @@ defName: `WVC_MaleOnly` | geneClass: `WVC_XenotypesAndGenes.Gene_Gender`
 
 Carriers of this gene may only be male.
 
- - Metabolic efficiency: +1
+- Metabolic efficiency: +1
 
-Effects:
-  - Changes the gender of a pawn to male.
+- Effects:
+	* Changes the gender of a pawn to male.
 
 Selection weight (Genepack chance): 0.5% or 0.005
 ## Ovipositor
@@ -6891,15 +7091,15 @@ defName: `WVC_Ovipositor` | geneClass: `WVC_XenotypesAndGenes.Gene_Ovipositor`
 
 Carriers of this gene can lay eggs instead of giving live birth. Eggs need time and correct conditions to hatch.
 
- - Complexity: +2
- - Metabolic efficiency: -1
+- Complexity: +2
+- Metabolic efficiency: -1
 
-Effects:
-  - Allows the pawn to lay eggs instead of a live birth.
-  - An egg can be laid 3 days after the pregnancy begins.
-  - If the pawn does not lay an egg within 5 days, the pregnancy will proceed as normal.
-  - Destroying the egg counts as miscarriage.
-  - The pawn will attempt to lay the egg in a egg box.
+- Effects:
+	* Allows the pawn to lay eggs instead of a live birth.
+	* An egg can be laid 3 days after the pregnancy begins.
+	* If the pawn does not lay an egg within 5 days, the pregnancy will proceed as normal.
+	* Destroying the egg counts as miscarriage.
+	* The pawn will attempt to lay the egg in a egg box.
 
 Selection weight (Genepack chance): 0.1% or 0.001
 ## Selection
@@ -6907,13 +7107,13 @@ defName: `WVC_SameBloodSameXenotype` | geneClass: `WVC_XenotypesAndGenes.Gene_Op
 
 Carriers of this gene have almost invisible habits that have a significant psychological impact on individuals with similar habits.
 
- - Complexity: +1
+- Complexity: +1
 
-Effects:
-  - Opinion updated every day and lasts 5 days.
-  - Opinion can stack up to 4 times.
-  - Only affects colony pawns and prisoners.
-  - Slowly improves relations with any pawn of the same xenotype.
+- Effects:
+	* Opinion updated every day and lasts 5 days.
+	* Opinion can stack up to 4 times.
+	* Only affects colony pawns and prisoners.
+	* Slowly improves relations with any pawn of the same xenotype.
 
 Selection weight (Genepack chance): 0.22% or 0.0022
 ## Storage gestator
@@ -6923,15 +7123,15 @@ Carriers of this gene have a built-in gestator that can produce new life.
 
 Tip: Use the genes settings gizmo to control the gene.
 
- - Requires: Storage implanter
- - Takes effect after age: 13
+- Requires: Storage implanter
+- Takes effect after age: 13
 
- - Complexity: +1
- - Archite capsules: +1
+- Complexity: +1
+- Archite capsules: +1
 
-Effects:
-  - Fertility x0%
-  - Allows to gestate a pawn with a geneset saved by a storage implanter.
+- Effects:
+	* Fertility x0%
+	* Allows to gestate a pawn with a geneset saved by a storage implanter.
 
 Selection weight (Genepack chance): 0.02% or 0.0002
 ## Xenotype gestator
@@ -6941,16 +7141,16 @@ Carriers of this gene have a built-in gestator that can produce new life.
 
 Tip: Use the genes settings gizmo to control the gene.
 
- - Takes effect after age: 13
+- Takes effect after age: 13
 
- - Complexity: +3
- - Archite capsules: +1
+- Complexity: +3
+- Archite capsules: +1
 
-Effects:
-  - Fertility x0%
-  - Can gestate a baby of any xenotype.
-  - The duration of gestation depends on the complexity of the xenotype.
-  - A xenotype can be selected if carrier has at least 40% matching genes.
+- Effects:
+	* Fertility x0%
+	* Can gestate a baby of any xenotype.
+	* The duration of gestation depends on the complexity of the xenotype.
+	* A xenotype can be selected if carrier has at least 40% matching genes.
 
 Selection weight (Genepack chance): 0.02% or 0.0002
 
@@ -6962,17 +7162,17 @@ Carriers of this gene are totally immune to toxic buildup from all sources inclu
 
 The carrier's biochemical pathways are modified to route around interference from nearly all known toxins. Along with enhancements to the kidneys and liver, this keeps carriers comfortable in even the most toxic of environments.
 
- - Complexity: +2
- - Archite capsules: +1
+- Complexity: +2
+- Archite capsules: +1
 
-Effects:
-  - Toxic resistance +100%
-  - Toxic environment resistance +100%
-  - Tox gas immunity
+- Effects:
+	* Toxic resistance +100%
+	* Toxic environment resistance +100%
+	* Tox gas immunity
 
-Mood:
-  - Removes: Toxic fallout: -5
-  - Removes: Acidic smog: -5
+- Mood:
+	* Removes: Toxic fallout: -5
+	* Removes: Acidic smog: -5
 
 Selection weight (Genepack chance): 0.15% or 0.0015
 ## Deadly UV sensitivity
@@ -6980,16 +7180,16 @@ defName: `WVC_UVSensitivity_Deadly` | geneClass: `WVC_XenotypesAndGenes.Gene_Dea
 
 Carriers of this gene have biological compounds in their skin that react very dangerously to UV radiation. They get burned when exposed to sunlight, and prolonged exposure can be fatal.
 
- - Complexity: +2
- - Metabolic efficiency: +6
+- Complexity: +2
+- Metabolic efficiency: +6
 
-Effects:
-  - Move speed x60% (in sunlight)
-  - If a pawn is not fully covered by clothing, then it regularly receives burns and a stacking mood debuff. Burns deal damage to armor.
-  - Debuff lasts a little less than half a day, and the stack's effectiveness is halved for each.
+- Effects:
+	* Move speed x60% (in sunlight)
+	* If a pawn is not fully covered by clothing, then it regularly receives burns and a stacking mood debuff. Burns deal damage to armor.
+	* Debuff lasts a little less than half a day, and the stack's effectiveness is halved for each.
 
-Mood:
-  - Removes: Want {TITLE_label}-specific apparel: -4
+- Mood:
+	* Removes: Want {TITLE_label}-specific apparel: -4
 
 Selection weight (Genepack chance): 0.17% or 0.0017
 ## Human UV sensitivity
@@ -7003,12 +7203,12 @@ defName: `WVC_DebuffUV_ExtremeInjuryHealing` | geneClass: `Verse.Gene`
 
 Carriers of this gene have special biological compounds in their skin that react to any light. Even the slightest exposure to light causes great discomfort to the carrier, slowing it and weakening its attacks.
 
- - Complexity: +1
- - Metabolic efficiency: +6
+- Complexity: +1
+- Metabolic efficiency: +6
 
-Effects:
-  - Move speed x50% (in light)
-  - Melee cooldown +200% (in light)
+- Effects:
+	* Move speed x50% (in light)
+	* Melee cooldown +200% (in light)
 
 Selection weight (Genepack chance): 0.17% or 0.0017
 ## Super-tox immunity
@@ -7018,17 +7218,17 @@ Carriers of this gene are totally immune to toxic buildup from all sources inclu
 
 The carrier's biochemical pathways are modified to route around interference from nearly all known toxins. Along with enhancements to the kidneys and liver, this keeps carriers comfortable in even the most toxic of environments.
 
- - Complexity: +2
- - Metabolic efficiency: -5
+- Complexity: +2
+- Metabolic efficiency: -5
 
-Effects:
-  - Toxic resistance +100%
-  - Toxic environment resistance +100%
-  - Tox gas immunity
+- Effects:
+	* Toxic resistance +100%
+	* Toxic environment resistance +100%
+	* Tox gas immunity
 
-Mood:
-  - Removes: Toxic fallout: -5
-  - Removes: Acidic smog: -5
+- Mood:
+	* Removes: Toxic fallout: -5
+	* Removes: Acidic smog: -5
 
 Selection weight (Genepack chance): 0.15% or 0.0015
 ## Unpleasant UV sensitivity
@@ -7036,12 +7236,12 @@ defName: `WVC_DebuffUV_StrongInjuryHealing` | geneClass: `Verse.Gene`
 
 Carriers of this gene have special biological compounds in their skin that react to UV radiation. When exposed to sunlight, their reactions are impaired and they find it difficult to move.
 
- - Complexity: +1
- - Metabolic efficiency: +5
+- Complexity: +1
+- Metabolic efficiency: +5
 
-Effects:
-  - Move speed x80% (in sunlight)
-  - Melee cooldown +150% (in sunlight)
+- Effects:
+	* Move speed x80% (in sunlight)
+	* Melee cooldown +150% (in sunlight)
 
 Selection weight (Genepack chance): 0.17% or 0.0017
 
@@ -7051,12 +7251,12 @@ defName: `WVC_ResurgentCells` | geneClass: `WVC_XenotypesAndGenes.Gene_Resurgent
 
 Carriers of this gene, over time, accumulate a neural cellular resource called resurgent cells. This resource can be used for rapid regeneration, rejuvenation, strengthening immunity, etc.
 
- - Complexity: +1
- - Metabolic efficiency: -1
+- Complexity: +1
+- Metabolic efficiency: -1
 
-Effects:
-  - Gives resurgent cells supply.
-  - Cells: +1 per day.
+- Effects:
+	* Gives resurgent cells supply.
+	* Cells: +1 per day.
 
 Selection weight (Genepack chance): 0.11% or 0.0011
 ## Resurgent ageless
@@ -7064,20 +7264,20 @@ defName: `WVC_ResurgentCells_Ageless` | geneClass: `WVC_XenotypesAndGenes.Gene_R
 
 Carriers of this gene completely stop aging after reaching the age of 18.
 
- - Requires: Resurgent
- - Takes effect after age: 3
+- Requires: Resurgent
+- Takes effect after age: 3
 
- - Complexity: +3
- - Metabolic efficiency: -1
+- Complexity: +3
+- Metabolic efficiency: -1
 
-Effects:
-  - Carriers of the gene always spawn with age within 18.
-  - The age of the gene carrier decreases by 1 year every 5-15 days, this continues until the resurgent cells run out or the carrier reaches the minimum adult age.
-  - Requires 36 resurgent cells.
+- Effects:
+	* Carriers of the gene always spawn with age within 18.
+	* The age of the gene carrier decreases by 1 year every 5-15 days, this continues until the resurgent cells run out or the carrier reaches the minimum adult age.
+	* Requires 36 resurgent cells.
 
-Aging factors:
-  - 13 years: x100%
-  - 18 years: x0%
+- Aging factors curve:
+	* 13 years: x100%
+	* 18 years: x0%
 
 Selection weight (Genepack chance): 0.09% or 0.0009
 ## Resurgent bleeding
@@ -7085,17 +7285,17 @@ defName: `WVC_ResurgentCells_Blood` | geneClass: `WVC_XenotypesAndGenes.Gene_Add
 
 Carriers of this gene have resurgent cells in the blood that help slow bleeding.
 
- - Requires: Resurgent
- - Takes effect after age: 3
+- Requires: Resurgent
+- Takes effect after age: 3
 
- - Complexity: +1
- - Metabolic efficiency: +2
+- Complexity: +1
+- Metabolic efficiency: +2
 
-Effects:
-  - Bleeding depends on the amount of accumulated resurgent cells.
+- Effects:
+	* Bleeding depends on the amount of accumulated resurgent cells.
 
-Immune to:
-  - Blood rot
+- Immune to:
+	* Blood rot
 
 Selection weight (Genepack chance): 0.09% or 0.0009
 ## Resurgent clotting
@@ -7103,18 +7303,18 @@ defName: `WVC_ResurgentCells_Clotting` | geneClass: `WVC_XenotypesAndGenes.Gene_
 
 Carriers of this gene have resurgent cells in tissues throughout the body, allowing wounds to self-tend and blood to clot almost instantly.
 
- - Requires: Resurgent
- - Takes effect after age: 3
+- Requires: Resurgent
+- Takes effect after age: 3
 
- - Complexity: +2
- - Metabolic efficiency: -1
+- Complexity: +2
+- Metabolic efficiency: -1
 
-Effects:
-  - Treat wounds from time to time.
-  - Requires 11 resurgent cell for each wound.
+- Effects:
+	* Treat wounds from time to time.
+	* Requires 11 resurgent cell for each wound.
 
-Immune to:
-  - Infection
+- Immune to:
+	* Infection
 
 Selection weight (Genepack chance): 0.09% or 0.0009
 ## Resurgent fungus
@@ -7122,19 +7322,19 @@ defName: `WVC_ResurgentCellsGain` | geneClass: `WVC_XenotypesAndGenes.Gene_Resur
 
 Carriers of this gene have a symbiotic resurgent fungus, which improves metabolic efficiency and accumulation of resurgent cells. However, the carriers become passive sources of resurgent spores, which can trigger the emergence of resurgent trees.
 
- - Requires: Resurgent
- - Takes effect after age: 3
+- Requires: Resurgent
+- Takes effect after age: 3
 
- - Complexity: +2
- - Metabolic efficiency: +3
- - Archite capsules: +1
+- Complexity: +2
+- Metabolic efficiency: +3
+- Archite capsules: +1
 
-Effects:
-  - Significantly increases the chance of resurgent trees appearing.
-  - Cells: +2 per day.
+- Effects:
+	* Significantly increases the chance of resurgent trees appearing.
+	* Cells: +2 per day.
 
-Immune to:
-  - Lung rot
+- Immune to:
+	* Lung rot
 
 Selection weight (Genepack chance): 0.09% or 0.0009
 ## Resurgent genetic
@@ -7142,15 +7342,15 @@ defName: `WVC_ResurgentCells_GeneticStability` | geneClass: `WVC_XenotypesAndGen
 
 Carriers of this gene have special resurgent cells that protect their genetic code from most influences.
 
- - Requires: Resurgent
- - Takes effect after age: 3
+- Requires: Resurgent
+- Takes effect after age: 3
 
- - Complexity: -3
- - Metabolic efficiency: -1
+- Complexity: -3
+- Metabolic efficiency: -1
 
-Effects:
-  - Occasionally removes the xenogerm replication effects from the carrier if cells level is 100%
-  - Cells: +1 per day.
+- Effects:
+	* Occasionally removes the xenogerm replication effects from the carrier if cells level is 100%
+	* Cells: +1 per day.
 
 Selection weight (Genepack chance): 0.09% or 0.0009
 ## Resurgent healing
@@ -7158,15 +7358,15 @@ defName: `WVC_ResurgentCells_TotalHealing` | geneClass: `WVC_XenotypesAndGenes.G
 
 Carriers of this gene have resurgent cells that are capable of growing back lost organs and limbs.
 
- - Requires: Resurgent
- - Takes effect after age: 3
+- Requires: Resurgent
+- Takes effect after age: 3
 
- - Complexity: +4
- - Metabolic efficiency: -3
+- Complexity: +4
+- Metabolic efficiency: -3
 
-Effects:
-  - Restores a lost organ or heals scars every 5-15 days.
-  - Requires 79 resurgent cells.
+- Effects:
+	* Restores a lost organ or heals scars every 5-15 days.
+	* Requires 79 resurgent cells.
 
 Selection weight (Genepack chance): 0.09% or 0.0009
 ## Resurgent immunity
@@ -7174,26 +7374,26 @@ defName: `WVC_ResurgentImmunity_PerfectImmunity` | geneClass: `WVC_XenotypesAndG
 
 Carriers of this gene have resurgent cells that provide almost perfect immunity.
 
- - Requires: Resurgent
- - Takes effect after age: 3
+- Requires: Resurgent
+- Takes effect after age: 3
 
- - Complexity: +3
- - Metabolic efficiency: -2
+- Complexity: +3
+- Metabolic efficiency: -2
 
-Effects:
-  - Cells: -1 per day.
+- Effects:
+	* Cells: -1 per day.
 
-Immune to:
-  - Flu
-  - Malaria
-  - Sleeping sickness
-  - Plague
-  - Infection
-  - Lung rot
-  - Gut worms
-  - Muscle parasites
-  - Organ decay
-  - Implanter fangs mark
+- Immune to:
+	* Flu
+	* Malaria
+	* Sleeping sickness
+	* Plague
+	* Infection
+	* Lung rot
+	* Gut worms
+	* Muscle parasites
+	* Organ decay
+	* Implanter fangs mark
 
 Selection weight (Genepack chance): 0.005% or 5E-05
 ## Resurgent senescent
@@ -7201,25 +7401,25 @@ defName: `WVC_ResurgentDisease_DiseaseFree` | geneClass: `WVC_XenotypesAndGenes.
 
 Carriers of this gene have resurgent cells that completely prevent chronic diseases.
 
- - Requires: Resurgent
- - Takes effect after age: 3
+- Requires: Resurgent
+- Takes effect after age: 3
 
- - Complexity: +3
- - Metabolic efficiency: -1
+- Complexity: +3
+- Metabolic efficiency: -1
 
-Effects:
-  - Cells: -1 per day.
+- Effects:
+	* Cells: -1 per day.
 
-Immune to:
-  - Carcinoma
-  - Heart attack
-  - Bad back
-  - Frail
-  - Cataract
-  - Dementia
-  - Alzheimer's
-  - Asthma
-  - Artery blockage
+- Immune to:
+	* Carcinoma
+	* Heart attack
+	* Bad back
+	* Frail
+	* Cataract
+	* Dementia
+	* Alzheimer's
+	* Asthma
+	* Artery blockage
 
 Selection weight (Genepack chance): 0.005% or 5E-05
 ## Resurgent skeleton
@@ -7227,16 +7427,16 @@ defName: `WVC_ResurgentCells_Skeleton` | geneClass: `WVC_XenotypesAndGenes.Gene_
 
 Carriers of this gene have a stronger production of resurgent cells due to a weakening of their skeletal structure.
 
- - Requires: Resurgent
- - Takes effect after age: 3
+- Requires: Resurgent
+- Takes effect after age: 3
 
- - Metabolic efficiency: +6
+- Metabolic efficiency: +6
 
-Effects:
-  - Incoming damage multiplier x150%
-  - Manipulation Max: 100%
-  - Moving Max: 100%
-  - Cells: +2 per day.
+- Effects:
+	* Incoming damage multiplier x150%
+	* Manipulation Max: 100%
+	* Moving Max: 100%
+	* Cells: +2 per day.
 
 Selection weight (Genepack chance): 0.09% or 0.0009
 ## Resurgent sleep
@@ -7244,14 +7444,14 @@ defName: `WVC_ResurgentCells_Sleep` | geneClass: `WVC_XenotypesAndGenes.Gene_Add
 
 Carriers of this gene have resurgent cells that prevent the buildup of fatigue toxins, reducing the need for sleep.
 
- - Requires: Resurgent
- - Takes effect after age: 3
+- Requires: Resurgent
+- Takes effect after age: 3
 
- - Complexity: +1
- - Metabolic efficiency: +3
+- Complexity: +1
+- Metabolic efficiency: +3
 
-Effects:
-  - Rest fall rate factor depends on the amount of accumulated resurgent cells.
+- Effects:
+	* Rest fall rate factor depends on the amount of accumulated resurgent cells.
 
 Selection weight (Genepack chance): 0.09% or 0.0009
 ## Resurgent stomach
@@ -7259,17 +7459,17 @@ defName: `WVC_ResurgentCells_Stomach` | geneClass: `WVC_XenotypesAndGenes.Gene_A
 
 Carriers of this gene have resurgent cells in the stomach that enhance nutrient acquisition and slow down their consumption through self-sacrifice.
 
- - Requires: Resurgent
- - Takes effect after age: 3
+- Requires: Resurgent
+- Takes effect after age: 3
 
- - Complexity: +1
- - Metabolic efficiency: +3
+- Complexity: +1
+- Metabolic efficiency: +3
 
-Effects:
-  - Hunger rate factor depends on the amount of accumulated resurgent cells.
+- Effects:
+	* Hunger rate factor depends on the amount of accumulated resurgent cells.
 
-Immune to:
-  - Gut worms
+- Immune to:
+	* Gut worms
 
 Selection weight (Genepack chance): 0.09% or 0.0009
 
@@ -7279,84 +7479,84 @@ defName: `WVC_Scarifier_Pain` | geneClass: `Verse.Gene`
 
 Carriers of this gene are less susceptible to mild pain, and pain itself is nothing more than a signal for them.
 
- - Complexity: +2
+- Complexity: +2
 
-Effects:
-  - Scarifier scars +1.0
-  - Pain -20%
+- Effects:
+	* Scarifier scars +1.0
+	* Pain -20%
 
-Mood:
-  - Removes: Minor pain: -5
+- Mood:
+	* Removes: Minor pain: -5
 
 Selection weight (Genepack chance): 0.125% or 0.00125
-## Perfect senescent
-defName: `WVC_PerfectImmunity_DiseaseFree` | geneClass: `Verse.Gene`
-
-Carriers of this gene have almost perfect immunity and they never get chronic age-related diseases like cancer, bad back, cataracts, or dementia.
-
- - Complexity: +6
- - Metabolic efficiency: -6
-
-Effects:
-  - Scarifier scars +2.0
-
-Immune to:
-  - Flu
-  - Malaria
-  - Sleeping sickness
-  - Plague
-  - Infection
-  - Lung rot
-  - Gut worms
-  - Muscle parasites
-  - Organ decay
-  - Implanter fangs mark
-
-Immune to:
-  - Carcinoma
-  - Heart attack
-  - Bad back
-  - Frail
-  - Cataract
-  - Dementia
-  - Alzheimer's
-  - Asthma
-  - Artery blockage
-
-Selection weight (Genepack chance): 0.025% or 0.00025
 ## Perfect senescent
 defName: `WVC_ArchitePerfectImmunity_DiseaseFree` | geneClass: `Verse.Gene`
 
 Carriers of this gene have almost perfect immunity and they never get chronic age-related diseases like cancer, bad back, cataracts, or dementia.
 
- - Complexity: +6
- - Archite capsules: +2
+- Complexity: +6
+- Archite capsules: +2
 
-Effects:
-  - Scarifier scars +2.0
+- Effects:
+	* Scarifier scars +2.0
 
-Immune to:
-  - Flu
-  - Malaria
-  - Sleeping sickness
-  - Plague
-  - Infection
-  - Lung rot
-  - Gut worms
-  - Muscle parasites
-  - Organ decay
-  - Implanter fangs mark
+- Immune to:
+	* Flu
+	* Malaria
+	* Sleeping sickness
+	* Plague
+	* Infection
+	* Lung rot
+	* Gut worms
+	* Muscle parasites
+	* Organ decay
+	* Implanter fangs mark
 
-Immune to:
-  - Carcinoma
-  - Heart attack
-  - Bad back
-  - Frail
-  - Cataract
-  - Dementia
-  - Alzheimer's
-  - Asthma
-  - Artery blockage
+- Immune to:
+	* Carcinoma
+	* Heart attack
+	* Bad back
+	* Frail
+	* Cataract
+	* Dementia
+	* Alzheimer's
+	* Asthma
+	* Artery blockage
+
+Selection weight (Genepack chance): 0.025% or 0.00025
+## Perfect senescent
+defName: `WVC_PerfectImmunity_DiseaseFree` | geneClass: `Verse.Gene`
+
+Carriers of this gene have almost perfect immunity and they never get chronic age-related diseases like cancer, bad back, cataracts, or dementia.
+
+- Complexity: +6
+- Metabolic efficiency: -6
+
+- Effects:
+	* Scarifier scars +2.0
+
+- Immune to:
+	* Flu
+	* Malaria
+	* Sleeping sickness
+	* Plague
+	* Infection
+	* Lung rot
+	* Gut worms
+	* Muscle parasites
+	* Organ decay
+	* Implanter fangs mark
+
+- Immune to:
+	* Carcinoma
+	* Heart attack
+	* Bad back
+	* Frail
+	* Cataract
+	* Dementia
+	* Alzheimer's
+	* Asthma
+	* Artery blockage
 
 Selection weight (Genepack chance): 0.025% or 0.00025
 ## Scarifier
@@ -7364,12 +7564,12 @@ defName: `WVC_Scarifier` | geneClass: `WVC_XenotypesAndGenes.Gene_Scarifier`
 
 Carriers of this gene, due to the instability of the epidermis, get naturally formed scars.
 
- - Complexity: +1
- - Metabolic efficiency: +2
+- Complexity: +1
+- Metabolic efficiency: +2
 
-Effects:
-  - Scarifier scars +6.0
-  - Adds a scarification every 4 days
+- Effects:
+	* Scarifier scars +6.0
+	* Adds a scarification every 4 days
 
 Selection weight (Genepack chance): 0.125% or 0.00125
 ## Scarifier clotting
@@ -7377,12 +7577,12 @@ defName: `WVC_Scarifier_Clotting` | geneClass: `WVC_XenotypesAndGenes.Gene_Scari
 
 Carriers of this gene have special coagulation factors in the blood, due to which wounds are treated on their own. However, because of this, there is a chance of scarring.
 
- - Complexity: +4
+- Complexity: +4
 
-Effects:
-  - Scarifier scars -2.0
-  - Wounds will be automatically treated, but treating each wound has a 20% scar appearance.
-  - With the "Scarifier" gene, the number of scars will be limited.
+- Effects:
+	* Scarifier scars -2.0
+	* Wounds will be automatically treated, but treating each wound has a 20% scar appearance.
+	* With the "Scarifier" gene, the number of scars will be limited.
 
 Selection weight (Genepack chance): 0.125% or 0.00125
 ## Scarifier melee
@@ -7390,13 +7590,13 @@ defName: `WVC_Scarifier_StrongMelee` | geneClass: `WVC_XenotypesAndGenes.Gene_Ad
 
 Carriers of this gene do more damage in close-quarters combat. Extra-strong fast-twitch muscle fibers make their strikes accurate and powerful. Scars greatly enhance this effect.
 
- - Complexity: +1
- - Metabolic efficiency: -2
+- Complexity: +1
+- Metabolic efficiency: -2
 
-Effects:
-  - Melee damage factor x150%
-  - Scarifier scars -2.0
-  - Melee damage +5% per scar
+- Effects:
+	* Melee damage factor x150%
+	* Scarifier scars -2.0
+	* Melee damage +5% per scar
 
 Selection weight (Genepack chance): 0.125% or 0.00125
 ## Scarifier stability
@@ -7404,11 +7604,11 @@ defName: `WVC_Scarifier_GeneticStability` | geneClass: `WVC_XenotypesAndGenes.Ge
 
 Carriers of this gene have a remarkably stable genetic code.
 
- - Complexity: -8
+- Complexity: -8
 
-Effects:
-  - Scarifier scars -2.0
-  - Removes xenogerm replication effects after scarification with a scarifier or similar triggers.
+- Effects:
+	* Scarifier scars -2.0
+	* Removes xenogerm replication effects after scarification with a scarifier or similar triggers.
 
 Selection weight (Genepack chance): 0.125% or 0.00125
 ## Scarifier study
@@ -7416,23 +7616,23 @@ defName: `WVC_Learning_Scarifier` | geneClass: `WVC_XenotypesAndGenes.Gene_Learn
 
 Carriers of this gene do not remember and understand new ideas well, their memory is like torn flaps, but those fragments that were able to linger in their heads will never be lost.
 
- - Complexity: +1
- - Metabolic efficiency: +1
+- Complexity: +1
+- Metabolic efficiency: +1
 
-Suppressed traits:
-  - Too smart
-  - Fast learner
-  - Slow learner
+- Suppressed traits:
+	* Too smart
+	* Fast learner
+	* Slow learner
 
-Effects:
-  - Global learning factor x40%
-  - Scarifier scars -2.0
-  - Childhood and adulthood background will be unknown. Does not work if the carrier is spawned.
-  - Skills do not lose levels.
+- Effects:
+	* Global learning factor x40%
+	* Scarifier scars -2.0
+	* Childhood and adulthood background will be unknown. Does not work if the carrier is spawned.
+	* Skills do not lose levels.
 
-Immune to:
-  - Dementia
-  - Alzheimer's
+- Immune to:
+	* Dementia
+	* Alzheimer's
 
 Selection weight (Genepack chance): 0.172% or 0.00172
 ## Scarshield
@@ -7440,58 +7640,58 @@ defName: `WVC_Scarifier_Scarshield` | geneClass: `WVC_XenotypesAndGenes.Gene_Add
 
 Carriers of this gene become stronger when they receive scars.
 
- - Complexity: +2
- - Metabolic efficiency: -4
+- Complexity: +2
+- Metabolic efficiency: -4
 
-Effects:
-  - Scarifier scars -2.0
-  - Incoming damage -15% per scar
-  - Only ideological scars count.
+- Effects:
+	* Scarifier scars -2.0
+	* Incoming damage -15% per scar
+	* Only ideological scars count.
 
 Selection weight (Genepack chance): 0.125% or 0.00125
-## Scarstomach
-defName: `WVC_Scarifier_ArchiteScarstomach` | geneClass: `WVC_XenotypesAndGenes.Gene_SuperMetabolism_AddOrRemoveHediff`
-
-Carriers of this gene receive more nutrients when ingesting, and they can get full from almost anything.
-
- - Complexity: +3
- - Metabolic efficiency: -1
- - Archite capsules: +1
-
-Effects:
-  - Scarifier scars -2.0
-  - Increases nutrition received from food by 5 times.
-  - Max nutrition +0.2 per scar
-  - Immune to food poisoning.
-
-Immune to:
-  - Gut worms
-
-Mood:
-  - Removes: Ate raw food: -7
-  - Removes: Ate low-class food: -8
-
-Selection weight (Genepack chance): 0.025% or 0.00025
 ## Scarstomach
 defName: `WVC_Scarifier_Scarstomach` | geneClass: `WVC_XenotypesAndGenes.Gene_SuperMetabolism_AddOrRemoveHediff`
 
 Carriers of this gene receive more nutrients when ingesting, and they can get full from almost anything.
 
- - Complexity: +3
- - Metabolic efficiency: -6
+- Complexity: +3
+- Metabolic efficiency: -6
 
-Effects:
-  - Scarifier scars -2.0
-  - Increases nutrition received from food by 5 times.
-  - Max nutrition +0.2 per scar
-  - Immune to food poisoning.
+- Effects:
+	* Scarifier scars -2.0
+	* Increases nutrition received from food by 5 times.
+	* Max nutrition +0.2 per scar
+	* Immune to food poisoning.
 
-Immune to:
-  - Gut worms
+- Immune to:
+	* Gut worms
 
-Mood:
-  - Removes: Ate raw food: -7
-  - Removes: Ate low-class food: -8
+- Mood:
+	* Removes: Ate raw food: -7
+	* Removes: Ate low-class food: -8
+
+Selection weight (Genepack chance): 0.025% or 0.00025
+## Scarstomach
+defName: `WVC_Scarifier_ArchiteScarstomach` | geneClass: `WVC_XenotypesAndGenes.Gene_SuperMetabolism_AddOrRemoveHediff`
+
+Carriers of this gene receive more nutrients when ingesting, and they can get full from almost anything.
+
+- Complexity: +3
+- Metabolic efficiency: -1
+- Archite capsules: +1
+
+- Effects:
+	* Scarifier scars -2.0
+	* Increases nutrition received from food by 5 times.
+	* Max nutrition +0.2 per scar
+	* Immune to food poisoning.
+
+- Immune to:
+	* Gut worms
+
+- Mood:
+	* Removes: Ate raw food: -7
+	* Removes: Ate low-class food: -8
 
 Selection weight (Genepack chance): 0.025% or 0.00025
 ## Temperature scarifier-tolerant
@@ -7499,13 +7699,13 @@ defName: `WVC_MinMaxTemp_Scarifier` | geneClass: `Verse.Gene`
 
 Carriers of this gene feel comfortable at almost any temperature.
 
- - Complexity: +1
- - Metabolic efficiency: -2
+- Complexity: +1
+- Metabolic efficiency: -2
 
-Effects:
-  - Max comfortable temperature +14.0C
-  - Min comfortable temperature -56.0C
-  - Scarifier scars -2.0
+- Effects:
+	* Max comfortable temperature +14.0C
+	* Min comfortable temperature -56.0C
+	* Scarifier scars -2.0
 
 Selection weight (Genepack chance): 0.025% or 0.00025
 
@@ -7515,17 +7715,17 @@ defName: `WVC_Shapeshift_Deathless` | geneClass: `WVC_XenotypesAndGenes.Gene_Cel
 
 Carriers of this gene have archites that transfer their consciousness to the cellular-psychic level, making them almost unkillable. As long as their body has a piece of dark archotechnology in it, they can recover.
 
- - Takes effect after age: 3
+- Takes effect after age: 3
 
- - Complexity: +7
- - Archite capsules: +4
+- Complexity: +7
+- Archite capsules: +4
 
-Effects:
-  - Incoming damage multiplier +20%
-  - Mental break threshold +10%
-  - Scarifier scars +2.0
-  - Carrier cannot be killed by direct damage.
-  - Healing: 1 hp/day
+- Effects:
+	* Incoming damage multiplier +20%
+	* Mental break threshold +10%
+	* Scarifier scars +2.0
+	* Carrier cannot be killed by direct damage.
+	* Healing: 1 hp/day
 
 Selection weight (Genepack chance): 0.0009999999% or 1E-05
 ## Generemover
@@ -7535,14 +7735,14 @@ Carriers of this gene have archites that can selectively destroy the carrier's g
 
 Tip: Use the genes settings gizmo to control the gene.
 
- - Takes effect after age: 3
+- Takes effect after age: 3
 
- - Complexity: +2
- - Archite capsules: +1
+- Complexity: +2
+- Archite capsules: +1
 
-Effects:
-  - Scarifier scars -1.0
-  - Allows to remove any genes from the current geneset.
+- Effects:
+	* Scarifier scars -1.0
+	* Allows to remove any genes from the current geneset.
 
 Selection weight (Genepack chance): 0% or 0
 ## Postshift metabolism
@@ -7550,17 +7750,17 @@ defName: `WVC_PostShapeshift_Metabolism` | geneClass: `WVC_XenotypesAndGenes.Gen
 
 Carriers of this gene have archites that significantly increase metabolism after shapeshift.
 
- - Requires: Shapeshifter
- - Takes effect after age: 3
+- Requires: Shapeshifter
+- Takes effect after age: 3
 
- - Complexity: +2
- - Metabolic efficiency: +2
- - Archite capsules: +1
+- Complexity: +2
+- Metabolic efficiency: +2
+- Archite capsules: +1
 
-Effects:
-  - Max nutrition +1
-  - Scarifier scars +1.0
-  - If, after using the shapeshift ability, a pawn receives this gene, then for some time its hunger is significantly reduced.
+- Effects:
+	* Max nutrition +1
+	* Scarifier scars +1.0
+	* If, after using the shapeshift ability, a pawn receives this gene, then for some time its hunger is significantly reduced.
 
 Selection weight (Genepack chance): 0% or 0
 ## Postshift recovery
@@ -7568,20 +7768,20 @@ defName: `WVC_PostShapeshift_Recovery` | geneClass: `WVC_XenotypesAndGenes.Gene_
 
 Carriers of this gene have archites that stabilize the carrier after a shapeshift.
 
- - Requires: Shapeshifter
- - Takes effect after age: 3
+- Requires: Shapeshifter
+- Takes effect after age: 3
 
- - Complexity: +2
- - Metabolic efficiency: +2
- - Archite capsules: +1
+- Complexity: +2
+- Metabolic efficiency: +2
+- Archite capsules: +1
 
-Effects:
-  - Lifespan factor x60%
-  - Cancer rate factor x200%
-  - Immunity gain speed x80%
-  - Scarifier scars +1.0
-  - Disables genes regrowing hediff when shapeshifting.
-  - Completely blocks the shapeshifter gene from receiving genetic material.
+- Effects:
+	* Lifespan factor x60%
+	* Cancer rate factor x200%
+	* Immunity gain speed x80%
+	* Scarifier scars +1.0
+	* Disables genes regrowing hediff when shapeshifting.
+	* Completely blocks the shapeshifter gene from receiving genetic material.
 
 Selection weight (Genepack chance): 0% or 0
 ## Postshift scarred
@@ -7589,19 +7789,19 @@ defName: `WVC_PostShapeshift_Scarred` | geneClass: `WVC_XenotypesAndGenes.Gene_P
 
 Carriers of this gene become covered with scars after shapeshifting.
 
- - Requires: Shapeshifter
- - Takes effect after age: 3
+- Requires: Shapeshifter
+- Takes effect after age: 3
 
- - Complexity: +1
- - Metabolic efficiency: +2
- - Archite capsules: +1
+- Complexity: +1
+- Metabolic efficiency: +2
+- Archite capsules: +1
 
-Effects:
-  - Incoming damage multiplier x120%
-  - Scarifier scars +3.0
-  - When using the shapeshift ability, receiving this gene, the pawn receives 5 scars.
-  - When shapeshifting to a form without this gene, the pawn loses all scars.
-  - Pain x80%
+- Effects:
+	* Incoming damage multiplier x120%
+	* Scarifier scars +3.0
+	* When using the shapeshift ability, receiving this gene, the pawn receives 5 scars.
+	* When shapeshifting to a form without this gene, the pawn loses all scars.
+	* Pain x80%
 
 Selection weight (Genepack chance): 0% or 0
 ## Preserved archiver
@@ -7609,15 +7809,15 @@ defName: `WVC_Shapeshifter_SaveArchiver` | geneClass: `WVC_XenotypesAndGenes.Gen
 
 Carriers of this gene always retain the archiver gene when shapeshifted.
 
- - Requires: Shapeshifter
- - Takes effect after age: 3
+- Requires: Shapeshifter
+- Takes effect after age: 3
 
- - Complexity: +2
- - Metabolic efficiency: -2
- - Archite capsules: +1
+- Complexity: +2
+- Metabolic efficiency: -2
+- Archite capsules: +1
 
-Effects:
-  - Shapeshifter will not remove the archiver gene when used.
+- Effects:
+	* Shapeshifter will not remove the archiver gene when used.
 
 Selection weight (Genepack chance): 0% or 0
 ## Preserved cellular
@@ -7625,15 +7825,15 @@ defName: `WVC_Shapeshifter_SaveCellular` | geneClass: `WVC_XenotypesAndGenes.Gen
 
 Carriers of this gene always retain the cellular gene when shapeshifted.
 
- - Requires: Shapeshifter
- - Takes effect after age: 3
+- Requires: Shapeshifter
+- Takes effect after age: 3
 
- - Complexity: +2
- - Metabolic efficiency: -5
- - Archite capsules: +1
+- Complexity: +2
+- Metabolic efficiency: -5
+- Archite capsules: +1
 
-Effects:
-  - Shapeshifter will not remove the cellular gene when used.
+- Effects:
+	* Shapeshifter will not remove the cellular gene when used.
 
 Selection weight (Genepack chance): 0% or 0
 ## Preserved chimera
@@ -7641,15 +7841,15 @@ defName: `WVC_Shapeshifter_SaveChimera` | geneClass: `WVC_XenotypesAndGenes.Gene
 
 Carriers of this gene always retain the chimera gene when shapeshifted.
 
- - Requires: Shapeshifter
- - Takes effect after age: 3
+- Requires: Shapeshifter
+- Takes effect after age: 3
 
- - Complexity: +2
- - Metabolic efficiency: -3
- - Archite capsules: +1
+- Complexity: +2
+- Metabolic efficiency: -3
+- Archite capsules: +1
 
-Effects:
-  - Shapeshifter will not remove the chimera gene when used.
+- Effects:
+	* Shapeshifter will not remove the chimera gene when used.
 
 Selection weight (Genepack chance): 0% or 0
 ## Preshift healing
@@ -7657,17 +7857,17 @@ defName: `WVC_PostShapeshift_Regeneration` | geneClass: `WVC_XenotypesAndGenes.G
 
 Carriers of this gene have archites that regenerate all wounds, even critical ones, before a shapeshift.
 
- - Requires: Shapeshifter
- - Takes effect after age: 3
+- Requires: Shapeshifter
+- Takes effect after age: 3
 
- - Complexity: +2
- - Metabolic efficiency: +2
- - Archite capsules: +1
+- Complexity: +2
+- Metabolic efficiency: +2
+- Archite capsules: +1
 
-Effects:
-  - Injury healing factor x50%
-  - Scarifier scars +1.0
-  - If a pawn has this gene, it is guaranteed to heal all scars and regrow missing parts when using the shapeshfit ability.
+- Effects:
+	* Injury healing factor x50%
+	* Scarifier scars +1.0
+	* If a pawn has this gene, it is guaranteed to heal all scars and regrow missing parts when using the shapeshfit ability.
 
 Selection weight (Genepack chance): 0.0094% or 9.4E-05
 ## Shapeshifter
@@ -7675,17 +7875,17 @@ defName: `WVC_Shapeshifter` | geneClass: `WVC_XenotypesAndGenes.Gene_Shapeshifte
 
 Carriers of this gene have archites that can completely rearrange and rewrite the genetic code at the request of the carrier. Thanks to this, the xenotype of the carrier can be changed at any time, but the carriers completely lose the accumulated genetic information of the previous form.
 
- - Takes effect after age: 3
+- Takes effect after age: 3
 
- - Complexity: +8
- - Archite capsules: +3
+- Complexity: +8
+- Archite capsules: +3
 
-Effects:
-  - Scarifier scars -3.0
-  - Allows to change the xenotype at any time.
-  - Childs born as a carrier of the gene receive this gene. Affects only default pregnancy.
-  - Birth quality offset: +25%
-  - Exceeding metabolic limits increases or decreases hunger.
+- Effects:
+	* Scarifier scars -3.0
+	* Allows to change the xenotype at any time.
+	* Childs born as a carrier of the gene receive this gene. Affects only default pregnancy.
+	* Birth quality offset: +25%
+	* Exceeding metabolic limits increases or decreases hunger.
 
 Selection weight (Genepack chance): 0.0044% or 4.4E-05
 ## Shift form
@@ -7693,17 +7893,17 @@ defName: `WVC_Shapeshift_TrueForm` | geneClass: `WVC_XenotypesAndGenes.Gene_Shap
 
 Carriers of this gene can always return to their true form at any time.
 
- - Requires: Shapeshifter
- - Takes effect after age: 3
+- Requires: Shapeshifter
+- Takes effect after age: 3
 
- - Complexity: +2
- - Metabolic efficiency: +4
- - Archite capsules: +1
+- Complexity: +2
+- Metabolic efficiency: +4
+- Archite capsules: +1
 
-Effects:
-  - Scarifier scars +3.0
-  - Shapeshift into a xenotype with this gene does not require cd.
-  - If at the moment of shapeshift the pawn was in recovery state, then bonuses from postshift genes will not be received.
+- Effects:
+	* Scarifier scars +3.0
+	* Shapeshift into a xenotype with this gene does not require cd.
+	* If at the moment of shapeshift the pawn was in recovery state, then bonuses from postshift genes will not be received.
 
 Selection weight (Genepack chance): 0% or 0
 ## Skillshifter
@@ -7713,14 +7913,14 @@ Carriers of this gene have archites that are able to change neural connections a
 
 Tip: Use the genes settings gizmo to control the gene.
 
- - Takes effect after age: 3
+- Takes effect after age: 3
 
- - Complexity: +4
- - Archite capsules: +1
+- Complexity: +4
+- Archite capsules: +1
 
-Effects:
-  - Scarifier scars -3.0
-  - Allows to redistribute experience in skills.
+- Effects:
+	* Scarifier scars -3.0
+	* Allows to redistribute experience in skills.
 
 Selection weight (Genepack chance): 0% or 0
 ## Traitshifter
@@ -7730,14 +7930,14 @@ Carriers of this gene have archites that can influence their character, changing
 
 Tip: Use the genes settings gizmo to control the gene.
 
- - Takes effect after age: 3
+- Takes effect after age: 3
 
- - Complexity: +1
- - Archite capsules: +3
+- Complexity: +1
+- Archite capsules: +3
 
-Effects:
-  - Scarifier scars -2.0
-  - Allows to change traits.
+- Effects:
+	* Scarifier scars -2.0
+	* Allows to change traits.
 
 Selection weight (Genepack chance): 0% or 0
 
@@ -7747,8 +7947,8 @@ defName: `WVC_DaySleep` | geneClass: `WVC_XenotypesAndGenes.Gene_DaySleep`
 
 Carriers of this gene are unable to stay awake during the day. As soon as day comes, they instantly get tired.
 
- - Complexity: +3
- - Metabolic efficiency: +3
+- Complexity: +3
+- Metabolic efficiency: +3
 
 Selection weight (Genepack chance): 0.025% or 0.00025
 ## Never rest
@@ -7756,15 +7956,15 @@ defName: `WVC_Neversleep` | geneClass: `Verse.Gene`
 
 Carriers of this gene have a unique metabolic process which allows clusters of neurons to sleep while the rest of the brain stays awake. They never need to sleep.
 
- - Complexity: +3
- - Archite capsules: +1
+- Complexity: +3
+- Archite capsules: +1
 
-Effects:
-  - Disables needs: Sleep, comfort
+- Effects:
+	* Disables needs: Sleep, comfort
 
-Mood:
-  - Removes: Undignified bedroom: -6
-  - Removes: No personal bedroom: -6
+- Mood:
+	* Removes: Undignified bedroom: -6
+	* Removes: No personal bedroom: -6
 
 Selection weight (Genepack chance): 0.125% or 0.00125
 
@@ -7774,14 +7974,14 @@ defName: `WVC_ArchitePsylink` | geneClass: `WVC_XenotypesAndGenes.Gene_Psylink`
 
 Carriers of this gene have a natural tendency towards psychic abilities.
 
- - Takes effect after age: 3
+- Takes effect after age: 3
 
- - Complexity: +3
- - Archite capsules: +2
+- Complexity: +3
+- Archite capsules: +2
 
-Effects:
-  - Carriers of this gene have a chance of forming a psylink permanently.
-  - Psyfocus is passively replenished relative to the psylink's level.
+- Effects:
+	* Carriers of this gene have a chance of forming a psylink permanently.
+	* Psyfocus is passively replenished relative to the psylink's level.
 
 Selection weight (Genepack chance): 0.125% or 0.00125
 ## Firefoam pop
@@ -7789,20 +7989,20 @@ defName: `WVC_FirefoampopMech` | geneClass: `Verse.Gene`
 
 Carriers of this gene have small accumulations of foam under the skin, they can release some of these accumulations, which will allow them to put out the fire.
 
- - Takes effect after age: 3
+- Takes effect after age: 3
 
- - Complexity: +1
- - Metabolic efficiency: -1
- - Archite capsules: +1
+- Complexity: +1
+- Metabolic efficiency: -1
+- Archite capsules: +1
 
-Suppressed traits:
-  - Pyromaniac
+- Suppressed traits:
+	* Pyromaniac
 
-Effects:
-  - Flammability x10%
+- Effects:
+	* Flammability x10%
 
-Gives ability:
-  - Firefoam pop
+- Gives ability:
+	* Firefoam pop
 
 Selection weight (Genepack chance): 0.125% or 0.00125
 ## Frenzy heart
@@ -7810,11 +8010,11 @@ defName: `WVC_GeneFrenzy` | geneClass: `Verse.Gene`
 
 Carriers of this gene can, at will, saturate the bloodstream with adrenaline, allowing the user to move and attack at high speeds for a short time.
 
- - Complexity: +1
- - Metabolic efficiency: -1
+- Complexity: +1
+- Metabolic efficiency: -1
 
-Gives ability:
-  - Frenzy
+- Gives ability:
+	* Frenzy
 
 Selection weight (Genepack chance): 0.22% or 0.0022
 ## Golem mechlink
@@ -7822,20 +8022,20 @@ defName: `WVC_SwarmConnection_Golems` | geneClass: `WVC_XenotypesAndGenes.Gene_G
 
 Carriers of this gene have archites capable of animating stone chunks, turning them into stone mechanoids - golems.
 
- - Takes effect after age: 3
+- Takes effect after age: 3
 
- - Complexity: +2
- - Metabolic efficiency: -3
- - Archite capsules: +1
+- Complexity: +2
+- Metabolic efficiency: -3
+- Archite capsules: +1
 
-Effects:
-  - Golembond +8.0
-  - Mech bandwidth +2.0
-  - Mech control groups +1
-  - Carriers of this gene have a chance of forming a mechlink permanently.
-  - Animates from 1 to 3 chunks present within the map every 4-7 days.
-  - If there are no chunks, it summons golems instead. Summoned golems are limited to simple types.
-  - A overseer can reproduce with the help of medicoroid golem.
+- Effects:
+	* Golembond +8.0
+	* Mech bandwidth +2.0
+	* Mech control groups +1
+	* Carriers of this gene have a chance of forming a mechlink permanently.
+	* Animates from 1 to 3 chunks present within the map every 4-7 days.
+	* If there are no chunks, it summons golems instead. Summoned golems are limited to simple types.
+	* A overseer can reproduce with the help of medicoroid golem.
 
 Selection weight (Genepack chance): 0.2% or 0.002
 ## Heavy mech summon
@@ -7845,16 +8045,16 @@ Carriers of this gene have a special bond with the mechanoid fleet and can somet
 
 Tip: Use the genes settings gizmo to control the gene.
 
- - Takes effect after age: 3
+- Takes effect after age: 3
 
- - Complexity: +4
- - Archite capsules: +2
+- Complexity: +4
+- Archite capsules: +2
 
-Effects:
-  - Mech bandwidth +8.0
-  - Mech control groups +1
-  - After activating the ability, summons 1 heavy class mechanoid.
-  - Cooldown 15 days.
+- Effects:
+	* Mech bandwidth +8.0
+	* Mech control groups +1
+	* After activating the ability, summons 1 heavy class mechanoid.
+	* Cooldown 15 days.
 
 Selection weight (Genepack chance): 0.125% or 0.00125
 ## Light mech summon
@@ -7864,15 +8064,15 @@ Carriers of this gene have a special bond with the mechanoid fleet and can somet
 
 Tip: Use the genes settings gizmo to control the gene.
 
- - Takes effect after age: 3
+- Takes effect after age: 3
 
- - Complexity: +2
- - Archite capsules: +1
+- Complexity: +2
+- Archite capsules: +1
 
-Effects:
-  - Mech bandwidth +4.0
-  - After activating the ability, summons from 1 to 5 light class mechanoids.
-  - Cooldown 15 days.
+- Effects:
+	* Mech bandwidth +4.0
+	* After activating the ability, summons from 1 to 5 light class mechanoids.
+	* Cooldown 15 days.
 
 Selection weight (Genepack chance): 0.125% or 0.00125
 ## Mech longjump
@@ -7880,17 +8080,17 @@ defName: `WVC_LongjumpMech` | geneClass: `Verse.Gene`
 
 Carriers of this gene have ultrafast muscles which allow them to jump short distances.
 
- - Takes effect after age: 3
+- Takes effect after age: 3
 
- - Complexity: +1
- - Metabolic efficiency: -1
- - Archite capsules: +1
+- Complexity: +1
+- Metabolic efficiency: -1
+- Archite capsules: +1
 
-Effects:
-  - Move speed +0.20
+- Effects:
+	* Move speed +0.20
 
-Gives ability:
-  - Longjump
+- Gives ability:
+	* Longjump
 
 Selection weight (Genepack chance): 0.125% or 0.00125
 ## Mech smokepop
@@ -7898,20 +8098,20 @@ defName: `WVC_SmokepopMech` | geneClass: `Verse.Gene`
 
 Carriers of this gene exhale smoke when they breathe and, under certain conditions, can exhale a fairly large cloud of smoke.
 
- - Takes effect after age: 3
+- Takes effect after age: 3
 
- - Complexity: +1
- - Metabolic efficiency: -1
- - Archite capsules: +1
+- Complexity: +1
+- Metabolic efficiency: -1
+- Archite capsules: +1
 
-Forced traits:
-  - Creepy breathing
+- Forced traits:
+	* Creepy breathing
 
-Effects:
-  - Breathing +5%
+- Effects:
+	* Breathing +5%
 
-Gives ability:
-  - Smokepop
+- Gives ability:
+	* Smokepop
 
 Selection weight (Genepack chance): 0.125% or 0.00125
 ## Mechlink
@@ -7919,11 +8119,11 @@ defName: `WVC_ArchiteMechlink` | geneClass: `WVC_XenotypesAndGenes.Gene_Mechlink
 
 Carriers of this gene have a natural tendency to overseer mechanoid-like life forms.
 
- - Complexity: +1
- - Archite capsules: +1
+- Complexity: +1
+- Archite capsules: +1
 
-Effects:
-  - Carriers of this gene have a chance of forming a mechlink permanently.
+- Effects:
+	* Carriers of this gene have a chance of forming a mechlink permanently.
 
 Selection weight (Genepack chance): 0.125% or 0.00125
 ## Medium mech summon
@@ -7933,15 +8133,15 @@ Carriers of this gene have a special bond with the mechanoid fleet and can somet
 
 Tip: Use the genes settings gizmo to control the gene.
 
- - Takes effect after age: 3
+- Takes effect after age: 3
 
- - Complexity: +3
- - Archite capsules: +1
+- Complexity: +3
+- Archite capsules: +1
 
-Effects:
-  - Mech bandwidth +6.0
-  - After activating the ability, summons from 1 to 2 medium class mechanoids.
-  - Cooldown 15 days.
+- Effects:
+	* Mech bandwidth +6.0
+	* After activating the ability, summons from 1 to 2 medium class mechanoids.
+	* Cooldown 15 days.
 
 Selection weight (Genepack chance): 0.125% or 0.00125
 ## Natural mechlink
@@ -7949,14 +8149,14 @@ defName: `WVC_NaturalMechlink` | geneClass: `WVC_XenotypesAndGenes.Gene_Mechlink
 
 Carriers of this gene have a natural tendency to overseer mechanoid-like life forms.
 
- - Complexity: +2
- - Metabolic efficiency: -3
+- Complexity: +2
+- Metabolic efficiency: -3
 
-Effects:
-  - Golembond +4.0
-  - Mech bandwidth -4.0
-  - Mech control groups -1
-  - Carriers of this gene have a chance of forming a mechlink permanently.
+- Effects:
+	* Golembond +4.0
+	* Mech bandwidth -4.0
+	* Mech control groups -1
+	* Carriers of this gene have a chance of forming a mechlink permanently.
 
 Selection weight (Genepack chance): 0.3% or 0.003
 ## Natural psylink
@@ -7964,11 +8164,11 @@ defName: `WVC_NaturalPsylink` | geneClass: `WVC_XenotypesAndGenes.Gene_SimplePsy
 
 Carriers of this gene have a natural tendency towards psychic abilities.
 
- - Complexity: +3
- - Metabolic efficiency: -3
+- Complexity: +3
+- Metabolic efficiency: -3
 
-Effects:
-  - Carriers of this gene have a chance of forming a psylink permanently.
+- Effects:
+	* Carriers of this gene have a chance of forming a psylink permanently.
 
 Selection weight (Genepack chance): 0.3% or 0.003
 ## Resurrect mech
@@ -7976,17 +8176,17 @@ defName: `WVC_ResurrectionMech` | geneClass: `Verse.Gene`
 
 Carriers of this gene can affect the self-repair function of severely damaged mechanoids.
 
- - Takes effect after age: 3
+- Takes effect after age: 3
 
- - Complexity: +1
- - Metabolic efficiency: -1
- - Archite capsules: +1
+- Complexity: +1
+- Metabolic efficiency: -1
+- Archite capsules: +1
 
-Effects:
-  - Mech repair speed +20%
+- Effects:
+	* Mech repair speed +20%
 
-Gives ability:
-  - Resurrect mech
+- Gives ability:
+	* Resurrect mech
 
 Selection weight (Genepack chance): 0.125% or 0.00125
 ## Sharp feathers
@@ -7994,14 +8194,14 @@ defName: `WVC_Dustogenic_FeatherBlades` | geneClass: `Verse.Gene`
 
 Carriers of this gene have sharp feathers with which they can throw them at a distance.
 
- - Requires: Feathered wings
- - Takes effect after age: 3
+- Requires: Feathered wings
+- Takes effect after age: 3
 
- - Complexity: +2
- - Metabolic efficiency: -1
+- Complexity: +2
+- Metabolic efficiency: -1
 
-Gives ability:
-  - Hardened feathers
+- Gives ability:
+	* Hardened feathers
 
 Selection weight (Genepack chance): 0.09% or 0.0009
 ## Ultra mech summon
@@ -8011,16 +8211,16 @@ Carriers of this gene have a special bond with the mechanoid fleet and can somet
 
 Tip: Use the genes settings gizmo to control the gene.
 
- - Takes effect after age: 3
+- Takes effect after age: 3
 
- - Complexity: +4
- - Archite capsules: +3
+- Complexity: +4
+- Archite capsules: +3
 
-Effects:
-  - Mech bandwidth +12.0
-  - Mech control groups +1
-  - After activating the ability, summons 1 ultra heavy class mechanoid.
-  - Cooldown 30 days.
+- Effects:
+	* Mech bandwidth +12.0
+	* Mech control groups +1
+	* After activating the ability, summons 1 ultra heavy class mechanoid.
+	* Cooldown 30 days.
 
 Selection weight (Genepack chance): 0.125% or 0.00125
 
@@ -8030,11 +8230,11 @@ defName: `WVC_MinTemp_ArchiteDecrease` | geneClass: `Verse.Gene`
 
 Carriers of this gene are much more comfortable in very cold temperatures.
 
- - Complexity: +1
- - Archite capsules: +1
+- Complexity: +1
+- Archite capsules: +1
 
-Effects:
-  - Min comfortable temperature -999.0C
+- Effects:
+	* Min comfortable temperature -999.0C
 
 Selection weight (Genepack chance): 0.125% or 0.00125
 ## Cold super-weakness
@@ -8042,11 +8242,11 @@ defName: `WVC_MinTemp_LargeIncrease` | geneClass: `Verse.Gene`
 
 Carriers of this gene are significantly less comfortable in cold temperatures.
 
- - Complexity: +1
- - Metabolic efficiency: +4
+- Complexity: +1
+- Metabolic efficiency: +4
 
-Effects:
-  - Min comfortable temperature +20.0C
+- Effects:
+	* Min comfortable temperature +20.0C
 
 Selection weight (Genepack chance): 0.125% or 0.00125
 ## Heat archite-tolerant
@@ -8054,11 +8254,11 @@ defName: `WVC_MaxTemp_ArchiteIncrease` | geneClass: `Verse.Gene`
 
 Carriers of this gene are more comfortable in very hot temperatures.
 
- - Complexity: +1
- - Archite capsules: +1
+- Complexity: +1
+- Archite capsules: +1
 
-Effects:
-  - Max comfortable temperature +999.0C
+- Effects:
+	* Max comfortable temperature +999.0C
 
 Selection weight (Genepack chance): 0.125% or 0.00125
 ## Temperature archite-tolerant
@@ -8066,13 +8266,13 @@ defName: `WVC_MinMaxTemp_Archite` | geneClass: `Verse.Gene`
 
 Carriers of this gene feel comfortable in any temperature.
 
- - Complexity: +1
- - Metabolic efficiency: -2
- - Archite capsules: +1
+- Complexity: +1
+- Metabolic efficiency: -2
+- Archite capsules: +1
 
-Effects:
-  - Max comfortable temperature +999.0C
-  - Min comfortable temperature -999.0C
+- Effects:
+	* Max comfortable temperature +999.0C
+	* Min comfortable temperature -999.0C
 
 Selection weight (Genepack chance): 0.125% or 0.00125
 ## Temperature super-tolerant
@@ -8080,12 +8280,12 @@ defName: `WVC_MinMaxTemp_Natural` | geneClass: `Verse.Gene`
 
 Carriers of this gene feel comfortable in any temperature.
 
- - Complexity: +1
- - Metabolic efficiency: -6
+- Complexity: +1
+- Metabolic efficiency: -6
 
-Effects:
-  - Max comfortable temperature +222.0C
-  - Min comfortable temperature -222.0C
+- Effects:
+	* Max comfortable temperature +222.0C
+	* Min comfortable temperature -222.0C
 
 Selection weight (Genepack chance): 0.125% or 0.00125
 
@@ -8095,14 +8295,14 @@ defName: `WVC_FurskinInstincts_ExtremeWildness` | geneClass: `Verse.Gene`
 
 Carriers of this gene are very close to the animal world.
 
- - Complexity: +2
- - Metabolic efficiency: +8
+- Complexity: +2
+- Metabolic efficiency: +8
 
-Effects:
-  - Mental break threshold x150%
-  - Bond chance factor x200%
-  - Social impact x20%
-  - Non-animal-like wild romance chance x40%
+- Effects:
+	* Mental break threshold x150%
+	* Bond chance factor x200%
+	* Social impact x20%
+	* Non-animal-like wild romance chance x40%
 
 Selection weight (Genepack chance): 0.12% or 0.0012
 ## Armor skin
@@ -8110,16 +8310,16 @@ defName: `WVC_ClothedArmor` | geneClass: `Verse.Gene`
 
 Carriers of this gene have very strong skin.
 
- - Complexity: +2
- - Metabolic efficiency: -5
+- Complexity: +2
+- Metabolic efficiency: -5
 
-Effects:
-  - Armor - Blunt +30.0% (clothed)
-  - Armor - Sharp +30.0% (clothed)
-  - Armor - Heat +30.0% (clothed)
-  - Armor - Blunt +10.0% (unclothed)
-  - Armor - Sharp +10.0% (unclothed)
-  - Armor - Heat +10.0% (unclothed)
+- Effects:
+	* Armor - Blunt +30.0% (clothed)
+	* Armor - Sharp +30.0% (clothed)
+	* Armor - Heat +30.0% (clothed)
+	* Armor - Blunt +10.0% (unclothed)
+	* Armor - Sharp +10.0% (unclothed)
+	* Armor - Heat +10.0% (unclothed)
 
 Selection weight (Genepack chance): 0.3% or 0.003
 ## Bad hunter
@@ -8127,11 +8327,11 @@ defName: `WVC_BadHunter` | geneClass: `Verse.Gene`
 
 Carriers of this gene are bad hunters.
 
- - Complexity: +1
- - Metabolic efficiency: +1
+- Complexity: +1
+- Metabolic efficiency: +1
 
-Effects:
-  - Hunting stealth -25%
+- Effects:
+	* Hunting stealth -25%
 
 Selection weight (Genepack chance): 0.15% or 0.0015
 ## Combat mode
@@ -8139,14 +8339,14 @@ defName: `WVC_MecaUpgrades_CombatMode` | geneClass: `Verse.Gene`
 
 Carriers of this gene have archites which increase the strength of the carrier's skin in case of danger.
 
- - Metabolic efficiency: -2
- - Archite capsules: +1
+- Metabolic efficiency: -2
+- Archite capsules: +1
 
-Effects:
-  - Armor - Blunt +35.0% (drafted)
-  - Armor - Sharp +25.0% (drafted)
-  - Armor - Heat +50.0% (drafted)
-  - Move speed -2.50 (drafted)
+- Effects:
+	* Armor - Blunt +35.0% (drafted)
+	* Armor - Sharp +25.0% (drafted)
+	* Armor - Heat +50.0% (drafted)
+	* Move speed -2.50 (drafted)
 
 Selection weight (Genepack chance): 0.125% or 0.00125
 ## Fortress armor skin
@@ -8154,13 +8354,13 @@ defName: `WVC_ArmoredSkin_Fortress` | geneClass: `Verse.Gene`
 
 Carriers of this gene have strong skin.
 
- - Complexity: +2
- - Metabolic efficiency: -5
+- Complexity: +2
+- Metabolic efficiency: -5
 
-Effects:
-  - Armor - Blunt +37.0%
-  - Armor - Sharp +37.0%
-  - Armor - Heat +37.0%
+- Effects:
+	* Armor - Blunt +37.0%
+	* Armor - Sharp +37.0%
+	* Armor - Heat +37.0%
 
 Selection weight (Genepack chance): 0.3% or 0.003
 ## Heavy armor skin
@@ -8168,13 +8368,13 @@ defName: `WVC_ArmoredSkin_Plasteel` | geneClass: `Verse.Gene`
 
 Carriers of this gene have strong skin.
 
- - Complexity: +2
- - Metabolic efficiency: -4
+- Complexity: +2
+- Metabolic efficiency: -4
 
-Effects:
-  - Armor - Blunt +27.0%
-  - Armor - Sharp +27.0%
-  - Armor - Heat +27.0%
+- Effects:
+	* Armor - Blunt +27.0%
+	* Armor - Sharp +27.0%
+	* Armor - Heat +27.0%
 
 Selection weight (Genepack chance): 0.3% or 0.003
 ## Keen eye
@@ -8182,12 +8382,12 @@ defName: `WVC_FurskinInstincts_KeenEye` | geneClass: `Verse.Gene`
 
 Carriers of this gene are very attentive.
 
- - Complexity: +1
- - Metabolic efficiency: -2
+- Complexity: +1
+- Metabolic efficiency: -2
 
-Effects:
-  - Shooting accuracy +0.2
-  - Aiming time -10%
+- Effects:
+	* Shooting accuracy +0.2
+	* Aiming time -10%
 
 Selection weight (Genepack chance): 0.12% or 0.0012
 ## Light armor skin
@@ -8195,13 +8395,13 @@ defName: `WVC_ArmoredSkin_Stone` | geneClass: `Verse.Gene`
 
 Carriers of this gene have strong skin.
 
- - Complexity: +2
- - Metabolic efficiency: -2
+- Complexity: +2
+- Metabolic efficiency: -2
 
-Effects:
-  - Armor - Blunt +7.0%
-  - Armor - Sharp +7.0%
-  - Armor - Heat +7.0%
+- Effects:
+	* Armor - Blunt +7.0%
+	* Armor - Sharp +7.0%
+	* Armor - Heat +7.0%
 
 Selection weight (Genepack chance): 0.3% or 0.003
 ## Medium armor skin
@@ -8209,13 +8409,13 @@ defName: `WVC_ArmoredSkin_Steel` | geneClass: `Verse.Gene`
 
 Carriers of this gene have strong skin.
 
- - Complexity: +2
- - Metabolic efficiency: -3
+- Complexity: +2
+- Metabolic efficiency: -3
 
-Effects:
-  - Armor - Blunt +17.0%
-  - Armor - Sharp +17.0%
-  - Armor - Heat +17.0%
+- Effects:
+	* Armor - Blunt +17.0%
+	* Armor - Sharp +17.0%
+	* Armor - Heat +17.0%
 
 Selection weight (Genepack chance): 0.3% or 0.003
 ## Medium wild
@@ -8223,14 +8423,14 @@ defName: `WVC_FurskinInstincts_MediumWildness` | geneClass: `Verse.Gene`
 
 Carriers of this gene are very close to the animal world.
 
- - Complexity: +2
- - Metabolic efficiency: +4
+- Complexity: +2
+- Metabolic efficiency: +4
 
-Effects:
-  - Mental break threshold x120%
-  - Bond chance factor x120%
-  - Social impact x60%
-  - Non-medium wild romance chance x80%
+- Effects:
+	* Mental break threshold x120%
+	* Bond chance factor x120%
+	* Social impact x60%
+	* Non-medium wild romance chance x80%
 
 Selection weight (Genepack chance): 0.12% or 0.0012
 ## Natural instincts
@@ -8238,15 +8438,15 @@ defName: `WVC_FurskinInstincts_Base` | geneClass: `Verse.Gene`
 
 Carriers of this gene have natural animal-like instincts that help them.
 
- - Complexity: +4
- - Metabolic efficiency: -2
+- Complexity: +4
+- Metabolic efficiency: -2
 
-Aptitudes:
-  - Animals +4
+- Aptitudes:
+	* Animals +4
 
-Effects:
-  - Manipulation +10%
-  - Eating +20%
+- Effects:
+	* Manipulation +10%
+	* Eating +20%
 
 Selection weight (Genepack chance): 0.12% or 0.0012
 ## Night hunter
@@ -8254,13 +8454,13 @@ defName: `WVC_FurskinInstincts_NightHunter` | geneClass: `Verse.Gene`
 
 Carriers of this gene are excellent night hunters. They easily navigate in the dark and always know when the enemy is most vulnerable.
 
- - Complexity: +1
- - Metabolic efficiency: -3
+- Complexity: +1
+- Metabolic efficiency: -3
 
-Effects:
-  - Melee hit chance +15.0 (no sunlight)
-  - Melee dodge chance +5.0 (no sunlight)
-  - Hunting stealth +100% (no sunlight)
+- Effects:
+	* Melee hit chance +15.0 (no sunlight)
+	* Melee dodge chance +5.0 (no sunlight)
+	* Hunting stealth +100% (no sunlight)
 
 Selection weight (Genepack chance): 0.12% or 0.0012
 ## Nude armor skin
@@ -8268,16 +8468,16 @@ defName: `WVC_UnClothedArmor` | geneClass: `Verse.Gene`
 
 Carriers of this gene have very strong skin, but friction with clothing makes it soft.
 
- - Complexity: +2
- - Metabolic efficiency: -2
+- Complexity: +2
+- Metabolic efficiency: -2
 
-Effects:
-  - Armor - Blunt -5.0% (clothed)
-  - Armor - Sharp -5.0% (clothed)
-  - Armor - Heat -5.0% (clothed)
-  - Armor - Blunt +30.0% (unclothed)
-  - Armor - Sharp +30.0% (unclothed)
-  - Armor - Heat +30.0% (unclothed)
+- Effects:
+	* Armor - Blunt -5.0% (clothed)
+	* Armor - Sharp -5.0% (clothed)
+	* Armor - Heat -5.0% (clothed)
+	* Armor - Blunt +30.0% (unclothed)
+	* Armor - Sharp +30.0% (unclothed)
+	* Armor - Heat +30.0% (unclothed)
 
 Selection weight (Genepack chance): 0.3% or 0.003
 ## Predator sense
@@ -8285,12 +8485,12 @@ defName: `WVC_FurskinInstincts_PredatorSense` | geneClass: `Verse.Gene`
 
 Carriers of this gene have an excellent sense of smell.
 
- - Complexity: +1
- - Metabolic efficiency: -2
+- Complexity: +1
+- Metabolic efficiency: -2
 
-Effects:
-  - Trap spring chance x50%
-  - Food poison chance x50%
+- Effects:
+	* Trap spring chance x50%
+	* Food poison chance x50%
 
 Selection weight (Genepack chance): 0.12% or 0.0012
 ## Restlessness
@@ -8298,15 +8498,15 @@ defName: `WVC_FurskinInstincts_Restlessness` | geneClass: `Verse.Gene`
 
 Carriers of this gene concentrate poorly and are constantly distracted by something.
 
- - Complexity: +1
- - Metabolic efficiency: -2
+- Complexity: +1
+- Metabolic efficiency: -2
 
-Effects:
-  - Move speed +4.00
+- Effects:
+	* Move speed +4.00
 
-Disabled work:
-  - Cook, construct, grow, mine, plant cut, smith, tailor, craft
-  - Skilled labor
+- Disabled work:
+	* Cook, construct, grow, mine, plant cut, smith, tailor, craft
+	* Skilled labor
 
 Selection weight (Genepack chance): 0.12% or 0.0012
 ## Silent hunter
@@ -8314,11 +8514,11 @@ defName: `WVC_SilentHunter` | geneClass: `Verse.Gene`
 
 Carriers of this gene are born hunters.
 
- - Complexity: +1
- - Metabolic efficiency: -1
+- Complexity: +1
+- Metabolic efficiency: -1
 
-Effects:
-  - Hunting stealth +25%
+- Effects:
+	* Hunting stealth +25%
 
 Selection weight (Genepack chance): 0.15% or 0.0015
 ## Slightly wild
@@ -8326,13 +8526,13 @@ defName: `WVC_FurskinInstincts_LightWildness` | geneClass: `Verse.Gene`
 
 Carriers of this gene are very close to the animal world.
 
- - Complexity: +2
- - Metabolic efficiency: +2
+- Complexity: +2
+- Metabolic efficiency: +2
 
-Effects:
-  - Mental break threshold x110%
-  - Bond chance factor x110%
-  - Social impact x80%
+- Effects:
+	* Mental break threshold x110%
+	* Bond chance factor x110%
+	* Social impact x80%
 
 Selection weight (Genepack chance): 0.12% or 0.0012
 ## Striking power
@@ -8340,10 +8540,10 @@ defName: `WVC_MecaBodyParts_Arm` | geneClass: `Verse.Gene`
 
 Carriers of this gene have archites that have formed special neural connections that expand the capabilities of the carrier's brain.
 
- - Archite capsules: +1
+- Archite capsules: +1
 
-Effects:
-  - Melee damage factor +50%
+- Effects:
+	* Melee damage factor +50%
 
 Selection weight (Genepack chance): 0.125% or 0.00125
 ## Submissive
@@ -8351,12 +8551,12 @@ defName: `WVC_SlaveSuppression_Submissive` | geneClass: `Verse.Gene`
 
 Carriers of this gene are weak and naive.
 
- - Complexity: +1
- - Metabolic efficiency: -2
+- Complexity: +1
+- Metabolic efficiency: -2
 
-Effects:
-  - Slave suppression fall rate -50% per day
-  - Will never prison break.
+- Effects:
+	* Slave suppression fall rate -50% per day
+	* Will never prison break.
 
 Selection weight (Genepack chance): 0.15% or 0.0015
 ## Unruly
@@ -8364,12 +8564,12 @@ defName: `WVC_SlaveSuppression_Unruly` | geneClass: `Verse.Gene`
 
 Carriers of this gene are very disobedient and freedom-loving.
 
- - Complexity: +1
- - Metabolic efficiency: +2
+- Complexity: +1
+- Metabolic efficiency: +2
 
-Effects:
-  - Slave suppression fall rate +50% per day
-  - Prison break interval factor x20%
+- Effects:
+	* Slave suppression fall rate +50% per day
+	* Prison break interval factor x20%
 
 Selection weight (Genepack chance): 0.15% or 0.0015
 ## Very wild
@@ -8377,13 +8577,13 @@ defName: `WVC_FurskinInstincts_HighWildness` | geneClass: `Verse.Gene`
 
 Carriers of this gene are very close to the animal world.
 
- - Complexity: +2
- - Metabolic efficiency: +6
+- Complexity: +2
+- Metabolic efficiency: +6
 
-Effects:
-  - Mental break threshold x130%
-  - Bond chance factor x150%
-  - Social impact x40%
-  - Non-very wild romance chance x60%
+- Effects:
+	* Mental break threshold x130%
+	* Bond chance factor x150%
+	* Social impact x40%
+	* Non-very wild romance chance x60%
 
 Selection weight (Genepack chance): 0.12% or 0.0012
