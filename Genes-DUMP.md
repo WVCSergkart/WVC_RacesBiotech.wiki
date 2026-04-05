@@ -6,18 +6,6 @@ Use ctrl+f for navigation.
 This information is relevant for version: [v2.2.6_ScenariosHatred](https://github.com/WVCSergkart/WVC_RacesBiotech/releases/tag/v2.2.6_ScenariosHatred)
 
 # Cosmetic - skin
-## Rusted skin
-defName: `WVC_SkinColor_Rusted` | geneClass: `Verse.Gene`
-
-Carriers of this gene have a unique skin color.
-
-Selection weight (Genepack chance): 0.05% or 0.0005
-## Demonic red skin
-defName: `WVC_SkinColor_DemonRed` | geneClass: `Verse.Gene`
-
-Carriers of this gene have a unique skin color.
-
-Selection weight (Genepack chance): 0.05% or 0.0005
 ## Bright blue skin
 defName: `WVC_SkinColor_b4c8ff_HEX` | geneClass: `Verse.Gene`
 
@@ -158,12 +146,6 @@ Carriers of this gene have a unique skin color.
 Selection weight (Genepack chance): 0.05% or 0.0005
 
 # Cosmetic - hair
-## Anomaly green hair
-defName: `WVC_SkinColor_Anomaly` | geneClass: `Verse.Gene`
-
-Carriers of this gene have a particular hair color. With multiple hair color genes, one is randomly selected.
-
-Selection weight (Genepack chance): 0.02% or 0.0002
 ## Bright blue hair
 defName: `WVC_HairColor_b4c8ff_HEX` | geneClass: `Verse.Gene`
 
@@ -757,28 +739,6 @@ Effects:
 
 Gives ability:
   - Animalfeed
-
-Selection weight (Genepack chance): 0.07% or 0.0007
-## Infected fangs
-defName: `WVC_ImplanterFangs_NonRemove` | geneClass: `WVC_XenotypesAndGenes.Gene_ImplanterFang_NonRemove`
-
-Carriers of this gene have a small implantation organ in their mouth. By biting a victim, with some chance they can implant their set of genes into it.
-
- - Requires: Hemogenic
- - Takes effect after age: 3
-
- - Complexity: +1
- - Archite capsules: +2
-
-Effects:
-  - Using the bloodfeed (and similar) ability has some chance of implanting genes into the target.
-  - The target's immunity directly affects the chance of gene implantation. The higher the immunity, the lower the chance.
-  - Combines target genes and caster genes.
-  - If endogene, then all old target genes become xenogenes, and the target gets only caster endogenes. Reverse for xenogene.
-  - Hemogen: +6 per day.
-
-Immune to:
-  - Implanter fangs mark
 
 Selection weight (Genepack chance): 0.07% or 0.0007
 ## Blood psylink
@@ -2904,22 +2864,6 @@ Effects:
 Selection weight (Genepack chance): 0.02% or 0.0002
 
 # Duplicator
-## Duplicator psylink
-defName: `WVC_Duplicator_Psylink` | geneClass: `WVC_XenotypesAndGenes.Gene_Duplicator_Psylink`
-
-Carriers of this gene have special innate psychic abilities and can receive psyfocus from the meditation of their duplicates.
-
- - Requires: Duplicator
-
- - Complexity: +2
- - Archite capsules: +2
-
-Effects:
-  - Doesn't work on duplicates.
-  - Guarantees psylink or forms it over time.
-  - Passively replenishes the psyfocus of relatively meditating duplicates.
-
-Selection weight (Genepack chance): 0% or 0
 ## Duplicator bandwidth
 defName: `WVC_Duplicator_Bandwidth` | geneClass: `WVC_XenotypesAndGenes.Gene_Duplicator_Bandwidth`
 
@@ -3623,64 +3567,6 @@ Gives ability:
 Selection weight (Genepack chance): 0% or 0
 
 # Hivemind
-## Dormant immunity
-defName: `WVC_Hivemind_DormantImmunity` | geneClass: `WVC_XenotypesAndGenes.Gene_Hivemind_Dependant`
-
-Carriers of this gene have an immune system that draws information about diseases from other hivemind drones. The larger the hivemind, the more effective the immune system.
-
- - Complexity: +1
- - Metabolic efficiency: -2
-
-Effects:
-  - Immunity gain speed +5% (hivemind size >= 2)
-  - Immunity gain speed +5% (hivemind size >= 4)
-  - Immunity gain speed +10% (hivemind size >= 8)
-  - After hivemind synchronization, it may disconnect from hivemind. A drone resynchronizer is required for stabilization.
-  - Requires being part of a hivemind.
-
-Selection weight (Genepack chance): 0% or 0
-## Dormant wound healing
-defName: `WVC_Hivemind_DormantHealing` | geneClass: `WVC_XenotypesAndGenes.Gene_Hivemind_Dependant`
-
-Carriers of this gene heal from wounds faster the larger their hivemind.
-
- - Complexity: +1
- - Metabolic efficiency: -2
-
-Effects:
-  - Injury healing factor +25% (hivemind size >= 2)
-  - Injury healing factor +25% (hivemind size >= 4)
-  - Injury healing factor +25% (hivemind size >= 8)
-  - After hivemind synchronization, it may disconnect from hivemind. A drone resynchronizer is required for stabilization.
-  - Requires being part of a hivemind.
-
-Selection weight (Genepack chance): 0% or 0
-## Hivemind metabolism
-defName: `WVC_Hivemind_Metabolism` | geneClass: `WVC_XenotypesAndGenes.Gene_Hivemind_Metabolism`
-
-Carriers of this gene have archites that improve overall metabolism relative to hivemind size.
-
- - Complexity: +5
- - Archite capsules: +3
-
-Effects:
-  - Gene metabolism varies with hivemind size.
-  - Pawns with this gene are considered part of the Hivemind.
-
-Selection weight (Genepack chance): 0% or 0
-## Hivemind depression
-defName: `WVC_Hivemind_Depression` | geneClass: `WVC_XenotypesAndGenes.Gene_Hivemind_Mood`
-
-Carriers of this gene experience the negative emotions of the hivemind; the more drones there are, the worse their mood.
-
- - Complexity: +1
- - Metabolic efficiency: +2
-
-Effects:
-  - Mood depends on the hivemind size (-3 * size).
-  - Pawns with this gene are considered part of the Hivemind.
-
-Selection weight (Genepack chance): 0% or 0
 ## Dormant drone
 defName: `WVC_Hivemind_DormantDrone` | geneClass: `WVC_XenotypesAndGenes.Gene_DormantDrone`
 
@@ -4013,25 +3899,6 @@ Mood:
 Selection weight (Genepack chance): 0% or 0
 
 # Chimera
-## Genetic converter
-defName: `WVC_Chimera_Converter` | geneClass: `WVC_XenotypesAndGenes.Gene_GeneticConverter`
-
-Carriers of this gene have archites that slowly convert those around them into a likeness of the carriers.
-
- - Requires: Chimera
- - Takes effect after age: 3
-
- - Complexity: +2
- - Archite capsules: +2
-
-Effects:
-  - The target can be any human pawn under the player's control.
-  - The target is chosen automatically.
-  - Every day, one of the pawns, with a different germline set, loses one of its old genes and gains one random caster gene.
-  - After the convert, the xenotype and all genes of the target are reset, losing the accumulated information.
-  - Ignores targets that have this gene or conflict with it.
-
-Selection weight (Genepack chance): 0% or 0
 ## Fleshmass geneline
 defName: `WVC_Chimera_GenelineFleshmass` | geneClass: `WVC_XenotypesAndGenes.Gene_ChimeraGeneline`
 
@@ -5768,36 +5635,6 @@ Effects:
 Selection weight (Genepack chance): 0.0009999999% or 1E-05
 
 # Energy
-## Metabolism network
-defName: `WVC_SharedMetabolism` | geneClass: `WVC_XenotypesAndGenes.Gene_SharedMetabolism`
-
-Carriers of this gene have archites that connect with other carriers of this gene via micro skip gates and jointly improve the carriers' metabolism.
-
- - Archite capsules: +3
-
-Effects:
-  - The metabolism of a gene depends on the number of pawns with this gene.
-
-Selection weight (Genepack chance): 0.025% or 0.00025
-## Overrided deathrest
-defName: `WVC_Deathrest_Overrider` | geneClass: `WVC_XenotypesAndGenes.Gene_SelfOverrider_Deathrest`
-
-Carriers of this gene have archites that remove toxins from the brain, allowing the carrier to not sleep, but form the deathrest gene.
-
-Tip: Use the genes settings gizmo to control the gene.
-
- - Requires: Overrider
- - Takes effect after age: 3
-
- - Metabolic efficiency: -4
- - Archite capsules: +1
-
-Effects:
-  - Implant deathrest gene.
-  - This gene is not mutually exclusive with similar genes.
-  - Disables need: Sleep
-
-Selection weight (Genepack chance): 0% or 0
 ## Void mechlink
 defName: `WVC_VoidMechlink` | geneClass: `WVC_XenotypesAndGenes.Gene_Voidlink`
 
@@ -6963,27 +6800,6 @@ Effects:
 Selection weight (Genepack chance): 0.125% or 0.00125
 
 # Cosmetic - Xenotypes and Genes
-## Glow-haired
-defName: `WVC_Hair_GlowingHair` | geneClass: `Verse.Gene`
-
- - Complexity: +1
- - Metabolic efficiency: -1
-
-Selection weight (Genepack chance): 0.22% or 0.0022
-## Skinshaper
-defName: `WVC_Skinshaper` | geneClass: `WVC_XenotypesAndGenes.Gene_Skinshaper`
-
-Carriers of this gene can change certain aspects of their appearance at will at any time.
-
-Tip: Use the genes settings gizmo to control the gene.
-
- - Complexity: +2
- - Archite capsules: +1
-
-Effects:
-  - Allows to use the style menu at any time.
-
-Selection weight (Genepack chance): 0.12% or 0.0012
 ## Flesh-eye skin
 defName: `WVC_FleshmassSkin` | geneClass: `WVC_XenotypesAndGenes.Gene_FleshEyesSkin`
 
@@ -7902,22 +7718,6 @@ Carriers of this gene have cool mechanoid-like voice.
 Selection weight (Genepack chance): 0.075% or 0.00075
 
 # Miscellaneous - Xenotypes and Genes
-## Stasis study
-defName: `WVC_Learning_Stasis` | geneClass: `Verse.Gene`
-
-Carriers of this gene cannot learn skills, but they also do not lose their knowledge of them.
-
- - Complexity: +1
- - Metabolic efficiency: -1
- - Archite capsules: +1
-
-Forced traits:
-  - Perfect memory
-
-Effects:
-  - Global learning factor x0%
-
-Selection weight (Genepack chance): 0.172% or 0.00172
 ## Inhuman
 defName: `WVC_Inhumanized` | geneClass: `WVC_XenotypesAndGenes.Gene_Inhumanized`
 
