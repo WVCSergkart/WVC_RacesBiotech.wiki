@@ -66,7 +66,7 @@ Their genes can be duplicated and used as [genepacks](https://github.com/WVCSerg
 
 **Dev comment**: This is a fairly easy xenotype to play. It is very unpretentious, doesn't need medicine, and in playthrough with mechanoids, they don't even need food. This xenotype should be suitable for relaxed playthroughs.
 
-## Ferrkind (WIP)
+## Ferrkind
 ![Xenotype_Ferrkind_v1](https://github.com/user-attachments/assets/ca8e33f6-e528-4d42-b32c-e06fa0363ca7)
 
 **Ferrkind** - sub-xenotype of Metalkin with a focus on more exploratory gameplay.
@@ -77,7 +77,7 @@ https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#sub-genes-1
 
 **Dev comment**: --
 
-## Rustkind (WIP)
+## Rustkind
 Work in progress
 
 # Duplicator
@@ -157,7 +157,7 @@ Resurgent cells are replenished automatically and are spent either on special xe
 **Dev comment**: This xenotype was not designed for challenge. With high resource values, it becomes very easy to play. However, it is not combat-oriented at all, and encounters with the enemy can cause some difficulties.
 
 ## Feathered
-### v1.6 (WIP)
+### v1.6
 ![Xenotype_Featherdust_v2](https://github.com/user-attachments/assets/3f932886-2e14-498c-a0b8-7f08da0b7238)
 
 **Feathered** - are undead sub-xenotypes. But despite this, they almost do not inherit the strengths and weaknesses of the original.
@@ -362,7 +362,7 @@ The genes are chosen randomly, but identical inputs will produce the same result
 
 **Dev comment**: Its main feature is gene hybridization, assembling a suitable xeno- set through trial and error. Unlike the chimera, the result is unpredictable, and it is essentially a more simplified version of the chimera. This xenotype is quite chaotic, and before the game starts, you might get a combination that will make the game considerably easier.
 
-# Reaperkind (WIP)
+# Reaperkind
 ![Xenotype_Reaperkind_v0](https://github.com/user-attachments/assets/f9c068f8-9324-461d-b9bd-c6975ae6d2cb)
 
 **Reaperkind** - xenotype of skeletal collectors who collect pawns. (req. Anomaly DLC)
@@ -374,7 +374,7 @@ https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#sub-genes-1
 
 **Dev comment**: --
 
-## Ripperkind (WIP)
+## Ripperkind
 ![Xenotype_Ripperkind_v0](https://github.com/user-attachments/assets/37810303-775e-42e0-a5cc-31a8ad6b6275)
 
 **Ripperkind** - xenotype of evil lich on a quest to create an undead army.
@@ -387,7 +387,7 @@ https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#hemogenic-scarl
 
 **Dev comment**: --
 
-# Overrider (WIP)
+# Overrider
 ![Xenotype_Overrider_v0](https://github.com/user-attachments/assets/26061c6e-ae7a-471b-997e-696132e8ae4f)
 
 **Overrider** - xenotype of fleshmass-hivemind. (req. Anomaly DLC)
@@ -403,7 +403,7 @@ https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#hivemind
 
 **Dev comment**: --
 
-# Fleshkind (WIP)
+# Fleshkind
 ![Xenotype_Fleshkind_v0](https://github.com/user-attachments/assets/0daff4a3-3195-4749-b2f7-1a019e40d7cb)
 
 **Fleshkind** - xenotype of versalite hivemind-duplicator. (Some xenotype genes (green outline) are only available with the Anomaly DLC)
