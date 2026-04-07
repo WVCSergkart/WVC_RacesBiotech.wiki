@@ -96,7 +96,7 @@ defName: `WVC_MechaAI_FirmwareMechanitorMachine` | geneClass: `Verse.Gene`
 
 **Selection weight (Genepack chance)**: 0.125% or 0.00125
 
-### In use by
+**In use by**:
  - [Mechakin](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#mechakin)
 ## Pattern aptitude (propaganda)
 defName: `WVC_MechaAI_FirmwarePropagandaMachine` | geneClass: `Verse.Gene`
@@ -149,7 +149,7 @@ defName: `WVC_MechaAI_FirmwareRogueMachine` | geneClass: `Verse.Gene`
 
 **Selection weight (Genepack chance)**: 0.125% or 0.00125
 
-### In use by
+**In use by**:
  - [Duplicator](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#duplicator)
 ## Pattern aptitude (shapeshifter)
 defName: `WVC_PatternAptitude_Shapeshifter` | geneClass: `Verse.Gene`
@@ -180,7 +180,7 @@ defName: `WVC_PatternAptitude_Shapeshifter` | geneClass: `Verse.Gene`
 
 **Selection weight (Genepack chance)**: 0.125% or 0.00125
 
-### In use by
+**In use by**:
  - [Ashen](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#ashen)
 ## Pattern aptitude (war)
 defName: `WVC_MechaAI_FirmwareWarMachine` | geneClass: `Verse.Gene`
@@ -222,7 +222,7 @@ defName: `WVC_MechaPowerSource_Vanometric` | geneClass: `Verse.Gene`
 
 **Selection weight (Genepack chance)**: 0.075% or 0.00075
 
-### In use by
+**In use by**:
  - [Golemkind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#golemkind)
 ## Dead stomach
 defName: `WVC_DeadStomach` | geneClass: `WVC_XenotypesAndGenes.Gene_HungerlessStomach`
@@ -247,7 +247,7 @@ defName: `WVC_DeadStomach` | geneClass: `WVC_XenotypesAndGenes.Gene_HungerlessSt
 
 **Selection weight (Genepack chance)**: 0.025% or 0.00025
 
-### In use by
+**In use by**:
  - [Reaperkind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#reaperkind)
  - [Deadcat](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#deadcat)
 ## Death refusal
@@ -264,7 +264,7 @@ defName: `WVC_DeathRefusal` | geneClass: `WVC_XenotypesAndGenes.Gene_DeathRefusa
 
 **Selection weight (Genepack chance)**: 0.022% or 0.00022
 
-### In use by
+**In use by**:
  - [Reaperkind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#reaperkind)
  - [Ripperkind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#ripperkind)
 ## Destined dead
@@ -286,7 +286,7 @@ defName: `WVC_Dustogenic_Reincarnation` | geneClass: `WVC_XenotypesAndGenes.Gene
 
 **Selection weight (Genepack chance)**: 0.032% or 0.00032
 
-### In use by
+**In use by**:
  - [Feathered](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#feathered)
 ## Fleet connected
 defName: `WVC_ArchiteFleetConnected` | geneClass: `Verse.Gene`
@@ -323,7 +323,7 @@ defName: `WVC_Incrementer` | geneClass: `Verse.Gene`
 
 **Selection weight (Genepack chance)**: 0.025% or 0.00025
 
-### In use by
+**In use by**:
  - [Beholdkind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#beholdkind)
 ## Invisibility
 defName: `WVC_Invisibility` | geneClass: `WVC_XenotypesAndGenes.Gene_Invisibility`
@@ -340,7 +340,7 @@ defName: `WVC_Invisibility` | geneClass: `WVC_XenotypesAndGenes.Gene_Invisibilit
 
 **Selection weight (Genepack chance)**: 0.025% or 0.00025
 
-### In use by
+**In use by**:
  - [Deadcat](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#deadcat)
 ## Mecha-network
 defName: `WVC_MechaAI_MechanitorNetwork` | geneClass: `Verse.Gene`
@@ -368,7 +368,7 @@ defName: `WVC_MechaAI_MechanitorNetwork` | geneClass: `Verse.Gene`
 
 **Selection weight (Genepack chance)**: 0.125% or 0.00125
 
-### In use by
+**In use by**:
  - [Nociokin](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#nociokin)
 ## Never dead
 defName: `WVC_NeverDead` | geneClass: `WVC_XenotypesAndGenes.Gene_Undead`
@@ -387,7 +387,7 @@ defName: `WVC_NeverDead` | geneClass: `WVC_XenotypesAndGenes.Gene_Undead`
 
 **Selection weight (Genepack chance)**: 0.032% or 0.00032
 
-### In use by
+**In use by**:
  - [Deadcat](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#deadcat)
 ## Repair skin
 defName: `WVC_RepairSkin` | geneClass: `WVC_XenotypesAndGenes.Gene_ArchiteSkin`
@@ -417,7 +417,7 @@ defName: `WVC_MechaHidden_ArchiteForge` | geneClass: `WVC_XenotypesAndGenes.Gene
 
 **Selection weight (Genepack chance)**: 0.125% or 0.00125
 
-### In use by
+**In use by**:
  - [Mechakin](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#mechakin)
 ## Undead
 defName: `WVC_Undead` | geneClass: `WVC_XenotypesAndGenes.Gene_Undead`
@@ -437,7 +437,7 @@ defName: `WVC_Undead` | geneClass: `WVC_XenotypesAndGenes.Gene_Undead`
 
 **Selection weight (Genepack chance)**: 0.032% or 0.00032
 
-### In use by
+**In use by**:
  - [Resurgent](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#resurgent)
  - [Undead](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#undead)
 
@@ -461,7 +461,7 @@ defName: `WVC_AngelBeauty` | geneClass: `WVC_XenotypesAndGenes.Gene_Opinion`
 
 **Selection weight (Genepack chance)**: 0.11% or 0.0011
 
-### In use by
+**In use by**:
  - [Lilif](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#lilif)
 ## Artificial beauty
 defName: `WVC_Dustogenic_AngelBeauty` | geneClass: `WVC_XenotypesAndGenes.Gene_ArtificialBeauty`
@@ -479,7 +479,7 @@ defName: `WVC_Dustogenic_AngelBeauty` | geneClass: `WVC_XenotypesAndGenes.Gene_A
 
 **Selection weight (Genepack chance)**: 0.09% or 0.0009
 
-### In use by
+**In use by**:
  - [Feathered](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#feathered)
 ## Bloodfeeder beauty
 defName: `WVC_BloodfeederBeauty` | geneClass: `WVC_XenotypesAndGenes.Gene_BloodfeederBeauty`
@@ -499,7 +499,7 @@ defName: `WVC_BloodfeederBeauty` | geneClass: `WVC_XenotypesAndGenes.Gene_Bloodf
 
 **Selection weight (Genepack chance)**: 0.07% or 0.0007
 
-### In use by
+**In use by**:
  - [Beholdkind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#beholdkind)
  - [Bloodeater](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#bloodeater)
  - [Chimerkin](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#chimerkin)
@@ -522,7 +522,7 @@ defName: `WVC_DemonBeauty` | geneClass: `WVC_XenotypesAndGenes.Gene_DemonBeauty`
 
 **Selection weight (Genepack chance)**: 0.11% or 0.0011
 
-### In use by
+**In use by**:
  - [Deadcat](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#deadcat)
 ## Metal beauty
 defName: `WVC_MechaAI_SoftwareMoving` | geneClass: `Verse.Gene`
@@ -539,7 +539,7 @@ defName: `WVC_MechaAI_SoftwareMoving` | geneClass: `Verse.Gene`
 
 **Selection weight (Genepack chance)**: 0.09% or 0.0009
 
-### In use by
+**In use by**:
  - [Ferrkind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#ferrkind)
  - [Metalkin](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#metalkin)
  - [Rustkind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#rustkind)
@@ -612,7 +612,7 @@ Tip: Use the genes settings gizmo to control the gene.
 
 **Selection weight (Genepack chance)**: 0% or 0
 
-### In use by
+**In use by**:
  - [Ferrkind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#ferrkind)
 ## Chimera
 defName: `WVC_Chimera` | geneClass: `WVC_XenotypesAndGenes.Gene_Chimera`
@@ -635,7 +635,7 @@ defName: `WVC_Chimera` | geneClass: `WVC_XenotypesAndGenes.Gene_Chimera`
 
 **Selection weight (Genepack chance)**: 0.0044% or 4.4E-05
 
-### In use by
+**In use by**:
  - [Beholdkind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#beholdkind)
  - [Nociokin](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#nociokin)
  - [Overrider](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#overrider)
@@ -678,7 +678,7 @@ defName: `WVC_Chimera_Cooldown` | geneClass: `WVC_XenotypesAndGenes.Gene_Chimera
 
 **Selection weight (Genepack chance)**: 0.0094% or 9.4E-05
 
-### In use by
+**In use by**:
  - [Overrider](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#overrider)
  - [Fleshkind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#fleshkind)
 ## Chimera genefier
@@ -752,7 +752,7 @@ defName: `WVC_Chimera_SelfCopy` | geneClass: `WVC_XenotypesAndGenes.Gene_Chimera
 
 **Selection weight (Genepack chance)**: 0% or 0
 
-### In use by
+**In use by**:
  - [Ferrkind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#ferrkind)
 ## Corpseharvest
 defName: `WVC_Chimera_Corpseharvest` | geneClass: `Verse.Gene`
@@ -840,7 +840,7 @@ defName: `WVC_Chimera_GenelineFleshmass` | geneClass: `WVC_XenotypesAndGenes.Gen
 
 **Selection weight (Genepack chance)**: 0% or 0
 
-### In use by
+**In use by**:
  - [Overrider](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#overrider)
 ## Gene digestor
 defName: `WVC_Chimera_GeneDigestor` | geneClass: `WVC_XenotypesAndGenes.Gene_ChimeraDigestorGen`
@@ -879,7 +879,7 @@ defName: `WVC_Chimera_GeneNetwork` | geneClass: `WVC_XenotypesAndGenes.Gene_Chim
 
 **Selection weight (Genepack chance)**: 0.0094% or 9.4E-05
 
-### In use by
+**In use by**:
  - [Ferrkind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#ferrkind)
 ## Gene ripper
 defName: `WVC_Chimera_GeneRipper` | geneClass: `Verse.Gene`
@@ -903,7 +903,7 @@ defName: `WVC_Chimera_GeneRipper` | geneClass: `Verse.Gene`
 
 **Selection weight (Genepack chance)**: 0% or 0
 
-### In use by
+**In use by**:
  - [Ripperkind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#ripperkind)
 ## Geneharvest
 defName: `WVC_Chimera_Geneharvest` | geneClass: `Verse.Gene`
@@ -981,7 +981,7 @@ defName: `WVC_Chimera_GreatlyDecreasedLimit` | geneClass: `Verse.Gene`
 
 **Selection weight (Genepack chance)**: 0% or 0
 
-### In use by
+**In use by**:
  - [Reaperkind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#reaperkind)
  - [Ripperkind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#ripperkind)
 ## Great xeno-increased
@@ -1019,7 +1019,7 @@ defName: `WVC_Chimera_HighMetLimit` | geneClass: `WVC_XenotypesAndGenes.Gene_Chi
 
 **Selection weight (Genepack chance)**: 0% or 0
 
-### In use by
+**In use by**:
  - [Overrider](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#overrider)
  - [Fleshkind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#fleshkind)
 ## Hive xeno-increased
@@ -1042,7 +1042,7 @@ defName: `WVC_HiveMind_ChimeraLimit` | geneClass: `WVC_XenotypesAndGenes.Gene_Hi
 
 **Selection weight (Genepack chance)**: 0% or 0
 
-### In use by
+**In use by**:
  - [Fleshkind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#fleshkind)
 ## Hivemind geneline
 defName: `WVC_Chimera_GenelineHiveMind` | geneClass: `WVC_XenotypesAndGenes.Gene_ChimeraGeneline`
@@ -1062,7 +1062,7 @@ defName: `WVC_Chimera_GenelineHiveMind` | geneClass: `WVC_XenotypesAndGenes.Gene
 
 **Selection weight (Genepack chance)**: 0% or 0
 
-### In use by
+**In use by**:
  - [Fleshkind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#fleshkind)
 ## Huge xeno-increased
 defName: `WVC_Chimera_HugeIncreasedLimit` | geneClass: `Verse.Gene`
@@ -1326,7 +1326,7 @@ defName: `WVC_Feminine` | geneClass: `WVC_XenotypesAndGenes.Gene_Feminine`
 
 **Selection weight (Genepack chance)**: 0.5% or 0.005
 
-### In use by
+**In use by**:
  - [Deadcat](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#deadcat)
  - [Lilif](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#lilif)
 ## Large size
@@ -1356,7 +1356,7 @@ defName: `WVC_BodySize_Small` | geneClass: `Verse.Gene`
 
 **Selection weight (Genepack chance)**: 0.3% or 0.003
 
-### In use by
+**In use by**:
  - [Beholdkind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#beholdkind)
  - [Blankind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#blankind)
  - [Bloodeater](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#bloodeater)
@@ -1378,7 +1378,7 @@ defName: `WVC_HairColor_b4c8ff_HEX` | geneClass: `Verse.Gene`
 
 **Selection weight (Genepack chance)**: 0.02% or 0.0002
 
-### In use by
+**In use by**:
  - [Deadcat](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#deadcat)
 ## Bright cian hair
 defName: `WVC_HairColor_b4fff0_HEX` | geneClass: `Verse.Gene`
@@ -1405,7 +1405,7 @@ defName: `WVC_HairColor_ffdcb4_HEX` | geneClass: `Verse.Gene`
 
 **Selection weight (Genepack chance)**: 0.02% or 0.0002
 
-### In use by
+**In use by**:
  - [Bloodeater](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#bloodeater)
  - [Sandycat](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#sandycat)
 ## Bright pink hair
@@ -1505,7 +1505,7 @@ defName: `WVC_HairColor_Slate` | geneClass: `Verse.Gene`
 
 **Selection weight (Genepack chance)**: 0.02% or 0.0002
 
-### In use by
+**In use by**:
  - [Nociokin](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#nociokin)
  - [Overrider](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#overrider)
  - [Duplicator](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#duplicator)
@@ -1556,7 +1556,7 @@ defName: `WVC_SkinColor_ffdcb4_HEX` | geneClass: `Verse.Gene`
 
 **Selection weight (Genepack chance)**: 0.05% or 0.0005
 
-### In use by
+**In use by**:
  - [Golyad](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#golyad)
 ## Bright pink skin
 defName: `WVC_SkinColor_ffb4dc_HEX` | geneClass: `Verse.Gene`
@@ -1583,7 +1583,7 @@ defName: `WVC_SkinColor_ffb4b4_HEX` | geneClass: `Verse.Gene`
 
 **Selection weight (Genepack chance)**: 0.05% or 0.0005
 
-### In use by
+**In use by**:
  - [Lilif](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#lilif)
 ## Bright yellow skin
 defName: `WVC_SkinColor_fffab4_HEX` | geneClass: `Verse.Gene`
@@ -1610,7 +1610,7 @@ defName: `WVC_SkinColor_DarkBlue` | geneClass: `Verse.Gene`
 
 **Selection weight (Genepack chance)**: 0.05% or 0.0005
 
-### In use by
+**In use by**:
  - [Chimerkin](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#chimerkin)
 ## Flesh pink skin
 defName: `WVC_SkinColor_FleshPink` | geneClass: `Verse.Gene`
@@ -1621,7 +1621,7 @@ defName: `WVC_SkinColor_FleshPink` | geneClass: `Verse.Gene`
 
 **Selection weight (Genepack chance)**: 0.05% or 0.0005
 
-### In use by
+**In use by**:
  - [Overrider](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#overrider)
  - [Fleshkind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#fleshkind)
 ## Flesh red skin
@@ -1633,7 +1633,7 @@ defName: `WVC_SkinColor_FleshRed` | geneClass: `Verse.Gene`
 
 **Selection weight (Genepack chance)**: 0.05% or 0.0005
 
-### In use by
+**In use by**:
  - [Beholdkind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#beholdkind)
 ## Glacial skin
 defName: `WVC_SkinColor_GlacialIce` | geneClass: `Verse.Gene`
@@ -1652,7 +1652,7 @@ defName: `WVC_SkinColor_Granite` | geneClass: `Verse.Gene`
 
 **Selection weight (Genepack chance)**: 0.05% or 0.0005
 
-### In use by
+**In use by**:
  - [Golemkind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#golemkind)
  - [Resurgent](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#resurgent)
 ## Limestone skin
@@ -1664,7 +1664,7 @@ defName: `WVC_SkinColor_Limestone` | geneClass: `Verse.Gene`
 
 **Selection weight (Genepack chance)**: 0.05% or 0.0005
 
-### In use by
+**In use by**:
  - [Golemkind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#golemkind)
 ## Marble skin
 defName: `WVC_SkinColor_Marble` | geneClass: `Verse.Gene`
@@ -1675,7 +1675,7 @@ defName: `WVC_SkinColor_Marble` | geneClass: `Verse.Gene`
 
 **Selection weight (Genepack chance)**: 0.05% or 0.0005
 
-### In use by
+**In use by**:
  - [Golemkind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#golemkind)
 ## Milk white skin
 defName: `WVC_SkinColor_MilkWhite` | geneClass: `Verse.Gene`
@@ -1686,7 +1686,7 @@ defName: `WVC_SkinColor_MilkWhite` | geneClass: `Verse.Gene`
 
 **Selection weight (Genepack chance)**: 0.05% or 0.0005
 
-### In use by
+**In use by**:
  - [Nociokin](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#nociokin)
  - [Reaperkind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#reaperkind)
 ## Old bones
@@ -1698,7 +1698,7 @@ defName: `WVC_SkinColor_OldBones` | geneClass: `Verse.Gene`
 
 **Selection weight (Genepack chance)**: 0.05% or 0.0005
 
-### In use by
+**In use by**:
  - [Ripperkind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#ripperkind)
 ## Old-metal skin
 defName: `WVC_SkinColor_Metal` | geneClass: `Verse.Gene`
@@ -1709,7 +1709,7 @@ defName: `WVC_SkinColor_Metal` | geneClass: `Verse.Gene`
 
 **Selection weight (Genepack chance)**: 0.05% or 0.0005
 
-### In use by
+**In use by**:
  - [Ferrkind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#ferrkind)
  - [Metalkin](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#metalkin)
  - [Rustkind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#rustkind)
@@ -1730,7 +1730,7 @@ defName: `WVC_SkinColor_Sandstone` | geneClass: `Verse.Gene`
 
 **Selection weight (Genepack chance)**: 0.05% or 0.0005
 
-### In use by
+**In use by**:
  - [Golemkind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#golemkind)
 ## Slate skin
 defName: `WVC_SkinColor_Slate` | geneClass: `Verse.Gene`
@@ -1741,7 +1741,7 @@ defName: `WVC_SkinColor_Slate` | geneClass: `Verse.Gene`
 
 **Selection weight (Genepack chance)**: 0.05% or 0.0005
 
-### In use by
+**In use by**:
  - [Ashen](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#ashen)
  - [Deadcat](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#deadcat)
  - [Duplicator](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#duplicator)
@@ -1756,7 +1756,7 @@ defName: `WVC_SkinColor_Undead` | geneClass: `Verse.Gene`
 
 **Selection weight (Genepack chance)**: 0.05% or 0.0005
 
-### In use by
+**In use by**:
  - [Undead](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#undead)
 
 # Cosmetic - voices
@@ -1809,7 +1809,7 @@ defName: `WVC_VoiceAnimals_BigCat` | geneClass: `Verse.Gene`
 
 **Selection weight (Genepack chance)**: 0.003% or 3E-05
 
-### In use by
+**In use by**:
  - [Deadcat](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#deadcat)
  - [Sandycat](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#sandycat)
 ## Carrier voice
@@ -1925,7 +1925,7 @@ defName: `WVC_VoiceMechaMilitor` | geneClass: `Verse.Gene`
 
 **Selection weight (Genepack chance)**: 0.075% or 0.00075
 
-### In use by
+**In use by**:
  - [Mechakin](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#mechakin)
 ## Paramedic voice
 defName: `WVC_VoiceMechaParamedic` | geneClass: `Verse.Gene`
@@ -1960,7 +1960,7 @@ defName: `WVC_VoiceMechaScorcher` | geneClass: `Verse.Gene`
 
 **Selection weight (Genepack chance)**: 0.075% or 0.00075
 
-### In use by
+**In use by**:
  - [Ferrkind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#ferrkind)
  - [Metalkin](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#metalkin)
  - [Rustkind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#rustkind)
@@ -1989,7 +1989,7 @@ defName: `WVC_VoiceMechaTesseron` | geneClass: `Verse.Gene`
 
 **Selection weight (Genepack chance)**: 0.075% or 0.00075
 
-### In use by
+**In use by**:
  - [Duplicator](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#duplicator)
 ## Tunneler voice
 defName: `WVC_VoiceMechaTunneler` | geneClass: `Verse.Gene`
@@ -2046,7 +2046,7 @@ defName: `WVC_BodyTentacles` | geneClass: `WVC_XenotypesAndGenes.Gene_TentacleSk
 
 **Selection weight (Genepack chance)**: 0% or 0
 
-### In use by
+**In use by**:
  - [Fleshkind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#fleshkind)
 ## Bone tail
 defName: `WVC_BoneTailA` | geneClass: `Verse.Gene`
@@ -2065,7 +2065,7 @@ defName: `WVC_BoneTailA` | geneClass: `Verse.Gene`
 
 **Selection weight (Genepack chance)**: 0% or 0
 
-### In use by
+**In use by**:
  - [Ripperkind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#ripperkind)
 ## Bone wings
 defName: `WVC_Wings_BoneWings` | geneClass: `Verse.Gene`
@@ -2087,7 +2087,7 @@ defName: `WVC_Wings_BoneWings` | geneClass: `Verse.Gene`
 
 **Selection weight (Genepack chance)**: 0% or 0
 
-### In use by
+**In use by**:
  - [Reaperkind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#reaperkind)
 ## Boneskin
 defName: `WVC_BoneSkin` | geneClass: `WVC_XenotypesAndGenes.Gene_BoneSkin`
@@ -2108,7 +2108,7 @@ defName: `WVC_BoneSkin` | geneClass: `WVC_XenotypesAndGenes.Gene_BoneSkin`
 
 **Selection weight (Genepack chance)**: 0% or 0
 
-### In use by
+**In use by**:
  - [Reaperkind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#reaperkind)
  - [Ripperkind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#ripperkind)
 ## Cat ears
@@ -2136,7 +2136,7 @@ defName: `WVC_CatEarsA` | geneClass: `Verse.Gene`
 
 **Selection weight (Genepack chance)**: 0.125% or 0.00125
 
-### In use by
+**In use by**:
  - [Deadcat](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#deadcat)
  - [Sandycat](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#sandycat)
 ## Cat-like tail
@@ -2152,7 +2152,7 @@ defName: `WVC_CatTailA` | geneClass: `Verse.Gene`
 
 **Selection weight (Genepack chance)**: 0.22% or 0.0022
 
-### In use by
+**In use by**:
  - [Deadcat](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#deadcat)
  - [Sandycat](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#sandycat)
 ## Chameleon
@@ -2194,7 +2194,7 @@ defName: `WVC_Eyes_Colorful` | geneClass: `WVC_XenotypesAndGenes.Gene_Eyes`
 
 **Selection weight (Genepack chance)**: 0.0009999999% or 1E-05
 
-### In use by
+**In use by**:
  - [Nociokin](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#nociokin)
  - [Bloodeater](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#bloodeater)
  - [Chimerkin](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#chimerkin)
@@ -2228,7 +2228,7 @@ defName: `WVC_HeadBoneCurveHorns` | geneClass: `Verse.Gene`
 
 **Selection weight (Genepack chance)**: 0.12% or 0.0012
 
-### In use by
+**In use by**:
  - [Nociokin](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#nociokin)
  - [Reaperkind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#reaperkind)
  - [Duplicator](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#duplicator)
@@ -2245,7 +2245,7 @@ defName: `WVC_Eyes_Boneskin` | geneClass: `WVC_XenotypesAndGenes.Gene_Eyes`
 
 **Selection weight (Genepack chance)**: 0% or 0
 
-### In use by
+**In use by**:
  - [Reaperkind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#reaperkind)
  - [Ripperkind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#ripperkind)
 ## Demon tail
@@ -2261,7 +2261,7 @@ defName: `WVC_DemonTailA` | geneClass: `Verse.Gene`
 
 **Selection weight (Genepack chance)**: 0.22% or 0.0022
 
-### In use by
+**In use by**:
  - [Nociokin](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#nociokin)
  - [Ashen](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#ashen)
  - [Chimerkin](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#chimerkin)
@@ -2289,7 +2289,7 @@ defName: `WVC_Ears_DoublePointedA` | geneClass: `Verse.Gene`
 
 **Selection weight (Genepack chance)**: 0.125% or 0.00125
 
-### In use by
+**In use by**:
  - [Golyad](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#golyad)
 ## Double horn
 defName: `WVC_HeadBoneDoubleHorn` | geneClass: `Verse.Gene`
@@ -2323,7 +2323,7 @@ defName: `WVC_DryadSkin` | geneClass: `WVC_XenotypesAndGenes.Gene_Feminine`
 
 **Selection weight (Genepack chance)**: 0.185% or 0.00185
 
-### In use by
+**In use by**:
  - [Bloodeater](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#bloodeater)
  - [Chimerkin](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#chimerkin)
 ## Elf ears
@@ -2335,7 +2335,7 @@ defName: `WVC_Ears_PointedA` | geneClass: `Verse.Gene`
 
 **Selection weight (Genepack chance)**: 0.125% or 0.00125
 
-### In use by
+**In use by**:
  - [Bloodeater](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#bloodeater)
 ## Eyeless
 defName: `WVC_NodeSkin` | geneClass: `WVC_XenotypesAndGenes.Gene_Eyeless`
@@ -2350,7 +2350,7 @@ defName: `WVC_NodeSkin` | geneClass: `WVC_XenotypesAndGenes.Gene_Eyeless`
 
 **Selection weight (Genepack chance)**: 0.185% or 0.00185
 
-### In use by
+**In use by**:
  - [Duplicator](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#duplicator)
  - [Lilif](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#lilif)
 ## Feathered wings
@@ -2376,7 +2376,7 @@ Tip: Use the genes settings gizmo to control the gene.
 
 **Selection weight (Genepack chance)**: 0.12% or 0.0012
 
-### In use by
+**In use by**:
  - [Feathered](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#feathered)
 ## Feathers
 defName: `WVC_FeatherSkin` | geneClass: `Verse.Gene`
@@ -2395,7 +2395,7 @@ defName: `WVC_FeatherSkin` | geneClass: `Verse.Gene`
 
 **Selection weight (Genepack chance)**: 0.185% or 0.00185
 
-### In use by
+**In use by**:
  - [Feathered](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#feathered)
 ## Flesh-eye skin
 defName: `WVC_FleshmassSkin` | geneClass: `WVC_XenotypesAndGenes.Gene_FleshEyesSkin`
@@ -2422,7 +2422,7 @@ defName: `WVC_FleshmassSkin` | geneClass: `WVC_XenotypesAndGenes.Gene_FleshEyesS
 
 **Selection weight (Genepack chance)**: 0% or 0
 
-### In use by
+**In use by**:
  - [Beholdkind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#beholdkind)
  - [Overrider](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#overrider)
  - [Fleshkind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#fleshkind)
@@ -2442,7 +2442,7 @@ defName: `WVC_GauntSkin` | geneClass: `WVC_XenotypesAndGenes.Gene_GauntSkin`
 
 **Selection weight (Genepack chance)**: 0.185% or 0.00185
 
-### In use by
+**In use by**:
  - [Resurgent](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#resurgent)
 ## Ghoulskin
 defName: `WVC_GhoulSkin` | geneClass: `WVC_XenotypesAndGenes.Gene_Exoskin`
@@ -2512,7 +2512,7 @@ defName: `WVC_HeadTentacles0c` | geneClass: `Verse.Gene`
 
 **Selection weight (Genepack chance)**: 0.22% or 0.0022
 
-### In use by
+**In use by**:
  - [Fleshkind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#fleshkind)
 ## Headspikes
 defName: `WVC_Mecha_RedFormerSpikesDouble` | geneClass: `WVC_XenotypesAndGenes.Gene_SelfOverrider`
@@ -2531,7 +2531,7 @@ Tip: Use the genes settings gizmo to control the gene.
 
 **Selection weight (Genepack chance)**: 0.125% or 0.00125
 
-### In use by
+**In use by**:
  - [Metalkin](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#metalkin)
 ## Holoeyes
 defName: `WVC_Eyes_Holoeyes` | geneClass: `WVC_XenotypesAndGenes.Gene_Holoface`
@@ -2548,7 +2548,7 @@ Tip: Use the genes settings gizmo to control the gene.
 
 **Selection weight (Genepack chance)**: 0.0009999999% or 1E-05
 
-### In use by
+**In use by**:
  - [Duplicator](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#duplicator)
 ## Horns
 defName: `WVC_HeadBoneHorns` | geneClass: `Verse.Gene`
@@ -2561,7 +2561,7 @@ defName: `WVC_HeadBoneHorns` | geneClass: `Verse.Gene`
 
 **Selection weight (Genepack chance)**: 0.12% or 0.0012
 
-### In use by
+**In use by**:
  - [Ashen](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#ashen)
  - [Chimerkin](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#chimerkin)
 ## Human tailbone
@@ -2589,7 +2589,7 @@ defName: `WVC_LongTentacleTail` | geneClass: `Verse.Gene`
 
 **Selection weight (Genepack chance)**: 0.22% or 0.0022
 
-### In use by
+**In use by**:
  - [Fleshkind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#fleshkind)
 ## Membranous wings
 defName: `WVC_Wings_MembranousWings` | geneClass: `WVC_XenotypesAndGenes.Gene_Wings`
@@ -2647,7 +2647,7 @@ defName: `WVC_MechaSkin` | geneClass: `WVC_XenotypesAndGenes.Gene_Bodyparts`
 
 **Selection weight (Genepack chance)**: 0.125% or 0.00125
 
-### In use by
+**In use by**:
  - [Nociokin](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#nociokin)
  - [Ferrkind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#ferrkind)
  - [Mechakin](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#mechakin)
@@ -2664,7 +2664,7 @@ defName: `WVC_Hair_NonBald` | geneClass: `Verse.Gene`
 
 **Selection weight (Genepack chance)**: 0.22% or 0.0022
 
-### In use by
+**In use by**:
  - [Deadcat](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#deadcat)
  - [Lilif](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#lilif)
 ## Patchskin
@@ -2680,7 +2680,7 @@ defName: `WVC_PatchSkin` | geneClass: `WVC_XenotypesAndGenes.Gene_Exoskin`
 
 **Selection weight (Genepack chance)**: 0.185% or 0.00185
 
-### In use by
+**In use by**:
  - [Undead](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#undead)
 ## Punk-haired
 defName: `WVC_Hair_PunkOnly` | geneClass: `Verse.Gene`
@@ -2691,7 +2691,7 @@ defName: `WVC_Hair_PunkOnly` | geneClass: `Verse.Gene`
 
 **Selection weight (Genepack chance)**: 0.22% or 0.0022
 
-### In use by
+**In use by**:
  - [Blankind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#blankind)
 ## Runeskin
 defName: `WVC_RuneSkin` | geneClass: `WVC_XenotypesAndGenes.Gene_Exoskin`
@@ -2709,7 +2709,7 @@ defName: `WVC_RuneSkin` | geneClass: `WVC_XenotypesAndGenes.Gene_Exoskin`
 
 **Selection weight (Genepack chance)**: 0.185% or 0.00185
 
-### In use by
+**In use by**:
  - [Golyad](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#golyad)
 ## Scythe tail
 defName: `WVC_Mecha_ScytheTail` | geneClass: `WVC_XenotypesAndGenes.Gene_AddOrRemoveHediff`
@@ -2731,7 +2731,7 @@ defName: `WVC_Mecha_ScytheTail` | geneClass: `WVC_XenotypesAndGenes.Gene_AddOrRe
 
 **Selection weight (Genepack chance)**: 0.125% or 0.00125
 
-### In use by
+**In use by**:
  - [Mechakin](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#mechakin)
 ## Segmented tail
 defName: `WVC_Mecha_AntennaTail` | geneClass: `WVC_XenotypesAndGenes.Gene_SegmentedTail`
@@ -2749,7 +2749,7 @@ defName: `WVC_Mecha_AntennaTail` | geneClass: `WVC_XenotypesAndGenes.Gene_Segmen
 
 **Selection weight (Genepack chance)**: 0.125% or 0.00125
 
-### In use by
+**In use by**:
  - [Metalkin](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#metalkin)
 ## Semifurskin
 defName: `WVC_SemifurSkin` | geneClass: `WVC_XenotypesAndGenes.Gene_Exoskin`
@@ -2778,7 +2778,7 @@ defName: `WVC_SemifurSkin` | geneClass: `WVC_XenotypesAndGenes.Gene_Exoskin`
 
 **Selection weight (Genepack chance)**: 0.185% or 0.00185
 
-### In use by
+**In use by**:
  - [Sandycat](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#sandycat)
 ## Shiftskin
 defName: `WVC_ShapeshiftSkin` | geneClass: `WVC_XenotypesAndGenes.Gene_ScarsSkin`
@@ -2795,7 +2795,7 @@ defName: `WVC_ShapeshiftSkin` | geneClass: `WVC_XenotypesAndGenes.Gene_ScarsSkin
 
 **Selection weight (Genepack chance)**: 0.185% or 0.00185
 
-### In use by
+**In use by**:
  - [Ashen](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#ashen)
 ## Short elf ears
 defName: `WVC_Ears_PointedB` | geneClass: `Verse.Gene`
@@ -2806,7 +2806,7 @@ defName: `WVC_Ears_PointedB` | geneClass: `Verse.Gene`
 
 **Selection weight (Genepack chance)**: 0.125% or 0.00125
 
-### In use by
+**In use by**:
  - [Beholdkind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#beholdkind)
  - [Nociokin](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#nociokin)
  - [Chimerkin](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#chimerkin)
@@ -2833,7 +2833,7 @@ defName: `WVC_HeadSkinHorns` | geneClass: `Verse.Gene`
 
 **Selection weight (Genepack chance)**: 0.12% or 0.0012
 
-### In use by
+**In use by**:
  - [Lilif](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#lilif)
 ## Skinny tail
 defName: `WVC_SkinnyTailA` | geneClass: `Verse.Gene`
@@ -2848,7 +2848,7 @@ defName: `WVC_SkinnyTailA` | geneClass: `Verse.Gene`
 
 **Selection weight (Genepack chance)**: 0.22% or 0.0022
 
-### In use by
+**In use by**:
  - [Golyad](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#golyad)
 ## Spiked tail
 defName: `WVC_DragonTailA` | geneClass: `Verse.Gene`
@@ -2863,7 +2863,7 @@ defName: `WVC_DragonTailA` | geneClass: `Verse.Gene`
 
 **Selection weight (Genepack chance)**: 0.22% or 0.0022
 
-### In use by
+**In use by**:
  - [Duplicator](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#duplicator)
  - [Ferrkind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#ferrkind)
 ## Spikelike ears
@@ -2910,7 +2910,7 @@ defName: `WVC_StoneSkin` | geneClass: `WVC_XenotypesAndGenes.Gene_Exoskin`
 
 **Selection weight (Genepack chance)**: 0.185% or 0.00185
 
-### In use by
+**In use by**:
  - [Golemkind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#golemkind)
 ## Tentacle tail
 defName: `WVC_TentacleTail` | geneClass: `Verse.Gene`
@@ -2929,7 +2929,7 @@ defName: `WVC_TentacleTail` | geneClass: `Verse.Gene`
 
 **Selection weight (Genepack chance)**: 0.22% or 0.0022
 
-### In use by
+**In use by**:
  - [Beholdkind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#beholdkind)
 ## Toughspike
 defName: `WVC_Toughspike` | geneClass: `Verse.Gene`
@@ -2946,7 +2946,7 @@ defName: `WVC_Toughspike` | geneClass: `Verse.Gene`
 
 **Selection weight (Genepack chance)**: 0.12% or 0.0012
 
-### In use by
+**In use by**:
  - [Beholdkind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#beholdkind)
 ## Transkin
 defName: `WVC_TransparentSkin` | geneClass: `WVC_XenotypesAndGenes.Gene_Exoskin`
@@ -2962,7 +2962,7 @@ defName: `WVC_TransparentSkin` | geneClass: `WVC_XenotypesAndGenes.Gene_Exoskin`
 
 **Selection weight (Genepack chance)**: 0.185% or 0.00185
 
-### In use by
+**In use by**:
  - [Deadcat](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#deadcat)
 ## Tribal-haired
 defName: `WVC_Hair_TribalOnly` | geneClass: `Verse.Gene`
@@ -2973,7 +2973,7 @@ defName: `WVC_Hair_TribalOnly` | geneClass: `Verse.Gene`
 
 **Selection weight (Genepack chance)**: 0.22% or 0.0022
 
-### In use by
+**In use by**:
  - [Resurgent](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#resurgent)
 
 # Duplicator
@@ -2993,7 +2993,7 @@ defName: `WVC_Duplicator_DeathChain` | geneClass: `WVC_XenotypesAndGenes.Gene_Du
 
 **Selection weight (Genepack chance)**: 0% or 0
 
-### In use by
+**In use by**:
  - [Fleshkind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#fleshkind)
 ## Duplicates library
 defName: `WVC_Duplicator_SkillsSync` | geneClass: `WVC_XenotypesAndGenes.Gene_Duplicator_Skills`
@@ -3035,7 +3035,7 @@ defName: `WVC_Duplicator` | geneClass: `WVC_XenotypesAndGenes.Gene_Duplicator`
 
 **Selection weight (Genepack chance)**: 0.0044% or 4.4E-05
 
-### In use by
+**In use by**:
  - [Duplicator](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#duplicator)
  - [Fleshkind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#fleshkind)
 ## Duplicator bandwidth
@@ -3141,7 +3141,7 @@ defName: `WVC_MechaAI_SoftwareNaturalEnemy` | geneClass: `WVC_XenotypesAndGenes.
 
 **Selection weight (Genepack chance)**: 0.125% or 0.00125
 
-### In use by
+**In use by**:
  - [Duplicator](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#duplicator)
 ## Decreased void limit
 defName: `WVC_DecreasedVoidLimit` | geneClass: `WVC_XenotypesAndGenes.Gene_VoidlinkDependant`
@@ -3206,7 +3206,7 @@ Tip: Use the genes settings gizmo to control the gene.
 
 **Selection weight (Genepack chance)**: 0.025% or 0.00025
 
-### In use by
+**In use by**:
  - [Duplicator](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#duplicator)
 ## Genemaker
 defName: `WVC_Genemaker` | geneClass: `WVC_XenotypesAndGenes.Gene_Genemaker`
@@ -3227,7 +3227,7 @@ Tip: Use the genes settings gizmo to control the gene.
 
 **Selection weight (Genepack chance)**: 0.125% or 0.00125
 
-### In use by
+**In use by**:
  - [Metalkin](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#metalkin)
 ## Hemogenic charge
 defName: `WVC_HemogenicCharge` | geneClass: `WVC_XenotypesAndGenes.Gene_HemogenRecharge`
@@ -3252,7 +3252,7 @@ Tip: Use the genes settings gizmo to control the gene.
 
 **Selection weight (Genepack chance)**: 0.07% or 0.0007
 
-### In use by
+**In use by**:
  - [Nociokin](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#nociokin)
 ## Horror plating
 defName: `WVC_MechaAI_SoftwareManipulation` | geneClass: `WVC_XenotypesAndGenes.Gene_HorrorPlating`
@@ -3274,7 +3274,7 @@ defName: `WVC_MechaAI_SoftwareManipulation` | geneClass: `WVC_XenotypesAndGenes.
 
 **Selection weight (Genepack chance)**: 0.125% or 0.00125
 
-### In use by
+**In use by**:
  - [Metalkin](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#metalkin)
 ## Increased void limit
 defName: `WVC_IncreasedVoidLimit` | geneClass: `WVC_XenotypesAndGenes.Gene_VoidlinkDependant`
@@ -3326,7 +3326,7 @@ defName: `WVC_MecaBodyParts_Liver` | geneClass: `WVC_XenotypesAndGenes.Gene_Mach
 
 **Selection weight (Genepack chance)**: 0.22% or 0.0022
 
-### In use by
+**In use by**:
  - [Duplicator](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#duplicator)
  - [Ferrkind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#ferrkind)
  - [Metalkin](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#metalkin)
@@ -3351,7 +3351,7 @@ defName: `WVC_MecaBodyParts_Kidney` | geneClass: `WVC_XenotypesAndGenes.Gene_Mac
 
 **Selection weight (Genepack chance)**: 0.22% or 0.0022
 
-### In use by
+**In use by**:
  - [Metalkin](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#metalkin)
 ## Overall adaptation
 defName: `WVC_MecaBodyParts_Lung` | geneClass: `WVC_XenotypesAndGenes.Gene_OverOverridable`
@@ -3381,7 +3381,7 @@ defName: `WVC_MecaBodyParts_Lung` | geneClass: `WVC_XenotypesAndGenes.Gene_OverO
 
 **Selection weight (Genepack chance)**: 0.15% or 0.0015
 
-### In use by
+**In use by**:
  - [Duplicator](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#duplicator)
  - [Ferrkind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#ferrkind)
  - [Metalkin](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#metalkin)
@@ -3437,7 +3437,7 @@ Tip: Use the genes settings gizmo to control the gene.
 
 **Selection weight (Genepack chance)**: 0% or 0
 
-### In use by
+**In use by**:
  - [Overrider](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#overrider)
 ## Overrided aging
 defName: `WVC_Aging_Overrider` | geneClass: `WVC_XenotypesAndGenes.Gene_OverriderDependant`
@@ -3504,7 +3504,7 @@ Tip: Use the genes settings gizmo to control the gene.
 
 **Selection weight (Genepack chance)**: 0% or 0
 
-### In use by
+**In use by**:
  - [Overrider](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#overrider)
 ## Overrided hivemind
 defName: `WVC_Hivemind_Overrider` | geneClass: `WVC_XenotypesAndGenes.Gene_Hivemind_Overrider`
@@ -3630,7 +3630,7 @@ Tip: Use the genes settings gizmo to control the gene.
 
 **Selection weight (Genepack chance)**: 0% or 0
 
-### In use by
+**In use by**:
  - [Overrider](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#overrider)
 ## Overrided scars
 defName: `WVC_Scars_Overrider` | geneClass: `WVC_XenotypesAndGenes.Gene_OverriderDependant`
@@ -3718,7 +3718,7 @@ Tip: Use the genes settings gizmo to control the gene.
 
 **Selection weight (Genepack chance)**: 0% or 0
 
-### In use by
+**In use by**:
  - [Overrider](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#overrider)
 ## Overrided wimp
 defName: `WVC_Wimp_Overrider` | geneClass: `WVC_XenotypesAndGenes.Gene_OverriderDependant`
@@ -3762,7 +3762,7 @@ Tip: Use the genes settings gizmo to control the gene.
 
 **Selection weight (Genepack chance)**: 0% or 0
 
-### In use by
+**In use by**:
  - [Overrider](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#overrider)
 ## Rechargeable
 defName: `WVC_MechaPowerSource_Stable` | geneClass: `WVC_XenotypesAndGenes.Gene_Rechargeable`
@@ -3788,7 +3788,7 @@ Tip: Use the genes settings gizmo to control the gene.
 
 **Selection weight (Genepack chance)**: 0.025% or 0.00025
 
-### In use by
+**In use by**:
  - [Feathered](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#feathered)
 ## Rechargeable stomach
 defName: `WVC_MechaPowerSource_Tox` | geneClass: `WVC_XenotypesAndGenes.Gene_Rechargeable`
@@ -3813,7 +3813,7 @@ Tip: Use the genes settings gizmo to control the gene.
 
 **Selection weight (Genepack chance)**: 0.025% or 0.00025
 
-### In use by
+**In use by**:
  - [Nociokin](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#nociokin)
  - [Ferrkind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#ferrkind)
  - [Mechakin](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#mechakin)
@@ -3841,7 +3841,7 @@ Tip: Use the genes settings gizmo to control the gene.
 
 **Selection weight (Genepack chance)**: 0.125% or 0.00125
 
-### In use by
+**In use by**:
  - [Ferrkind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#ferrkind)
  - [Metalkin](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#metalkin)
  - [Rustkind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#rustkind)
@@ -3865,7 +3865,7 @@ Tip: Use the genes settings gizmo to control the gene.
 
 **Selection weight (Genepack chance)**: 0.125% or 0.00125
 
-### In use by
+**In use by**:
  - [Reaperkind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#reaperkind)
  - [Ferrkind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#ferrkind)
 ## Self-repair wound healing
@@ -3891,7 +3891,7 @@ defName: `WVC_WoundHealing_SelfRepair` | geneClass: `WVC_XenotypesAndGenes.Gene_
 
 **Selection weight (Genepack chance)**: 0.22% or 0.0022
 
-### In use by
+**In use by**:
  - [Nociokin](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#nociokin)
  - [Rustkind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#rustkind)
 ## Shielded drone
@@ -3975,7 +3975,7 @@ defName: `WVC_MechaAI_PsychicDull` | geneClass: `WVC_XenotypesAndGenes.Gene_Psyc
 
 **Selection weight (Genepack chance)**: 0.125% or 0.00125
 
-### In use by
+**In use by**:
  - [Ferrkind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#ferrkind)
  - [Metalkin](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#metalkin)
  - [Rustkind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#rustkind)
@@ -3999,7 +3999,7 @@ defName: `WVC_WoundHealing_Unnatural` | geneClass: `WVC_XenotypesAndGenes.Gene_M
 
 **Selection weight (Genepack chance)**: 0.22% or 0.0022
 
-### In use by
+**In use by**:
  - [Duplicator](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#duplicator)
  - [Ferrkind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#ferrkind)
 ## Void charger
@@ -4061,7 +4061,7 @@ defName: `WVC_VoidMechlink` | geneClass: `WVC_XenotypesAndGenes.Gene_Voidlink`
 
 **Selection weight (Genepack chance)**: 0% or 0
 
-### In use by
+**In use by**:
  - [Nociokin](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#nociokin)
 ## Void voice
 defName: `WVC_VoidVoice` | geneClass: `WVC_XenotypesAndGenes.Gene_VoidVoice`
@@ -4133,7 +4133,7 @@ defName: `WVC_FleshmassBuilder` | geneClass: `WVC_XenotypesAndGenes.Gene_Deadlif
 
 **Selection weight (Genepack chance)**: 0% or 0
 
-### In use by
+**In use by**:
  - [Beholdkind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#beholdkind)
 ## Fleshmass aging
 defName: `WVC_FleshmassAging` | geneClass: `WVC_XenotypesAndGenes.Gene_FleshmassAging`
@@ -4150,7 +4150,7 @@ defName: `WVC_FleshmassAging` | geneClass: `WVC_XenotypesAndGenes.Gene_Fleshmass
 
 **Selection weight (Genepack chance)**: 0% or 0
 
-### In use by
+**In use by**:
  - [Overrider](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#overrider)
 ## Fleshmass armor
 defName: `WVC_FleshmassArmor` | geneClass: `WVC_XenotypesAndGenes.Gene_FleshmassArmor`
@@ -4178,7 +4178,7 @@ defName: `WVC_FleshmassArmor` | geneClass: `WVC_XenotypesAndGenes.Gene_Fleshmass
 
 **Selection weight (Genepack chance)**: 0% or 0
 
-### In use by
+**In use by**:
  - [Beholdkind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#beholdkind)
 ## Fleshmass immunity
 defName: `WVC_FleshmassImmunity` | geneClass: `WVC_XenotypesAndGenes.Gene_FleshmassImmunity`
@@ -4195,7 +4195,7 @@ defName: `WVC_FleshmassImmunity` | geneClass: `WVC_XenotypesAndGenes.Gene_Fleshm
 
 **Selection weight (Genepack chance)**: 0% or 0
 
-### In use by
+**In use by**:
  - [Overrider](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#overrider)
 ## Fleshmass nucleus
 defName: `WVC_FleshmassNucleus` | geneClass: `WVC_XenotypesAndGenes.Gene_FleshmassNucleus`
@@ -4221,7 +4221,7 @@ defName: `WVC_FleshmassNucleus` | geneClass: `WVC_XenotypesAndGenes.Gene_Fleshma
 
 **Selection weight (Genepack chance)**: 0% or 0
 
-### In use by
+**In use by**:
  - [Beholdkind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#beholdkind)
 ## Fleshmass regeneration
 defName: `WVC_FleshmassRegeneration` | geneClass: `WVC_XenotypesAndGenes.Gene_FleshmassRegeneration`
@@ -4252,7 +4252,7 @@ defName: `WVC_FleshmassReproduction` | geneClass: `WVC_XenotypesAndGenes.Gene_Fl
 
 **Selection weight (Genepack chance)**: 0.02% or 0.0002
 
-### In use by
+**In use by**:
  - [Overrider](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#overrider)
 ## Fleshmass thinker
 defName: `WVC_FleshmassBrain` | geneClass: `WVC_XenotypesAndGenes.Gene_FleshmassBrain`
@@ -4274,7 +4274,7 @@ defName: `WVC_FleshmassBrain` | geneClass: `WVC_XenotypesAndGenes.Gene_Fleshmass
 
 **Selection weight (Genepack chance)**: 0% or 0
 
-### In use by
+**In use by**:
  - [Beholdkind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#beholdkind)
 ## Flycatcher skin
 defName: `WVC_FlycatcherSkin` | geneClass: `WVC_XenotypesAndGenes.Gene_FlycatcherSkin`
@@ -4361,7 +4361,7 @@ defName: `WVC_DryadQueen` | geneClass: `WVC_XenotypesAndGenes.Gene_DryadQueen`
 
 **Selection weight (Genepack chance)**: 0.01% or 0.0001
 
-### In use by
+**In use by**:
  - [Golyad](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#golyad)
 ## Dryadbond enchanced
 defName: `WVC_GauranlenDryads_DryadbondEnchanced` | geneClass: `Verse.Gene`
@@ -4416,7 +4416,7 @@ defName: `WVC_GauranlenDryads_ArmorSkin` | geneClass: `WVC_XenotypesAndGenes.Gen
 
 **Selection weight (Genepack chance)**: 0.01% or 0.0001
 
-### In use by
+**In use by**:
  - [Golyad](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#golyad)
 ## Dryads clotting
 defName: `WVC_GauranlenDryads_Clotting` | geneClass: `WVC_XenotypesAndGenes.Gene_GauranlenDryads_Clotting`
@@ -4493,7 +4493,7 @@ defName: `WVC_GauranlenDryads_Tough` | geneClass: `WVC_XenotypesAndGenes.Gene_Ga
 
 **Selection weight (Genepack chance)**: 0.01% or 0.0001
 
-### In use by
+**In use by**:
  - [Golyad](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#golyad)
 ## Gauranlen connection
 defName: `WVC_GauranlenConnection` | geneClass: `WVC_XenotypesAndGenes.Gene_GauranlenConnection`
@@ -4513,7 +4513,7 @@ defName: `WVC_GauranlenConnection` | geneClass: `WVC_XenotypesAndGenes.Gene_Gaur
 
 **Selection weight (Genepack chance)**: 0.01% or 0.0001
 
-### In use by
+**In use by**:
  - [Golyad](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#golyad)
 ## Waste dryads
 defName: `WVC_GauranlenDryads_WasteDryads` | geneClass: `WVC_XenotypesAndGenes.Gene_GauranlenDryads_AddPermanentHediff`
@@ -4566,7 +4566,7 @@ defName: `WVC_MecaBodyParts_Heart` | geneClass: `WVC_XenotypesAndGenes.Gene_Clot
 
 **Selection weight (Genepack chance)**: 0.125% or 0.00125
 
-### In use by
+**In use by**:
  - [Ferrkind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#ferrkind)
  - [Mechakin](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#mechakin)
  - [Metalkin](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#metalkin)
@@ -4585,7 +4585,7 @@ defName: `WVC_BleedStopper` | geneClass: `WVC_XenotypesAndGenes.Gene_BleedStoppe
 
 **Selection weight (Genepack chance)**: 0.22% or 0.0022
 
-### In use by
+**In use by**:
  - [Reaperkind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#reaperkind)
  - [Ripperkind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#ripperkind)
 ## Blindness
@@ -4603,7 +4603,7 @@ defName: `WVC_NaturalBlindness` | geneClass: `Verse.Gene`
 
 **Selection weight (Genepack chance)**: 0.22% or 0.0022
 
-### In use by
+**In use by**:
  - [Lilif](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#lilif)
 ## Downed clotting
 defName: `WVC_Dustogenic_Clotting` | geneClass: `WVC_XenotypesAndGenes.Gene_DownedClotting`
@@ -4619,7 +4619,7 @@ defName: `WVC_Dustogenic_Clotting` | geneClass: `WVC_XenotypesAndGenes.Gene_Down
 
 **Selection weight (Genepack chance)**: 0.12% or 0.0012
 
-### In use by
+**In use by**:
  - [Feathered](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#feathered)
 ## Extremefast wound healing
 defName: `WVC_WoundHealing_ExtremeFast` | geneClass: `Verse.Gene`
@@ -4635,7 +4635,7 @@ defName: `WVC_WoundHealing_ExtremeFast` | geneClass: `Verse.Gene`
 
 **Selection weight (Genepack chance)**: 0.22% or 0.0022
 
-### In use by
+**In use by**:
  - [Blankind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#blankind)
 ## Fast aging
 defName: `WVC_NaturalFastAging` | geneClass: `Verse.Gene`
@@ -4651,7 +4651,7 @@ defName: `WVC_NaturalFastAging` | geneClass: `Verse.Gene`
 
 **Selection weight (Genepack chance)**: 0.22% or 0.0022
 
-### In use by
+**In use by**:
  - [Undead](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#undead)
 ## Fast growing
 defName: `WVC_NaturalFastGrowing` | geneClass: `Verse.Gene`
@@ -4669,7 +4669,7 @@ defName: `WVC_NaturalFastGrowing` | geneClass: `Verse.Gene`
 
 **Selection weight (Genepack chance)**: 0.22% or 0.0022
 
-### In use by
+**In use by**:
  - [Blankind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#blankind)
  - [Feathered](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#feathered)
  - [Golemkind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#golemkind)
@@ -4698,7 +4698,7 @@ Tip: Use the genes settings gizmo to control the gene.
 
 **Selection weight (Genepack chance)**: 0.12% or 0.0012
 
-### In use by
+**In use by**:
  - [Feathered](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#feathered)
 ## Genetic stability
 defName: `WVC_GeneticStability` | geneClass: `WVC_XenotypesAndGenes.Gene_GeneticStability`
@@ -4731,7 +4731,7 @@ defName: `WVC_NaturalAgeless` | geneClass: `WVC_XenotypesAndGenes.Gene_Ageless`
 
 **Selection weight (Genepack chance)**: 0.22% or 0.0022
 
-### In use by
+**In use by**:
  - [Beholdkind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#beholdkind)
  - [Nociokin](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#nociokin)
  - [Blankind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#blankind)
@@ -4756,7 +4756,7 @@ defName: `WVC_Immunity_Non` | geneClass: `Verse.Gene`
 
 **Selection weight (Genepack chance)**: 0.22% or 0.0022
 
-### In use by
+**In use by**:
  - [Deadcat](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#deadcat)
 ## No wound healing
 defName: `WVC_WoundHealing_NoHealing` | geneClass: `Verse.Gene`
@@ -4772,7 +4772,7 @@ defName: `WVC_WoundHealing_NoHealing` | geneClass: `Verse.Gene`
 
 **Selection weight (Genepack chance)**: 0.22% or 0.0022
 
-### In use by
+**In use by**:
  - [Beholdkind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#beholdkind)
  - [Chimerkin](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#chimerkin)
  - [Deadcat](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#deadcat)
@@ -4820,7 +4820,7 @@ defName: `WVC_NaturalImmunity_PerfectImmunity` | geneClass: `Verse.Gene`
 
 **Selection weight (Genepack chance)**: 0.22% or 0.0022
 
-### In use by
+**In use by**:
  - [Lilif](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#lilif)
  - [Ripperkind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#ripperkind)
 ## Slow aging
@@ -4863,7 +4863,7 @@ defName: `WVC_WoundHealing_SuperSlowHealing` | geneClass: `Verse.Gene`
 
 **Selection weight (Genepack chance)**: 0.22% or 0.0022
 
-### In use by
+**In use by**:
  - [Golyad](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#golyad)
 ## Unrealfast wound healing
 defName: `WVC_WoundHealing_UnrealFast` | geneClass: `WVC_XenotypesAndGenes.Gene_UnrealFastHealing`
@@ -4880,7 +4880,7 @@ defName: `WVC_WoundHealing_UnrealFast` | geneClass: `WVC_XenotypesAndGenes.Gene_
 
 **Selection weight (Genepack chance)**: 0.22% or 0.0022
 
-### In use by
+**In use by**:
  - [Ashen](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#ashen)
  - [Feathered](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#feathered)
 ## Very slow aging
@@ -4897,7 +4897,7 @@ defName: `WVC_ForeverYoung` | geneClass: `Verse.Gene`
 
 **Selection weight (Genepack chance)**: 0.22% or 0.0022
 
-### In use by
+**In use by**:
  - [Golemkind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#golemkind)
 
 # Hemogen
@@ -4921,7 +4921,7 @@ defName: `WVC_Animalfeeder` | geneClass: `WVC_XenotypesAndGenes.Gene_Animalfeede
 
 **Selection weight (Genepack chance)**: 0.07% or 0.0007
 
-### In use by
+**In use by**:
  - [Overrider](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#overrider)
 ## Blood harvester
 defName: `WVC_BloodHarvester` | geneClass: `WVC_XenotypesAndGenes.Gene_BloodHarvester`
@@ -4941,7 +4941,7 @@ defName: `WVC_BloodHarvester` | geneClass: `WVC_XenotypesAndGenes.Gene_BloodHarv
 
 **Selection weight (Genepack chance)**: 0.07% or 0.0007
 
-### In use by
+**In use by**:
  - [Lilif](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#lilif)
 ## Blood psylink
 defName: `WVC_HemogenPsylink` | geneClass: `WVC_XenotypesAndGenes.Gene_HemogenDrain_Psylink`
@@ -4964,7 +4964,7 @@ defName: `WVC_HemogenPsylink` | geneClass: `WVC_XenotypesAndGenes.Gene_HemogenDr
 
 **Selection weight (Genepack chance)**: 0.07% or 0.0007
 
-### In use by
+**In use by**:
  - [Lilif](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#lilif)
 ## Bloodcells
 defName: `WVC_Bloodcells` | geneClass: `WVC_XenotypesAndGenes.Gene_Bloodcells`
@@ -5008,7 +5008,7 @@ Tip: Use the genes settings gizmo to control the gene.
 
 **Selection weight (Genepack chance)**: 0.07% or 0.0007
 
-### In use by
+**In use by**:
  - [Beholdkind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#beholdkind)
  - [Bloodeater](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#bloodeater)
  - [Chimerkin](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#chimerkin)
@@ -5033,7 +5033,7 @@ defName: `WVC_BloodyGrowths` | geneClass: `WVC_XenotypesAndGenes.Gene_BloodyGrow
 
 **Selection weight (Genepack chance)**: 0.07% or 0.0007
 
-### In use by
+**In use by**:
  - [Beholdkind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#beholdkind)
  - [Bloodeater](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#bloodeater)
 ## Corpsefeeder
@@ -5053,7 +5053,7 @@ defName: `WVC_Corpsefeeder` | geneClass: `Verse.Gene`
 
 **Selection weight (Genepack chance)**: 0.07% or 0.0007
 
-### In use by
+**In use by**:
  - [Ripperkind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#ripperkind)
 ## Eternal hunger
 defName: `WVC_EternalHunger` | geneClass: `WVC_XenotypesAndGenes.Gene_EternalHunger`
@@ -5084,7 +5084,7 @@ defName: `WVC_EternalHunger` | geneClass: `WVC_XenotypesAndGenes.Gene_EternalHun
 
 **Selection weight (Genepack chance)**: 0.07% or 0.0007
 
-### In use by
+**In use by**:
  - [Overrider](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#overrider)
  - [Lilif](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#lilif)
  - [Ripperkind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#ripperkind)
@@ -5121,7 +5121,7 @@ defName: `WVC_HemogenGain` | geneClass: `WVC_XenotypesAndGenes.Gene_HemogenOffse
 
 **Selection weight (Genepack chance)**: 0.07% or 0.0007
 
-### In use by
+**In use by**:
  - [Bloodeater](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#bloodeater)
 ## Hemogen wound healing
 defName: `WVC_WoundHealing_Hemogen` | geneClass: `WVC_XenotypesAndGenes.Gene_HemogenRegeneration`
@@ -5142,7 +5142,7 @@ defName: `WVC_WoundHealing_Hemogen` | geneClass: `WVC_XenotypesAndGenes.Gene_Hem
 
 **Selection weight (Genepack chance)**: 0.22% or 0.0022
 
-### In use by
+**In use by**:
  - [Ripperkind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#ripperkind)
 ## Hemogenic metabolism
 defName: `WVC_HemogenicMetabolism` | geneClass: `WVC_XenotypesAndGenes.Gene_HemogenicMetabolism`
@@ -5163,7 +5163,7 @@ defName: `WVC_HemogenicMetabolism` | geneClass: `WVC_XenotypesAndGenes.Gene_Hemo
 
 **Selection weight (Genepack chance)**: 0.07% or 0.0007
 
-### In use by
+**In use by**:
  - [Bloodeater](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#bloodeater)
  - [Chimerkin](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#chimerkin)
 ## Hemogenic scarless
@@ -5185,7 +5185,7 @@ defName: `WVC_HemogenScarless` | geneClass: `WVC_XenotypesAndGenes.Gene_HemogenS
 
 **Selection weight (Genepack chance)**: 0.07% or 0.0007
 
-### In use by
+**In use by**:
  - [Bloodeater](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#bloodeater)
  - [Ripperkind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#ripperkind)
 ## Implanter fang
@@ -5210,7 +5210,7 @@ defName: `WVC_ImplanterFang` | geneClass: `WVC_XenotypesAndGenes.Gene_ImplanterF
 
 **Selection weight (Genepack chance)**: 0.07% or 0.0007
 
-### In use by
+**In use by**:
  - [Bloodeater](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#bloodeater)
 ## Implanter fangs
 defName: `WVC_ImplanterFangs` | geneClass: `WVC_XenotypesAndGenes.Gene_ImplanterFang`
@@ -5235,7 +5235,7 @@ defName: `WVC_ImplanterFangs` | geneClass: `WVC_XenotypesAndGenes.Gene_Implanter
 
 **Selection weight (Genepack chance)**: 0.07% or 0.0007
 
-### In use by
+**In use by**:
  - [Chimerkin](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#chimerkin)
  - [Sandycat](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#sandycat)
 ## Mechfeeder
@@ -5255,7 +5255,7 @@ defName: `WVC_Mechfeeder` | geneClass: `Verse.Gene`
 
 **Selection weight (Genepack chance)**: 0.07% or 0.0007
 
-### In use by
+**In use by**:
  - [Nociokin](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#nociokin)
 ## Psyfeeder
 defName: `WVC_Psyfeeder` | geneClass: `WVC_XenotypesAndGenes.Gene_Psyfeeder`
@@ -5277,7 +5277,7 @@ defName: `WVC_Psyfeeder` | geneClass: `WVC_XenotypesAndGenes.Gene_Psyfeeder`
 
 **Selection weight (Genepack chance)**: 0.07% or 0.0007
 
-### In use by
+**In use by**:
  - [Lilif](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#lilif)
 ## Void hunger
 defName: `WVC_VoidHunger` | geneClass: `WVC_XenotypesAndGenes.Gene_VoidHunger`
@@ -5305,7 +5305,7 @@ defName: `WVC_VoidHunger` | geneClass: `WVC_XenotypesAndGenes.Gene_VoidHunger`
 
 **Selection weight (Genepack chance)**: 0.07% or 0.0007
 
-### In use by
+**In use by**:
  - [Ripperkind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#ripperkind)
 
 # Hivemind
@@ -5324,7 +5324,7 @@ defName: `WVC_Hivemind_DormantDrone` | geneClass: `WVC_XenotypesAndGenes.Gene_Do
 
 **Selection weight (Genepack chance)**: 0% or 0
 
-### In use by
+**In use by**:
  - [Blankind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#blankind)
 ## Efficiency node
 defName: `WVC_Hivemind_EfficiencyNode` | geneClass: `WVC_XenotypesAndGenes.Gene_Hivemind_EfficiencyNode`
@@ -5392,7 +5392,7 @@ defName: `WVC_HivemindDependency` | geneClass: `WVC_XenotypesAndGenes.Gene_Hivem
 
 **Selection weight (Genepack chance)**: 0% or 0
 
-### In use by
+**In use by**:
  - [Blankind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#blankind)
 ## Hivemind drone
 defName: `WVC_HiveMind_Drone` | geneClass: `WVC_XenotypesAndGenes.Gene_Hivemind_Drone`
@@ -5578,7 +5578,7 @@ defName: `WVC_HiveMind_Needs` | geneClass: `WVC_XenotypesAndGenes.Gene_HiveMind_
 
 **Selection weight (Genepack chance)**: 0% or 0
 
-### In use by
+**In use by**:
  - [Overrider](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#overrider)
 ## Shared nutrients
 defName: `WVC_Hivemind_SharedFood` | geneClass: `WVC_XenotypesAndGenes.Gene_Hivemind_SharedFood`
@@ -5619,7 +5619,7 @@ defName: `WVC_HiveMind_Skills` | geneClass: `WVC_XenotypesAndGenes.Gene_HiveMind
 
 **Selection weight (Genepack chance)**: 0% or 0
 
-### In use by
+**In use by**:
  - [Overrider](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#overrider)
 ## Shared thoughts
 defName: `WVC_Hivemind_Thoughts` | geneClass: `WVC_XenotypesAndGenes.Gene_Hivemind_Thoughts`
@@ -5739,7 +5739,7 @@ defName: `WVC_Dustogenic` | geneClass: `WVC_XenotypesAndGenes.Gene_BottomlessBel
 
 **Selection weight (Genepack chance)**: 0.12% or 0.0012
 
-### In use by
+**In use by**:
  - [Feathered](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#feathered)
 ## By blood
 defName: `WVC_FamilyByBlood_Basic` | geneClass: `WVC_XenotypesAndGenes.Gene_Opinion`
@@ -5774,7 +5774,7 @@ defName: `WVC_MecaBodyParts_Nose` | geneClass: `Verse.Gene`
 
 **Selection weight (Genepack chance)**: 0.125% or 0.00125
 
-### In use by
+**In use by**:
  - [Duplicator](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#duplicator)
 ## Cyclically self-learning
 defName: `WVC_CyclicallySelfLearning` | geneClass: `WVC_XenotypesAndGenes.Gene_CyclicallySelfLearning`
@@ -5792,7 +5792,7 @@ defName: `WVC_CyclicallySelfLearning` | geneClass: `WVC_XenotypesAndGenes.Gene_C
 
 **Selection weight (Genepack chance)**: 0.122% or 0.00122
 
-### In use by
+**In use by**:
  - [Ferrkind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#ferrkind)
  - [Metalkin](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#metalkin)
  - [Rustkind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#rustkind)
@@ -5812,7 +5812,7 @@ defName: `WVC_AgeDebuff_Timeless` | geneClass: `Verse.Gene`
 
 **Selection weight (Genepack chance)**: 0.02% or 0.0002
 
-### In use by
+**In use by**:
  - [Blankind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#blankind)
 ## Darkness adaptation
 defName: `WVC_DarknessExposure` | geneClass: `WVC_XenotypesAndGenes.Gene_DarknessExposure`
@@ -5831,7 +5831,7 @@ defName: `WVC_DarknessExposure` | geneClass: `WVC_XenotypesAndGenes.Gene_Darknes
 
 **Selection weight (Genepack chance)**: 0.022% or 0.00022
 
-### In use by
+**In use by**:
  - [Duplicator](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#duplicator)
 ## Excellent memory
 defName: `WVC_MechaAI_Base` | geneClass: `WVC_XenotypesAndGenes.Gene_Learning`
@@ -5897,7 +5897,7 @@ defName: `WVC_ResurgentCells_AnomalyStability` | geneClass: `WVC_XenotypesAndGen
 
 **Selection weight (Genepack chance)**: 0.02% or 0.0002
 
-### In use by
+**In use by**:
  - [Sandycat](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#sandycat)
 ## Granite molt
 defName: `WVC_StoneChunkSpawner_Granite` | geneClass: `WVC_XenotypesAndGenes.Gene_Spawner`
@@ -5929,7 +5929,7 @@ defName: `WVC_HealingStomach` | geneClass: `WVC_XenotypesAndGenes.Gene_HealingSt
 
 **Selection weight (Genepack chance)**: 0.025% or 0.00025
 
-### In use by
+**In use by**:
  - [Chimerkin](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#chimerkin)
 ## Human-centric
 defName: `WVC_HumanCentric` | geneClass: `WVC_XenotypesAndGenes.Gene_Recluse`
@@ -5955,7 +5955,7 @@ defName: `WVC_Inhumanized` | geneClass: `WVC_XenotypesAndGenes.Gene_Inhumanized`
 
 **Selection weight (Genepack chance)**: 0.022% or 0.00022
 
-### In use by
+**In use by**:
  - [Ashen](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#ashen)
  - [Ripperkind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#ripperkind)
 ## Kitty claws
@@ -5970,7 +5970,7 @@ defName: `WVC_NaturalBodyParts_Claws` | geneClass: `WVC_XenotypesAndGenes.Gene_A
 
 **Selection weight (Genepack chance)**: 0.22% or 0.0022
 
-### In use by
+**In use by**:
  - [Sandycat](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#sandycat)
 ## Lightweight
 defName: `WVC_MecaBodyParts_Leg` | geneClass: `Verse.Gene`
@@ -5989,7 +5989,7 @@ defName: `WVC_MecaBodyParts_Leg` | geneClass: `Verse.Gene`
 
 **Selection weight (Genepack chance)**: 0.125% or 0.00125
 
-### In use by
+**In use by**:
  - [Ferrkind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#ferrkind)
  - [Mechakin](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#mechakin)
  - [Metalkin](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#metalkin)
@@ -6039,7 +6039,7 @@ defName: `WVC_Learning_ExtremeSlow` | geneClass: `WVC_XenotypesAndGenes.Gene_Bac
 
 **Selection weight (Genepack chance)**: 0.172% or 0.00172
 
-### In use by
+**In use by**:
  - [Blankind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#blankind)
 ## Mechabolism
 defName: `WVC_MecaBodyParts_Stomach` | geneClass: `Verse.Gene`
@@ -6063,7 +6063,7 @@ defName: `WVC_MecaBodyParts_Stomach` | geneClass: `Verse.Gene`
 
 **Selection weight (Genepack chance)**: 0.125% or 0.00125
 
-### In use by
+**In use by**:
  - [Mechakin](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#mechakin)
 ## Not tasty
 defName: `WVC_PredatorPrey_NotTasty` | geneClass: `WVC_XenotypesAndGenes.Gene_PredatorRepellent`
@@ -6079,7 +6079,7 @@ defName: `WVC_PredatorPrey_NotTasty` | geneClass: `WVC_XenotypesAndGenes.Gene_Pr
 
 **Selection weight (Genepack chance)**: 0.05% or 0.0005
 
-### In use by
+**In use by**:
  - [Ashen](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#ashen)
  - [Duplicator](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#duplicator)
  - [Ferrkind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#ferrkind)
@@ -6103,7 +6103,7 @@ defName: `WVC_OneManArmy` | geneClass: `WVC_XenotypesAndGenes.Gene_Recluse`
 
 **Selection weight (Genepack chance)**: 0.022% or 0.00022
 
-### In use by
+**In use by**:
  - [Nociokin](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#nociokin)
 ## Pack mentality
 defName: `WVC_PackMentality` | geneClass: `WVC_XenotypesAndGenes.Gene_PackMentality`
@@ -6140,7 +6140,7 @@ Tip: Use the genes settings gizmo to control the gene.
 
 **Selection weight (Genepack chance)**: 0.09% or 0.0009
 
-### In use by
+**In use by**:
  - [Feathered](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#feathered)
 ## Photosynthetic metabolism
 defName: `WVC_Dustogenic_Metabolism` | geneClass: `WVC_XenotypesAndGenes.Gene_Photosynthesis`
@@ -6164,7 +6164,7 @@ defName: `WVC_Dustogenic_Metabolism` | geneClass: `WVC_XenotypesAndGenes.Gene_Ph
 
 **Selection weight (Genepack chance)**: 0.09% or 0.0009
 
-### In use by
+**In use by**:
  - [Bloodeater](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#bloodeater)
  - [Feathered](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#feathered)
 ## Random endotype
@@ -6202,7 +6202,7 @@ Tip: Use the genes settings gizmo to control the gene.
 
 **Selection weight (Genepack chance)**: 0.002% or 2E-05
 
-### In use by
+**In use by**:
  - [Ferrkind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#ferrkind)
  - [Metalkin](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#metalkin)
  - [Rustkind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#rustkind)
@@ -6278,7 +6278,7 @@ defName: `WVC_SleepyStomach` | geneClass: `WVC_XenotypesAndGenes.Gene_AddOrRemov
 
 **Selection weight (Genepack chance)**: 0.025% or 0.00025
 
-### In use by
+**In use by**:
  - [Blankind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#blankind)
  - [Golyad](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#golyad)
 ## Sound analyzer
@@ -6302,7 +6302,7 @@ defName: `WVC_MecaBodyParts_Ear` | geneClass: `Verse.Gene`
 
 **Selection weight (Genepack chance)**: 0.125% or 0.00125
 
-### In use by
+**In use by**:
  - [Ferrkind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#ferrkind)
  - [Mechakin](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#mechakin)
  - [Metalkin](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#metalkin)
@@ -6324,7 +6324,7 @@ defName: `WVC_StoneStomach` | geneClass: `WVC_XenotypesAndGenes.Gene_AddOrRemove
 
 **Selection weight (Genepack chance)**: 0.025% or 0.00025
 
-### In use by
+**In use by**:
  - [Golemkind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#golemkind)
 ## Stubborn study
 defName: `WVC_Learning_SlowNoSkillDecay` | geneClass: `WVC_XenotypesAndGenes.Gene_Learning`
@@ -6420,7 +6420,7 @@ defName: `WVC_Learning_Telepath` | geneClass: `WVC_XenotypesAndGenes.Gene_Learni
 
 **Selection weight (Genepack chance)**: 0.122% or 0.00122
 
-### In use by
+**In use by**:
  - [Deadcat](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#deadcat)
  - [Lilif](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#lilif)
 ## Tentacle hands
@@ -6437,7 +6437,7 @@ defName: `WVC_TentacleHands` | geneClass: `Verse.Gene`
 
 **Selection weight (Genepack chance)**: 0.08% or 0.0008
 
-### In use by
+**In use by**:
  - [Fleshkind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#fleshkind)
 ## Traitless
 defName: `WVC_Traitless` | geneClass: `WVC_XenotypesAndGenes.Gene_Traitless`
@@ -6485,7 +6485,7 @@ defName: `WVC_MecaBodyParts_Eye` | geneClass: `Verse.Gene`
 
 **Selection weight (Genepack chance)**: 0.125% or 0.00125
 
-### In use by
+**In use by**:
  - [Ferrkind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#ferrkind)
  - [Mechakin](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#mechakin)
  - [Metalkin](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#metalkin)
@@ -6524,7 +6524,7 @@ defName: `WVC_Emotionless` | geneClass: `Verse.Gene`
 
 **Selection weight (Genepack chance)**: 0.3% or 0.003
 
-### In use by
+**In use by**:
  - [Blankind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#blankind)
 ## Human mood
 defName: `WVC_EmotionReset` | geneClass: `Verse.Gene`
@@ -6549,7 +6549,7 @@ defName: `WVC_EmotionlessUnshakable` | geneClass: `Verse.Gene`
 
 **Selection weight (Genepack chance)**: 0.105% or 0.00105
 
-### In use by
+**In use by**:
  - [Mechakin](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#mechakin)
 
 # Morpher
@@ -6588,7 +6588,7 @@ defName: `WVC_Archiver` | geneClass: `WVC_XenotypesAndGenes.Gene_Archiver`
 
 **Selection weight (Genepack chance)**: 0.0044% or 4.4E-05
 
-### In use by
+**In use by**:
  - [Reaperkind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#reaperkind)
 ## Archiver research
 defName: `WVC_Archiver_AutoResearch` | geneClass: `WVC_XenotypesAndGenes.Gene_ArchiverResearch`
@@ -6608,7 +6608,7 @@ defName: `WVC_Archiver_AutoResearch` | geneClass: `WVC_XenotypesAndGenes.Gene_Ar
 
 **Selection weight (Genepack chance)**: 0% or 0
 
-### In use by
+**In use by**:
  - [Reaperkind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#reaperkind)
 ## Chimera form-copying
 defName: `WVC_Chimera_ArchiverCopy` | geneClass: `WVC_XenotypesAndGenes.Gene_ChimeraArchiverCopy`
@@ -6627,7 +6627,7 @@ defName: `WVC_Chimera_ArchiverCopy` | geneClass: `WVC_XenotypesAndGenes.Gene_Chi
 
 **Selection weight (Genepack chance)**: 0% or 0
 
-### In use by
+**In use by**:
  - [Reaperkind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#reaperkind)
 ## Damage trigger
 defName: `WVC_MorphCondition_Damage` | geneClass: `WVC_XenotypesAndGenes.Gene_DamageMorph`
@@ -6755,7 +6755,7 @@ defName: `WVC_Archiver_Integrator` | geneClass: `Verse.Gene`
 
 **Selection weight (Genepack chance)**: 0% or 0
 
-### In use by
+**In use by**:
  - [Reaperkind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#reaperkind)
 ## Minds connection
 defName: `WVC_Archiver_MindsConnection` | geneClass: `WVC_XenotypesAndGenes.Gene_ArchiverMindsConnection`
@@ -6774,7 +6774,7 @@ defName: `WVC_Archiver_MindsConnection` | geneClass: `WVC_XenotypesAndGenes.Gene
 
 **Selection weight (Genepack chance)**: 0% or 0
 
-### In use by
+**In use by**:
  - [Reaperkind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#reaperkind)
 ## Monolith trigger
 defName: `WVC_MorphCondition_Monolith` | geneClass: `WVC_XenotypesAndGenes.Gene_MonolithMorph`
@@ -6791,7 +6791,7 @@ defName: `WVC_MorphCondition_Monolith` | geneClass: `WVC_XenotypesAndGenes.Gene_
 
 **Selection weight (Genepack chance)**: 0% or 0
 
-### In use by
+**In use by**:
  - [Reaperkind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#reaperkind)
 ## Morpher
 defName: `WVC_Morpher` | geneClass: `WVC_XenotypesAndGenes.Gene_Morpher`
@@ -6810,7 +6810,7 @@ defName: `WVC_Morpher` | geneClass: `WVC_XenotypesAndGenes.Gene_Morpher`
 
 **Selection weight (Genepack chance)**: 0.0044% or 4.4E-05
 
-### In use by
+**In use by**:
  - [Undead](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#undead)
 ## Mutation morph
 defName: `WVC_MorphEffects_Mutations` | geneClass: `WVC_XenotypesAndGenes.Gene_MorphMutations`
@@ -6857,7 +6857,7 @@ defName: `WVC_MorphEffects_OneTimeUse` | geneClass: `WVC_XenotypesAndGenes.Gene_
 
 **Selection weight (Genepack chance)**: 0.0044% or 4.4E-05
 
-### In use by
+**In use by**:
  - [Undead](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#undead)
 ## Psyfocus trigger
 defName: `WVC_MorphCondition_Psyfocus` | geneClass: `WVC_XenotypesAndGenes.Gene_PsyfocusMorph`
@@ -6908,7 +6908,7 @@ defName: `WVC_Archiver_Skills` | geneClass: `WVC_XenotypesAndGenes.Gene_Archiver
 
 **Selection weight (Genepack chance)**: 0% or 0
 
-### In use by
+**In use by**:
  - [Reaperkind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#reaperkind)
 ## Switched implanter
 defName: `WVC_Switcher_Implanter` | geneClass: `WVC_XenotypesAndGenes.Gene_PostImplanter`
@@ -6932,7 +6932,7 @@ defName: `WVC_Switcher_Implanter` | geneClass: `WVC_XenotypesAndGenes.Gene_PostI
 
 **Selection weight (Genepack chance)**: 0% or 0
 
-### In use by
+**In use by**:
  - [Rustkind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#rustkind)
 ## Switcher
 defName: `WVC_Switcher` | geneClass: `WVC_XenotypesAndGenes.Gene_Switcher`
@@ -6955,7 +6955,7 @@ Tip: Use the genes settings gizmo to control the gene.
 
 **Selection weight (Genepack chance)**: 0% or 0
 
-### In use by
+**In use by**:
  - [Ferrkind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#ferrkind)
  - [Metalkin](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#metalkin)
  - [Rustkind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#rustkind)
@@ -7005,7 +7005,7 @@ defName: `WVC_MorphTargeter_Undead` | geneClass: `WVC_XenotypesAndGenes.Gene_Mor
 
 **Selection weight (Genepack chance)**: 0.0044% or 4.4E-05
 
-### In use by
+**In use by**:
  - [Undead](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#undead)
 ## Undead trigger
 defName: `WVC_MorphCondition_Undead` | geneClass: `WVC_XenotypesAndGenes.Gene_UndeadMorph`
@@ -7023,7 +7023,7 @@ defName: `WVC_MorphCondition_Undead` | geneClass: `WVC_XenotypesAndGenes.Gene_Un
 
 **Selection weight (Genepack chance)**: 0.0044% or 4.4E-05
 
-### In use by
+**In use by**:
  - [Undead](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#undead)
 
 # Movement
@@ -7041,7 +7041,7 @@ defName: `WVC_AgeDebuff_MoveSpeed` | geneClass: `Verse.Gene`
 
 **Selection weight (Genepack chance)**: 0.25% or 0.0025
 
-### In use by
+**In use by**:
  - [Golyad](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#golyad)
 
 # Pain
@@ -7062,7 +7062,7 @@ defName: `WVC_Delicate` | geneClass: `Verse.Gene`
 
 **Selection weight (Genepack chance)**: 0.25% or 0.0025
 
-### In use by
+**In use by**:
  - [Bloodeater](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#bloodeater)
 ## Extra pain
 defName: `WVC_Pain_Extra` | geneClass: `Verse.Gene`
@@ -7078,7 +7078,7 @@ defName: `WVC_Pain_Extra` | geneClass: `Verse.Gene`
 
 **Selection weight (Genepack chance)**: 0.22% or 0.0022
 
-### In use by
+**In use by**:
  - [Feathered](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#feathered)
 ## Fragile
 defName: `WVC_Fragile` | geneClass: `Verse.Gene`
@@ -7098,7 +7098,7 @@ defName: `WVC_Fragile` | geneClass: `Verse.Gene`
 
 **Selection weight (Genepack chance)**: 0.25% or 0.0025
 
-### In use by
+**In use by**:
  - [Feathered](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#feathered)
  - [Undead](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#undead)
 ## Invulnerable
@@ -7134,7 +7134,7 @@ defName: `WVC_Pain_Nullified` | geneClass: `Verse.Gene`
 
 **Selection weight (Genepack chance)**: 0.22% or 0.0022
 
-### In use by
+**In use by**:
  - [Resurgent](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#resurgent)
 ## Tough
 defName: `WVC_Tough` | geneClass: `Verse.Gene`
@@ -7153,7 +7153,7 @@ defName: `WVC_Tough` | geneClass: `Verse.Gene`
 
 **Selection weight (Genepack chance)**: 0.25% or 0.0025
 
-### In use by
+**In use by**:
  - [Beholdkind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#beholdkind)
  - [Nociokin](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#nociokin)
  - [Chimerkin](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#chimerkin)
@@ -7193,7 +7193,7 @@ defName: `WVC_Glass` | geneClass: `Verse.Gene`
 
 **Selection weight (Genepack chance)**: 0.25% or 0.0025
 
-### In use by
+**In use by**:
  - [Lilif](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#lilif)
 
 # Psychics
@@ -7220,7 +7220,7 @@ defName: `WVC_PsychicAbility_Archite` | geneClass: `Verse.Gene`
 
 **Selection weight (Genepack chance)**: 0.25% or 0.0025
 
-### In use by
+**In use by**:
  - [Deadcat](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#deadcat)
  - [Lilif](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#lilif)
 ## Enchanced bandwidth
@@ -7291,7 +7291,7 @@ defName: `WVC_GolemSensetivity_Extreme` | geneClass: `Verse.Gene`
 
 **Selection weight (Genepack chance)**: 0.3% or 0.003
 
-### In use by
+**In use by**:
  - [Golemkind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#golemkind)
 ## Extreme mecha-sensitive
 defName: `WVC_MechSensetivity_Extreme` | geneClass: `Verse.Gene`
@@ -7326,7 +7326,7 @@ Tip: Use the genes settings gizmo to control the gene.
 
 **Selection weight (Genepack chance)**: 0.12% or 0.0012
 
-### In use by
+**In use by**:
  - [Lilif](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#lilif)
 ## Low mecha-sensitive
 defName: `WVC_MechSensetivity_Low` | geneClass: `Verse.Gene`
@@ -7381,7 +7381,7 @@ defName: `WVC_PsychicAbility_AlmostDeaf` | geneClass: `Verse.Gene`
 
 **Selection weight (Genepack chance)**: 0.25% or 0.0025
 
-### In use by
+**In use by**:
  - [Nociokin](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#nociokin)
  - [Overrider](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#overrider)
  - [Golyad](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#golyad)
@@ -7399,7 +7399,7 @@ defName: `WVC_PsychicAbility_Deaf` | geneClass: `Verse.Gene`
 
 **Selection weight (Genepack chance)**: 0.25% or 0.0025
 
-### In use by
+**In use by**:
  - [Reaperkind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#reaperkind)
  - [Ripperkind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#ripperkind)
 ## Psychically dull
@@ -7416,7 +7416,7 @@ defName: `WVC_PsychicAbility_Dull` | geneClass: `Verse.Gene`
 
 **Selection weight (Genepack chance)**: 0.25% or 0.0025
 
-### In use by
+**In use by**:
  - [Golemkind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#golemkind)
 ## Psychically human
 defName: `WVC_PsychicAbility_Baseliner` | geneClass: `Verse.Gene`
@@ -7442,7 +7442,7 @@ defName: `WVC_NaturalTelepathy` | geneClass: `WVC_XenotypesAndGenes.Gene_Telepat
 
 **Selection weight (Genepack chance)**: 0.12% or 0.0012
 
-### In use by
+**In use by**:
  - [Deadcat](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#deadcat)
 ## Telepath
 defName: `WVC_ArchiteTelepathy` | geneClass: `WVC_XenotypesAndGenes.Gene_Telepathy`
@@ -7460,7 +7460,7 @@ defName: `WVC_ArchiteTelepathy` | geneClass: `WVC_XenotypesAndGenes.Gene_Telepat
 
 **Selection weight (Genepack chance)**: 0.12% or 0.0012
 
-### In use by
+**In use by**:
  - [Overrider](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#overrider)
  - [Lilif](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#lilif)
 ## UV psychically deaf
@@ -7545,7 +7545,7 @@ defName: `WVC_RandomGeneticSpeciality` | geneClass: `WVC_XenotypesAndGenes.Gene_
 
 **Selection weight (Genepack chance)**: 0.022% or 0.00022
 
-### In use by
+**In use by**:
  - [Duplicator](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#duplicator)
 ## Unstable hands
 defName: `WVC_RandomHands` | geneClass: `WVC_XenotypesAndGenes.Gene_SeverityHediff`
@@ -7564,7 +7564,7 @@ defName: `WVC_RandomHands` | geneClass: `WVC_XenotypesAndGenes.Gene_SeverityHedi
 
 **Selection weight (Genepack chance)**: 0.12% or 0.0012
 
-### In use by
+**In use by**:
  - [Undead](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#undead)
 ## Unstable immunity
 defName: `WVC_RandomImmunity` | geneClass: `WVC_XenotypesAndGenes.Gene_SeverityHediff`
@@ -7583,7 +7583,7 @@ defName: `WVC_RandomImmunity` | geneClass: `WVC_XenotypesAndGenes.Gene_SeverityH
 
 **Selection weight (Genepack chance)**: 0.12% or 0.0012
 
-### In use by
+**In use by**:
  - [Undead](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#undead)
 ## Unstable learning
 defName: `WVC_RandomLearning` | geneClass: `WVC_XenotypesAndGenes.Gene_SeverityHediff`
@@ -7602,7 +7602,7 @@ defName: `WVC_RandomLearning` | geneClass: `WVC_XenotypesAndGenes.Gene_SeverityH
 
 **Selection weight (Genepack chance)**: 0.12% or 0.0012
 
-### In use by
+**In use by**:
  - [Undead](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#undead)
 ## Unstable metabolism
 defName: `WVC_RandomMetabolism` | geneClass: `WVC_XenotypesAndGenes.Gene_SeverityHediff`
@@ -7621,7 +7621,7 @@ defName: `WVC_RandomMetabolism` | geneClass: `WVC_XenotypesAndGenes.Gene_Severit
 
 **Selection weight (Genepack chance)**: 0.12% or 0.0012
 
-### In use by
+**In use by**:
  - [Duplicator](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#duplicator)
  - [Undead](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#undead)
 ## Unstable psychic sensitivity
@@ -7641,7 +7641,7 @@ defName: `WVC_RandomPsychicAbility` | geneClass: `WVC_XenotypesAndGenes.Gene_Sev
 
 **Selection weight (Genepack chance)**: 0.12% or 0.0012
 
-### In use by
+**In use by**:
  - [Undead](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#undead)
 ## Unstable runner
 defName: `WVC_RandomMoveSpeed` | geneClass: `WVC_XenotypesAndGenes.Gene_SeverityHediff`
@@ -7660,7 +7660,7 @@ defName: `WVC_RandomMoveSpeed` | geneClass: `WVC_XenotypesAndGenes.Gene_Severity
 
 **Selection weight (Genepack chance)**: 0.12% or 0.0012
 
-### In use by
+**In use by**:
  - [Undead](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#undead)
 ## Unstable wound healing
 defName: `WVC_RandomWoundHealing` | geneClass: `WVC_XenotypesAndGenes.Gene_SeverityHediff`
@@ -7679,7 +7679,7 @@ defName: `WVC_RandomWoundHealing` | geneClass: `WVC_XenotypesAndGenes.Gene_Sever
 
 **Selection weight (Genepack chance)**: 0.12% or 0.0012
 
-### In use by
+**In use by**:
  - [Undead](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#undead)
 
 # Reimplanters - Xenotypes and Genes
@@ -7701,7 +7701,7 @@ defName: `WVC_Hands_Angel` | geneClass: `Verse.Gene`
 
 **Selection weight (Genepack chance)**: 0.08% or 0.0008
 
-### In use by
+**In use by**:
  - [Feathered](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#feathered)
 ## Germline implanter
 defName: `WVC_ReimplanterArchite_Endogenes` | geneClass: `WVC_XenotypesAndGenes.Gene_Implanter`
@@ -7724,7 +7724,7 @@ defName: `WVC_ReimplanterArchite_Endogenes` | geneClass: `WVC_XenotypesAndGenes.
 
 **Selection weight (Genepack chance)**: 0.12% or 0.0012
 
-### In use by
+**In use by**:
  - [Ferrkind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#ferrkind)
  - [Metalkin](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#metalkin)
  - [Rustkind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#rustkind)
@@ -7749,7 +7749,7 @@ defName: `WVC_ReimplanterNatural_Endogenes` | geneClass: `WVC_XenotypesAndGenes.
 
 **Selection weight (Genepack chance)**: 0.12% or 0.0012
 
-### In use by
+**In use by**:
  - [Lilif](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#lilif)
 ## Hive maker
 defName: `WVC_Reimplanter_HiveMaker` | geneClass: `WVC_XenotypesAndGenes.Gene_HivemindMaker`
@@ -7794,7 +7794,7 @@ defName: `WVC_HybridImplanter` | geneClass: `WVC_XenotypesAndGenes.Gene_HybridIm
 
 **Selection weight (Genepack chance)**: 0.125% or 0.00125
 
-### In use by
+**In use by**:
  - [Overrider](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#overrider)
  - [Mergekin](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#mergekin)
 ## Merge implanter
@@ -7819,7 +7819,7 @@ defName: `WVC_MergeImplanter` | geneClass: `WVC_XenotypesAndGenes.Gene_MergeImpl
 
 **Selection weight (Genepack chance)**: 0.125% or 0.00125
 
-### In use by
+**In use by**:
  - [Mergekin](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#mergekin)
 ## Post endo-implanter
 defName: `WVC_ReimplanterNatural_RiseEndogenes` | geneClass: `WVC_XenotypesAndGenes.Gene_PostImplanter`
@@ -7866,7 +7866,7 @@ defName: `WVC_ReimplanterArchite_RiseEndogenes` | geneClass: `WVC_XenotypesAndGe
 
 **Selection weight (Genepack chance)**: 0.12% or 0.0012
 
-### In use by
+**In use by**:
  - [Ferrkind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#ferrkind)
  - [Metalkin](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#metalkin)
  - [Rustkind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#rustkind)
@@ -7913,7 +7913,7 @@ defName: `WVC_NaturalReimplanter_RiseFromTheDead` | geneClass: `WVC_XenotypesAnd
 
 **Selection weight (Genepack chance)**: 0.12% or 0.0012
 
-### In use by
+**In use by**:
  - [Undead](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#undead)
 ## Post xeno-implanter
 defName: `WVC_ReimplanterNatural_RiseXenogenes` | geneClass: `WVC_XenotypesAndGenes.Gene_PostImplanter`
@@ -7960,7 +7960,7 @@ defName: `WVC_ReimplanterArchite_RiseXenogenes` | geneClass: `WVC_XenotypesAndGe
 
 **Selection weight (Genepack chance)**: 0.12% or 0.0012
 
-### In use by
+**In use by**:
  - [Rustkind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#rustkind)
 ## Post-convert
 defName: `WVC_PostImplanter_Convert` | geneClass: `WVC_XenotypesAndGenes.Gene_Implanter_Convert`
@@ -7978,7 +7978,7 @@ Tip: Use the genes settings gizmo to control the gene.
 
 **Selection weight (Genepack chance)**: 0.22% or 0.0022
 
-### In use by
+**In use by**:
  - [Rustkind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#rustkind)
 ## Post-recruit
 defName: `WVC_PostImplanterBrainwash` | geneClass: `WVC_XenotypesAndGenes.Gene_Implanter_Recruit`
@@ -7996,7 +7996,7 @@ Tip: Use the genes settings gizmo to control the gene.
 
 **Selection weight (Genepack chance)**: 0.22% or 0.0022
 
-### In use by
+**In use by**:
  - [Rustkind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#rustkind)
  - [Undead](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#undead)
 ## Post-regrow
@@ -8016,7 +8016,7 @@ Tip: Use the genes settings gizmo to control the gene.
 
 **Selection weight (Genepack chance)**: 0.02% or 0.0002
 
-### In use by
+**In use by**:
  - [Rustkind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#rustkind)
 ## Reimplanter
 defName: `WVC_EndogermReimplanter` | geneClass: `WVC_XenotypesAndGenes.Gene_Implanter`
@@ -8096,7 +8096,7 @@ defName: `WVC_ReimplanterThrallMaker` | geneClass: `WVC_XenotypesAndGenes.Gene_T
 
 **Selection weight (Genepack chance)**: 0.12% or 0.0012
 
-### In use by
+**In use by**:
  - [Resurgent](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#resurgent)
  - [Ripperkind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#ripperkind)
  - [Sandycat](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#sandycat)
@@ -8141,7 +8141,7 @@ defName: `WVC_ReimplanterArchite_Xenogenes` | geneClass: `WVC_XenotypesAndGenes.
 
 **Selection weight (Genepack chance)**: 0.12% or 0.0012
 
-### In use by
+**In use by**:
  - [Rustkind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#rustkind)
 
 # Reproduction
@@ -8159,7 +8159,7 @@ defName: `WVC_AgeDebuff_Sterile` | geneClass: `Verse.Gene`
 
 **Selection weight (Genepack chance)**: 0.02% or 0.0002
 
-### In use by
+**In use by**:
  - [Sandycat](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#sandycat)
  - [Undead](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#undead)
 ## Gender morph
@@ -8178,7 +8178,7 @@ Tip: Use the genes settings gizmo to control the gene.
 
 **Selection weight (Genepack chance)**: 0.22% or 0.0022
 
-### In use by
+**In use by**:
  - [Fleshkind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#fleshkind)
 ## Gestator
 defName: `WVC_StartGestation` | geneClass: `WVC_XenotypesAndGenes.Gene_SimpleGestator`
@@ -8243,7 +8243,7 @@ defName: `WVC_IncestLover` | geneClass: `WVC_XenotypesAndGenes.Gene_IncestLover`
 
 **Selection weight (Genepack chance)**: 0.11% or 0.0011
 
-### In use by
+**In use by**:
  - [Feathered](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#feathered)
 ## Monogender (Disabled)
 defName: `WVC_Monogender_Disabled` | geneClass: `Verse.Gene`
@@ -8352,7 +8352,7 @@ Tip: Use the genes settings gizmo to control the gene.
 
 **Selection weight (Genepack chance)**: 0.02% or 0.0002
 
-### In use by
+**In use by**:
  - [Deadcat](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#deadcat)
  - [Mechakin](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#mechakin)
 
@@ -8379,7 +8379,7 @@ The carrier's biochemical pathways are modified to route around interference fro
 
 **Selection weight (Genepack chance)**: 0.15% or 0.0015
 
-### In use by
+**In use by**:
  - [Ashen](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#ashen)
 ## Deadly UV sensitivity
 defName: `WVC_UVSensitivity_Deadly` | geneClass: `WVC_XenotypesAndGenes.Gene_DeadlyUVSensitivity`
@@ -8400,7 +8400,7 @@ defName: `WVC_UVSensitivity_Deadly` | geneClass: `WVC_XenotypesAndGenes.Gene_Dea
 
 **Selection weight (Genepack chance)**: 0.17% or 0.0017
 
-### In use by
+**In use by**:
  - [Beholdkind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#beholdkind)
  - [Chimerkin](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#chimerkin)
 ## Human UV sensitivity
@@ -8426,7 +8426,7 @@ defName: `WVC_DebuffUV_ExtremeInjuryHealing` | geneClass: `Verse.Gene`
 
 **Selection weight (Genepack chance)**: 0.17% or 0.0017
 
-### In use by
+**In use by**:
  - [Duplicator](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#duplicator)
 ## Super-tox immunity
 defName: `WVC_ToxResist_Total` | geneClass: `Verse.Gene`
@@ -8450,7 +8450,7 @@ The carrier's biochemical pathways are modified to route around interference fro
 
 **Selection weight (Genepack chance)**: 0.15% or 0.0015
 
-### In use by
+**In use by**:
  - [Resurgent](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#resurgent)
  - [Undead](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#undead)
 ## Unpleasant UV sensitivity
@@ -8484,7 +8484,7 @@ defName: `WVC_ResurgentCells` | geneClass: `WVC_XenotypesAndGenes.Gene_Resurgent
 
 **Selection weight (Genepack chance)**: 0.11% or 0.0011
 
-### In use by
+**In use by**:
  - [Resurgent](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#resurgent)
 ## Resurgent ageless
 defName: `WVC_ResurgentCells_Ageless` | geneClass: `WVC_XenotypesAndGenes.Gene_ResurgentAgeless`
@@ -8548,7 +8548,7 @@ defName: `WVC_ResurgentCells_Clotting` | geneClass: `WVC_XenotypesAndGenes.Gene_
 
 **Selection weight (Genepack chance)**: 0.09% or 0.0009
 
-### In use by
+**In use by**:
  - [Resurgent](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#resurgent)
 ## Resurgent fungus
 defName: `WVC_ResurgentCellsGain` | geneClass: `WVC_XenotypesAndGenes.Gene_ResurgentFungus`
@@ -8572,7 +8572,7 @@ defName: `WVC_ResurgentCellsGain` | geneClass: `WVC_XenotypesAndGenes.Gene_Resur
 
 **Selection weight (Genepack chance)**: 0.09% or 0.0009
 
-### In use by
+**In use by**:
  - [Resurgent](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#resurgent)
 ## Resurgent genetic
 defName: `WVC_ResurgentCells_GeneticStability` | geneClass: `WVC_XenotypesAndGenes.Gene_ResurgentStability`
@@ -8682,7 +8682,7 @@ defName: `WVC_ResurgentCells_Skeleton` | geneClass: `WVC_XenotypesAndGenes.Gene_
 
 **Selection weight (Genepack chance)**: 0.09% or 0.0009
 
-### In use by
+**In use by**:
  - [Resurgent](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#resurgent)
 ## Resurgent sleep
 defName: `WVC_ResurgentCells_Sleep` | geneClass: `WVC_XenotypesAndGenes.Gene_AddOrRemoveHediff`
@@ -8701,7 +8701,7 @@ defName: `WVC_ResurgentCells_Sleep` | geneClass: `WVC_XenotypesAndGenes.Gene_Add
 
 **Selection weight (Genepack chance)**: 0.09% or 0.0009
 
-### In use by
+**In use by**:
  - [Resurgent](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#resurgent)
 ## Resurgent stomach
 defName: `WVC_ResurgentCells_Stomach` | geneClass: `WVC_XenotypesAndGenes.Gene_AddOrRemoveHediff`
@@ -8723,7 +8723,7 @@ defName: `WVC_ResurgentCells_Stomach` | geneClass: `WVC_XenotypesAndGenes.Gene_A
 
 **Selection weight (Genepack chance)**: 0.09% or 0.0009
 
-### In use by
+**In use by**:
  - [Resurgent](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#resurgent)
 
 # Scarifier
@@ -8780,7 +8780,7 @@ defName: `WVC_PerfectImmunity_DiseaseFree` | geneClass: `Verse.Gene`
 
 **Selection weight (Genepack chance)**: 0.025% or 0.00025
 
-### In use by
+**In use by**:
  - [Beholdkind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#beholdkind)
  - [Nociokin](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#nociokin)
  - [Bloodeater](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#bloodeater)
@@ -8822,7 +8822,7 @@ defName: `WVC_ArchitePerfectImmunity_DiseaseFree` | geneClass: `Verse.Gene`
 
 **Selection weight (Genepack chance)**: 0.025% or 0.00025
 
-### In use by
+**In use by**:
  - [Ashen](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#ashen)
 ## Scarifier
 defName: `WVC_Scarifier` | geneClass: `WVC_XenotypesAndGenes.Gene_Scarifier`
@@ -8839,7 +8839,7 @@ defName: `WVC_Scarifier` | geneClass: `WVC_XenotypesAndGenes.Gene_Scarifier`
 
 **Selection weight (Genepack chance)**: 0.125% or 0.00125
 
-### In use by
+**In use by**:
  - [Ashen](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#ashen)
 ## Scarifier clotting
 defName: `WVC_Scarifier_Clotting` | geneClass: `WVC_XenotypesAndGenes.Gene_ScarifierClotting`
@@ -8856,7 +8856,7 @@ defName: `WVC_Scarifier_Clotting` | geneClass: `WVC_XenotypesAndGenes.Gene_Scari
 
 **Selection weight (Genepack chance)**: 0.125% or 0.00125
 
-### In use by
+**In use by**:
  - [Ashen](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#ashen)
 ## Scarifier melee
 defName: `WVC_Scarifier_StrongMelee` | geneClass: `WVC_XenotypesAndGenes.Gene_AddOrRemoveHediff`
@@ -8874,7 +8874,7 @@ defName: `WVC_Scarifier_StrongMelee` | geneClass: `WVC_XenotypesAndGenes.Gene_Ad
 
 **Selection weight (Genepack chance)**: 0.125% or 0.00125
 
-### In use by
+**In use by**:
  - [Ashen](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#ashen)
 ## Scarifier stability
 defName: `WVC_Scarifier_GeneticStability` | geneClass: `WVC_XenotypesAndGenes.Gene_ScarifierStability`
@@ -8890,7 +8890,7 @@ defName: `WVC_Scarifier_GeneticStability` | geneClass: `WVC_XenotypesAndGenes.Ge
 
 **Selection weight (Genepack chance)**: 0.125% or 0.00125
 
-### In use by
+**In use by**:
  - [Ashen](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#ashen)
 ## Scarifier study
 defName: `WVC_Learning_Scarifier` | geneClass: `WVC_XenotypesAndGenes.Gene_Learning`
@@ -8918,7 +8918,7 @@ defName: `WVC_Learning_Scarifier` | geneClass: `WVC_XenotypesAndGenes.Gene_Learn
 
 **Selection weight (Genepack chance)**: 0.172% or 0.00172
 
-### In use by
+**In use by**:
  - [Ashen](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#ashen)
 ## Scarshield
 defName: `WVC_Scarifier_Scarshield` | geneClass: `WVC_XenotypesAndGenes.Gene_AddOrRemoveHediff`
@@ -8936,7 +8936,7 @@ defName: `WVC_Scarifier_Scarshield` | geneClass: `WVC_XenotypesAndGenes.Gene_Add
 
 **Selection weight (Genepack chance)**: 0.125% or 0.00125
 
-### In use by
+**In use by**:
  - [Ashen](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#ashen)
 ## Scarstomach
 defName: `WVC_Scarifier_Scarstomach` | geneClass: `WVC_XenotypesAndGenes.Gene_SuperMetabolism_AddOrRemoveHediff`
@@ -8986,7 +8986,7 @@ defName: `WVC_Scarifier_ArchiteScarstomach` | geneClass: `WVC_XenotypesAndGenes.
 
 **Selection weight (Genepack chance)**: 0.025% or 0.00025
 
-### In use by
+**In use by**:
  - [Ashen](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#ashen)
 ## Temperature scarifier-tolerant
 defName: `WVC_MinMaxTemp_Scarifier` | geneClass: `Verse.Gene`
@@ -9004,7 +9004,7 @@ defName: `WVC_MinMaxTemp_Scarifier` | geneClass: `Verse.Gene`
 
 **Selection weight (Genepack chance)**: 0.025% or 0.00025
 
-### In use by
+**In use by**:
  - [Ashen](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#ashen)
 
 # Shapeshifter
@@ -9028,7 +9028,7 @@ defName: `WVC_Shapeshift_Deathless` | geneClass: `WVC_XenotypesAndGenes.Gene_Cel
 
 **Selection weight (Genepack chance)**: 0.0009999999% or 1E-05
 
-### In use by
+**In use by**:
  - [Ashen](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#ashen)
 ## Generemover
 defName: `WVC_Generemover` | geneClass: `WVC_XenotypesAndGenes.Gene_Generemover`
@@ -9181,7 +9181,7 @@ defName: `WVC_PostShapeshift_Regeneration` | geneClass: `WVC_XenotypesAndGenes.G
 
 **Selection weight (Genepack chance)**: 0.0094% or 9.4E-05
 
-### In use by
+**In use by**:
  - [Ashen](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#ashen)
 ## Shapeshifter
 defName: `WVC_Shapeshifter` | geneClass: `WVC_XenotypesAndGenes.Gene_Shapeshifter`
@@ -9203,7 +9203,7 @@ defName: `WVC_Shapeshifter` | geneClass: `WVC_XenotypesAndGenes.Gene_Shapeshifte
 
 **Selection weight (Genepack chance)**: 0.0044% or 4.4E-05
 
-### In use by
+**In use by**:
  - [Ashen](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#ashen)
 ## Shift form
 defName: `WVC_Shapeshift_TrueForm` | geneClass: `WVC_XenotypesAndGenes.Gene_Shapeshift_TrueForm`
@@ -9225,7 +9225,7 @@ defName: `WVC_Shapeshift_TrueForm` | geneClass: `WVC_XenotypesAndGenes.Gene_Shap
 
 **Selection weight (Genepack chance)**: 0% or 0
 
-### In use by
+**In use by**:
  - [Ashen](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#ashen)
 ## Skillshifter
 defName: `WVC_Skillshifter` | geneClass: `WVC_XenotypesAndGenes.Gene_Skillshifter`
@@ -9294,7 +9294,7 @@ defName: `WVC_Neversleep` | geneClass: `Verse.Gene`
 
 **Selection weight (Genepack chance)**: 0.125% or 0.00125
 
-### In use by
+**In use by**:
  - [Lilif](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#lilif)
  - [Mechakin](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#mechakin)
 
@@ -9316,7 +9316,7 @@ defName: `WVC_ArchitePsylink` | geneClass: `WVC_XenotypesAndGenes.Gene_Psylink`
 
 **Selection weight (Genepack chance)**: 0.125% or 0.00125
 
-### In use by
+**In use by**:
  - [Deadcat](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#deadcat)
 ## Firefoam pop
 defName: `WVC_FirefoampopMech` | geneClass: `Verse.Gene`
@@ -9341,7 +9341,7 @@ defName: `WVC_FirefoampopMech` | geneClass: `Verse.Gene`
 
 **Selection weight (Genepack chance)**: 0.125% or 0.00125
 
-### In use by
+**In use by**:
  - [Metalkin](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#metalkin)
 ## Frenzy heart
 defName: `WVC_GeneFrenzy` | geneClass: `Verse.Gene`
@@ -9379,7 +9379,7 @@ defName: `WVC_SwarmConnection_Golems` | geneClass: `WVC_XenotypesAndGenes.Gene_G
 
 **Selection weight (Genepack chance)**: 0.2% or 0.002
 
-### In use by
+**In use by**:
  - [Golemkind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#golemkind)
  - [Golyad](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#golyad)
 ## Heavy mech summon
@@ -9476,7 +9476,7 @@ defName: `WVC_ArchiteMechlink` | geneClass: `WVC_XenotypesAndGenes.Gene_Mechlink
 
 **Selection weight (Genepack chance)**: 0.125% or 0.00125
 
-### In use by
+**In use by**:
  - [Mechakin](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#mechakin)
 ## Medium mech summon
 defName: `WVC_MechSummon_Medium` | geneClass: `WVC_XenotypesAndGenes.Gene_MechsSummon`
@@ -9597,7 +9597,7 @@ defName: `WVC_MinTemp_ArchiteDecrease` | geneClass: `Verse.Gene`
 
 **Selection weight (Genepack chance)**: 0.125% or 0.00125
 
-### In use by
+**In use by**:
  - [Reaperkind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#reaperkind)
  - [Ripperkind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#ripperkind)
 ## Cold super-weakness
@@ -9614,7 +9614,7 @@ defName: `WVC_MinTemp_LargeIncrease` | geneClass: `Verse.Gene`
 
 **Selection weight (Genepack chance)**: 0.125% or 0.00125
 
-### In use by
+**In use by**:
  - [Sandycat](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#sandycat)
 ## Heat archite-tolerant
 defName: `WVC_MaxTemp_ArchiteIncrease` | geneClass: `Verse.Gene`
@@ -9630,7 +9630,7 @@ defName: `WVC_MaxTemp_ArchiteIncrease` | geneClass: `Verse.Gene`
 
 **Selection weight (Genepack chance)**: 0.125% or 0.00125
 
-### In use by
+**In use by**:
  - [Reaperkind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#reaperkind)
  - [Ripperkind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#ripperkind)
 ## Temperature archite-tolerant
@@ -9649,7 +9649,7 @@ defName: `WVC_MinMaxTemp_Archite` | geneClass: `Verse.Gene`
 
 **Selection weight (Genepack chance)**: 0.125% or 0.00125
 
-### In use by
+**In use by**:
  - [Deadcat](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#deadcat)
  - [Mechakin](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#mechakin)
 ## Temperature super-tolerant
@@ -9667,7 +9667,7 @@ defName: `WVC_MinMaxTemp_Natural` | geneClass: `Verse.Gene`
 
 **Selection weight (Genepack chance)**: 0.125% or 0.00125
 
-### In use by
+**In use by**:
  - [Resurgent](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#resurgent)
 
 # Violence
@@ -9765,7 +9765,7 @@ defName: `WVC_ArmoredSkin_Plasteel` | geneClass: `Verse.Gene`
 
 **Selection weight (Genepack chance)**: 0.3% or 0.003
 
-### In use by
+**In use by**:
  - [Golemkind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#golemkind)
 ## Keen eye
 defName: `WVC_FurskinInstincts_KeenEye` | geneClass: `Verse.Gene`
@@ -9860,7 +9860,7 @@ defName: `WVC_FurskinInstincts_NightHunter` | geneClass: `Verse.Gene`
 
 **Selection weight (Genepack chance)**: 0.12% or 0.0012
 
-### In use by
+**In use by**:
  - [Duplicator](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#duplicator)
 ## Nude armor skin
 defName: `WVC_UnClothedArmor` | geneClass: `Verse.Gene`
@@ -9895,7 +9895,7 @@ defName: `WVC_FurskinInstincts_PredatorSense` | geneClass: `Verse.Gene`
 
 **Selection weight (Genepack chance)**: 0.12% or 0.0012
 
-### In use by
+**In use by**:
  - [Duplicator](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#duplicator)
 ## Restlessness
 defName: `WVC_FurskinInstincts_Restlessness` | geneClass: `Verse.Gene`
@@ -9969,7 +9969,7 @@ defName: `WVC_SlaveSuppression_Submissive` | geneClass: `Verse.Gene`
 
 **Selection weight (Genepack chance)**: 0.15% or 0.0015
 
-### In use by
+**In use by**:
  - [Duplicator](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#duplicator)
 ## Unruly
 defName: `WVC_SlaveSuppression_Unruly` | geneClass: `Verse.Gene`
@@ -9986,7 +9986,7 @@ defName: `WVC_SlaveSuppression_Unruly` | geneClass: `Verse.Gene`
 
 **Selection weight (Genepack chance)**: 0.15% or 0.0015
 
-### In use by
+**In use by**:
  - [Feathered](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#feathered)
 ## Very wild
 defName: `WVC_FurskinInstincts_HighWildness` | geneClass: `Verse.Gene`
