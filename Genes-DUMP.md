@@ -599,7 +599,7 @@ defName: `WVC_Chimera_BandwidthLimit` | geneClass: `WVC_XenotypesAndGenes.Gene_C
 Tip: Use the genes settings gizmo to control the gene.
 
 
-- Requires: [Chimera](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#chimera) [(Genes-WIP)](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#chimera)
+- Requires: [Chimera](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#chimera) ([Genes-WIP](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#chimera))
 - Takes effect after age: 3
 
 - Complexity: +1
@@ -650,7 +650,7 @@ defName: `WVC_Chimera_CosmeticGen` | geneClass: `WVC_XenotypesAndGenes.Gene_Chim
 > Carriers of this gene have archites that generate cosmetic genes for the chimera.
 
 
-- Requires: [Chimera](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#chimera) [(Genes-WIP)](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#chimera)
+- Requires: [Chimera](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#chimera) ([Genes-WIP](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#chimera))
 - Takes effect after age: 3
 
 - Complexity: +1
@@ -666,7 +666,7 @@ defName: `WVC_Chimera_Cooldown` | geneClass: `WVC_XenotypesAndGenes.Gene_Chimera
 > Carriers of this gene require time to restore the chimera's abilities.
 
 
-- Requires: [Chimera](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#chimera) [(Genes-WIP)](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#chimera)
+- Requires: [Chimera](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#chimera) ([Genes-WIP](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#chimera))
 - Takes effect after age: 3
 
 - Complexity: -3
@@ -687,7 +687,7 @@ defName: `WVC_Chimera_RandomGenesGen` | geneClass: `WVC_XenotypesAndGenes.Gene_C
 > Carriers of this gene have archites that generate random non-archite genes from time to time.
 
 
-- Requires: [Chimera](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#chimera) [(Genes-WIP)](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#chimera)
+- Requires: [Chimera](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#chimera) ([Genes-WIP](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#chimera))
 - Takes effect after age: 3
 
 - Complexity: +1
@@ -703,7 +703,7 @@ defName: `WVC_Chimera_Implanter` | geneClass: `Verse.Gene`
 > Carriers of this gene can implant the chimera and its subgenes into another person through a somewhat gross-looking injector organ. Their own genetic material will then regrow very slowly.
 
 
-- Requires: [Chimera](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#chimera) [(Genes-WIP)](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#chimera)
+- Requires: [Chimera](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#chimera) ([Genes-WIP](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#chimera))
 - Takes effect after age: 3
 
 - Complexity: +1
@@ -723,7 +723,7 @@ defName: `WVC_Chimera_GenePurifier` | geneClass: `WVC_XenotypesAndGenes.Gene_Chi
 > Carriers of this gene have archites that clear the chimera's memory, allowing it to re-obtain genes.
 
 
-- Requires: [Chimera](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#chimera) [(Genes-WIP)](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#chimera)
+- Requires: [Chimera](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#chimera) ([Genes-WIP](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#chimera))
 - Takes effect after age: 3
 
 - Complexity: +1
@@ -741,7 +741,7 @@ defName: `WVC_Chimera_SelfCopy` | geneClass: `WVC_XenotypesAndGenes.Gene_Chimera
 > Carriers of this gene have archites that allow the chimera to copy the carrier's geneset.
 
 
-- Requires: [Chimera](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#chimera) [(Genes-WIP)](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#chimera)
+- Requires: [Chimera](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#chimera) ([Genes-WIP](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#chimera))
 - Takes effect after age: 3
 
 - Complexity: +1
@@ -760,7 +760,7 @@ defName: `WVC_Chimera_Corpseharvest` | geneClass: `Verse.Gene`
 > Carriers of this gene can harvest genes from a dead target, resetting its xenotype to the baseliner.
 
 
-- Requires: [Chimera](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#chimera) [(Genes-WIP)](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#chimera)
+- Requires: [Chimera](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#chimera) ([Genes-WIP](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#chimera))
 - Takes effect after age: 3
 
 - Complexity: +1
@@ -781,7 +781,7 @@ defName: `WVC_Chimera_DeathMarkHarvest` | geneClass: `Verse.Gene`
 > Carriers of this gene have archites that allow them to infect a victim with the archite virus, which gradually collects a copy of the victim's genes, and after the victim's death, sends it to the caster.
 
 
-- Requires: [Chimera](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#chimera) [(Genes-WIP)](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#chimera)
+- Requires: [Chimera](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#chimera) ([Genes-WIP](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#chimera))
 - Takes effect after age: 3
 
 - Complexity: +1
@@ -804,7 +804,7 @@ defName: `WVC_Chimera_Devourer` | geneClass: `Verse.Gene`
 > Carriers of this gene have corrupted archites capable of disassembling a person into atoms in seconds, absorbing the genetic code and converting the victim into reserves of nutrients.
 
 
-- Requires: [Chimera](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#chimera) [(Genes-WIP)](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#chimera)
+- Requires: [Chimera](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#chimera) ([Genes-WIP](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#chimera))
 - Takes effect after age: 3
 
 - Complexity: +5
@@ -827,7 +827,7 @@ defName: `WVC_Chimera_GenelineFleshmass` | geneClass: `WVC_XenotypesAndGenes.Gen
 > Carriers of this gene have a rigid geneline that limits their chimera evolution.
 
 
-- Requires: [Chimera](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#chimera) [(Genes-WIP)](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#chimera)
+- Requires: [Chimera](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#chimera) ([Genes-WIP](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#chimera))
 - Takes effect after age: 3
 
 - Complexity: -6
@@ -848,7 +848,7 @@ defName: `WVC_Chimera_GeneDigestor` | geneClass: `WVC_XenotypesAndGenes.Gene_Chi
 > Carriers of this gene have archites that slowly absorb the genes eaten by the chimera and create new ones.
 
 
-- Requires: [Chimera](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#chimera) [(Genes-WIP)](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#chimera)
+- Requires: [Chimera](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#chimera) ([Genes-WIP](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#chimera))
 - Takes effect after age: 3
 
 - Complexity: +2
@@ -866,7 +866,7 @@ defName: `WVC_Chimera_GeneNetwork` | geneClass: `WVC_XenotypesAndGenes.Gene_Chim
 > Carriers of this gene have archites that create a genetic network, allowing the exchange of genetic information with participants.
 
 
-- Requires: [Chimera](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#chimera) [(Genes-WIP)](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#chimera)
+- Requires: [Chimera](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#chimera) ([Genes-WIP](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#chimera))
 - Takes effect after age: 3
 
 - Complexity: +2
@@ -887,7 +887,7 @@ defName: `WVC_Chimera_GeneRipper` | geneClass: `Verse.Gene`
 > Carriers of this gene are capable of ripping a random gene out of a target, causing significant damage in the process.
 
 
-- Requires: [Chimera](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#chimera) [(Genes-WIP)](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#chimera)
+- Requires: [Chimera](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#chimera) ([Genes-WIP](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#chimera))
 - Takes effect after age: 3
 
 - Complexity: +2
@@ -911,7 +911,7 @@ defName: `WVC_Chimera_Geneharvest` | geneClass: `Verse.Gene`
 > Carriers of this gene have a special organ that allows them to copy genes.
 
 
-- Requires: [Chimera](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#chimera) [(Genes-WIP)](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#chimera)
+- Requires: [Chimera](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#chimera) ([Genes-WIP](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#chimera))
 - Takes effect after age: 3
 
 - Complexity: +2
@@ -932,7 +932,7 @@ defName: `WVC_Chimera_GeneDatabase` | geneClass: `WVC_XenotypesAndGenes.Gene_Chi
 > Carriers of this gene can implant any genes they wish.
 
 
-- Requires: [Chimera](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#chimera) [(Genes-WIP)](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#chimera)
+- Requires: [Chimera](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#chimera) ([Genes-WIP](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#chimera))
 - Takes effect after age: 3
 
 - Complexity: +6
@@ -949,7 +949,7 @@ defName: `WVC_Chimera_Germharvest` | geneClass: `Verse.Gene`
 > Carriers of this gene have a special organ that allows them to extract genes from xenogerms.
 
 
-- Requires: [Chimera](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#chimera) [(Genes-WIP)](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#chimera)
+- Requires: [Chimera](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#chimera) ([Genes-WIP](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#chimera))
 - Takes effect after age: 3
 
 - Complexity: +2
@@ -969,7 +969,7 @@ defName: `WVC_Chimera_GreatlyDecreasedLimit` | geneClass: `Verse.Gene`
 > Carriers of this gene have greatly decreased genetic efficiency of the chimera.
 
 
-- Requires: [Chimera](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#chimera) [(Genes-WIP)](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#chimera)
+- Requires: [Chimera](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#chimera) ([Genes-WIP](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#chimera))
 - Takes effect after age: 3
 
 - Complexity: +1
@@ -990,7 +990,7 @@ defName: `WVC_Chimera_GreatlyIncreasedLimit` | geneClass: `Verse.Gene`
 > Carriers of this gene have greatly increased genetic efficiency of the chimera.
 
 
-- Requires: [Chimera](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#chimera) [(Genes-WIP)](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#chimera)
+- Requires: [Chimera](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#chimera) ([Genes-WIP](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#chimera))
 - Takes effect after age: 3
 
 - Complexity: +1
@@ -1007,7 +1007,7 @@ defName: `WVC_Chimera_HighMetLimit` | geneClass: `WVC_XenotypesAndGenes.Gene_Chi
 > Carriers of this gene cannot implant a geneset with a negative metabolism.
 
 
-- Requires: [Chimera](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#chimera) [(Genes-WIP)](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#chimera)
+- Requires: [Chimera](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#chimera) ([Genes-WIP](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#chimera))
 - Takes effect after age: 3
 
 - Complexity: +1
@@ -1028,7 +1028,7 @@ defName: `WVC_HiveMind_ChimeraLimit` | geneClass: `WVC_XenotypesAndGenes.Gene_Hi
 > Carriers of this gene have increased genetic efficiency depending on the size of the hivemind.
 
 
-- Requires: [Chimera](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#chimera) [(Genes-WIP)](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#chimera)
+- Requires: [Chimera](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#chimera) ([Genes-WIP](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#chimera))
 - Takes effect after age: 3
 
 - Complexity: +2
@@ -1050,7 +1050,7 @@ defName: `WVC_Chimera_GenelineHiveMind` | geneClass: `WVC_XenotypesAndGenes.Gene
 > Carriers of this gene have a rigid geneline that limits their chimera evolution.
 
 
-- Requires: [Chimera](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#chimera) [(Genes-WIP)](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#chimera)
+- Requires: [Chimera](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#chimera) ([Genes-WIP](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#chimera))
 - Takes effect after age: 3
 
 - Complexity: -6
@@ -1070,7 +1070,7 @@ defName: `WVC_Chimera_HugeIncreasedLimit` | geneClass: `Verse.Gene`
 > Carriers of this gene have huge increased genetic efficiency of the chimera.
 
 
-- Requires: [Chimera](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#chimera) [(Genes-WIP)](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#chimera)
+- Requires: [Chimera](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#chimera) ([Genes-WIP](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#chimera))
 - Takes effect after age: 3
 
 - Complexity: +1
@@ -1087,7 +1087,7 @@ defName: `WVC_Chimera_LowMetLimit` | geneClass: `WVC_XenotypesAndGenes.Gene_Chim
 > Carriers of this gene cannot implant a geneset with a positive metabolism.
 
 
-- Requires: [Chimera](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#chimera) [(Genes-WIP)](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#chimera)
+- Requires: [Chimera](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#chimera) ([Genes-WIP](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#chimera))
 - Takes effect after age: 3
 
 - Complexity: +1
@@ -1104,7 +1104,7 @@ defName: `WVC_Chimera_MarkHarvest` | geneClass: `Verse.Gene`
 > Carriers of this gene have archites that allow them to infect a victim with the archite virus, which gradually collects a copy of the victim's genes, and after copying is complete, send the genes to the caster.
 
 
-- Requires: [Chimera](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#chimera) [(Genes-WIP)](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#chimera)
+- Requires: [Chimera](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#chimera) ([Genes-WIP](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#chimera))
 - Takes effect after age: 3
 
 - Complexity: +2
@@ -1127,7 +1127,7 @@ defName: `WVC_Chimera_Packharvest` | geneClass: `Verse.Gene`
 > Carriers of this gene have a special organ that allows them to extract genes from genepacks.
 
 
-- Requires: [Chimera](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#chimera) [(Genes-WIP)](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#chimera)
+- Requires: [Chimera](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#chimera) ([Genes-WIP](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#chimera))
 - Takes effect after age: 3
 
 - Complexity: +2
@@ -1147,7 +1147,7 @@ defName: `WVC_Chimera_PsychicHarvester_Family` | geneClass: `WVC_XenotypesAndGen
 > Carriers of this gene can copy the genes of those with whom they have blood ties.
 
 
-- Requires: [Chimera](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#chimera) [(Genes-WIP)](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#chimera)
+- Requires: [Chimera](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#chimera) ([Genes-WIP](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#chimera))
 - Takes effect after age: 3
 
 - Complexity: +1
@@ -1165,7 +1165,7 @@ defName: `WVC_Chimera_PsychicHarvester_Friend` | geneClass: `WVC_XenotypesAndGen
 > Carriers of this gene can copy the genes of those with whom they have friendly relations.
 
 
-- Requires: [Chimera](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#chimera) [(Genes-WIP)](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#chimera)
+- Requires: [Chimera](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#chimera) ([Genes-WIP](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#chimera))
 - Takes effect after age: 3
 
 - Complexity: +1
@@ -1183,7 +1183,7 @@ defName: `WVC_Chimera_PsychicHarvester_Lover` | geneClass: `WVC_XenotypesAndGene
 > Carriers of this gene can copy the genes of pawns with whom they have a love affair.
 
 
-- Requires: [Chimera](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#chimera) [(Genes-WIP)](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#chimera)
+- Requires: [Chimera](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#chimera) ([Genes-WIP](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#chimera))
 - Takes effect after age: 3
 
 - Complexity: +1
@@ -1201,7 +1201,7 @@ defName: `WVC_Chimera_PsychicHarvester_Rival` | geneClass: `WVC_XenotypesAndGene
 > Carriers of this gene can copy the genes of those with whom they have a rival relationship.
 
 
-- Requires: [Chimera](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#chimera) [(Genes-WIP)](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#chimera)
+- Requires: [Chimera](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#chimera) ([Genes-WIP](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#chimera))
 - Takes effect after age: 3
 
 - Complexity: +1
@@ -1219,7 +1219,7 @@ defName: `WVC_Chimera_DecreasedLimit` | geneClass: `Verse.Gene`
 > Carriers of this gene have decreased genetic efficiency of the chimera.
 
 
-- Requires: [Chimera](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#chimera) [(Genes-WIP)](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#chimera)
+- Requires: [Chimera](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#chimera) ([Genes-WIP](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#chimera))
 - Takes effect after age: 3
 
 - Complexity: +1
@@ -1236,7 +1236,7 @@ defName: `WVC_Chimera_Xenoharvest` | geneClass: `Verse.Gene`
 > Carriers of this gene can harvest the target's genes and reset its xenotype.
 
 
-- Requires: [Chimera](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#chimera) [(Genes-WIP)](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#chimera)
+- Requires: [Chimera](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#chimera) ([Genes-WIP](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#chimera))
 - Takes effect after age: 3
 
 - Complexity: +1
@@ -1256,7 +1256,7 @@ defName: `WVC_Chimera_IncreasedLimit` | geneClass: `Verse.Gene`
 > Carriers of this gene have increased genetic efficiency of the chimera.
 
 
-- Requires: [Chimera](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#chimera) [(Genes-WIP)](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#chimera)
+- Requires: [Chimera](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#chimera) ([Genes-WIP](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#chimera))
 - Takes effect after age: 3
 
 - Complexity: +1
@@ -1273,7 +1273,7 @@ defName: `WVC_Chimera_NullifiedLimit` | geneClass: `Verse.Gene`
 > Carriers of this gene have zero genetic efficiency.
 
 
-- Requires: [Chimera](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#chimera) [(Genes-WIP)](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#chimera)
+- Requires: [Chimera](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#chimera) ([Genes-WIP](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#chimera))
 - Takes effect after age: 3
 
 - Complexity: +1
@@ -1291,7 +1291,7 @@ defName: `WVC_Chimera_ZeroMetLimit` | geneClass: `WVC_XenotypesAndGenes.Gene_Chi
 > Carriers of this gene cannot implant a geneset with non-zero metabolism.
 
 
-- Requires: [Chimera](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#chimera) [(Genes-WIP)](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#chimera)
+- Requires: [Chimera](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#chimera) ([Genes-WIP](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#chimera))
 - Takes effect after age: 3
 
 - Complexity: +1
@@ -2983,7 +2983,7 @@ defName: `WVC_Duplicator_DeathChain` | geneClass: `WVC_XenotypesAndGenes.Gene_Du
 > Carriers of this gene have a strong psychic connection with their duplicates. If the carrier dies, so will their duplicates.
 
 
-- Requires: [Duplicator](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#duplicator) [(Genes-WIP)](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#duplicator)
+- Requires: [Duplicator](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#duplicator) ([Genes-WIP](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#duplicator))
 
 - Complexity: -3
 - Archite capsules: +3
@@ -3001,7 +3001,7 @@ defName: `WVC_Duplicator_SkillsSync` | geneClass: `WVC_XenotypesAndGenes.Gene_Du
 > Carriers of this gene have a special psychic connection with their duplicates, allowing them to use knowledge in skills and share them with them.
 
 
-- Requires: [Duplicator](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#duplicator) [(Genes-WIP)](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#duplicator)
+- Requires: [Duplicator](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#duplicator) ([Genes-WIP](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#duplicator))
 
 - Complexity: +2
 - Archite capsules: +3
@@ -3044,7 +3044,7 @@ defName: `WVC_Duplicator_Bandwidth` | geneClass: `WVC_XenotypesAndGenes.Gene_Dup
 > Carriers of this gene can absorb the bandwidth of their duplicates.
 
 
-- Requires: [Duplicator](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#duplicator) [(Genes-WIP)](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#duplicator)
+- Requires: [Duplicator](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#duplicator) ([Genes-WIP](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#duplicator))
 
 - Complexity: +2
 - Archite capsules: +1
@@ -3061,7 +3061,7 @@ defName: `WVC_Duplicator_PsychicSensitivity` | geneClass: `WVC_XenotypesAndGenes
 > Carriers of this gene have archites that enhance psy-sensitivity depending on the psy-sensitivity of duplicates.
 
 
-- Requires: [Duplicator](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#duplicator) [(Genes-WIP)](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#duplicator)
+- Requires: [Duplicator](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#duplicator) ([Genes-WIP](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#duplicator))
 
 - Complexity: +2
 - Archite capsules: +1
@@ -3079,7 +3079,7 @@ defName: `WVC_Duplicator_ZeroOutChance` | geneClass: `WVC_XenotypesAndGenes.Gene
 > Carriers of this gene do not have any undesirable outcomes when using the duplicator gene.
 
 
-- Requires: [Duplicator](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#duplicator) [(Genes-WIP)](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#duplicator)
+- Requires: [Duplicator](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#duplicator) ([Genes-WIP](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#duplicator))
 
 - Complexity: +3
 - Archite capsules: +3
@@ -3095,7 +3095,7 @@ defName: `WVC_Duplicator_LowOutChance` | geneClass: `WVC_XenotypesAndGenes.Gene_
 > Carriers of this gene have a slightly lower chance of undesirable outcomes when using the duplicator gene.
 
 
-- Requires: [Duplicator](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#duplicator) [(Genes-WIP)](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#duplicator)
+- Requires: [Duplicator](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#duplicator) ([Genes-WIP](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#duplicator))
 
 - Complexity: +1
 - Archite capsules: +1
@@ -3113,7 +3113,7 @@ defName: `WVC_MaxVoidEnergy_AccurateSummon` | geneClass: `WVC_XenotypesAndGenes.
 > Carriers of this gene have archites that help them more accurately distinguish mechanoids from nociospheres, but because of this, carriers have a more limited choice for summoning.
 
 
-- Requires: [Void mechlink](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#void mechlink) [(Genes-WIP)](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#void mechlink)
+- Requires: [Void mechlink](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#void mechlink) ([Genes-WIP](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#void mechlink))
 - Takes effect after age: 3
 
 - Complexity: -3
@@ -3149,7 +3149,7 @@ defName: `WVC_DecreasedVoidLimit` | geneClass: `WVC_XenotypesAndGenes.Gene_Voidl
 > Carriers of this gene have archites that make the connection with the void more stable, but less reliable. Because of this, the number of mechanoids that can be safely summoned is smaller, as is the chance of them being damaged when summoned.
 
 
-- Requires: [Void mechlink](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#void mechlink) [(Genes-WIP)](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#void mechlink)
+- Requires: [Void mechlink](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#void mechlink) ([Genes-WIP](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#void mechlink))
 - Takes effect after age: 3
 
 - Complexity: -2
@@ -3282,7 +3282,7 @@ defName: `WVC_IncreasedVoidLimit` | geneClass: `WVC_XenotypesAndGenes.Gene_Voidl
 > Carriers of this gene have archites that make the connection with the void more reliable, but less stable. Which leads to the fact that the chance of summoning a nociosphere becomes less, but the mechanoids are more likely to receive damage when summoned.
 
 
-- Requires: [Void mechlink](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#void mechlink) [(Genes-WIP)](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#void mechlink)
+- Requires: [Void mechlink](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#void mechlink) ([Genes-WIP](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#void mechlink))
 - Takes effect after age: 3
 
 - Complexity: -2
@@ -3394,7 +3394,7 @@ defName: `WVC_OverallAdaptation_Overrider` | geneClass: `WVC_XenotypesAndGenes.G
 Tip: Use the genes settings gizmo to control the gene.
 
 
-- Requires: [Overrider](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#overrider) [(Genes-WIP)](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#overrider)
+- Requires: [Overrider](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#overrider) ([Genes-WIP](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#overrider))
 - Takes effect after age: 3
 
 - Metabolic efficiency: -5
@@ -3421,7 +3421,7 @@ defName: `WVC_Ageless_Overrider` | geneClass: `WVC_XenotypesAndGenes.Gene_SelfOv
 Tip: Use the genes settings gizmo to control the gene.
 
 
-- Requires: [Overrider](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#overrider) [(Genes-WIP)](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#overrider)
+- Requires: [Overrider](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#overrider) ([Genes-WIP](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#overrider))
 - Takes effect after age: 3
 
 - Metabolic efficiency: -3
@@ -3447,7 +3447,7 @@ defName: `WVC_Aging_Overrider` | geneClass: `WVC_XenotypesAndGenes.Gene_Override
 Tip: Use the genes settings gizmo to control the gene.
 
 
-- Requires: [Overrider](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#overrider) [(Genes-WIP)](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#overrider)
+- Requires: [Overrider](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#overrider) ([Genes-WIP](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#overrider))
 - Takes effect after age: 3
 
 - Metabolic efficiency: +3
@@ -3471,7 +3471,7 @@ defName: `WVC_WoundHealing_Overrider` | geneClass: `WVC_XenotypesAndGenes.Gene_S
 Tip: Use the genes settings gizmo to control the gene.
 
 
-- Requires: [Overrider](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#overrider) [(Genes-WIP)](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#overrider)
+- Requires: [Overrider](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#overrider) ([Genes-WIP](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#overrider))
 - Takes effect after age: 3
 
 - Metabolic efficiency: -6
@@ -3491,7 +3491,7 @@ defName: `WVC_Health_Overrider` | geneClass: `WVC_XenotypesAndGenes.Gene_Overrid
 Tip: Use the genes settings gizmo to control the gene.
 
 
-- Requires: [Overrider](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#overrider) [(Genes-WIP)](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#overrider)
+- Requires: [Overrider](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#overrider) ([Genes-WIP](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#overrider))
 - Takes effect after age: 3
 
 - Metabolic efficiency: +4
@@ -3533,7 +3533,7 @@ defName: `WVC_PerfectImmunity_Overrider` | geneClass: `WVC_XenotypesAndGenes.Gen
 Tip: Use the genes settings gizmo to control the gene.
 
 
-- Requires: [Overrider](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#overrider) [(Genes-WIP)](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#overrider)
+- Requires: [Overrider](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#overrider) ([Genes-WIP](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#overrider))
 - Takes effect after age: 3
 
 - Metabolic efficiency: -4
@@ -3575,7 +3575,7 @@ defName: `WVC_Learning_Overrider` | geneClass: `WVC_XenotypesAndGenes.Gene_SelfO
 Tip: Use the genes settings gizmo to control the gene.
 
 
-- Requires: [Overrider](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#overrider) [(Genes-WIP)](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#overrider)
+- Requires: [Overrider](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#overrider) ([Genes-WIP](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#overrider))
 - Takes effect after age: 3
 
 - Metabolic efficiency: -6
@@ -3597,7 +3597,7 @@ defName: `WVC_NoLearning_Overrider` | geneClass: `WVC_XenotypesAndGenes.Gene_Sel
 Tip: Use the genes settings gizmo to control the gene.
 
 
-- Requires: [Overrider](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#overrider) [(Genes-WIP)](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#overrider)
+- Requires: [Overrider](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#overrider) ([Genes-WIP](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#overrider))
 - Takes effect after age: 3
 
 - Metabolic efficiency: +4
@@ -3617,7 +3617,7 @@ defName: `WVC_Pain_Overrider` | geneClass: `WVC_XenotypesAndGenes.Gene_Overrider
 Tip: Use the genes settings gizmo to control the gene.
 
 
-- Requires: [Overrider](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#overrider) [(Genes-WIP)](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#overrider)
+- Requires: [Overrider](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#overrider) ([Genes-WIP](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#overrider))
 - Takes effect after age: 3
 
 - Metabolic efficiency: -2
@@ -3640,7 +3640,7 @@ defName: `WVC_Scars_Overrider` | geneClass: `WVC_XenotypesAndGenes.Gene_Override
 Tip: Use the genes settings gizmo to control the gene.
 
 
-- Requires: [Overrider](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#overrider) [(Genes-WIP)](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#overrider)
+- Requires: [Overrider](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#overrider) ([Genes-WIP](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#overrider))
 - Takes effect after age: 3
 
 - Metabolic efficiency: -3
@@ -3659,7 +3659,7 @@ defName: `WVC_Solar_Overrider` | geneClass: `WVC_XenotypesAndGenes.Gene_SelfOver
 Tip: Use the genes settings gizmo to control the gene.
 
 
-- Requires: [Overrider](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#overrider) [(Genes-WIP)](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#overrider)
+- Requires: [Overrider](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#overrider) ([Genes-WIP](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#overrider))
 - Takes effect after age: 3
 
 - Metabolic efficiency: -2
@@ -3679,7 +3679,7 @@ defName: `WVC_Stomach_Overrider` | geneClass: `WVC_XenotypesAndGenes.Gene_SelfOv
 Tip: Use the genes settings gizmo to control the gene.
 
 
-- Requires: [Overrider](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#overrider) [(Genes-WIP)](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#overrider)
+- Requires: [Overrider](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#overrider) ([Genes-WIP](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#overrider))
 - Takes effect after age: 3
 
 - Metabolic efficiency: +4
@@ -3703,7 +3703,7 @@ defName: `WVC_Tough_Overrider` | geneClass: `WVC_XenotypesAndGenes.Gene_Override
 Tip: Use the genes settings gizmo to control the gene.
 
 
-- Requires: [Overrider](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#overrider) [(Genes-WIP)](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#overrider)
+- Requires: [Overrider](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#overrider) ([Genes-WIP](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#overrider))
 - Takes effect after age: 3
 
 - Metabolic efficiency: -6
@@ -3728,7 +3728,7 @@ defName: `WVC_Wimp_Overrider` | geneClass: `WVC_XenotypesAndGenes.Gene_Overrider
 Tip: Use the genes settings gizmo to control the gene.
 
 
-- Requires: [Overrider](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#overrider) [(Genes-WIP)](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#overrider)
+- Requires: [Overrider](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#overrider) ([Genes-WIP](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#overrider))
 - Takes effect after age: 3
 
 - Metabolic efficiency: +4
@@ -4010,7 +4010,7 @@ defName: `WVC_Voidlink_MechCharging` | geneClass: `WVC_XenotypesAndGenes.Gene_Vo
 Tip: Use the genes settings gizmo to control the gene.
 
 
-- Requires: [Void mechlink](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#void mechlink) [(Genes-WIP)](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#void mechlink)
+- Requires: [Void mechlink](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#void mechlink) ([Genes-WIP](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#void mechlink))
 - Takes effect after age: 3
 
 - Complexity: +1
@@ -4026,7 +4026,7 @@ defName: `WVC_VoidResourceGain` | geneClass: `WVC_XenotypesAndGenes.Gene_Voidlin
 > Carriers of this gene are better at accumulating the void energy needed to summon mechanoids.
 
 
-- Requires: [Void mechlink](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#void mechlink) [(Genes-WIP)](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#void mechlink)
+- Requires: [Void mechlink](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#void mechlink) ([Genes-WIP](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#void mechlink))
 - Takes effect after age: 3
 
 - Metabolic efficiency: -5
@@ -4369,7 +4369,7 @@ defName: `WVC_GauranlenDryads_DryadbondEnchanced` | geneClass: `Verse.Gene`
 > Carriers of this gene can gestate more dryads.
 
 
-- Requires: [Dryad queen](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#dryad queen) [(Genes-WIP)](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#dryad queen)
+- Requires: [Dryad queen](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#dryad queen) ([Genes-WIP](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#dryad queen))
 - Takes effect after age: 13
 
 - Complexity: +1
@@ -4386,7 +4386,7 @@ defName: `WVC_GauranlenDryads_DryadbondExtreme` | geneClass: `Verse.Gene`
 > Carriers of this gene can gestate significantly more dryads.
 
 
-- Requires: [Dryad queen](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#dryad queen) [(Genes-WIP)](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#dryad queen)
+- Requires: [Dryad queen](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#dryad queen) ([Genes-WIP](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#dryad queen))
 - Takes effect after age: 13
 
 - Complexity: +2
@@ -4403,7 +4403,7 @@ defName: `WVC_GauranlenDryads_ArmorSkin` | geneClass: `WVC_XenotypesAndGenes.Gen
 > Carriers of this gene gestate dryads with armored skin.
 
 
-- Requires: [Dryad queen](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#dryad queen) [(Genes-WIP)](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#dryad queen)
+- Requires: [Dryad queen](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#dryad queen) ([Genes-WIP](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#dryad queen))
 - Takes effect after age: 13
 
 - Complexity: +3
@@ -4424,7 +4424,7 @@ defName: `WVC_GauranlenDryads_Clotting` | geneClass: `WVC_XenotypesAndGenes.Gene
 > Carriers of this gene, with the help of psychic influences, accelerate blood clotting and healing of the wounds of their dryads.
 
 
-- Requires: [Dryad queen](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#dryad queen) [(Genes-WIP)](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#dryad queen)
+- Requires: [Dryad queen](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#dryad queen) ([Genes-WIP](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#dryad queen))
 - Takes effect after age: 13
 
 - Complexity: +1
@@ -4443,7 +4443,7 @@ defName: `WVC_GauranlenDryads_MeleeDamageFactor` | geneClass: `WVC_XenotypesAndG
 > Carriers of this gene gestate stronger dryads.
 
 
-- Requires: [Dryad queen](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#dryad queen) [(Genes-WIP)](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#dryad queen)
+- Requires: [Dryad queen](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#dryad queen) ([Genes-WIP](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#dryad queen))
 - Takes effect after age: 13
 
 - Complexity: +2
@@ -4461,7 +4461,7 @@ defName: `WVC_GauranlenDryads_TotalHealing` | geneClass: `WVC_XenotypesAndGenes.
 > Carriers of this gene, with the help of psychic influence, can force the restoration of lost organs and limbs of their dryads.
 
 
-- Requires: [Dryad queen](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#dryad queen) [(Genes-WIP)](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#dryad queen)
+- Requires: [Dryad queen](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#dryad queen) ([Genes-WIP](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#dryad queen))
 - Takes effect after age: 13
 
 - Complexity: +2
@@ -4480,7 +4480,7 @@ defName: `WVC_GauranlenDryads_Tough` | geneClass: `WVC_XenotypesAndGenes.Gene_Ga
 > Carriers of this gene gestate more tough dryads.
 
 
-- Requires: [Dryad queen](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#dryad queen) [(Genes-WIP)](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#dryad queen)
+- Requires: [Dryad queen](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#dryad queen) ([Genes-WIP](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#dryad queen))
 - Takes effect after age: 13
 
 - Complexity: +3
@@ -4521,7 +4521,7 @@ defName: `WVC_GauranlenDryads_WasteDryads` | geneClass: `WVC_XenotypesAndGenes.G
 > Carriers of this gene gestate dryads with toxic metabolism. These dryads produce wastepacks from time to time.
 
 
-- Requires: [Dryad queen](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#dryad queen) [(Genes-WIP)](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#dryad queen)
+- Requires: [Dryad queen](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#dryad queen) ([Genes-WIP](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#dryad queen))
 - Takes effect after age: 13
 
 - Complexity: +2
@@ -5546,7 +5546,7 @@ defName: `WVC_Hivemind_ChimeraGenes` | geneClass: `WVC_XenotypesAndGenes.Gene_Ch
 > Carriers of this gene have a hivemind geneline that allows them to implant genes collected by other chimeras.
 
 
-- Requires: [Chimera](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#chimera) [(Genes-WIP)](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#chimera)
+- Requires: [Chimera](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#chimera) ([Genes-WIP](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#chimera))
 - Takes effect after age: 3
 
 - Complexity: +2
@@ -6596,7 +6596,7 @@ defName: `WVC_Archiver_AutoResearch` | geneClass: `WVC_XenotypesAndGenes.Gene_Ar
 > Carriers of this gene can use the minds stored by the archiver for passive research.
 
 
-- Requires: [Archiver](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#archiver) [(Genes-WIP)](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#archiver)
+- Requires: [Archiver](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#archiver) ([Genes-WIP](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#archiver))
 - Takes effect after age: 13
 
 - Archite capsules: +1
@@ -6616,7 +6616,7 @@ defName: `WVC_Chimera_ArchiverCopy` | geneClass: `WVC_XenotypesAndGenes.Gene_Chi
 > Carriers of this gene can passively copy the genes of forms preserved by the archiver.
 
 
-- Requires: [Chimera](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#chimera) [(Genes-WIP)](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#chimera)
+- Requires: [Chimera](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#chimera) ([Genes-WIP](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#chimera))
 - Takes effect after age: 3
 
 - Complexity: +1
@@ -6740,7 +6740,7 @@ defName: `WVC_Archiver_Integrator` | geneClass: `Verse.Gene`
 > Carriers of this gene can "devour" other pawns, placing them in the archiver.
 
 
-- Requires: [Archiver](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#archiver) [(Genes-WIP)](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#archiver)
+- Requires: [Archiver](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#archiver) ([Genes-WIP](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#archiver))
 - Takes effect after age: 3
 
 - Complexity: +1
@@ -6763,7 +6763,7 @@ defName: `WVC_Archiver_MindsConnection` | geneClass: `WVC_XenotypesAndGenes.Gene
 > Carriers of this gene have a strong connection with the minds preserved by the archiver and can communicate with them.
 
 
-- Requires: [Archiver](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#archiver) [(Genes-WIP)](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#archiver)
+- Requires: [Archiver](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#archiver) ([Genes-WIP](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#archiver))
 - Takes effect after age: 3
 
 - Archite capsules: +1
@@ -6847,7 +6847,7 @@ defName: `WVC_MorphEffects_OneTimeUse` | geneClass: `WVC_XenotypesAndGenes.Gene_
 > Carriers of this gene can morph only once.
 
 
-- Requires: [Morpher](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#morpher) [(Genes-WIP)](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#morpher)
+- Requires: [Morpher](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#morpher) ([Genes-WIP](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#morpher))
 - Takes effect after age: 3
 
 - Archite capsules: +1
@@ -6895,7 +6895,7 @@ defName: `WVC_Archiver_Skills` | geneClass: `WVC_XenotypesAndGenes.Gene_Archiver
 > Carriers of this gene can synchronize their skills with archived pawns.
 
 
-- Requires: [Archiver](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#archiver) [(Genes-WIP)](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#archiver)
+- Requires: [Archiver](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#archiver) ([Genes-WIP](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#archiver))
 - Takes effect after age: 3
 
 - Complexity: +5
@@ -6916,7 +6916,7 @@ defName: `WVC_Switcher_Implanter` | geneClass: `WVC_XenotypesAndGenes.Gene_PostI
 > Carriers of this gene can resurrect and/or implant a xeno/germline into a person or corpse through a somewhat gross-looking injector organ.T he target gains the chosen xenotype, and the caster's genes begin to regrow.
 
 
-- Requires: [Switcher](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#switcher) [(Genes-WIP)](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#switcher)
+- Requires: [Switcher](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#switcher) ([Genes-WIP](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#switcher))
 - Takes effect after age: 3
 
 - Complexity: +2
@@ -6965,7 +6965,7 @@ defName: `WVC_MorphTargeter_ByMatch` | geneClass: `WVC_XenotypesAndGenes.Gene_Mo
 > Carriers of this gene can only morph into matched xenotypes.
 
 
-- Requires: [Morpher](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#morpher) [(Genes-WIP)](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#morpher)
+- Requires: [Morpher](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#morpher) ([Genes-WIP](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#morpher))
 - Takes effect after age: 3
 
 - Archite capsules: +1
@@ -6980,7 +6980,7 @@ defName: `WVC_MorphTargeter_Hivemind` | geneClass: `WVC_XenotypesAndGenes.Gene_M
 > Carriers of this gene can only morph into xenotypes that are present in the hivemind.
 
 
-- Requires: [Morpher](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#morpher) [(Genes-WIP)](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#morpher)
+- Requires: [Morpher](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#morpher) ([Genes-WIP](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#morpher))
 - Takes effect after age: 3
 
 - Archite capsules: +1
@@ -6995,7 +6995,7 @@ defName: `WVC_MorphTargeter_Undead` | geneClass: `WVC_XenotypesAndGenes.Gene_Mor
 > Carriers of this gene can only morph into undead sub-xenotypes.
 
 
-- Requires: [Morpher](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#morpher) [(Genes-WIP)](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#morpher)
+- Requires: [Morpher](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#morpher) ([Genes-WIP](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#morpher))
 - Takes effect after age: 3
 
 - Archite capsules: +1
@@ -8320,7 +8320,7 @@ defName: `WVC_StorageGestator` | geneClass: `WVC_XenotypesAndGenes.Gene_StorageG
 Tip: Use the genes settings gizmo to control the gene.
 
 
-- Requires: [Storage implanter](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#storage implanter) [(Genes-WIP)](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#storage implanter)
+- Requires: [Storage implanter](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#storage implanter) ([Genes-WIP](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#storage implanter))
 - Takes effect after age: 13
 
 - Complexity: +1
@@ -8492,7 +8492,7 @@ defName: `WVC_ResurgentCells_Ageless` | geneClass: `WVC_XenotypesAndGenes.Gene_R
 > Carriers of this gene completely stop aging after reaching the age of 18.
 
 
-- Requires: [Resurgent](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#resurgent) [(Genes-WIP)](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#resurgent)
+- Requires: [Resurgent](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#resurgent) ([Genes-WIP](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#resurgent))
 - Takes effect after age: 3
 
 - Complexity: +3
@@ -8514,7 +8514,7 @@ defName: `WVC_ResurgentCells_Blood` | geneClass: `WVC_XenotypesAndGenes.Gene_Add
 > Carriers of this gene have resurgent cells in the blood that help slow bleeding.
 
 
-- Requires: [Resurgent](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#resurgent) [(Genes-WIP)](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#resurgent)
+- Requires: [Resurgent](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#resurgent) ([Genes-WIP](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#resurgent))
 - Takes effect after age: 3
 
 - Complexity: +1
@@ -8533,7 +8533,7 @@ defName: `WVC_ResurgentCells_Clotting` | geneClass: `WVC_XenotypesAndGenes.Gene_
 > Carriers of this gene have resurgent cells in tissues throughout the body, allowing wounds to self-tend and blood to clot almost instantly.
 
 
-- Requires: [Resurgent](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#resurgent) [(Genes-WIP)](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#resurgent)
+- Requires: [Resurgent](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#resurgent) ([Genes-WIP](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#resurgent))
 - Takes effect after age: 3
 
 - Complexity: +2
@@ -8556,7 +8556,7 @@ defName: `WVC_ResurgentCellsGain` | geneClass: `WVC_XenotypesAndGenes.Gene_Resur
 > Carriers of this gene have a symbiotic resurgent fungus, which improves metabolic efficiency and accumulation of resurgent cells. However, the carriers become passive sources of resurgent spores, which can trigger the emergence of resurgent trees.
 
 
-- Requires: [Resurgent](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#resurgent) [(Genes-WIP)](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#resurgent)
+- Requires: [Resurgent](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#resurgent) ([Genes-WIP](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#resurgent))
 - Takes effect after age: 3
 
 - Complexity: +2
@@ -8580,7 +8580,7 @@ defName: `WVC_ResurgentCells_GeneticStability` | geneClass: `WVC_XenotypesAndGen
 > Carriers of this gene have special resurgent cells that protect their genetic code from most influences.
 
 
-- Requires: [Resurgent](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#resurgent) [(Genes-WIP)](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#resurgent)
+- Requires: [Resurgent](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#resurgent) ([Genes-WIP](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#resurgent))
 - Takes effect after age: 3
 
 - Complexity: -3
@@ -8597,7 +8597,7 @@ defName: `WVC_ResurgentCells_TotalHealing` | geneClass: `WVC_XenotypesAndGenes.G
 > Carriers of this gene have resurgent cells that are capable of growing back lost organs and limbs.
 
 
-- Requires: [Resurgent](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#resurgent) [(Genes-WIP)](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#resurgent)
+- Requires: [Resurgent](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#resurgent) ([Genes-WIP](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#resurgent))
 - Takes effect after age: 3
 
 - Complexity: +4
@@ -8614,7 +8614,7 @@ defName: `WVC_ResurgentImmunity_PerfectImmunity` | geneClass: `WVC_XenotypesAndG
 > Carriers of this gene have resurgent cells that provide almost perfect immunity.
 
 
-- Requires: [Resurgent](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#resurgent) [(Genes-WIP)](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#resurgent)
+- Requires: [Resurgent](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#resurgent) ([Genes-WIP](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#resurgent))
 - Takes effect after age: 3
 
 - Complexity: +3
@@ -8642,7 +8642,7 @@ defName: `WVC_ResurgentDisease_DiseaseFree` | geneClass: `WVC_XenotypesAndGenes.
 > Carriers of this gene have resurgent cells that completely prevent chronic diseases.
 
 
-- Requires: [Resurgent](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#resurgent) [(Genes-WIP)](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#resurgent)
+- Requires: [Resurgent](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#resurgent) ([Genes-WIP](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#resurgent))
 - Takes effect after age: 3
 
 - Complexity: +3
@@ -8669,7 +8669,7 @@ defName: `WVC_ResurgentCells_Skeleton` | geneClass: `WVC_XenotypesAndGenes.Gene_
 > Carriers of this gene have a stronger production of resurgent cells due to a weakening of their skeletal structure.
 
 
-- Requires: [Resurgent](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#resurgent) [(Genes-WIP)](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#resurgent)
+- Requires: [Resurgent](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#resurgent) ([Genes-WIP](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#resurgent))
 - Takes effect after age: 3
 
 - Metabolic efficiency: +6
@@ -8690,7 +8690,7 @@ defName: `WVC_ResurgentCells_Sleep` | geneClass: `WVC_XenotypesAndGenes.Gene_Add
 > Carriers of this gene have resurgent cells that prevent the buildup of fatigue toxins, reducing the need for sleep.
 
 
-- Requires: [Resurgent](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#resurgent) [(Genes-WIP)](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#resurgent)
+- Requires: [Resurgent](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#resurgent) ([Genes-WIP](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#resurgent))
 - Takes effect after age: 3
 
 - Complexity: +1
@@ -8709,7 +8709,7 @@ defName: `WVC_ResurgentCells_Stomach` | geneClass: `WVC_XenotypesAndGenes.Gene_A
 > Carriers of this gene have resurgent cells in the stomach that enhance nutrient acquisition and slow down their consumption through self-sacrifice.
 
 
-- Requires: [Resurgent](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#resurgent) [(Genes-WIP)](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#resurgent)
+- Requires: [Resurgent](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#resurgent) ([Genes-WIP](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#resurgent))
 - Takes effect after age: 3
 
 - Complexity: +1
@@ -9054,7 +9054,7 @@ defName: `WVC_PostShapeshift_Metabolism` | geneClass: `WVC_XenotypesAndGenes.Gen
 > Carriers of this gene have archites that significantly increase metabolism after shapeshift.
 
 
-- Requires: [Shapeshifter](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#shapeshifter) [(Genes-WIP)](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#shapeshifter)
+- Requires: [Shapeshifter](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#shapeshifter) ([Genes-WIP](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#shapeshifter))
 - Takes effect after age: 3
 
 - Complexity: +2
@@ -9073,7 +9073,7 @@ defName: `WVC_PostShapeshift_Recovery` | geneClass: `WVC_XenotypesAndGenes.Gene_
 > Carriers of this gene have archites that stabilize the carrier after a shapeshift.
 
 
-- Requires: [Shapeshifter](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#shapeshifter) [(Genes-WIP)](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#shapeshifter)
+- Requires: [Shapeshifter](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#shapeshifter) ([Genes-WIP](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#shapeshifter))
 - Takes effect after age: 3
 
 - Complexity: +2
@@ -9095,7 +9095,7 @@ defName: `WVC_PostShapeshift_Scarred` | geneClass: `WVC_XenotypesAndGenes.Gene_P
 > Carriers of this gene become covered with scars after shapeshifting.
 
 
-- Requires: [Shapeshifter](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#shapeshifter) [(Genes-WIP)](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#shapeshifter)
+- Requires: [Shapeshifter](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#shapeshifter) ([Genes-WIP](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#shapeshifter))
 - Takes effect after age: 3
 
 - Complexity: +1
@@ -9116,7 +9116,7 @@ defName: `WVC_Shapeshifter_SaveArchiver` | geneClass: `WVC_XenotypesAndGenes.Gen
 > Carriers of this gene always retain the archiver gene when shapeshifted.
 
 
-- Requires: [Shapeshifter](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#shapeshifter) [(Genes-WIP)](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#shapeshifter)
+- Requires: [Shapeshifter](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#shapeshifter) ([Genes-WIP](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#shapeshifter))
 - Takes effect after age: 3
 
 - Complexity: +2
@@ -9133,7 +9133,7 @@ defName: `WVC_Shapeshifter_SaveCellular` | geneClass: `WVC_XenotypesAndGenes.Gen
 > Carriers of this gene always retain the cellular gene when shapeshifted.
 
 
-- Requires: [Shapeshifter](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#shapeshifter) [(Genes-WIP)](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#shapeshifter)
+- Requires: [Shapeshifter](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#shapeshifter) ([Genes-WIP](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#shapeshifter))
 - Takes effect after age: 3
 
 - Complexity: +2
@@ -9150,7 +9150,7 @@ defName: `WVC_Shapeshifter_SaveChimera` | geneClass: `WVC_XenotypesAndGenes.Gene
 > Carriers of this gene always retain the chimera gene when shapeshifted.
 
 
-- Requires: [Shapeshifter](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#shapeshifter) [(Genes-WIP)](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#shapeshifter)
+- Requires: [Shapeshifter](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#shapeshifter) ([Genes-WIP](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#shapeshifter))
 - Takes effect after age: 3
 
 - Complexity: +2
@@ -9167,7 +9167,7 @@ defName: `WVC_PostShapeshift_Regeneration` | geneClass: `WVC_XenotypesAndGenes.G
 > Carriers of this gene have archites that regenerate all wounds, even critical ones, before a shapeshift.
 
 
-- Requires: [Shapeshifter](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#shapeshifter) [(Genes-WIP)](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#shapeshifter)
+- Requires: [Shapeshifter](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#shapeshifter) ([Genes-WIP](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#shapeshifter))
 - Takes effect after age: 3
 
 - Complexity: +2
@@ -9211,7 +9211,7 @@ defName: `WVC_Shapeshift_TrueForm` | geneClass: `WVC_XenotypesAndGenes.Gene_Shap
 > Carriers of this gene can always return to their true form at any time.
 
 
-- Requires: [Shapeshifter](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#shapeshifter) [(Genes-WIP)](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#shapeshifter)
+- Requires: [Shapeshifter](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#shapeshifter) ([Genes-WIP](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#shapeshifter))
 - Takes effect after age: 3
 
 - Complexity: +2
@@ -9551,7 +9551,7 @@ defName: `WVC_Dustogenic_FeatherBlades` | geneClass: `Verse.Gene`
 > Carriers of this gene have sharp feathers with which they can throw them at a distance.
 
 
-- Requires: [Feathered wings](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#feathered wings) [(Genes-WIP)](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#feathered wings)
+- Requires: [Feathered wings](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#feathered wings) ([Genes-WIP](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#feathered wings))
 - Takes effect after age: 3
 
 - Complexity: +2
