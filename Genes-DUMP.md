@@ -3,7 +3,7 @@ This page is a dump of all genes from the mod. The information about the genes p
 
 Use ctrl+f for navigation.
 
-This information is relevant for version: [v2.2.7_Tweaks](https://github.com/WVCSergkart/WVC_RacesBiotech/releases/tag/v2.2.7_Tweaks)
+This information is relevant for version: [v2.2.8_FleshHeart](https://github.com/WVCSergkart/WVC_RacesBiotech/releases/tag/v2.2.8_FleshHeart)
 
 # Archite
 ## Never dead
