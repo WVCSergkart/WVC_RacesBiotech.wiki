@@ -194,6 +194,7 @@ The last major and important mechanic of this xenotype is the [false mechlink](h
 **Dev comment**: This xenotype is not intended as a challenge and the difficulty of playing with this xenotype directly depends on the starting conditions. Its main idea is a heroic playthrough with one pawn that will get a second chance, if it fails, again and again, and continue its story.
 
 ## Ashen
+![Xenotype_Ashen_v2](https://github.com/user-attachments/assets/699bc396-b5cb-42a3-a1f5-82f30d404a75)
 ![Xenotype_Ashen_v1](https://github.com/user-attachments/assets/ef50797a-9d09-4288-bf11-978effc2d880)
 
 **Ashen** - This xenotype is a sub-xenotype of the undead xenotype and inherits some genes from it or variations thereof.
