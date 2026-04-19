@@ -63,7 +63,7 @@ Affects only [Duplicator gene](https://github.com/WVCSergkart/WVC_RacesBiotech/w
 ## Gene giver
 A gene can only be obtained if the pawn does not have the gene and the gene's prerequisites have been met.
 
-```
+```xml
   <WVC_XenotypesAndGenes.DuplicatorOutcomeDef>
 	<defName>MySpecialOutcomeGene</defName>
 	<!-- currently not used -->
