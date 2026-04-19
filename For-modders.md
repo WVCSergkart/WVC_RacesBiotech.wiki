@@ -1,7 +1,7 @@
 # Compatibility Filter
 A special def that is needed for compatibility with other mods.
 
-```
+```xml
   <WVC_XenotypesAndGenes.XenotypesAndGenesListDef>
 	<defName>NewListDef</defName>
 	<!-- List of backstories that will not be overridden by the backstory changer. Required backstory defNames -->
