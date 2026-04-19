@@ -7,7 +7,7 @@ Keep this in mind. Since the _wiki is updated relative to the repository_.
 
 [Steam page](https://steamcommunity.com/sharedfiles/filedetails/?id=2886992038)
 
-[![biotechExtensionLogo16_Git](https://github.com/user-attachments/assets/ae1d642b-5ba9-4e6d-8fab-5cac55c68bf7)](https://steamcommunity.com/sharedfiles/filedetails/?id=2886992038)
+[![biotechExtensionLogo16_Git](https://images.steamusercontent.com/ugc/15927490850231865015/25A734FC98FCC7141B79937CD1EE742F00BC35A2/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false)](https://steamcommunity.com/sharedfiles/filedetails/?id=2886992038)
 
 ### Recommendations
 * [True Xenotypes](https://github.com/WVCSergkart/WVC_TrueXenotypes) - Improves the logic of xenotypes and corrects minor bugs that may arise with them. And also allows you to overwrite unwanted duplicate genes with desirable ones.
