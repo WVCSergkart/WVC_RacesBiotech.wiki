@@ -183,6 +183,15 @@ This gene is also able to compensate for the metabolic efficiency of a pawn abov
 
 ![Gene_Shapeshifter_XenoMenu_v1](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/5ea8c815-0abe-4160-9954-cc2815c2c57c)
 
+## Fleshshaper
+Fleshshaper is a weaker version of Shapeshifter. (Anomaly DLC)
+
+Unlike shapeshifter, fleshshaper requires xenotypes to be unlocked gradually, as only a limited list of fleshmass xenotypes is available by default.
+
+It also has the Chimera gene ability and can edit xenogenes. The list of available genes is determined by the xenotypes unlocked.
+
+The most important difference is that the fleshshaper **passively removes xenogenes** one by one, converting them into genetic material.
+
 ## Genetic material
 Genetic material is a special resource that a gene accumulates when using the shapeshift ability.
 
@@ -959,6 +968,14 @@ Unlike archite, this gene does not replenish hemogen and has a 3 times lower cha
 Otherwise it works exactly the same.
 
 ## Storage implanter
+### 1.6 (WIP)
+Allows to create and implant custom genesets based on available genes.
+
+The list of available genes is determined by shapeshifter genes.
+
+Shapeshifter genes: [Archiver](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#archiver-anomaly-dlc), [morpher](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#morpher), [shapeshifter](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#shapeshifter), [fleshshaper](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#fleshshaper) and [chimera](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#chimera).
+
+### 1.5
 ![Gene_StorageImplanter_v0](https://github.com/user-attachments/assets/45d499f9-2c7e-4536-a060-33bcb6d79158)
 
 This gene, unlike a regular implanter, can implant only genes and xenotypes that have been saved in it.
