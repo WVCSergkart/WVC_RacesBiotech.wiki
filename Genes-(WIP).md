@@ -265,13 +265,13 @@ The chimera allows to accumulate genes copied using abilities and implant them.
 
 ![Gene_ChimeraGizmos_v0](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/23e717df-5863-47c9-ad0c-524d045d8122)
 
-The number of genes is not limited and you can copy all genes except those that do not spawn in genepacks. This restriction is for the most part not a balance restriction, but a debugging one, so that it is not possible to copy android genes or dev genes that serve as triggers.
+The number of genes is not limited and you can copy all genes.
 
 ![Gene_Chimera_Menu_v1](https://github.com/WVCSergkart/WVC_RacesBiotech/assets/114881826/20188622-8dcd-4907-832f-c86a36f62928)
 
 Copied genes can be implanted as xenogenes. Implantation has no CD, but adds genes regrowing hediff to the pawn.
 
-Genes can also be “eaten”. Genes that are eaten are genes that are destroyed and can no longer be copied or implanted. The main function is to filter out unnecessary genes.
+Genes can also be absorbed or destroyed. Absorbed and destroyed genes can no longer be copied or implanted. The main function is to filter out unnecessary genes.
 
 The chimera also allows to remove all xenogenes from a pawn at any time.
 
@@ -281,22 +281,23 @@ The chimera gene does not have the ability to copy genes, it only saves and impl
 
 Copying requires special genes. For example, the vanilla ability bloodfeed.
 
-## Eating
-Eating - is a special mechanic that serves two purposes. Remove unnecessary genes from the list, and get more tool genes.
+## Absorb
+Absorbing - is a special mechanic that serves two purposes. Remove unnecessary genes from the list, and get more tool genes.
 
-Each gene eaten has a chance to give a random tool gene. This chance is not fixed and is based on the duration of the current game, i.e. in the endgame, tool genes drop more often than at the beginning of the game.
+Each absorbed gene has a chance to give a random tool gene. This chance is not fixed and is based on the duration of the current game, i.e. in the endgame, tool genes drop more often than at the beginning of the game.
 
 Note that the maximum bonus to the chance does not exceed 30%
 
-## Xenogenes limit
-The number of genes that can be implanted is limited. The limit takes into account all xenogenes of the pawn, not only those implanted by the chimera itself.
+### Limits
+Chimeras have several limits: a complexity limit, an archite limit, and a metabolism limit.
 
-The limit can be increased with the help of special sub-genes, which are randomly given out for eating genes.
+The complexity limit can be increased by certain genes and genes with negative complexity.
 
-### Archite limit
-(WIP)
+The archite limit is determined relative to endogenes with archites and **can be increased by archite capsules**.
 
-**Can be increased using archite capsules.**
+The metabolism limit depends on certain special genes. The default range is -5 to +5.
+
+**Limits can be disabled in the settings.**
 
 ## Devour (Anomaly DLC)
 Devour - This is a basic ability of the chimera gene. It allows the pawn to obtain one of the unique xenotypes, depending on the entity.
@@ -316,7 +317,7 @@ Chimera subgenes or tool genes. These genes essentially allow the chimera to cop
 
 Each tool gene has its own characteristics and abilities; they differ in their operating principles, the targets they trigger on, and more.
 
-Most tools can be obtained through the Eating mechanic, but some require secret or special conditions.
+Most tools can be obtained through the Absorb mechanic, but some require secret or special conditions.
 
 ### Sewn-in tools
 By default, the Chimera has several built-in ways to obtain genes. For example, eating corpses and meat has a small chance of yielding one non-rare gene.
@@ -336,7 +337,7 @@ Packharvest - copies 1 random gene from the target genepack and destroys it. Has
 ### Genelines
 Chimera genelines are pre-selected collections of genes.
 
-With any of these genes, a chimera pawn loses the ability to implant collected genes and can only implant geneline genes. These genes are not considered collected and cannot be eaten or destroyed.
+With any of these genes, a chimera pawn loses the ability to implant collected genes and can only implant geneline genes. These genes are not considered collected and cannot be absorbed or destroyed.
 
 Geneline genes are not mutually exclusive and can be combined.
 
