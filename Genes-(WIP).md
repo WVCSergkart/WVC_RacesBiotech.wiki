@@ -288,8 +288,8 @@ Each absorbed gene has a chance to give a random tool gene. This chance is not f
 
 Note that the maximum bonus to the chance does not exceed 30%
 
-### Limits
-Chimeras have several limits: a complexity limit, an archite limit, and a metabolism limit.
+## Limits
+Chimera have several limits: a complexity limit, an archite limit, and a metabolism limit.
 
 The complexity limit can be increased by certain genes and genes with negative complexity.
 
