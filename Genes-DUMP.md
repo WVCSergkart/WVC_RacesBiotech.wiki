@@ -3,7 +3,7 @@ This page is a dump of all genes from the mod. The information about the genes p
 
 Use ctrl+f for navigation.
 
-This information is relevant for version: [v2.2.9_Fleshshaper](https://github.com/WVCSergkart/WVC_RacesBiotech/releases/tag/v2.2.9_Fleshshaper)
+This information is relevant for version: [v2.3.0_Backup](https://github.com/WVCSergkart/WVC_RacesBiotech/releases/tag/v2.3.0_Backup)
 
 # Archite
 ## Never dead
@@ -46,6 +46,22 @@ defName: `WVC_Undead` | geneClass: `WVC_XenotypesAndGenes.Gene_Undead`
 **In use by**:
  - [Resurgent](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#resurgent)
  - [Undead](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#undead)
+## Backup
+defName: `WVC_Backup` | geneClass: `WVC_XenotypesAndGenes.Gene_Backup`
+
+> Carriers of this gene have a strong psychic connection with the mechanoid fleet. Upon death, their body skips to the nearest ship, where they undergo regeneration and can then return.
+
+
+- Complexity: +3
+- Archite capsules: +3
+
+- Effects:
+	* Destroys the pawn's body upon death.
+	* The pawn can be recalled through the console, summoned as a boss mechanoid.
+	* This summoning returns all pawns that died with this gene, if they still exist.
+	* Only a mechanitor can summon.
+
+**Selection weight (Genepack chance)**: 0.0009999999% or 1E-05
 ## Destined dead
 defName: `WVC_Dustogenic_Reincarnation` | geneClass: `WVC_XenotypesAndGenes.Gene_Reincarnation`
 
@@ -132,6 +148,22 @@ defName: `WVC_DeadStomach` | geneClass: `WVC_XenotypesAndGenes.Gene_HungerlessSt
 **In use by**:
  - [Reaperkind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#reaperkind)
  - [Deadcat](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#deadcat)
+## Incrementer
+defName: `WVC_Incrementer` | geneClass: `Verse.Gene`
+
+> Carriers of this gene have archites that can instantly install any standard implants into the carrier.
+
+
+- Complexity: +1
+- Archite capsules: +1
+
+- Gives ability:
+	* Incrementer
+
+**Selection weight (Genepack chance)**: 0.025% or 0.00025
+
+**In use by**:
+ - [Beholdkind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#beholdkind)
 ## Death refusal
 defName: `WVC_DeathRefusal` | geneClass: `WVC_XenotypesAndGenes.Gene_DeathRefusal`
 
@@ -149,23 +181,6 @@ defName: `WVC_DeathRefusal` | geneClass: `WVC_XenotypesAndGenes.Gene_DeathRefusa
 **In use by**:
  - [Reaperkind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#reaperkind)
  - [Ripperkind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#ripperkind)
-## Invisibility
-defName: `WVC_Invisibility` | geneClass: `WVC_XenotypesAndGenes.Gene_Invisibility`
-
-> Carriers of this gene can psychically influence the minds of others, becoming completely invisible to them.
-
-
-- Complexity: +4
-- Archite capsules: +1
-
-- Effects:
-	* In invisibility, the carrier gets tired and hungry very quickly.
-	* Allows to toggle invisibility.
-
-**Selection weight (Genepack chance)**: 0.025% or 0.00025
-
-**In use by**:
- - [Deadcat](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#deadcat)
 ## Total healing
 defName: `WVC_MechaHidden_ArchiteForge` | geneClass: `WVC_XenotypesAndGenes.Gene_RestoreMissingBodyParts`
 
@@ -196,22 +211,23 @@ defName: `WVC_RepairSkin` | geneClass: `WVC_XenotypesAndGenes.Gene_ArchiteSkin`
 	* If there are no wounds or scars, repairs the clothes worn by the owner.
 
 **Selection weight (Genepack chance)**: 0.025% or 0.00025
-## Incrementer
-defName: `WVC_Incrementer` | geneClass: `Verse.Gene`
+## Invisibility
+defName: `WVC_Invisibility` | geneClass: `WVC_XenotypesAndGenes.Gene_Invisibility`
 
-> Carriers of this gene have archites that can instantly install any standard implants into the carrier.
+> Carriers of this gene can psychically influence the minds of others, becoming completely invisible to them.
 
 
-- Complexity: +1
+- Complexity: +4
 - Archite capsules: +1
 
-- Gives ability:
-	* Incrementer
+- Effects:
+	* In invisibility, the carrier gets tired and hungry very quickly.
+	* Allows to toggle invisibility.
 
 **Selection weight (Genepack chance)**: 0.025% or 0.00025
 
 **In use by**:
- - [Beholdkind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#beholdkind)
+ - [Deadcat](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#deadcat)
 ## Archite blood
 defName: `WVC_MechaPowerSource_Vanometric` | geneClass: `Verse.Gene`
 
@@ -323,6 +339,10 @@ defName: `WVC_FleshmassHeart` | geneClass: `WVC_XenotypesAndGenes.Gene_Fleshmass
 	* If the mutation fails, one of the mutations progresses and becomes stronger.
 	* Death of the gene carrier spawns a fingerspike or toughspike.
 
+- Mood:
+	* Removes: Flesh tentacle: -6
+	* Removes: Flesh whip: -6
+
 **Selection weight (Genepack chance)**: 0% or 0
 ## Fleshmass thinker
 defName: `WVC_FleshmassBrain` | geneClass: `WVC_XenotypesAndGenes.Gene_FleshmassBrain`
@@ -339,8 +359,6 @@ defName: `WVC_FleshmassBrain` | geneClass: `WVC_XenotypesAndGenes.Gene_Fleshmass
 - Effects:
 	* Research speed +10%
 	* Passively generates research points.
-	* Each colonist over 1 reduces the effect.
-	* Ignores all quest, prisoner, mutant and deathresting pawns.
 
 **Selection weight (Genepack chance)**: 0% or 0
 
@@ -517,6 +535,23 @@ defName: `WVC_FleshmassReproduction` | geneClass: `WVC_XenotypesAndGenes.Gene_Fl
 
 **In use by**:
  - [Overrider](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#overrider)
+## Fleshmass aging
+defName: `WVC_FleshmassAging` | geneClass: `WVC_XenotypesAndGenes.Gene_FleshmassAging`
+
+> Carriers of this gene are made up partly of a cancerous flesh mass that progresses at an incredible rate, they reach adulthood in a matter of days, but are highly likely to develop cancer if they are not immune to it.
+
+
+- Complexity: +1
+- Metabolic efficiency: -5
+- Archite capsules: +3
+
+- Aging factors curve:
+	* 0 years: x2000%
+
+**Selection weight (Genepack chance)**: 0% or 0
+
+**In use by**:
+ - [Overrider](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#overrider)
 ## Fleshmass fertility
 defName: `WVC_FleshmassFertility` | geneClass: `Verse.Gene`
 
@@ -535,23 +570,20 @@ defName: `WVC_FleshmassFertility` | geneClass: `Verse.Gene`
 	* Tentacle implanter
 
 **Selection weight (Genepack chance)**: 0% or 0
-## Fleshmass aging
-defName: `WVC_FleshmassAging` | geneClass: `WVC_XenotypesAndGenes.Gene_FleshmassAging`
+## Temperature adaptive
+defName: `WVC_MinMaxTemp_Adaptive` | geneClass: `WVC_XenotypesAndGenes.Gene_AddOrRemoveHediff`
 
-> Carriers of this gene are made up partly of a cancerous flesh mass that progresses at an incredible rate, they reach adulthood in a matter of days, but are highly likely to develop cancer if they are not immune to it.
+> Carriers of this gene are able to quickly adapt to the surrounding temperature.
 
 
-- Complexity: +1
-- Metabolic efficiency: -5
-- Archite capsules: +3
+- Complexity: +3
+- Metabolic efficiency: -4
+- Archite capsules: +1
 
-- Aging factors curve:
-	* 0 years: x2000%
+- Effects:
+	* Dynamically changes the temperature offset every few hours relative to the baseliner temperature sensitivity.
 
 **Selection weight (Genepack chance)**: 0% or 0
-
-**In use by**:
- - [Overrider](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#overrider)
 ## Agevenator
 defName: `WVC_Agevenator` | geneClass: `WVC_XenotypesAndGenes.Gene_Agevenator`
 
@@ -560,7 +592,7 @@ defName: `WVC_Agevenator` | geneClass: `WVC_XenotypesAndGenes.Gene_Agevenator`
 Tip: Use the genes settings gizmo to control the gene.
 
 
-- Takes effect after age: 13
+- Takes effect after age: 18
 
 - Complexity: +3
 - Archite capsules: +3
@@ -650,6 +682,23 @@ defName: `WVC_Duplicator_SkillsSync` | geneClass: `WVC_XenotypesAndGenes.Gene_Du
 	* If the skill level increases, the experience is reset.
 
 **Selection weight (Genepack chance)**: 0% or 0
+## Duplicator bandwidth
+defName: `WVC_Duplicator_Bandwidth` | geneClass: `WVC_XenotypesAndGenes.Gene_Duplicator_Bandwidth`
+
+> Carriers of this gene can absorb the bandwidth of their duplicates.
+
+
+- Requires: [Duplicator](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#duplicator) ([Genes-WIP](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#duplicator))
+
+- Complexity: +2
+- Archite capsules: +1
+
+- Effects:
+	* Doesn't work on duplicates.
+	* Gradually absorbs the bandwidth of duplicates, increasing the bandwidth of the carrier.
+	* Duplicates bandwidth: x0
+
+**Selection weight (Genepack chance)**: 0% or 0
 ## Death chain
 defName: `WVC_Duplicator_DeathChain` | geneClass: `WVC_XenotypesAndGenes.Gene_Duplicator_DeathChain`
 
@@ -668,23 +717,6 @@ defName: `WVC_Duplicator_DeathChain` | geneClass: `WVC_XenotypesAndGenes.Gene_Du
 
 **In use by**:
  - [Fleshkind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#fleshkind)
-## Duplicator bandwidth
-defName: `WVC_Duplicator_Bandwidth` | geneClass: `WVC_XenotypesAndGenes.Gene_Duplicator_Bandwidth`
-
-> Carriers of this gene can absorb the bandwidth of their duplicates.
-
-
-- Requires: [Duplicator](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#duplicator) ([Genes-WIP](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#duplicator))
-
-- Complexity: +2
-- Archite capsules: +1
-
-- Effects:
-	* Doesn't work on duplicates.
-	* Gradually absorbs the bandwidth of duplicates, increasing the bandwidth of the carrier.
-	* Duplicates bandwidth: x0
-
-**Selection weight (Genepack chance)**: 0% or 0
 ## Duplicator psy-sensitivity
 defName: `WVC_Duplicator_PsychicSensitivity` | geneClass: `WVC_XenotypesAndGenes.Gene_Duplicator_PsychicSensitivity`
 
@@ -705,47 +737,6 @@ defName: `WVC_Duplicator_PsychicSensitivity` | geneClass: `WVC_XenotypesAndGenes
 **Selection weight (Genepack chance)**: 0% or 0
 
 # Special abilities
-## Mech smokepop
-defName: `WVC_SmokepopMech` | geneClass: `Verse.Gene`
-
-> Carriers of this gene exhale smoke when they breathe and, under certain conditions, can exhale a fairly large cloud of smoke.
-
-
-- Takes effect after age: 3
-
-- Complexity: +1
-- Metabolic efficiency: -1
-- Archite capsules: +1
-
-- Forced traits:
-	* Creepy breathing
-
-- Effects:
-	* Breathing +5%
-
-- Gives ability:
-	* Smokepop
-
-**Selection weight (Genepack chance)**: 0.125% or 0.00125
-## Mech longjump
-defName: `WVC_LongjumpMech` | geneClass: `Verse.Gene`
-
-> Carriers of this gene have ultrafast muscles which allow them to jump short distances.
-
-
-- Takes effect after age: 3
-
-- Complexity: +1
-- Metabolic efficiency: -1
-- Archite capsules: +1
-
-- Effects:
-	* Move speed +0.20
-
-- Gives ability:
-	* Longjump
-
-**Selection weight (Genepack chance)**: 0.125% or 0.00125
 ## Resurrect mech
 defName: `WVC_ResurrectionMech` | geneClass: `Verse.Gene`
 
@@ -790,6 +781,47 @@ defName: `WVC_FirefoampopMech` | geneClass: `Verse.Gene`
 
 **In use by**:
  - [Metalkin](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#metalkin)
+## Mech smokepop
+defName: `WVC_SmokepopMech` | geneClass: `Verse.Gene`
+
+> Carriers of this gene exhale smoke when they breathe and, under certain conditions, can exhale a fairly large cloud of smoke.
+
+
+- Takes effect after age: 3
+
+- Complexity: +1
+- Metabolic efficiency: -1
+- Archite capsules: +1
+
+- Forced traits:
+	* Creepy breathing
+
+- Effects:
+	* Breathing +5%
+
+- Gives ability:
+	* Smokepop
+
+**Selection weight (Genepack chance)**: 0.125% or 0.00125
+## Mech longjump
+defName: `WVC_LongjumpMech` | geneClass: `Verse.Gene`
+
+> Carriers of this gene have ultrafast muscles which allow them to jump short distances.
+
+
+- Takes effect after age: 3
+
+- Complexity: +1
+- Metabolic efficiency: -1
+- Archite capsules: +1
+
+- Effects:
+	* Move speed +0.20
+
+- Gives ability:
+	* Longjump
+
+**Selection weight (Genepack chance)**: 0.125% or 0.00125
 ## Frenzy heart
 defName: `WVC_GeneFrenzy` | geneClass: `Verse.Gene`
 
@@ -819,26 +851,6 @@ defName: `WVC_Dustogenic_FeatherBlades` | geneClass: `Verse.Gene`
 	* Hardened feathers
 
 **Selection weight (Genepack chance)**: 0.09% or 0.0009
-## Ultra mech summon
-defName: `WVC_MechSummon_UltraHeavy` | geneClass: `WVC_XenotypesAndGenes.Gene_MechsSummon`
-
-> Carriers of this gene have a special bond with the mechanoid fleet and can sometimes summon mechanoids.
-
-Tip: Use the genes settings gizmo to control the gene.
-
-
-- Takes effect after age: 3
-
-- Complexity: +4
-- Archite capsules: +3
-
-- Effects:
-	* Mech bandwidth +12.0
-	* Mech control groups +1
-	* After activating the ability, summons 1 ultra heavy class mechanoid.
-	* Cooldown 30 days.
-
-**Selection weight (Genepack chance)**: 0.125% or 0.00125
 ## Light mech summon
 defName: `WVC_MechSummon_Light` | geneClass: `WVC_XenotypesAndGenes.Gene_MechsSummon`
 
@@ -897,19 +909,26 @@ Tip: Use the genes settings gizmo to control the gene.
 	* Cooldown 15 days.
 
 **Selection weight (Genepack chance)**: 0.125% or 0.00125
-## Natural psylink
-defName: `WVC_NaturalPsylink` | geneClass: `WVC_XenotypesAndGenes.Gene_SimplePsylink`
+## Ultra mech summon
+defName: `WVC_MechSummon_UltraHeavy` | geneClass: `WVC_XenotypesAndGenes.Gene_MechsSummon`
 
-> Carriers of this gene have a natural tendency towards psychic abilities.
+> Carriers of this gene have a special bond with the mechanoid fleet and can sometimes summon mechanoids.
+
+Tip: Use the genes settings gizmo to control the gene.
 
 
-- Complexity: +3
-- Metabolic efficiency: -3
+- Takes effect after age: 3
+
+- Complexity: +4
+- Archite capsules: +3
 
 - Effects:
-	* Carriers of this gene have a chance of forming a psylink permanently.
+	* Mech bandwidth +12.0
+	* Mech control groups +1
+	* After activating the ability, summons 1 ultra heavy class mechanoid.
+	* Cooldown 30 days.
 
-**Selection weight (Genepack chance)**: 0.3% or 0.003
+**Selection weight (Genepack chance)**: 0.125% or 0.00125
 ## Archite psylink
 defName: `WVC_ArchitePsylink` | geneClass: `WVC_XenotypesAndGenes.Gene_Psylink`
 
@@ -929,20 +948,17 @@ defName: `WVC_ArchitePsylink` | geneClass: `WVC_XenotypesAndGenes.Gene_Psylink`
 
 **In use by**:
  - [Deadcat](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#deadcat)
-## Natural mechlink
-defName: `WVC_NaturalMechlink` | geneClass: `WVC_XenotypesAndGenes.Gene_Mechlink`
+## Natural psylink
+defName: `WVC_NaturalPsylink` | geneClass: `WVC_XenotypesAndGenes.Gene_SimplePsylink`
 
-> Carriers of this gene have a natural tendency to overseer mechanoid-like life forms.
+> Carriers of this gene have a natural tendency towards psychic abilities.
 
 
-- Complexity: +2
+- Complexity: +3
 - Metabolic efficiency: -3
 
 - Effects:
-	* Golembond +4.0
-	* Mech bandwidth -4.0
-	* Mech control groups -1
-	* Carriers of this gene have a chance of forming a mechlink permanently.
+	* Carriers of this gene have a chance of forming a psylink permanently.
 
 **Selection weight (Genepack chance)**: 0.3% or 0.003
 ## Mechlink
@@ -961,6 +977,22 @@ defName: `WVC_ArchiteMechlink` | geneClass: `WVC_XenotypesAndGenes.Gene_Mechlink
 
 **In use by**:
  - [Mechakin](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#mechakin)
+## Natural mechlink
+defName: `WVC_NaturalMechlink` | geneClass: `WVC_XenotypesAndGenes.Gene_Mechlink`
+
+> Carriers of this gene have a natural tendency to overseer mechanoid-like life forms.
+
+
+- Complexity: +2
+- Metabolic efficiency: -3
+
+- Effects:
+	* Golembond +4.0
+	* Mech bandwidth -4.0
+	* Mech control groups -1
+	* Carriers of this gene have a chance of forming a mechlink permanently.
+
+**Selection weight (Genepack chance)**: 0.3% or 0.003
 ## Golem mechlink
 defName: `WVC_SwarmConnection_Golems` | geneClass: `WVC_XenotypesAndGenes.Gene_Golemlink`
 
@@ -1124,6 +1156,46 @@ defName: `WVC_Hands_Angel` | geneClass: `Verse.Gene`
 
 **In use by**:
  - [Feathered](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#feathered)
+## Replacer
+defName: `WVC_Replacer` | geneClass: `Verse.Gene`
+
+> Carriers of this gene have archites that can replace a target with a fairly accurate, though not perfect, copy of the carrier.
+
+
+- Takes effect after age: 3
+
+- Complexity: +3
+- Archite capsules: +3
+
+- Effects:
+	* Replaces the target's backstory, appearance, traits, skills, and genes with those of the caster.
+	* Can't be absorbed forcly.
+	* Cooldown: 30 days
+
+- Gives ability:
+	* Replacer
+
+**Selection weight (Genepack chance)**: 0% or 0
+## Xenogerm implanter
+defName: `WVC_ReimplanterNatural_Xenogenes` | geneClass: `WVC_XenotypesAndGenes.Gene_Implanter`
+
+> Carriers of this gene can implant a copy of their xenogerm into another person through a somewhat gross-looking injector organ. Their own genetic material will then regrow very slowly. If they implant while their genes are regrowing, they will die. Germline genes will be unaffected.
+
+
+- Takes effect after age: 3
+
+- Complexity: +3
+- Metabolic efficiency: -2
+
+- Effects:
+	* Сhanges the xenogenes of the target pawn to the xenogenes of the caster.
+	* Does not affect endogenes.
+	* Support post-implanter sub-genes.
+
+- Gives ability:
+	* Implant xenogerm
+
+**Selection weight (Genepack chance)**: 0.12% or 0.0012
 ## Xenogerm implanter
 defName: `WVC_ReimplanterArchite_Xenogenes` | geneClass: `WVC_XenotypesAndGenes.Gene_Implanter`
 
@@ -1147,26 +1219,6 @@ defName: `WVC_ReimplanterArchite_Xenogenes` | geneClass: `WVC_XenotypesAndGenes.
 
 **In use by**:
  - [Rustkind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#rustkind)
-## Xenogerm implanter
-defName: `WVC_ReimplanterNatural_Xenogenes` | geneClass: `WVC_XenotypesAndGenes.Gene_Implanter`
-
-> Carriers of this gene can implant a copy of their xenogerm into another person through a somewhat gross-looking injector organ. Their own genetic material will then regrow very slowly. If they implant while their genes are regrowing, they will die. Germline genes will be unaffected.
-
-
-- Takes effect after age: 3
-
-- Complexity: +3
-- Metabolic efficiency: -2
-
-- Effects:
-	* Сhanges the xenogenes of the target pawn to the xenogenes of the caster.
-	* Does not affect endogenes.
-	* Support post-implanter sub-genes.
-
-- Gives ability:
-	* Implant xenogerm
-
-**Selection weight (Genepack chance)**: 0.12% or 0.0012
 ## Post xeno-implanter
 defName: `WVC_ReimplanterNatural_RiseXenogenes` | geneClass: `WVC_XenotypesAndGenes.Gene_PostImplanter`
 
@@ -1215,6 +1267,29 @@ defName: `WVC_ReimplanterArchite_RiseXenogenes` | geneClass: `WVC_XenotypesAndGe
 **In use by**:
  - [Rustkind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#rustkind)
 ## Germline implanter
+defName: `WVC_ReimplanterNatural_Endogenes` | geneClass: `WVC_XenotypesAndGenes.Gene_Implanter`
+
+> Carriers of this gene can implant a copy of their germline into another person through a somewhat gross-looking injector organ. Their own genetic material will then regrow very slowly. If they implant while their genes are regrowing, they will die. Xenogerm genes will be unaffected.
+
+
+- Takes effect after age: 3
+
+- Complexity: +3
+- Metabolic efficiency: -2
+
+- Effects:
+	* Сhanges the endogenes of the target pawn to the endogenes of the caster.
+	* Does not affect xenogenes.
+	* Support post-implanter sub-genes.
+
+- Gives ability:
+	* Implant germline
+
+**Selection weight (Genepack chance)**: 0.12% or 0.0012
+
+**In use by**:
+ - [Lilif](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#lilif)
+## Germline implanter
 defName: `WVC_ReimplanterArchite_Endogenes` | geneClass: `WVC_XenotypesAndGenes.Gene_Implanter`
 
 > Carriers of this gene can implant a copy of their germline into another person through a somewhat gross-looking injector organ. Their own genetic material will then regrow very slowly. If they implant while their genes are regrowing, they will die. Xenogerm genes will be unaffected.
@@ -1239,51 +1314,6 @@ defName: `WVC_ReimplanterArchite_Endogenes` | geneClass: `WVC_XenotypesAndGenes.
  - [Ferrkind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#ferrkind)
  - [Metalkin](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#metalkin)
  - [Rustkind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#rustkind)
-## Germline implanter
-defName: `WVC_ReimplanterNatural_Endogenes` | geneClass: `WVC_XenotypesAndGenes.Gene_Implanter`
-
-> Carriers of this gene can implant a copy of their germline into another person through a somewhat gross-looking injector organ. Their own genetic material will then regrow very slowly. If they implant while their genes are regrowing, they will die. Xenogerm genes will be unaffected.
-
-
-- Takes effect after age: 3
-
-- Complexity: +3
-- Metabolic efficiency: -2
-
-- Effects:
-	* Сhanges the endogenes of the target pawn to the endogenes of the caster.
-	* Does not affect xenogenes.
-	* Support post-implanter sub-genes.
-
-- Gives ability:
-	* Implant germline
-
-**Selection weight (Genepack chance)**: 0.12% or 0.0012
-
-**In use by**:
- - [Lilif](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#lilif)
-## Post endo-implanter
-defName: `WVC_ReimplanterNatural_RiseEndogenes` | geneClass: `WVC_XenotypesAndGenes.Gene_PostImplanter`
-
-> Carriers of this gene can reimplant their genes into a corpse through a somewhat gross-looking injector organ. As a result, the dead man comes to life and receives a caster xenotype and a copy of the genes.
-
-
-- Takes effect after age: 3
-
-- Complexity: +3
-- Metabolic efficiency: -2
-
-- Effects:
-	* The target can only be a human corpse.
-	* Can't be absorbed forcly.
-	* Сhanges the endogenes of the target pawn to the endogenes of the caster.
-	* Does not affect xenogenes.
-	* Support post-implanter sub-genes.
-
-- Gives ability:
-	* Implant germline (corpse)
-
-**Selection weight (Genepack chance)**: 0.12% or 0.0012
 ## Post endo-implanter
 defName: `WVC_ReimplanterArchite_RiseEndogenes` | geneClass: `WVC_XenotypesAndGenes.Gene_PostImplanter`
 
@@ -1311,6 +1341,28 @@ defName: `WVC_ReimplanterArchite_RiseEndogenes` | geneClass: `WVC_XenotypesAndGe
  - [Ferrkind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#ferrkind)
  - [Metalkin](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#metalkin)
  - [Rustkind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#rustkind)
+## Post endo-implanter
+defName: `WVC_ReimplanterNatural_RiseEndogenes` | geneClass: `WVC_XenotypesAndGenes.Gene_PostImplanter`
+
+> Carriers of this gene can reimplant their genes into a corpse through a somewhat gross-looking injector organ. As a result, the dead man comes to life and receives a caster xenotype and a copy of the genes.
+
+
+- Takes effect after age: 3
+
+- Complexity: +3
+- Metabolic efficiency: -2
+
+- Effects:
+	* The target can only be a human corpse.
+	* Can't be absorbed forcly.
+	* Сhanges the endogenes of the target pawn to the endogenes of the caster.
+	* Does not affect xenogenes.
+	* Support post-implanter sub-genes.
+
+- Gives ability:
+	* Implant germline (corpse)
+
+**Selection weight (Genepack chance)**: 0.12% or 0.0012
 ## Reimplanter
 defName: `WVC_NaturalReimplanter` | geneClass: `WVC_XenotypesAndGenes.Gene_Implanter`
 
@@ -1350,27 +1402,6 @@ defName: `WVC_EndogermReimplanter` | geneClass: `WVC_XenotypesAndGenes.Gene_Impl
 
 **Selection weight (Genepack chance)**: 0.12% or 0.0012
 ## Post reimplanter
-defName: `WVC_Reimplanter_RiseFromTheDead` | geneClass: `WVC_XenotypesAndGenes.Gene_PostImplanter`
-
-> Carriers of this gene can reimplant their genes into a corpse through a somewhat gross-looking injector organ. As a result, the dead man comes to life and receives a caster xenotype and a copy of the genes.
-
-
-- Takes effect after age: 3
-
-- Complexity: +3
-- Archite capsules: +1
-
-- Effects:
-	* The target can only be a human corpse.
-	* Can't be absorbed forcly.
-	* Completely changes the genes of the target pawn to the genes of the caster.
-	* Support post-implanter sub-genes.
-
-- Gives ability:
-	* Implant genes (corpse)
-
-**Selection weight (Genepack chance)**: 0.12% or 0.0012
-## Post reimplanter
 defName: `WVC_NaturalReimplanter_RiseFromTheDead` | geneClass: `WVC_XenotypesAndGenes.Gene_PostImplanter`
 
 > Carriers of this gene can reimplant their genes into a corpse through a somewhat gross-looking injector organ. As a result, the dead man comes to life and receives a caster xenotype and a copy of the genes.
@@ -1394,6 +1425,27 @@ defName: `WVC_NaturalReimplanter_RiseFromTheDead` | geneClass: `WVC_XenotypesAnd
 
 **In use by**:
  - [Undead](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#undead)
+## Post reimplanter
+defName: `WVC_Reimplanter_RiseFromTheDead` | geneClass: `WVC_XenotypesAndGenes.Gene_PostImplanter`
+
+> Carriers of this gene can reimplant their genes into a corpse through a somewhat gross-looking injector organ. As a result, the dead man comes to life and receives a caster xenotype and a copy of the genes.
+
+
+- Takes effect after age: 3
+
+- Complexity: +3
+- Archite capsules: +1
+
+- Effects:
+	* The target can only be a human corpse.
+	* Can't be absorbed forcly.
+	* Completely changes the genes of the target pawn to the genes of the caster.
+	* Support post-implanter sub-genes.
+
+- Gives ability:
+	* Implant genes (corpse)
+
+**Selection weight (Genepack chance)**: 0.12% or 0.0012
 ## Post-recruit
 defName: `WVC_PostImplanterBrainwash` | geneClass: `WVC_XenotypesAndGenes.Gene_Implanter_Recruit`
 
@@ -1823,8 +1875,6 @@ defName: `WVC_Chimera` | geneClass: `WVC_XenotypesAndGenes.Gene_Chimera`
 > Carriers of this gene have archites that form a special organ that is capable of absorbing genetic information and then implementing it into the owner’s genetic code.
 
 
-- Takes effect after age: 3
-
 - Complexity: +6
 - Archite capsules: +2
 
@@ -1834,7 +1884,7 @@ defName: `WVC_Chimera` | geneClass: `WVC_XenotypesAndGenes.Gene_Chimera`
 	* Copied genes can be implanted at any time as xenogenes.
 	* When eating raw corpses, there is a small chance to receive a random gene.
 	* Allows to devour some entities.
-	* Exceeding metabolic limits increases or decreases hunger.
+	* Slowly dynamically changes hunger factor depending on metabolism.
 
 **Selection weight (Genepack chance)**: 0.0044% or 4.4E-05
 
@@ -2068,154 +2118,24 @@ defName: `WVC_Chimera_HighMetLimit` | geneClass: `WVC_XenotypesAndGenes.Gene_Chi
 **In use by**:
  - [Overrider](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#overrider)
  - [Fleshkind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#fleshkind)
-## Gene ripper
-defName: `WVC_Chimera_GeneRipper` | geneClass: `Verse.Gene`
+## Germharvest
+defName: `WVC_Chimera_Germharvest` | geneClass: `Verse.Gene`
 
-> Carriers of this gene are capable of ripping a random gene out of a target, causing significant damage in the process.
-
-
-- Requires: [Chimera](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#chimera) ([Genes-WIP](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#chimera))
-- Takes effect after age: 3
-
-- Complexity: +2
-- Metabolic efficiency: -1
-- Archite capsules: +1
-
-- Effects:
-	* Allows to extract genes from a target, causing significant damage or killing them in the process.
-	* The target loses the gene and will be very unhappy.
-
-- Gives ability:
-	* Gene ripper
-
-**Selection weight (Genepack chance)**: 0% or 0
-
-**In use by**:
- - [Ripperkind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#ripperkind)
-## Geneharvest
-defName: `WVC_Chimera_Geneharvest` | geneClass: `Verse.Gene`
-
-> Carriers of this gene have a special organ that allows them to copy genes.
+> Carriers of this gene have a special organ that allows them to extract genes from xenogerms.
 
 
 - Requires: [Chimera](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#chimera) ([Genes-WIP](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#chimera))
 - Takes effect after age: 3
 
 - Complexity: +2
-- Metabolic efficiency: -1
+- Metabolic efficiency: -3
 - Archite capsules: +1
 
 - Effects:
-	* Copies a random gene from the target and adds it to the chimera.
-	* After use it has a cooldown of 9 days.
+	* Copies all genes contained in the target xenogerm. Xenogerm is destroyed in the process.
 
 - Gives ability:
-	* Geneharvest
-
-**Selection weight (Genepack chance)**: 0.0094% or 9.4E-05
-## Packharvest
-defName: `WVC_Chimera_Packharvest` | geneClass: `Verse.Gene`
-
-> Carriers of this gene have a special organ that allows them to extract genes from genepacks.
-
-
-- Requires: [Chimera](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#chimera) ([Genes-WIP](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#chimera))
-- Takes effect after age: 3
-
-- Complexity: +2
-- Metabolic efficiency: -1
-- Archite capsules: +1
-
-- Effects:
-	* Copies random gene contained in the target genepack. Genepack is destroyed in the process.
-
-- Gives ability:
-	* Packharvest
-
-**Selection weight (Genepack chance)**: 0.0094% or 9.4E-05
-## Gene digestor
-defName: `WVC_Chimera_GeneDigestor` | geneClass: `WVC_XenotypesAndGenes.Gene_ChimeraDigestorGen`
-
-> Carriers of this gene have archites that slowly absorb the genes eaten by the chimera and create new ones.
-
-
-- Requires: [Chimera](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#chimera) ([Genes-WIP](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#chimera))
-- Takes effect after age: 3
-
-- Complexity: +2
-- Archite capsules: +1
-
-- Effects:
-	* Destroys 1-3 eaten genes every day.
-	* Destroyed genes cannot be re-obtained or re-eaten.
-	* With some chance, for each destroyed gene it can give a random not received gene.
-
-**Selection weight (Genepack chance)**: 0.0094% or 9.4E-05
-## Death mark harvest
-defName: `WVC_Chimera_DeathMarkHarvest` | geneClass: `Verse.Gene`
-
-> Carriers of this gene have archites that allow them to infect a victim with the archite virus, which gradually collects a copy of the victim's genes, and after the victim's death, sends it to the caster.
-
-
-- Requires: [Chimera](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#chimera) ([Genes-WIP](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#chimera))
-- Takes effect after age: 3
-
-- Complexity: +1
-- Metabolic efficiency: -4
-- Archite capsules: +1
-
-- Effects:
-	* Allows to mark a target pawn with a death mark.
-	* The death mark lasts until the target dies, but does not contribute to it in any way.
-	* The death mark slowly accumulates a copy of the target's genes, and after death sends them to the caster.
-	* The chance of receiving the genes depends only on the caster's psi-sensitivity.
-
-- Gives ability:
-	* Death mark
-
-**Selection weight (Genepack chance)**: 0.0094% or 9.4E-05
-## Devourer
-defName: `WVC_Chimera_Devourer` | geneClass: `Verse.Gene`
-
-> Carriers of this gene have corrupted archites capable of disassembling a person into atoms in seconds, absorbing the genetic code and converting the victim into reserves of nutrients.
-
-
-- Takes effect after age: 3
-
-- Complexity: +5
-- Archite capsules: +3
-
-- Effects:
-	* Max nutrition +2
-	* Allows to kill any pawn and gaining a long-lasting hunger buff.
-	* Absorbs all accumulated experience of the target.
-	* Using the ability can inhumanize the caster.
-	* Chimera: Absorbing all target genes.
-	* Nucleus: Trigger fleshmass overgrow.
-	* Fleshshaper: Adds the target's xenotype to the list of available ones.
-
-- Gives ability:
-	* Devourer
-
-**Selection weight (Genepack chance)**: 0% or 0
-## Xenoharvest
-defName: `WVC_Chimera_Xenoharvest` | geneClass: `Verse.Gene`
-
-> Carriers of this gene can harvest the target's genes and reset its xenotype.
-
-
-- Requires: [Chimera](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#chimera) ([Genes-WIP](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#chimera))
-- Takes effect after age: 3
-
-- Complexity: +1
-- Metabolic efficiency: -5
-- Archite capsules: +1
-
-- Effects:
-	* Harvest all of the target's genes and reset its xenotype to baseliner.
-
-- Gives ability:
-	* Xenoharvest
+	* Germharvest
 
 **Selection weight (Genepack chance)**: 0% or 0
 ## Mark harvest
@@ -2241,26 +2161,156 @@ defName: `WVC_Chimera_MarkHarvest` | geneClass: `Verse.Gene`
 	* Gene mark
 
 **Selection weight (Genepack chance)**: 0% or 0
-## Germharvest
-defName: `WVC_Chimera_Germharvest` | geneClass: `Verse.Gene`
+## Gene ripper
+defName: `WVC_Chimera_GeneRipper` | geneClass: `Verse.Gene`
 
-> Carriers of this gene have a special organ that allows them to extract genes from xenogerms.
+> Carriers of this gene are capable of ripping a random gene out of a target, causing significant damage in the process.
 
 
 - Requires: [Chimera](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#chimera) ([Genes-WIP](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#chimera))
 - Takes effect after age: 3
 
 - Complexity: +2
-- Metabolic efficiency: -3
+- Metabolic efficiency: -1
 - Archite capsules: +1
 
 - Effects:
-	* Copies all genes contained in the target xenogerm. Xenogerm is destroyed in the process.
+	* Allows to extract genes from a target, causing significant damage or killing them in the process.
+	* The target loses the gene and will be very unhappy.
 
 - Gives ability:
-	* Germharvest
+	* Gene ripper
 
 **Selection weight (Genepack chance)**: 0% or 0
+
+**In use by**:
+ - [Ripperkind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#ripperkind)
+## Devourer
+defName: `WVC_Chimera_Devourer` | geneClass: `Verse.Gene`
+
+> Carriers of this gene have corrupted archites capable of disassembling a person into atoms in seconds, absorbing the genetic code and converting the victim into reserves of nutrients.
+
+
+- Takes effect after age: 3
+
+- Complexity: +5
+- Archite capsules: +3
+
+- Effects:
+	* Max nutrition +2
+	* Allows to kill any pawn and gaining a long-lasting hunger buff.
+	* Absorbs all accumulated experience of the target.
+	* Using the ability can inhumanize the caster.
+	* Chimera: Absorbing all target genes.
+	* Nucleus: Trigger fleshmass overgrow.
+	* Fleshshaper: Adds the target's xenotype to the list of available ones.
+
+- Gives ability:
+	* Devourer
+
+**Selection weight (Genepack chance)**: 0% or 0
+## Death mark harvest
+defName: `WVC_Chimera_DeathMarkHarvest` | geneClass: `Verse.Gene`
+
+> Carriers of this gene have archites that allow them to infect a victim with the archite virus, which gradually collects a copy of the victim's genes, and after the victim's death, sends it to the caster.
+
+
+- Requires: [Chimera](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#chimera) ([Genes-WIP](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#chimera))
+- Takes effect after age: 3
+
+- Complexity: +1
+- Metabolic efficiency: -4
+- Archite capsules: +1
+
+- Effects:
+	* Allows to mark a target pawn with a death mark.
+	* The death mark lasts until the target dies, but does not contribute to it in any way.
+	* The death mark slowly accumulates a copy of the target's genes, and after death sends them to the caster.
+	* The chance of receiving the genes depends only on the caster's psi-sensitivity.
+
+- Gives ability:
+	* Death mark
+
+**Selection weight (Genepack chance)**: 0.0094% or 9.4E-05
+## Xenoharvest
+defName: `WVC_Chimera_Xenoharvest` | geneClass: `Verse.Gene`
+
+> Carriers of this gene can harvest the target's genes and reset its xenotype.
+
+
+- Requires: [Chimera](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#chimera) ([Genes-WIP](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#chimera))
+- Takes effect after age: 3
+
+- Complexity: +1
+- Metabolic efficiency: -5
+- Archite capsules: +1
+
+- Effects:
+	* Harvest all of the target's genes and reset its xenotype to baseliner.
+
+- Gives ability:
+	* Xenoharvest
+
+**Selection weight (Genepack chance)**: 0% or 0
+## Gene digestor
+defName: `WVC_Chimera_GeneDigestor` | geneClass: `WVC_XenotypesAndGenes.Gene_ChimeraDigestorGen`
+
+> Carriers of this gene have archites that slowly absorb the genes eaten by the chimera and create new ones.
+
+
+- Requires: [Chimera](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#chimera) ([Genes-WIP](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#chimera))
+- Takes effect after age: 3
+
+- Complexity: +2
+- Archite capsules: +1
+
+- Effects:
+	* Destroys 1-3 absorbed genes every day.
+	* Destroyed genes cannot be re-obtained or re-absorbed.
+	* With some chance, for each destroyed gene it can give a random not received gene.
+
+**Selection weight (Genepack chance)**: 0.0094% or 9.4E-05
+## Packharvest
+defName: `WVC_Chimera_Packharvest` | geneClass: `Verse.Gene`
+
+> Carriers of this gene have a special organ that allows them to extract genes from genepacks.
+
+
+- Requires: [Chimera](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#chimera) ([Genes-WIP](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#chimera))
+- Takes effect after age: 3
+
+- Complexity: +2
+- Metabolic efficiency: -1
+- Archite capsules: +1
+
+- Effects:
+	* Copies random gene contained in the target genepack. Genepack is destroyed in the process.
+
+- Gives ability:
+	* Packharvest
+
+**Selection weight (Genepack chance)**: 0.0094% or 9.4E-05
+## Geneharvest
+defName: `WVC_Chimera_Geneharvest` | geneClass: `Verse.Gene`
+
+> Carriers of this gene have a special organ that allows them to copy genes.
+
+
+- Requires: [Chimera](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#chimera) ([Genes-WIP](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#chimera))
+- Takes effect after age: 3
+
+- Complexity: +2
+- Metabolic efficiency: -1
+- Archite capsules: +1
+
+- Effects:
+	* Copies a random gene from the target and adds it to the chimera.
+	* After use it has a cooldown of 9 days.
+
+- Gives ability:
+	* Geneharvest
+
+**Selection weight (Genepack chance)**: 0.0094% or 9.4E-05
 ## Corpseharvest
 defName: `WVC_Chimera_Corpseharvest` | geneClass: `Verse.Gene`
 
@@ -3016,45 +3066,6 @@ defName: `WVC_Scarifier` | geneClass: `WVC_XenotypesAndGenes.Gene_Scarifier`
 **In use by**:
  - [Ashen](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#ashen)
 ## Perfect senescent
-defName: `WVC_ArchitePerfectImmunity_DiseaseFree` | geneClass: `Verse.Gene`
-
-> Carriers of this gene have almost perfect immunity and they never get chronic age-related diseases like cancer, bad back, cataracts, or dementia.
-
-
-- Complexity: +6
-- Archite capsules: +2
-
-- Effects:
-	* Scarifier scars +2.0
-
-- Immune to:
-	* Flu
-	* Malaria
-	* Sleeping sickness
-	* Plague
-	* Infection
-	* Lung rot
-	* Gut worms
-	* Muscle parasites
-	* Organ decay
-	* Implanter fangs mark
-
-- Immune to:
-	* Carcinoma
-	* Heart attack
-	* Bad back
-	* Frail
-	* Cataract
-	* Dementia
-	* Alzheimer's
-	* Asthma
-	* Artery blockage
-
-**Selection weight (Genepack chance)**: 0.025% or 0.00025
-
-**In use by**:
- - [Ashen](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#ashen)
-## Perfect senescent
 defName: `WVC_PerfectImmunity_DiseaseFree` | geneClass: `Verse.Gene`
 
 > Carriers of this gene have almost perfect immunity and they never get chronic age-related diseases like cancer, bad back, cataracts, or dementia.
@@ -3096,6 +3107,45 @@ defName: `WVC_PerfectImmunity_DiseaseFree` | geneClass: `Verse.Gene`
  - [Nociokin](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#nociokin)
  - [Bloodeater](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#bloodeater)
  - [Chimerkin](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#chimerkin)
+## Perfect senescent
+defName: `WVC_ArchitePerfectImmunity_DiseaseFree` | geneClass: `Verse.Gene`
+
+> Carriers of this gene have almost perfect immunity and they never get chronic age-related diseases like cancer, bad back, cataracts, or dementia.
+
+
+- Complexity: +6
+- Archite capsules: +2
+
+- Effects:
+	* Scarifier scars +2.0
+
+- Immune to:
+	* Flu
+	* Malaria
+	* Sleeping sickness
+	* Plague
+	* Infection
+	* Lung rot
+	* Gut worms
+	* Muscle parasites
+	* Organ decay
+	* Implanter fangs mark
+
+- Immune to:
+	* Carcinoma
+	* Heart attack
+	* Bad back
+	* Frail
+	* Cataract
+	* Dementia
+	* Alzheimer's
+	* Asthma
+	* Artery blockage
+
+**Selection weight (Genepack chance)**: 0.025% or 0.00025
+
+**In use by**:
+ - [Ashen](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#ashen)
 ## Scarifier stability
 defName: `WVC_Scarifier_GeneticStability` | geneClass: `WVC_XenotypesAndGenes.Gene_ScarifierStability`
 
@@ -3575,22 +3625,6 @@ defName: `WVC_Mechfeeder` | geneClass: `Verse.Gene`
 
 **In use by**:
  - [Nociokin](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#nociokin)
-## Hemofeeder
-defName: `WVC_Hemofeeder` | geneClass: `Verse.Gene`
-
-> Carriers of this gene have small retractable fangs and an organ on the roof of the mouth which can extract hemogen from hemogenic blood. They can bite an unresisting person, suck the blood, and gain hemogen directly.
-
-
-- Requires: Hemogenic
-- Takes effect after age: 3
-
-- Complexity: +1
-- Metabolic efficiency: -1
-
-- Gives ability:
-	* Hemofeed
-
-**Selection weight (Genepack chance)**: 0.07% or 0.0007
 ## Corpsefeeder
 defName: `WVC_Corpsefeeder` | geneClass: `Verse.Gene`
 
@@ -3610,6 +3644,22 @@ defName: `WVC_Corpsefeeder` | geneClass: `Verse.Gene`
 
 **In use by**:
  - [Ripperkind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#ripperkind)
+## Hemofeeder
+defName: `WVC_Hemofeeder` | geneClass: `Verse.Gene`
+
+> Carriers of this gene have small retractable fangs and an organ on the roof of the mouth which can extract hemogen from hemogenic blood. They can bite an unresisting person, suck the blood, and gain hemogen directly.
+
+
+- Requires: Hemogenic
+- Takes effect after age: 3
+
+- Complexity: +1
+- Metabolic efficiency: -1
+
+- Gives ability:
+	* Hemofeed
+
+**Selection weight (Genepack chance)**: 0.07% or 0.0007
 ## Animalfeeder
 defName: `WVC_Animalfeeder` | geneClass: `WVC_XenotypesAndGenes.Gene_Animalfeeder`
 
@@ -3727,29 +3777,6 @@ defName: `WVC_BloodHarvester` | geneClass: `WVC_XenotypesAndGenes.Gene_BloodHarv
 
 **In use by**:
  - [Lilif](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#lilif)
-## Bloody growths
-defName: `WVC_BloodyGrowths` | geneClass: `WVC_XenotypesAndGenes.Gene_BloodyGrowths`
-
-> Carriers of this gene have special sac-like growths in some parts of the body. If the amount of hemogen reaches a limit value, these growths are filled with hemogen, crystallize, and then separate.
-
-
-- Requires: Hemogenic
-- Takes effect after age: 3
-
-- Complexity: +1
-- Metabolic efficiency: +3
-
-- Effects:
-	* When a pawn's hemogen reaches 92%, there is a chance that a hemogen pack will be spawned.
-	* After the hemogen pack spawns, the owner will lose 16 hemogen.
-	* Hemogen levels are checked once a day.
-	* Hemogen: -2 per day.
-
-**Selection weight (Genepack chance)**: 0.07% or 0.0007
-
-**In use by**:
- - [Beholdkind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#beholdkind)
- - [Bloodeater](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#bloodeater)
 ## Bloodeater
 defName: `WVC_Bloodeater` | geneClass: `WVC_XenotypesAndGenes.Gene_Bloodeater`
 
@@ -3780,6 +3807,29 @@ Tip: Use the genes settings gizmo to control the gene.
  - [Bloodeater](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#bloodeater)
  - [Chimerkin](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#chimerkin)
  - [Sandycat](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#sandycat)
+## Bloody growths
+defName: `WVC_BloodyGrowths` | geneClass: `WVC_XenotypesAndGenes.Gene_BloodyGrowths`
+
+> Carriers of this gene have special sac-like growths in some parts of the body. If the amount of hemogen reaches a limit value, these growths are filled with hemogen, crystallize, and then separate.
+
+
+- Requires: Hemogenic
+- Takes effect after age: 3
+
+- Complexity: +1
+- Metabolic efficiency: +3
+
+- Effects:
+	* When a pawn's hemogen reaches 92%, there is a chance that a hemogen pack will be spawned.
+	* After the hemogen pack spawns, the owner will lose 16 hemogen.
+	* Hemogen levels are checked once a day.
+	* Hemogen: -2 per day.
+
+**Selection weight (Genepack chance)**: 0.07% or 0.0007
+
+**In use by**:
+ - [Beholdkind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#beholdkind)
+ - [Bloodeater](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#bloodeater)
 ## Bloodcells
 defName: `WVC_Bloodcells` | geneClass: `WVC_XenotypesAndGenes.Gene_Bloodcells`
 
@@ -3948,8 +3998,6 @@ defName: `WVC_Fleshshaper` | geneClass: `WVC_XenotypesAndGenes.Gene_Fleshshaper`
 > Carriers of this gene have archites that are capable of rewriting and editing their owners' genetic code within certain limits. Carriers can freely change their xenotype and edit their genes to a limited extent, but their xenogermline are subject to constant decay.
 
 
-- Takes effect after age: 3
-
 - Complexity: -5
 - Archite capsules: +3
 
@@ -3959,9 +4007,10 @@ defName: `WVC_Fleshshaper` | geneClass: `WVC_XenotypesAndGenes.Gene_Fleshshaper`
 	* Guaranteed to be inherited in normal pregnancy.
 	* Allows to edit xenogenes.
 	* Removes 1 random xenogene each day and provides genetic material.
-	* Genetic material can be used to implant special genes.
+	* If there are no xenogenes, then it gives 4 genetic material and reduces xenogerm replication (genes regrowing) time by 5 days.
+	* Genetic material can be used to implant unique genes, the list of which depends on endogenes.
 	* Birth quality offset: -5%
-	* Exceeding metabolic limits increases or decreases hunger.
+	* Slowly dynamically changes hunger factor depending on metabolism.
 
 **Selection weight (Genepack chance)**: 0.0044% or 4.4E-05
 ## Shapeshifter
@@ -3969,8 +4018,6 @@ defName: `WVC_Shapeshifter` | geneClass: `WVC_XenotypesAndGenes.Gene_Shapeshifte
 
 > Carriers of this gene have archites that can completely rearrange and rewrite the genetic code at the request of the carrier. Thanks to this, the xenotype of the carrier can be changed at any time, but the carriers completely lose the accumulated genetic information of the previous form.
 
-
-- Takes effect after age: 3
 
 - Complexity: +8
 - Archite capsules: +3
@@ -3980,7 +4027,7 @@ defName: `WVC_Shapeshifter` | geneClass: `WVC_XenotypesAndGenes.Gene_Shapeshifte
 	* Allows to change the xenotype at any time.
 	* Guaranteed to be inherited in normal pregnancy.
 	* Birth quality offset: +25%
-	* Exceeding metabolic limits increases or decreases hunger.
+	* Slowly dynamically changes hunger factor depending on metabolism.
 
 **Selection weight (Genepack chance)**: 0.0044% or 4.4E-05
 
@@ -4050,6 +4097,21 @@ defName: `WVC_Shapeshift_TrueForm` | geneClass: `WVC_XenotypesAndGenes.Gene_Shap
 
 **In use by**:
  - [Ashen](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#ashen)
+## False form
+defName: `WVC_Shapeshift_FalseForm` | geneClass: `Verse.Gene`
+
+> Carriers of this gene have archites that conflict with shapeshifter archites, making shapeshifting impossible.
+
+
+- Takes effect after age: 3
+
+- Complexity: +2
+- Archite capsules: +1
+
+- Effects:
+	* Shapeshifting into xenotypes that have this gene is impossible.
+
+**Selection weight (Genepack chance)**: 0% or 0
 ## Generemover
 defName: `WVC_Generemover` | geneClass: `WVC_XenotypesAndGenes.Gene_Generemover`
 
@@ -4464,8 +4526,6 @@ defName: `WVC_SleepResearch` | geneClass: `WVC_XenotypesAndGenes.Gene_SleepResea
 	* Research speed +20%
 	* Passively generates research points.
 	* Pawn should be downed, sleep or deathresting.
-	* Each colonist over 1 reduces the effect.
-	* Ignores all quest, prisoner, mutant and deathresting pawns.
 
 **Selection weight (Genepack chance)**: 0.125% or 0.00125
 ## Genemaker
@@ -4916,7 +4976,9 @@ Tip: Use the genes settings gizmo to control the gene.
 **In use by**:
  - [Reaperkind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#reaperkind)
  - [Ferrkind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#ferrkind)
-## Overrider
+
+# Overrider
+## Overrided psychic
 defName: `WVC_Overrider` | geneClass: `WVC_XenotypesAndGenes.Gene_Overrider`
 
 > Carriers of this gene have a wider range of metabolic possibilities.
@@ -4924,20 +4986,14 @@ defName: `WVC_Overrider` | geneClass: `WVC_XenotypesAndGenes.Gene_Overrider`
 Tip: Use the genes settings gizmo to control the gene.
 
 
-- Takes effect after age: 3
-
 - Archite capsules: +1
 
 - Effects:
 	* Decreases or increases psychic sensitivity for each overrided gene.
 	* Allows the shapshifter to gain genetic material while charging.
-	* Allows shapeshifter to implant a series of overrided genes.
-	* Exceeding metabolic limits increases or decreases hunger.
+	* Slowly dynamically changes hunger factor depending on metabolism.
 
 **Selection weight (Genepack chance)**: 0% or 0
-
-**In use by**:
- - [Overrider](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#overrider)
 ## Overrided pain
 defName: `WVC_Pain_Overrider` | geneClass: `WVC_XenotypesAndGenes.Gene_OverriderDependant`
 
@@ -4945,9 +5001,6 @@ defName: `WVC_Pain_Overrider` | geneClass: `WVC_XenotypesAndGenes.Gene_Overrider
 
 Tip: Use the genes settings gizmo to control the gene.
 
-
-- Requires: [Overrider](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#overrider) ([Genes-WIP](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#overrider))
-- Takes effect after age: 3
 
 - Metabolic efficiency: -2
 - Archite capsules: +1
@@ -4969,9 +5022,6 @@ defName: `WVC_WoundHealing_Overrider` | geneClass: `WVC_XenotypesAndGenes.Gene_S
 Tip: Use the genes settings gizmo to control the gene.
 
 
-- Requires: [Overrider](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#overrider) ([Genes-WIP](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#overrider))
-- Takes effect after age: 3
-
 - Metabolic efficiency: -6
 - Archite capsules: +1
 
@@ -4988,9 +5038,6 @@ defName: `WVC_PerfectImmunity_Overrider` | geneClass: `WVC_XenotypesAndGenes.Gen
 
 Tip: Use the genes settings gizmo to control the gene.
 
-
-- Requires: [Overrider](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#overrider) ([Genes-WIP](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#overrider))
-- Takes effect after age: 3
 
 - Metabolic efficiency: -4
 - Archite capsules: +1
@@ -5031,9 +5078,6 @@ defName: `WVC_Health_Overrider` | geneClass: `WVC_XenotypesAndGenes.Gene_Overrid
 Tip: Use the genes settings gizmo to control the gene.
 
 
-- Requires: [Overrider](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#overrider) ([Genes-WIP](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#overrider))
-- Takes effect after age: 3
-
 - Metabolic efficiency: +4
 - Archite capsules: +1
 
@@ -5053,9 +5097,6 @@ defName: `WVC_OverallAdaptation_Overrider` | geneClass: `WVC_XenotypesAndGenes.G
 
 Tip: Use the genes settings gizmo to control the gene.
 
-
-- Requires: [Overrider](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#overrider) ([Genes-WIP](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#overrider))
-- Takes effect after age: 3
 
 - Metabolic efficiency: -5
 - Archite capsules: +1
@@ -5081,9 +5122,6 @@ defName: `WVC_Stomach_Overrider` | geneClass: `WVC_XenotypesAndGenes.Gene_SelfOv
 Tip: Use the genes settings gizmo to control the gene.
 
 
-- Requires: [Overrider](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#overrider) ([Genes-WIP](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#overrider))
-- Takes effect after age: 3
-
 - Metabolic efficiency: +4
 - Archite capsules: +1
 
@@ -5104,9 +5142,6 @@ defName: `WVC_Tough_Overrider` | geneClass: `WVC_XenotypesAndGenes.Gene_Override
 
 Tip: Use the genes settings gizmo to control the gene.
 
-
-- Requires: [Overrider](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#overrider) ([Genes-WIP](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#overrider))
-- Takes effect after age: 3
 
 - Metabolic efficiency: -6
 - Archite capsules: +1
@@ -5130,9 +5165,6 @@ defName: `WVC_Wimp_Overrider` | geneClass: `WVC_XenotypesAndGenes.Gene_Overrider
 Tip: Use the genes settings gizmo to control the gene.
 
 
-- Requires: [Overrider](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#overrider) ([Genes-WIP](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#overrider))
-- Takes effect after age: 3
-
 - Metabolic efficiency: +4
 - Archite capsules: +1
 
@@ -5151,9 +5183,6 @@ defName: `WVC_Learning_Overrider` | geneClass: `WVC_XenotypesAndGenes.Gene_SelfO
 
 Tip: Use the genes settings gizmo to control the gene.
 
-
-- Requires: [Overrider](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#overrider) ([Genes-WIP](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#overrider))
-- Takes effect after age: 3
 
 - Metabolic efficiency: -6
 - Archite capsules: +1
@@ -5174,9 +5203,6 @@ defName: `WVC_NoLearning_Overrider` | geneClass: `WVC_XenotypesAndGenes.Gene_Sel
 Tip: Use the genes settings gizmo to control the gene.
 
 
-- Requires: [Overrider](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#overrider) ([Genes-WIP](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#overrider))
-- Takes effect after age: 3
-
 - Metabolic efficiency: +4
 - Archite capsules: +1
 
@@ -5193,9 +5219,6 @@ defName: `WVC_Ageless_Overrider` | geneClass: `WVC_XenotypesAndGenes.Gene_SelfOv
 
 Tip: Use the genes settings gizmo to control the gene.
 
-
-- Requires: [Overrider](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#overrider) ([Genes-WIP](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#overrider))
-- Takes effect after age: 3
 
 - Metabolic efficiency: -3
 - Archite capsules: +1
@@ -5220,9 +5243,6 @@ defName: `WVC_Aging_Overrider` | geneClass: `WVC_XenotypesAndGenes.Gene_Override
 Tip: Use the genes settings gizmo to control the gene.
 
 
-- Requires: [Overrider](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#overrider) ([Genes-WIP](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#overrider))
-- Takes effect after age: 3
-
 - Metabolic efficiency: +3
 - Archite capsules: +1
 
@@ -5244,9 +5264,6 @@ defName: `WVC_Solar_Overrider` | geneClass: `WVC_XenotypesAndGenes.Gene_SelfOver
 Tip: Use the genes settings gizmo to control the gene.
 
 
-- Requires: [Overrider](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#overrider) ([Genes-WIP](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#overrider))
-- Takes effect after age: 3
-
 - Metabolic efficiency: -2
 - Archite capsules: +1
 
@@ -5264,9 +5281,6 @@ defName: `WVC_Scars_Overrider` | geneClass: `WVC_XenotypesAndGenes.Gene_Override
 Tip: Use the genes settings gizmo to control the gene.
 
 
-- Requires: [Overrider](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#overrider) ([Genes-WIP](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#overrider))
-- Takes effect after age: 3
-
 - Metabolic efficiency: -3
 - Archite capsules: +1
 
@@ -5283,7 +5297,6 @@ defName: `WVC_Hivemind_Overrider` | geneClass: `WVC_XenotypesAndGenes.Gene_Hivem
 Tip: Use the genes settings gizmo to control the gene.
 
 
-- Metabolic efficiency: -1
 - Archite capsules: +1
 
 - Effects:
@@ -5568,6 +5581,22 @@ defName: `WVC_NaturalAgeless` | geneClass: `WVC_XenotypesAndGenes.Gene_Ageless`
  - [Ripperkind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#ripperkind)
  - [Rustkind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#rustkind)
  - [Sandycat](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#sandycat)
+## Fast aging
+defName: `WVC_NaturalFastAging` | geneClass: `Verse.Gene`
+
+> Carriers of this gene age faster.
+
+
+- Complexity: +1
+- Metabolic efficiency: +2
+
+- Aging factors curve:
+	* 0 years: x200%
+
+**Selection weight (Genepack chance)**: 0.22% or 0.0022
+
+**In use by**:
+ - [Undead](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#undead)
 ## Feathered ageless
 defName: `WVC_Dustogenic_Ageless` | geneClass: `WVC_XenotypesAndGenes.Gene_FeatheredAgeless`
 
@@ -5594,24 +5623,21 @@ Tip: Use the genes settings gizmo to control the gene.
 
 **In use by**:
  - [Feathered](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#feathered)
-## Fast aging
-defName: `WVC_NaturalFastAging` | geneClass: `Verse.Gene`
+## Slow aging
+defName: `WVC_NaturalSlowAging` | geneClass: `Verse.Gene`
 
-> Carriers of this gene age faster.
+> Carriers of this gene age more slowly.
 
 
 - Complexity: +1
-- Metabolic efficiency: +2
+- Metabolic efficiency: -1
 
 - Aging factors curve:
-	* 0 years: x200%
+	* 0 years: x50%
 
 **Selection weight (Genepack chance)**: 0.22% or 0.0022
-
-**In use by**:
- - [Undead](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#undead)
 ## Very slow aging
-defName: `WVC_ForeverYoung` | geneClass: `Verse.Gene`
+defName: `WVC_ForeverYoung` | geneClass: `WVC_XenotypesAndGenes.Gene_ElfAging`
 
 > Carriers of this gene mature very slowly, which is why they remain young for a very long time.
 
@@ -5626,19 +5652,6 @@ defName: `WVC_ForeverYoung` | geneClass: `Verse.Gene`
 
 **In use by**:
  - [Golemkind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#golemkind)
-## Slow aging
-defName: `WVC_NaturalSlowAging` | geneClass: `Verse.Gene`
-
-> Carriers of this gene age more slowly.
-
-
-- Complexity: +1
-- Metabolic efficiency: -1
-
-- Aging factors curve:
-	* 0 years: x50%
-
-**Selection weight (Genepack chance)**: 0.22% or 0.0022
 ## Fast growing
 defName: `WVC_NaturalFastGrowing` | geneClass: `Verse.Gene`
 
@@ -5797,7 +5810,7 @@ defName: `WVC_PsychicHarem` | geneClass: `WVC_XenotypesAndGenes.Gene_PsychicHare
 
 - Effects:
 	* Each pawn with this gene get a +999 to opinion about carriers of this gene.
-	* Each carrier get a bonus to mood, the size of which is the number of pawns in the harem.
+	* Each carrier get a bonus to mood depending on the harem's mood + 5.
 	* The death of any member of the harem will have a temporary negative effect on the pawns that were in the harem.
 
 - Gives ability:
@@ -5840,19 +5853,6 @@ defName: `WVC_DebuffUV_ExtremePsychicSensitivity` | geneClass: `Verse.Gene`
 	* Psychic sensitivity x0% (in sunlight)
 
 **Selection weight (Genepack chance)**: 0.3% or 0.003
-## UV psy-dependency dull
-defName: `WVC_DebuffNoUV_StrongPsychicSensitivity` | geneClass: `Verse.Gene`
-
-> Carriers of this gene partially lose psi-sensitivity when not under the sun.
-
-
-- Complexity: +1
-- Metabolic efficiency: +2
-
-- Effects:
-	* Psychic sensitivity x50% (no sunlight)
-
-**Selection weight (Genepack chance)**: 0.3% or 0.003
 ## UV psy-dependency deaf
 defName: `WVC_DebuffNoUV_ExtremePsychicSensitivity` | geneClass: `Verse.Gene`
 
@@ -5879,6 +5879,37 @@ defName: `WVC_DebuffUV_StrongPsychicSensitivity` | geneClass: `Verse.Gene`
 	* Psychic sensitivity x50% (in sunlight)
 
 **Selection weight (Genepack chance)**: 0.3% or 0.003
+## UV psy-dependency dull
+defName: `WVC_DebuffNoUV_StrongPsychicSensitivity` | geneClass: `Verse.Gene`
+
+> Carriers of this gene partially lose psi-sensitivity when not under the sun.
+
+
+- Complexity: +1
+- Metabolic efficiency: +2
+
+- Effects:
+	* Psychic sensitivity x50% (no sunlight)
+
+**Selection weight (Genepack chance)**: 0.3% or 0.003
+## Telepath
+defName: `WVC_NaturalTelepathy` | geneClass: `WVC_XenotypesAndGenes.Gene_Telepathy`
+
+> Carriers of this gene can communicate with others over a distance through psychic telepathy.
+
+
+- Takes effect after age: 3
+
+- Complexity: +3
+- Metabolic efficiency: -2
+
+- Effects:
+	* Carrier can enter into social interaction with any psi-sensitive pawn on the map, at any distance.
+
+**Selection weight (Genepack chance)**: 0.12% or 0.0012
+
+**In use by**:
+ - [Deadcat](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#deadcat)
 ## Telepath
 defName: `WVC_ArchiteTelepathy` | geneClass: `WVC_XenotypesAndGenes.Gene_Telepathy`
 
@@ -5898,24 +5929,6 @@ defName: `WVC_ArchiteTelepathy` | geneClass: `WVC_XenotypesAndGenes.Gene_Telepat
 **In use by**:
  - [Overrider](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#overrider)
  - [Lilif](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#lilif)
-## Telepath
-defName: `WVC_NaturalTelepathy` | geneClass: `WVC_XenotypesAndGenes.Gene_Telepathy`
-
-> Carriers of this gene can communicate with others over a distance through psychic telepathy.
-
-
-- Takes effect after age: 3
-
-- Complexity: +3
-- Metabolic efficiency: -2
-
-- Effects:
-	* Carrier can enter into social interaction with any psi-sensitive pawn on the map, at any distance.
-
-**Selection weight (Genepack chance)**: 0.12% or 0.0012
-
-**In use by**:
- - [Deadcat](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#deadcat)
 ## Low mecha-sensitive
 defName: `WVC_MechSensetivity_Low` | geneClass: `Verse.Gene`
 
@@ -6066,14 +6079,6 @@ defName: `WVC_Emotionless` | geneClass: `Verse.Gene`
 
 **In use by**:
  - [Blankind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#blankind)
-## Human mood
-defName: `WVC_EmotionReset` | geneClass: `Verse.Gene`
-
-> Carriers of this gene have the baseliner mood.
-
-
-
-**Selection weight (Genepack chance)**: 0.25% or 0.0025
 ## Unshakable
 defName: `WVC_EmotionlessUnshakable` | geneClass: `Verse.Gene`
 
@@ -6091,6 +6096,14 @@ defName: `WVC_EmotionlessUnshakable` | geneClass: `Verse.Gene`
 
 **In use by**:
  - [Mechakin](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#mechakin)
+## Human mood
+defName: `WVC_EmotionReset` | geneClass: `Verse.Gene`
+
+> Carriers of this gene have the baseliner mood.
+
+
+
+**Selection weight (Genepack chance)**: 0.25% or 0.0025
 
 # Temperature
 ## Cold super-weakness
@@ -6181,30 +6194,6 @@ defName: `WVC_MaxTemp_ArchiteIncrease` | geneClass: `Verse.Gene`
  - [Ripperkind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#ripperkind)
 
 # Resistance and sensitivity
-## Archite-tox immunity
-defName: `WVC_ToxResist_Archite` | geneClass: `Verse.Gene`
-
-> Carriers of this gene are totally immune to toxic buildup from all sources including polluted terrain, toxic fallout, tox gas, and direct attacks with venom or injected poison. They are also not bothered by acidic smog.
-
-The carrier's biochemical pathways are modified to route around interference from nearly all known toxins. Along with enhancements to the kidneys and liver, this keeps carriers comfortable in even the most toxic of environments.
-
-
-- Complexity: +2
-- Archite capsules: +1
-
-- Effects:
-	* Toxic resistance +100%
-	* Toxic environment resistance +100%
-	* Tox gas immunity
-
-- Mood:
-	* Removes: Toxic fallout: -5
-	* Removes: Acidic smog: -5
-
-**Selection weight (Genepack chance)**: 0.15% or 0.0015
-
-**In use by**:
- - [Ashen](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#ashen)
 ## Super-tox immunity
 defName: `WVC_ToxResist_Total` | geneClass: `Verse.Gene`
 
@@ -6230,6 +6219,30 @@ The carrier's biochemical pathways are modified to route around interference fro
 **In use by**:
  - [Resurgent](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#resurgent)
  - [Undead](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#undead)
+## Archite-tox immunity
+defName: `WVC_ToxResist_Archite` | geneClass: `Verse.Gene`
+
+> Carriers of this gene are totally immune to toxic buildup from all sources including polluted terrain, toxic fallout, tox gas, and direct attacks with venom or injected poison. They are also not bothered by acidic smog.
+
+The carrier's biochemical pathways are modified to route around interference from nearly all known toxins. Along with enhancements to the kidneys and liver, this keeps carriers comfortable in even the most toxic of environments.
+
+
+- Complexity: +2
+- Archite capsules: +1
+
+- Effects:
+	* Toxic resistance +100%
+	* Toxic environment resistance +100%
+	* Tox gas immunity
+
+- Mood:
+	* Removes: Toxic fallout: -5
+	* Removes: Acidic smog: -5
+
+**Selection weight (Genepack chance)**: 0.15% or 0.0015
+
+**In use by**:
+ - [Ashen](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#ashen)
 ## Human UV sensitivity
 defName: `WVC_UVSensitivity_Baseliner` | geneClass: `Verse.Gene`
 
@@ -6293,74 +6306,6 @@ defName: `WVC_UVSensitivity_Deadly` | geneClass: `WVC_XenotypesAndGenes.Gene_Dea
  - [Chimerkin](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#chimerkin)
 
 # Random
-## Genetic speciality
-defName: `WVC_RandomGeneticSpeciality` | geneClass: `WVC_XenotypesAndGenes.Gene_SeverityHediff`
-
-> Carriers of this gene have a certain predisposition that can change from generation to generation.
-
-
-- Archite capsules: +1
-
-- Effects:
-	* Mech control groups +1
-	* Mech bandwidth x2
-	* -or-
-	* Immunity gain speed +50%
-	* Injury healing factor +50%
-	* Mental break threshold x80%
-	* -or-
-	* Armor rating - Blunt +35%
-	* Armor rating - Sharp +35%
-	* Armor rating - Heat +55%
-	* -or-
-	* Incoming damage factor x50%
-	* Melee dodge chance x150%
-	* -or-
-	* Hemogen gain factor +100%
-	* Psychic sensitivity +100%
-
-**Selection weight (Genepack chance)**: 0.022% or 0.00022
-
-**In use by**:
- - [Duplicator](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#duplicator)
-## Unstable psychic sensitivity
-defName: `WVC_RandomPsychicAbility` | geneClass: `WVC_XenotypesAndGenes.Gene_SeverityHediff`
-
-> Carriers of this gene have an unstable neural mutation, which can either improve or worsen over generations.
-
-
-- Complexity: +1
-
-- Effects:
-	* Psychic sensitivity x0%
-	* Psychic sensitivity x50%
-	* Psychic sensitivity x100%
-	* Psychic sensitivity x150%
-	* Psychic sensitivity x200%
-
-**Selection weight (Genepack chance)**: 0.12% or 0.0012
-
-**In use by**:
- - [Undead](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#undead)
-## Unstable runner
-defName: `WVC_RandomMoveSpeed` | geneClass: `WVC_XenotypesAndGenes.Gene_SeverityHediff`
-
-> Carriers of this gene have an unstable muscule mutation, which can either improve or worsen over generations.
-
-
-- Complexity: +1
-
-- Effects:
-	* Move speed -0.4
-	* Move speed -0.2
-	* Move speed +0
-	* Move speed +0.2
-	* Move speed +0.4
-
-**Selection weight (Genepack chance)**: 0.12% or 0.0012
-
-**In use by**:
- - [Undead](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#undead)
 ## Unstable learning
 defName: `WVC_RandomLearning` | geneClass: `WVC_XenotypesAndGenes.Gene_SeverityHediff`
 
@@ -6375,6 +6320,25 @@ defName: `WVC_RandomLearning` | geneClass: `WVC_XenotypesAndGenes.Gene_SeverityH
 	* Global learning factor x100%
 	* Global learning factor x125%
 	* Global learning factor x150%
+
+**Selection weight (Genepack chance)**: 0.12% or 0.0012
+
+**In use by**:
+ - [Undead](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#undead)
+## Unstable psychic sensitivity
+defName: `WVC_RandomPsychicAbility` | geneClass: `WVC_XenotypesAndGenes.Gene_SeverityHediff`
+
+> Carriers of this gene have an unstable neural mutation, which can either improve or worsen over generations.
+
+
+- Complexity: +1
+
+- Effects:
+	* Psychic sensitivity x0%
+	* Psychic sensitivity x50%
+	* Psychic sensitivity x100%
+	* Psychic sensitivity x150%
+	* Psychic sensitivity x200%
 
 **Selection weight (Genepack chance)**: 0.12% or 0.0012
 
@@ -6456,6 +6420,55 @@ defName: `WVC_RandomMetabolism` | geneClass: `WVC_XenotypesAndGenes.Gene_Severit
 
 **In use by**:
  - [Duplicator](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#duplicator)
+ - [Undead](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#undead)
+## Genetic speciality
+defName: `WVC_RandomGeneticSpeciality` | geneClass: `WVC_XenotypesAndGenes.Gene_SeverityHediff`
+
+> Carriers of this gene have a certain predisposition that can change from generation to generation.
+
+
+- Archite capsules: +1
+
+- Effects:
+	* Mech control groups +1
+	* Mech bandwidth x2
+	* -or-
+	* Immunity gain speed +50%
+	* Injury healing factor +50%
+	* Mental break threshold x80%
+	* -or-
+	* Armor rating - Blunt +35%
+	* Armor rating - Sharp +35%
+	* Armor rating - Heat +55%
+	* -or-
+	* Incoming damage factor x50%
+	* Melee dodge chance x150%
+	* -or-
+	* Hemogen gain factor +100%
+	* Psychic sensitivity +100%
+
+**Selection weight (Genepack chance)**: 0.022% or 0.00022
+
+**In use by**:
+ - [Duplicator](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#duplicator)
+## Unstable runner
+defName: `WVC_RandomMoveSpeed` | geneClass: `WVC_XenotypesAndGenes.Gene_SeverityHediff`
+
+> Carriers of this gene have an unstable muscule mutation, which can either improve or worsen over generations.
+
+
+- Complexity: +1
+
+- Effects:
+	* Move speed -0.4
+	* Move speed -0.2
+	* Move speed +0
+	* Move speed +0.2
+	* Move speed +0.4
+
+**Selection weight (Genepack chance)**: 0.12% or 0.0012
+
+**In use by**:
  - [Undead](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#undead)
 
 # Violence
@@ -6758,23 +6771,6 @@ defName: `WVC_ArmoredSkin_Fortress` | geneClass: `Verse.Gene`
 	* Armor - Heat +37.0%
 
 **Selection weight (Genepack chance)**: 0.3% or 0.003
-## Submissive
-defName: `WVC_SlaveSuppression_Submissive` | geneClass: `Verse.Gene`
-
-> Carriers of this gene are weak and naive.
-
-
-- Complexity: +1
-- Metabolic efficiency: -2
-
-- Effects:
-	* Slave suppression fall rate -50% per day
-	* Will never prison break.
-
-**Selection weight (Genepack chance)**: 0.15% or 0.0015
-
-**In use by**:
- - [Duplicator](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#duplicator)
 ## Unruly
 defName: `WVC_SlaveSuppression_Unruly` | geneClass: `Verse.Gene`
 
@@ -6792,6 +6788,23 @@ defName: `WVC_SlaveSuppression_Unruly` | geneClass: `Verse.Gene`
 
 **In use by**:
  - [Feathered](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#feathered)
+## Submissive
+defName: `WVC_SlaveSuppression_Submissive` | geneClass: `Verse.Gene`
+
+> Carriers of this gene are weak and naive.
+
+
+- Complexity: +1
+- Metabolic efficiency: -2
+
+- Effects:
+	* Slave suppression fall rate -50% per day
+	* Will never prison break.
+
+**Selection weight (Genepack chance)**: 0.15% or 0.0015
+
+**In use by**:
+ - [Duplicator](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#duplicator)
 
 # Sleep
 ## Never rest
@@ -6996,18 +7009,6 @@ defName: `WVC_Pain_Nullified` | geneClass: `Verse.Gene`
  - [Resurgent](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#resurgent)
 
 # Reproduction
-## Monogender (Male)
-defName: `WVC_MaleOnly` | geneClass: `WVC_XenotypesAndGenes.Gene_Gender`
-
-> Carriers of this gene may only be male.
-
-
-- Metabolic efficiency: +1
-
-- Effects:
-	* Changes the gender of a pawn to male.
-
-**Selection weight (Genepack chance)**: 0.5% or 0.005
 ## Monogender (Female)
 defName: `WVC_FemaleOnly` | geneClass: `WVC_XenotypesAndGenes.Gene_Gender`
 
@@ -7018,6 +7019,18 @@ defName: `WVC_FemaleOnly` | geneClass: `WVC_XenotypesAndGenes.Gene_Gender`
 
 - Effects:
 	* Changes the gender of a pawn to female.
+
+**Selection weight (Genepack chance)**: 0.5% or 0.005
+## Monogender (Male)
+defName: `WVC_MaleOnly` | geneClass: `WVC_XenotypesAndGenes.Gene_Gender`
+
+> Carriers of this gene may only be male.
+
+
+- Metabolic efficiency: +1
+
+- Effects:
+	* Changes the gender of a pawn to male.
 
 **Selection weight (Genepack chance)**: 0.5% or 0.005
 ## Monogender (Disabled)
@@ -7123,28 +7136,6 @@ Tip: Use the genes settings gizmo to control the gene.
 
 **In use by**:
  - [Fleshkind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#fleshkind)
-## Hivemind gestator
-defName: `WVC_Hivemind_Gestator` | geneClass: `WVC_XenotypesAndGenes.Gene_Hivemind_Gestator`
-
-> Carriers of this gene can gestate a child of any xenotype as a hivemind drone.
-
-Tip: Use the genes settings gizmo to control the gene.
-
-
-- Takes effect after age: 13
-
-- Complexity: +3
-- Archite capsules: +1
-
-- Effects:
-	* Fertility x0%
-	* Can gestate a baby of any xenotype as hivemind drone.
-	* The duration of gestation depends on the complexity of the xenotype.
-	* A xenotype can be selected if total hivemind pawns genes has 100% matching.
-	* Pawns with this gene are considered part of the Hivemind.
-	* Does not trigger hivemind synchronization.
-
-**Selection weight (Genepack chance)**: 0% or 0
 ## Xenotype gestator
 defName: `WVC_XenotypeGestator` | geneClass: `WVC_XenotypesAndGenes.Gene_XenotypeGestator`
 
@@ -7169,6 +7160,28 @@ Tip: Use the genes settings gizmo to control the gene.
 **In use by**:
  - [Deadcat](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#deadcat)
  - [Mechakin](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#mechakin)
+## Hivemind gestator
+defName: `WVC_Hivemind_Gestator` | geneClass: `WVC_XenotypesAndGenes.Gene_Hivemind_Gestator`
+
+> Carriers of this gene can gestate a child of any xenotype as a hivemind drone.
+
+Tip: Use the genes settings gizmo to control the gene.
+
+
+- Takes effect after age: 13
+
+- Complexity: +3
+- Archite capsules: +1
+
+- Effects:
+	* Fertility x0%
+	* Can gestate a baby of any xenotype as hivemind drone.
+	* The duration of gestation depends on the complexity of the xenotype.
+	* A xenotype can be selected if total hivemind pawns genes has 100% matching.
+	* Pawns with this gene are considered part of the Hivemind.
+	* Does not trigger hivemind synchronization.
+
+**Selection weight (Genepack chance)**: 0% or 0
 ## Gestator
 defName: `WVC_StartGestation` | geneClass: `WVC_XenotypesAndGenes.Gene_SimpleGestator`
 
@@ -7388,6 +7401,14 @@ defName: `WVC_SunlightBeauty_Sun` | geneClass: `Verse.Gene`
 **Selection weight (Genepack chance)**: 0.09% or 0.0009
 
 # Cosmetic - Xenotypes and Genes
+## Hair colored skin
+defName: `WVC_HairColoredSkin` | geneClass: `Verse.Gene`
+
+> Carriers of this gene have skin the color of their hair.
+
+
+
+**Selection weight (Genepack chance)**: 0.12% or 0.0012
 ## Chameleon
 defName: `WVC_Chameleon` | geneClass: `WVC_XenotypesAndGenes.Gene_Chameleon`
 
@@ -7402,20 +7423,12 @@ Tip: Use the genes settings gizmo to control the gene.
 	* Allows to use the style menu at any time.
 
 **Selection weight (Genepack chance)**: 0.12% or 0.0012
-## Hair colored skin
-defName: `WVC_HairColoredSkin` | geneClass: `Verse.Gene`
-
-> Carriers of this gene have skin the color of their hair.
-
-
-
-**Selection weight (Genepack chance)**: 0.12% or 0.0012
 ## Colorful eyes
 defName: `WVC_Eyes_Colorful` | geneClass: `WVC_XenotypesAndGenes.Gene_Eyes`
 
 > Carriers of this gene have a special iris in the eye that can change color in response to certain chemical compounds.
 
-Tip: Style can be changed using the shapeshifter, chimera, or chameleon genes.
+Tip: Style can be changed using the shapeshifter, fleshshaper, energyshifter, chimera, or chameleon genes.
 
 
 - Effects:
@@ -7433,7 +7446,7 @@ defName: `WVC_Eyes_Boneskin` | geneClass: `WVC_XenotypesAndGenes.Gene_Eyes`
 
 > Carriers of this gene have creepy glowing eyes.
 
-Tip: Style can be changed using the shapeshifter, chimera, or chameleon genes.
+Tip: Style can be changed using the shapeshifter, fleshshaper, energyshifter, chimera, or chameleon genes.
 
 
 - Effects:
@@ -7451,7 +7464,7 @@ defName: `WVC_Eyes_Holoeyes` | geneClass: `WVC_XenotypesAndGenes.Gene_Holoface`
 
 Tips:
   - Use the genes settings gizmo to control the gene.
-  - Style can be changed using the shapeshifter, chimera, or chameleon genes.
+  - Style can be changed using the shapeshifter, fleshshaper, energyshifter, chimera, or chameleon genes.
 
 
 - Archite capsules: +1
@@ -7488,6 +7501,23 @@ Tip: Use the genes settings gizmo to control the gene.
 
 **In use by**:
  - [Feathered](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#feathered)
+## Toughspike
+defName: `WVC_Toughspike` | geneClass: `Verse.Gene`
+
+> Carriers of this gene grow two spiked limbs that help a little in combat.
+
+
+- Takes effect after age: 3
+
+- Complexity: +2
+
+- Effects:
+	* Melee damage factor +5%
+
+**Selection weight (Genepack chance)**: 0.12% or 0.0012
+
+**In use by**:
+ - [Beholdkind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#beholdkind)
 ## Tentacle wings
 defName: `WVC_Wings_TentacleWings` | geneClass: `WVC_XenotypesAndGenes.Gene_TentacleWings`
 
@@ -7495,7 +7525,7 @@ defName: `WVC_Wings_TentacleWings` | geneClass: `WVC_XenotypesAndGenes.Gene_Tent
 
 Tips:
   - Use the genes settings gizmo to control the gene.
-  - Style can be changed using the shapeshifter, chimera, or chameleon genes.
+  - Style can be changed using the shapeshifter, fleshshaper, energyshifter, chimera, or chameleon genes.
 
 
 - Takes effect after age: 3
@@ -7555,45 +7585,26 @@ Tip: Use the genes settings gizmo to control the gene.
 	* Wing jump
 
 **Selection weight (Genepack chance)**: 0.12% or 0.0012
-## Toughspike
-defName: `WVC_Toughspike` | geneClass: `Verse.Gene`
+## Head tentacles
+defName: `WVC_HeadTentacles0c` | geneClass: `WVC_XenotypesAndGenes.Gene_CustomSkinHair`
 
-> Carriers of this gene grow two spiked limbs that help a little in combat.
+> Carriers of this gene grow tentacles on their heads instead of hair.
+
+Tips:
+  - Style can be changed using the shapeshifter, fleshshaper, energyshifter, chimera, or chameleon genes.
+  - Supports changing style on styling station.
 
 
-- Takes effect after age: 3
-
-- Complexity: +2
+- Complexity: +1
+- Metabolic efficiency: -1
 
 - Effects:
-	* Melee damage factor +5%
-
-**Selection weight (Genepack chance)**: 0.12% or 0.0012
-
-**In use by**:
- - [Beholdkind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#beholdkind)
-## Punk-haired
-defName: `WVC_Hair_PunkOnly` | geneClass: `Verse.Gene`
-
-> Carriers of this gene grow hair on the head is a bit weird.
-
-
+	* Manipulation +10%
 
 **Selection weight (Genepack chance)**: 0.22% or 0.0022
 
 **In use by**:
- - [Blankind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#blankind)
-## Tribal-haired
-defName: `WVC_Hair_TribalOnly` | geneClass: `Verse.Gene`
-
-> Carriers of this gene grow hair on the head is a bit weird.
-
-
-
-**Selection weight (Genepack chance)**: 0.22% or 0.0022
-
-**In use by**:
- - [Resurgent](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#resurgent)
+ - [Fleshkind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#fleshkind)
 ## Never bald
 defName: `WVC_Hair_NonBald` | geneClass: `Verse.Gene`
 
@@ -7608,32 +7619,34 @@ defName: `WVC_Hair_NonBald` | geneClass: `Verse.Gene`
 **In use by**:
  - [Deadcat](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#deadcat)
  - [Lilif](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#lilif)
-## Head tentacles
-defName: `WVC_HeadTentacles0c` | geneClass: `WVC_XenotypesAndGenes.Gene_CustomSkinHair`
+## Tribal-haired
+defName: `WVC_Hair_TribalOnly` | geneClass: `Verse.Gene`
 
-> Carriers of this gene grow tentacles on their heads instead of hair.
-
-Tips:
-  - Style can be changed using the shapeshifter, chimera, or chameleon genes.
-  - Supports changing style on styling station.
+> Carriers of this gene grow hair on the head is a bit weird.
 
 
-- Complexity: +1
-- Metabolic efficiency: -1
-
-- Effects:
-	* Manipulation +10%
 
 **Selection weight (Genepack chance)**: 0.22% or 0.0022
 
 **In use by**:
- - [Fleshkind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#fleshkind)
+ - [Resurgent](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#resurgent)
+## Punk-haired
+defName: `WVC_Hair_PunkOnly` | geneClass: `Verse.Gene`
+
+> Carriers of this gene grow hair on the head is a bit weird.
+
+
+
+**Selection weight (Genepack chance)**: 0.22% or 0.0022
+
+**In use by**:
+ - [Blankind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#blankind)
 ## Headspikes
 defName: `WVC_Mecha_RedFormerSpikesDouble` | geneClass: `WVC_XenotypesAndGenes.Gene_Attachments`
 
 > Carriers of this gene grow 2 to 4 mechalike spikes on their heads.
 
-Tip: Style can be changed using the shapeshifter, chimera, or chameleon genes.
+Tip: Style can be changed using the shapeshifter, fleshshaper, energyshifter, chimera, or chameleon genes.
 
 
 - Takes effect after age: 3
@@ -7647,26 +7660,12 @@ Tip: Style can be changed using the shapeshifter, chimera, or chameleon genes.
 
 **In use by**:
  - [Metalkin](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#metalkin)
-## Head antenna
-defName: `WVC_Mecha_YellowFormerAntennaDouble` | geneClass: `WVC_XenotypesAndGenes.Gene_Attachments`
-
-> Carriers of this gene grow 2 to 4 mechalike antenna on their heads.
-
-Tip: Style can be changed using the shapeshifter, chimera, or chameleon genes.
-
-
-- Takes effect after age: 3
-
-- Archite capsules: +1
-
-- Effects:
-	* Mech control groups +4
-
-**Selection weight (Genepack chance)**: 0.125% or 0.00125
 ## Cat ears
-defName: `WVC_Mecha_EarsCat` | geneClass: `Verse.Gene`
+defName: `WVC_Mecha_EarsCat` | geneClass: `WVC_XenotypesAndGenes.Gene_Attachments`
 
 > Carriers of this gene have mechanoid cat-like ears. Additional audio sensors in the ears improve hearing.
+
+Tip: Style can be changed using the shapeshifter, fleshshaper, energyshifter, chimera, or chameleon genes.
 
 
 - Archite capsules: +1
@@ -7675,6 +7674,19 @@ defName: `WVC_Mecha_EarsCat` | geneClass: `Verse.Gene`
 	* Hearing +25%
 
 **Selection weight (Genepack chance)**: 0.125% or 0.00125
+## Elf ears
+defName: `WVC_Ears_PointedA` | geneClass: `WVC_XenotypesAndGenes.Gene_Attachments`
+
+> Carriers of this gene have short elf ears.
+
+Tip: Style can be changed using the shapeshifter, fleshshaper, energyshifter, chimera, or chameleon genes.
+
+
+
+**Selection weight (Genepack chance)**: 0.125% or 0.00125
+
+**In use by**:
+ - [Bloodeater](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#bloodeater)
 ## Double ears
 defName: `WVC_Ears_DoublePointedA` | geneClass: `Verse.Gene`
 
@@ -7701,19 +7713,46 @@ defName: `WVC_Ears_PointedB` | geneClass: `Verse.Gene`
  - [Beholdkind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#beholdkind)
  - [Nociokin](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#nociokin)
  - [Chimerkin](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#chimerkin)
-## Elf ears
-defName: `WVC_Ears_PointedA` | geneClass: `WVC_XenotypesAndGenes.Gene_Attachments`
+## Head antenna
+defName: `WVC_Mecha_YellowFormerAntennaDouble` | geneClass: `WVC_XenotypesAndGenes.Gene_Attachments`
 
-> Carriers of this gene have short elf ears.
+> Carriers of this gene grow 2 to 4 mechalike antenna on their heads.
 
-Tip: Style can be changed using the shapeshifter, chimera, or chameleon genes.
+Tip: Style can be changed using the shapeshifter, fleshshaper, energyshifter, chimera, or chameleon genes.
 
 
+- Takes effect after age: 3
+
+- Archite capsules: +1
+
+- Effects:
+	* Mech control groups +4
 
 **Selection weight (Genepack chance)**: 0.125% or 0.00125
+## Spikelike ears
+defName: `WVC_Mecha_RedFormerEarsDouble` | geneClass: `Verse.Gene`
 
-**In use by**:
- - [Bloodeater](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#bloodeater)
+> Carriers of this gene have mechanoid spike-like ears. Additional audio sensors in the ears improve hearing.
+
+
+- Archite capsules: +1
+
+- Effects:
+	* Hearing +25%
+
+**Selection weight (Genepack chance)**: 0.125% or 0.00125
+## Spikelike ears
+defName: `WVC_FoxEarsA` | geneClass: `Verse.Gene`
+
+> Carriers of this gene have spike-like ears.
+
+
+- Complexity: +1
+
+- Effects:
+	* Hearing +2%
+
+**Selection weight (Genepack chance)**: 0.125% or 0.00125
 ## Cat ears
 defName: `WVC_CatEarsA` | geneClass: `Verse.Gene`
 
@@ -7730,36 +7769,39 @@ defName: `WVC_CatEarsA` | geneClass: `Verse.Gene`
 **In use by**:
  - [Deadcat](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#deadcat)
  - [Sandycat](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#sandycat)
-## Spikelike ears
-defName: `WVC_FoxEarsA` | geneClass: `Verse.Gene`
+## Curved horns
+defName: `WVC_HeadBoneCurveHorns` | geneClass: `Verse.Gene`
 
-> Carriers of this gene have spike-like ears.
-
-
-- Complexity: +1
-
-- Effects:
-	* Hearing +2%
-
-**Selection weight (Genepack chance)**: 0.125% or 0.00125
-## Spikelike ears
-defName: `WVC_Mecha_RedFormerEarsDouble` | geneClass: `Verse.Gene`
-
-> Carriers of this gene have mechanoid spike-like ears. Additional audio sensors in the ears improve hearing.
+> Carriers of this gene grow two horns protruding from the forehead.
 
 
-- Archite capsules: +1
+- Takes effect after age: 3
 
-- Effects:
-	* Hearing +25%
 
-**Selection weight (Genepack chance)**: 0.125% or 0.00125
+**Selection weight (Genepack chance)**: 0.12% or 0.0012
+
+**In use by**:
+ - [Nociokin](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#nociokin)
+ - [Reaperkind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#reaperkind)
+ - [Duplicator](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#duplicator)
+ - [Feathered](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#feathered)
+ - [Ripperkind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#ripperkind)
+## Double horn
+defName: `WVC_HeadBoneDoubleHorn` | geneClass: `Verse.Gene`
+
+> Carriers of this gene grow two horns protruding from the forehead.
+
+
+- Takes effect after age: 3
+
+
+**Selection weight (Genepack chance)**: 0.12% or 0.0012
 ## Horns
 defName: `WVC_HeadBoneHorns` | geneClass: `WVC_XenotypesAndGenes.Gene_Attachments`
 
 > Carriers of this gene grow two horns protruding from the forehead.
 
-Tip: Style can be changed using the shapeshifter, chimera, or chameleon genes.
+Tip: Style can be changed using the shapeshifter, fleshshaper, energyshifter, chimera, or chameleon genes.
 
 
 - Takes effect after age: 3
@@ -7783,33 +7825,6 @@ defName: `WVC_HeadSkinHorns` | geneClass: `Verse.Gene`
 
 **In use by**:
  - [Lilif](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#lilif)
-## Double horn
-defName: `WVC_HeadBoneDoubleHorn` | geneClass: `Verse.Gene`
-
-> Carriers of this gene grow two horns protruding from the forehead.
-
-
-- Takes effect after age: 3
-
-
-**Selection weight (Genepack chance)**: 0.12% or 0.0012
-## Curved horns
-defName: `WVC_HeadBoneCurveHorns` | geneClass: `Verse.Gene`
-
-> Carriers of this gene grow two horns protruding from the forehead.
-
-
-- Takes effect after age: 3
-
-
-**Selection weight (Genepack chance)**: 0.12% or 0.0012
-
-**In use by**:
- - [Nociokin](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#nociokin)
- - [Reaperkind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#reaperkind)
- - [Duplicator](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#duplicator)
- - [Feathered](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#feathered)
- - [Ripperkind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#ripperkind)
 ## Single mini horn
 defName: `WVC_HeadSkinHornB` | geneClass: `Verse.Gene`
 
@@ -7844,6 +7859,23 @@ defName: `WVC_ChestFur` | geneClass: `Verse.Gene`
 	* Min comfortable temperature -5.0C
 
 **Selection weight (Genepack chance)**: 0.22% or 0.0022
+## Halfbone
+defName: `WVC_HalfBone` | geneClass: `WVC_XenotypesAndGenes.Gene_BoneSkin`
+
+> Carriers of this gene have bone growths on their bodies.
+
+
+- Takes effect after age: 13
+
+- Metabolic efficiency: +1
+- Archite capsules: +1
+
+- Effects:
+	* Meat amount x90%
+	* Armor - Sharp +12.0%
+	* Standard, thin and hulk bodies only.
+
+**Selection weight (Genepack chance)**: 0.22% or 0.0022
 ## Body tentacles
 defName: `WVC_BodyTentacles` | geneClass: `WVC_XenotypesAndGenes.Gene_TentacleSkin`
 
@@ -7865,23 +7897,6 @@ defName: `WVC_BodyTentacles` | geneClass: `WVC_XenotypesAndGenes.Gene_TentacleSk
 
 **In use by**:
  - [Fleshkind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#fleshkind)
-## Halfbone
-defName: `WVC_HalfBone` | geneClass: `WVC_XenotypesAndGenes.Gene_BoneSkin`
-
-> Carriers of this gene have bone growths on their bodies.
-
-
-- Takes effect after age: 13
-
-- Metabolic efficiency: +1
-- Archite capsules: +1
-
-- Effects:
-	* Meat amount x90%
-	* Armor - Sharp +12.0%
-	* Standard, thin and hulk bodies only.
-
-**Selection weight (Genepack chance)**: 0.22% or 0.0022
 ## Feathers
 defName: `WVC_FeatherSkin` | geneClass: `Verse.Gene`
 
@@ -7906,7 +7921,7 @@ defName: `WVC_MechaSkin` | geneClass: `WVC_XenotypesAndGenes.Gene_Bodyparts`
 
 > Carriers of this gene have archites that completely transform the external appearance of the body, making it look like a mechanoid one.
 
-Tip: Style can be changed using the shapeshifter, chimera, or chameleon genes.
+Tip: Style can be changed using the shapeshifter, fleshshaper, energyshifter, chimera, or chameleon genes.
 
 
 - Complexity: +3
@@ -7942,6 +7957,41 @@ Tip: Style can be changed using the shapeshifter, chimera, or chameleon genes.
  - [Mechakin](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#mechakin)
  - [Metalkin](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#metalkin)
  - [Rustkind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#rustkind)
+## Shiftskin
+defName: `WVC_ShapeshiftSkin` | geneClass: `WVC_XenotypesAndGenes.Gene_ScarsSkin`
+
+> Carriers of this gene have unnatural-looking scars all over their bodies, as if they were cut and the wounds healed over and over again.
+
+
+- Complexity: +2
+
+- Effects:
+	* Scarifier scars +3.0
+	* Scarifications of the scarifier provide genetic material for the shapeshifter.
+	* Non-shiftskin romance chance x60%
+
+**Selection weight (Genepack chance)**: 0.185% or 0.00185
+
+**In use by**:
+ - [Ashen](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#ashen)
+## Runeskin
+defName: `WVC_RuneSkin` | geneClass: `WVC_XenotypesAndGenes.Gene_Exoskin`
+
+> The body of carriers of this gene is covered with birthmarks resembling scars, these spots are hard to the touch and a bit like a stone.
+
+
+- Complexity: +2
+- Metabolic efficiency: -1
+
+- Effects:
+	* Golembond +6.0
+	* Armor - Blunt +22.0%
+	* Non-runeskin romance chance x65%
+
+**Selection weight (Genepack chance)**: 0.185% or 0.00185
+
+**In use by**:
+ - [Golyad](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#golyad)
 ## Dryadskin
 defName: `WVC_DryadSkin` | geneClass: `WVC_XenotypesAndGenes.Gene_Feminine`
 
@@ -7967,24 +8017,6 @@ defName: `WVC_DryadSkin` | geneClass: `WVC_XenotypesAndGenes.Gene_Feminine`
 **In use by**:
  - [Bloodeater](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#bloodeater)
  - [Chimerkin](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#chimerkin)
-## Runeskin
-defName: `WVC_RuneSkin` | geneClass: `WVC_XenotypesAndGenes.Gene_Exoskin`
-
-> The body of carriers of this gene is covered with birthmarks resembling scars, these spots are hard to the touch and a bit like a stone.
-
-
-- Complexity: +2
-- Metabolic efficiency: -1
-
-- Effects:
-	* Golembond +6.0
-	* Armor - Blunt +22.0%
-	* Non-runeskin romance chance x65%
-
-**Selection weight (Genepack chance)**: 0.185% or 0.00185
-
-**In use by**:
- - [Golyad](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#golyad)
 ## Patchskin
 defName: `WVC_PatchSkin` | geneClass: `WVC_XenotypesAndGenes.Gene_Exoskin`
 
@@ -8000,119 +8032,6 @@ defName: `WVC_PatchSkin` | geneClass: `WVC_XenotypesAndGenes.Gene_Exoskin`
 
 **In use by**:
  - [Undead](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#undead)
-## Flesh-eye skin
-defName: `WVC_FleshmassSkin` | geneClass: `WVC_XenotypesAndGenes.Gene_FleshEyesSkin`
-
-> Carriers of this gene have a frightening, abnormal body. Their skin is covered with cancerous flesh scars and half-eyes. These eye growths are connected to the nerves of the carrier's eyes and can see with some limitations.
-
-
-- Complexity: +1
-- Archite capsules: +1
-
-- Effects:
-	* Melee dodge chance +15.0 (unclothed)
-	* Melee hit chance +12.0 (unclothed)
-	* Shooting accuracy +12.0 (unclothed)
-	* Trap spring chance -90% (unclothed)
-	* Incoming damage multiplier +10% (unclothed)
-	* Sight +50%
-	* Regenerates missing eyes.
-	* Non-flesh-eye skin romance chance x5%
-	* Work speed is unaffected by darkness.
-
-- Mood:
-	* Removes: Darkness: -5
-
-**Selection weight (Genepack chance)**: 0% or 0
-
-**In use by**:
- - [Beholdkind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#beholdkind)
- - [Overrider](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#overrider)
- - [Fleshkind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#fleshkind)
-## Stoneskin
-defName: `WVC_StoneSkin` | geneClass: `WVC_XenotypesAndGenes.Gene_Exoskin`
-
-> The body of carriers of this gene is all covered with stone-like growths.
-
-
-- Complexity: +4
-- Metabolic efficiency: -3
-
-- Effects:
-	* Flammability x20%
-	* Golembond +12.0
-	* Armor - Blunt +22.0%
-	* Armor - Sharp +12.0%
-	* Armor - Heat +11.0%
-	* Disable tattoos.
-	* Non-stoneskin romance chance x10%
-
-**Selection weight (Genepack chance)**: 0.185% or 0.00185
-
-**In use by**:
- - [Golemkind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#golemkind)
-## Shiftskin
-defName: `WVC_ShapeshiftSkin` | geneClass: `WVC_XenotypesAndGenes.Gene_ScarsSkin`
-
-> Carriers of this gene have unnatural-looking scars all over their bodies, as if they were cut and the wounds healed over and over again.
-
-
-- Complexity: +2
-
-- Effects:
-	* Scarifier scars +3.0
-	* Scarifications of the scarifier provide genetic material for the shapeshifter.
-	* Non-shiftskin romance chance x60%
-
-**Selection weight (Genepack chance)**: 0.185% or 0.00185
-
-**In use by**:
- - [Ashen](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#ashen)
-## Transkin
-defName: `WVC_TransparentSkin` | geneClass: `WVC_XenotypesAndGenes.Gene_Exoskin`
-
-> Carriers of this gene have a translucent body. Their insides and skeleton can be easily seen, which looks somewhat repulsive.
-
-
-- Complexity: +1
-
-- Effects:
-	* Beauty -1.0
-	* Non-transkin romance chance x10%
-
-**Selection weight (Genepack chance)**: 0.185% or 0.00185
-
-**In use by**:
- - [Deadcat](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#deadcat)
-## Eyeless
-defName: `WVC_NodeSkin` | geneClass: `WVC_XenotypesAndGenes.Gene_Eyeless`
-
-> Carriers of this gene have a translucent organic plate on their face. This plate closes the eyes but does not interfere with vision at all.
-
-
-- Complexity: +2
-
-- Effects:
-	* Non-eyeless romance chance x50%
-
-**Selection weight (Genepack chance)**: 0.185% or 0.00185
-
-**In use by**:
- - [Duplicator](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#duplicator)
- - [Lilif](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#lilif)
-## Ghoulskin
-defName: `WVC_GhoulSkin` | geneClass: `WVC_XenotypesAndGenes.Gene_Exoskin`
-
-> Carriers of this gene have a withered, corpse-like body.
-
-
-- Complexity: +1
-
-- Effects:
-	* Meat amount x80%
-	* Non-ghoulskin romance chance x40%
-
-**Selection weight (Genepack chance)**: 0.185% or 0.00185
 ## Gauntskin
 defName: `WVC_GauntSkin` | geneClass: `WVC_XenotypesAndGenes.Gene_GauntSkin`
 
@@ -8131,28 +8050,6 @@ defName: `WVC_GauntSkin` | geneClass: `WVC_XenotypesAndGenes.Gene_GauntSkin`
 
 **In use by**:
  - [Resurgent](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#resurgent)
-## Boneskin
-defName: `WVC_BoneSkin` | geneClass: `WVC_XenotypesAndGenes.Gene_BoneSkin`
-
-> Carriers of this gene have disgusting skin and bone growths all over their bodies, making them look like a walking pile of bones.
-
-
-- Complexity: +1
-- Metabolic efficiency: +3
-- Archite capsules: +2
-
-- Effects:
-	* Meat amount x70%
-	* Armor - Blunt +7.0%
-	* Armor - Sharp +42.0%
-	* Standard, thin and hulk bodies only.
-	* Non-boneskin romance chance x10%
-
-**Selection weight (Genepack chance)**: 0% or 0
-
-**In use by**:
- - [Reaperkind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#reaperkind)
- - [Ripperkind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#ripperkind)
 ## Semifurskin
 defName: `WVC_SemifurSkin` | geneClass: `WVC_XenotypesAndGenes.Gene_Exoskin`
 
@@ -8182,26 +8079,133 @@ defName: `WVC_SemifurSkin` | geneClass: `WVC_XenotypesAndGenes.Gene_Exoskin`
 
 **In use by**:
  - [Sandycat](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#sandycat)
-## Skinny tail
-defName: `WVC_SkinnyTailA` | geneClass: `Verse.Gene`
+## Stoneskin
+defName: `WVC_StoneSkin` | geneClass: `WVC_XenotypesAndGenes.Gene_Exoskin`
 
-> Carriers of this gene grow a sleek tail.
+> The body of carriers of this gene is all covered with stone-like growths.
+
+
+- Complexity: +4
+- Metabolic efficiency: -3
+
+- Effects:
+	* Flammability x20%
+	* Golembond +12.0
+	* Armor - Blunt +22.0%
+	* Armor - Sharp +12.0%
+	* Armor - Heat +11.0%
+	* Disable tattoos.
+	* Non-stoneskin romance chance x10%
+
+**Selection weight (Genepack chance)**: 0.185% or 0.00185
+
+**In use by**:
+ - [Golemkind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#golemkind)
+## Eyeless
+defName: `WVC_NodeSkin` | geneClass: `WVC_XenotypesAndGenes.Gene_Eyeless`
+
+> Carriers of this gene have a translucent organic plate on their face. This plate closes the eyes but does not interfere with vision at all.
+
+
+- Complexity: +2
+
+- Effects:
+	* Non-eyeless romance chance x50%
+
+**Selection weight (Genepack chance)**: 0.185% or 0.00185
+
+**In use by**:
+ - [Duplicator](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#duplicator)
+ - [Lilif](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#lilif)
+## Ghoulskin
+defName: `WVC_GhoulSkin` | geneClass: `WVC_XenotypesAndGenes.Gene_Exoskin`
+
+> Carriers of this gene have a withered, corpse-like body.
+
+
+- Complexity: +1
+
+- Effects:
+	* Meat amount x80%
+	* Non-ghoulskin romance chance x40%
+
+**Selection weight (Genepack chance)**: 0.185% or 0.00185
+## Boneskin
+defName: `WVC_BoneSkin` | geneClass: `WVC_XenotypesAndGenes.Gene_BoneSkin`
+
+> Carriers of this gene have disgusting skin and bone growths all over their bodies, making them look like a walking pile of bones.
+
+
+- Complexity: +1
+- Metabolic efficiency: +3
+- Archite capsules: +2
+
+- Effects:
+	* Meat amount x70%
+	* Armor - Blunt +7.0%
+	* Armor - Sharp +42.0%
+	* Standard, thin and hulk bodies only.
+	* Non-boneskin romance chance x10%
+
+**Selection weight (Genepack chance)**: 0% or 0
+
+**In use by**:
+ - [Reaperkind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#reaperkind)
+ - [Ripperkind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#ripperkind)
+## Flesh-eye skin
+defName: `WVC_FleshmassSkin` | geneClass: `WVC_XenotypesAndGenes.Gene_FleshEyesSkin`
+
+> Carriers of this gene have a frightening, abnormal body. Their skin is covered with cancerous flesh scars and half-eyes. These eye growths are connected to the nerves of the carrier's eyes and can see with some limitations.
+
+
+- Complexity: +1
+- Archite capsules: +1
+
+- Effects:
+	* Melee dodge chance +15.0 (unclothed)
+	* Melee hit chance +12.0 (unclothed)
+	* Shooting accuracy +12.0 (unclothed)
+	* Trap spring chance -90% (unclothed)
+	* Incoming damage multiplier +10% (unclothed)
+	* Sight +50%
+	* Regenerates missing eyes.
+	* Non-flesh-eye skin romance chance x5%
+	* Work speed is unaffected by darkness.
+
+- Mood:
+	* Removes: Darkness: -5
+
+**Selection weight (Genepack chance)**: 0% or 0
+
+**In use by**:
+ - [Beholdkind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#beholdkind)
+ - [Overrider](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#overrider)
+ - [Fleshkind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#fleshkind)
+## Transkin
+defName: `WVC_TransparentSkin` | geneClass: `WVC_XenotypesAndGenes.Gene_Exoskin`
+
+> Carriers of this gene have a translucent body. Their insides and skeleton can be easily seen, which looks somewhat repulsive.
+
+
+- Complexity: +1
+
+- Effects:
+	* Beauty -1.0
+	* Non-transkin romance chance x10%
+
+**Selection weight (Genepack chance)**: 0.185% or 0.00185
+
+**In use by**:
+ - [Deadcat](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#deadcat)
+## Double cat tail
+defName: `WVC_CatTailB` | geneClass: `Verse.Gene`
+
+> Carriers of this gene grow a double cat tail.
 
 
 - Takes effect after age: 3
 
 - Complexity: +1
-
-
-**Selection weight (Genepack chance)**: 0.22% or 0.0022
-
-**In use by**:
- - [Golyad](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#golyad)
-## Human tailbone
-defName: `WVC_Mecha_NoTail` | geneClass: `Verse.Gene`
-
-> Carriers of this gene have regular human tailbone.
-
 
 
 **Selection weight (Genepack chance)**: 0.22% or 0.0022
@@ -8221,22 +8225,6 @@ defName: `WVC_DragonTailA` | geneClass: `Verse.Gene`
 **In use by**:
  - [Duplicator](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#duplicator)
  - [Ferrkind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#ferrkind)
-## Cat-like tail
-defName: `WVC_CatTailA` | geneClass: `Verse.Gene`
-
-> Carriers of this gene grow a catlike tail.
-
-
-- Takes effect after age: 3
-
-- Complexity: +1
-
-
-**Selection weight (Genepack chance)**: 0.22% or 0.0022
-
-**In use by**:
- - [Deadcat](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#deadcat)
- - [Sandycat](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#sandycat)
 ## Tentacle tail
 defName: `WVC_TentacleTail` | geneClass: `Verse.Gene`
 
@@ -8256,15 +8244,49 @@ defName: `WVC_TentacleTail` | geneClass: `Verse.Gene`
 
 **In use by**:
  - [Beholdkind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#beholdkind)
-## Double cat tail
-defName: `WVC_CatTailB` | geneClass: `Verse.Gene`
+## Long tentacle tail
+defName: `WVC_LongTentacleTail` | geneClass: `Verse.Gene`
 
-> Carriers of this gene grow a double cat tail.
+> Carriers of this gene grow a flexible, long, muscular tail capable of deftly manipulating objects.
 
 
 - Takes effect after age: 3
 
-- Complexity: +1
+- Complexity: +2
+- Metabolic efficiency: -2
+
+- Effects:
+	* Melee damage factor +10%
+	* Manipulation +25%
+
+**Selection weight (Genepack chance)**: 0.22% or 0.0022
+
+**In use by**:
+ - [Fleshkind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#fleshkind)
+## Bone tail
+defName: `WVC_BoneTailA` | geneClass: `Verse.Gene`
+
+> Carriers of this gene have archites that grow a bony tail.
+
+
+- Takes effect after age: 3
+
+- Metabolic efficiency: +2
+- Archite capsules: +1
+
+- Effects:
+	* Melee damage factor +10%
+	* Non-bone tail romance chance x80%
+
+**Selection weight (Genepack chance)**: 0% or 0
+
+**In use by**:
+ - [Ripperkind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#ripperkind)
+## Human tailbone
+defName: `WVC_Mecha_NoTail` | geneClass: `Verse.Gene`
+
+> Carriers of this gene have regular human tailbone.
+
 
 
 **Selection weight (Genepack chance)**: 0.22% or 0.0022
@@ -8286,6 +8308,37 @@ defName: `WVC_DemonTailA` | geneClass: `Verse.Gene`
  - [Ashen](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#ashen)
  - [Chimerkin](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#chimerkin)
  - [Lilif](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#lilif)
+## Skinny tail
+defName: `WVC_SkinnyTailA` | geneClass: `Verse.Gene`
+
+> Carriers of this gene grow a sleek tail.
+
+
+- Takes effect after age: 3
+
+- Complexity: +1
+
+
+**Selection weight (Genepack chance)**: 0.22% or 0.0022
+
+**In use by**:
+ - [Golyad](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#golyad)
+## Cat-like tail
+defName: `WVC_CatTailA` | geneClass: `Verse.Gene`
+
+> Carriers of this gene grow a catlike tail.
+
+
+- Takes effect after age: 3
+
+- Complexity: +1
+
+
+**Selection weight (Genepack chance)**: 0.22% or 0.0022
+
+**In use by**:
+ - [Deadcat](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#deadcat)
+ - [Sandycat](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#sandycat)
 ## Short spiked tail
 defName: `WVC_LizardTailA` | geneClass: `Verse.Gene`
 
@@ -8298,25 +8351,6 @@ defName: `WVC_LizardTailA` | geneClass: `Verse.Gene`
 
 
 **Selection weight (Genepack chance)**: 0.22% or 0.0022
-## Bone tail
-defName: `WVC_BoneTailA` | geneClass: `Verse.Gene`
-
-> Carriers of this gene have archites that grow a bony tail.
-
-
-- Takes effect after age: 3
-
-- Metabolic efficiency: +2
-- Archite capsules: +1
-
-- Effects:
-	* Melee damage factor +10%
-	* Non-bone tail romance chance x80%
-
-**Selection weight (Genepack chance)**: 0% or 0
-
-**In use by**:
- - [Ripperkind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#ripperkind)
 ## Segmented tail
 defName: `WVC_Mecha_AntennaTail` | geneClass: `WVC_XenotypesAndGenes.Gene_SegmentedTail`
 
@@ -8335,25 +8369,6 @@ defName: `WVC_Mecha_AntennaTail` | geneClass: `WVC_XenotypesAndGenes.Gene_Segmen
 
 **In use by**:
  - [Metalkin](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#metalkin)
-## Long tentacle tail
-defName: `WVC_LongTentacleTail` | geneClass: `Verse.Gene`
-
-> Carriers of this gene grow a flexible, long, muscular tail capable of deftly manipulating objects.
-
-
-- Takes effect after age: 3
-
-- Complexity: +2
-- Metabolic efficiency: -2
-
-- Effects:
-	* Melee damage factor +10%
-	* Manipulation +25%
-
-**Selection weight (Genepack chance)**: 0.22% or 0.0022
-
-**In use by**:
- - [Fleshkind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#fleshkind)
 ## Scythe tail
 defName: `WVC_Mecha_ScytheTail` | geneClass: `WVC_XenotypesAndGenes.Gene_AddOrRemoveHediff`
 
@@ -8396,54 +8411,6 @@ defName: `WVC_Mecha_ConnectorTail` | geneClass: `Verse.Gene`
 **Selection weight (Genepack chance)**: 0.125% or 0.00125
 
 # Cosmetic - voices
-## Basic dryad voice
-defName: `WVC_VoiceDryadBasic` | geneClass: `Verse.Gene`
-
-> Carriers of this gene have animal-like vocal chords.
-
-
-
-**Selection weight (Genepack chance)**: 0.003% or 3E-05
-## Barkskin voice
-defName: `WVC_VoiceDryadBarkskin` | geneClass: `Verse.Gene`
-
-> Carriers of this gene have animal-like vocal chords.
-
-
-
-**Selection weight (Genepack chance)**: 0.003% or 3E-05
-## Woodmaker voice
-defName: `WVC_VoiceDryadWoodmaker` | geneClass: `Verse.Gene`
-
-> Carriers of this gene have animal-like vocal chords.
-
-
-
-**Selection weight (Genepack chance)**: 0.003% or 3E-05
-## Berrymaker voice
-defName: `WVC_VoiceDryadBerrymaker` | geneClass: `Verse.Gene`
-
-> Carriers of this gene have animal-like vocal chords.
-
-
-
-**Selection weight (Genepack chance)**: 0.003% or 3E-05
-## Medicinemaker voice
-defName: `WVC_VoiceDryadMedicinemaker` | geneClass: `Verse.Gene`
-
-> Carriers of this gene have animal-like vocal chords.
-
-
-
-**Selection weight (Genepack chance)**: 0.003% or 3E-05
-## Gaumaker voice
-defName: `WVC_VoiceDryadGaumaker` | geneClass: `Verse.Gene`
-
-> Carriers of this gene have animal-like vocal chords.
-
-
-
-**Selection weight (Genepack chance)**: 0.003% or 3E-05
 ## Carrier voice
 defName: `WVC_VoiceDryadCarrier` | geneClass: `Verse.Gene`
 
@@ -8460,43 +8427,56 @@ defName: `WVC_VoiceDryadClawer` | geneClass: `Verse.Gene`
 
 
 **Selection weight (Genepack chance)**: 0.003% or 3E-05
-## Legionary voice
-defName: `WVC_VoiceMechaLegionary` | geneClass: `Verse.Gene`
+## Gaumaker voice
+defName: `WVC_VoiceDryadGaumaker` | geneClass: `Verse.Gene`
 
-> Carriers of this gene have cool mechanoid-like voice.
-
-
-
-**Selection weight (Genepack chance)**: 0.075% or 0.00075
-## Militor voice
-defName: `WVC_VoiceMechaMilitor` | geneClass: `Verse.Gene`
-
-> Carriers of this gene have cool mechanoid-like voice.
+> Carriers of this gene have animal-like vocal chords.
 
 
 
-**Selection weight (Genepack chance)**: 0.075% or 0.00075
+**Selection weight (Genepack chance)**: 0.003% or 3E-05
+## Berrymaker voice
+defName: `WVC_VoiceDryadBerrymaker` | geneClass: `Verse.Gene`
 
-**In use by**:
- - [Mechakin](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#mechakin)
-## Lifter voice
-defName: `WVC_VoiceMechaLifter` | geneClass: `Verse.Gene`
-
-> Carriers of this gene have cool mechanoid-like voice.
+> Carriers of this gene have animal-like vocal chords.
 
 
 
-**Selection weight (Genepack chance)**: 0.075% or 0.00075
-## Constructoid voice
-defName: `WVC_VoiceMechaConstructoid` | geneClass: `Verse.Gene`
+**Selection weight (Genepack chance)**: 0.003% or 3E-05
+## Woodmaker voice
+defName: `WVC_VoiceDryadWoodmaker` | geneClass: `Verse.Gene`
 
-> Carriers of this gene have cool mechanoid-like voice.
+> Carriers of this gene have animal-like vocal chords.
 
 
 
-**Selection weight (Genepack chance)**: 0.075% or 0.00075
-## Agrihand voice
-defName: `WVC_VoiceMechaAgrihand` | geneClass: `Verse.Gene`
+**Selection weight (Genepack chance)**: 0.003% or 3E-05
+## Barkskin voice
+defName: `WVC_VoiceDryadBarkskin` | geneClass: `Verse.Gene`
+
+> Carriers of this gene have animal-like vocal chords.
+
+
+
+**Selection weight (Genepack chance)**: 0.003% or 3E-05
+## Basic dryad voice
+defName: `WVC_VoiceDryadBasic` | geneClass: `Verse.Gene`
+
+> Carriers of this gene have animal-like vocal chords.
+
+
+
+**Selection weight (Genepack chance)**: 0.003% or 3E-05
+## Medicinemaker voice
+defName: `WVC_VoiceDryadMedicinemaker` | geneClass: `Verse.Gene`
+
+> Carriers of this gene have animal-like vocal chords.
+
+
+
+**Selection weight (Genepack chance)**: 0.003% or 3E-05
+## Diabolus voice
+defName: `WVC_VoiceMechaDiabolus` | geneClass: `Verse.Gene`
 
 > Carriers of this gene have cool mechanoid-like voice.
 
@@ -8511,8 +8491,16 @@ defName: `WVC_VoiceMechaParamedic` | geneClass: `Verse.Gene`
 
 
 **Selection weight (Genepack chance)**: 0.075% or 0.00075
-## Cleansweeper voice
-defName: `WVC_VoiceMechaCleansweeper` | geneClass: `Verse.Gene`
+## Legionary voice
+defName: `WVC_VoiceMechaLegionary` | geneClass: `Verse.Gene`
+
+> Carriers of this gene have cool mechanoid-like voice.
+
+
+
+**Selection weight (Genepack chance)**: 0.075% or 0.00075
+## Queen voice
+defName: `WVC_VoiceMechaWarqueen` | geneClass: `Verse.Gene`
 
 > Carriers of this gene have cool mechanoid-like voice.
 
@@ -8543,6 +8531,14 @@ defName: `WVC_VoiceMechaScorcher` | geneClass: `Verse.Gene`
  - [Ferrkind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#ferrkind)
  - [Metalkin](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#metalkin)
  - [Rustkind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#rustkind)
+## Cleansweeper voice
+defName: `WVC_VoiceMechaCleansweeper` | geneClass: `Verse.Gene`
+
+> Carriers of this gene have cool mechanoid-like voice.
+
+
+
+**Selection weight (Genepack chance)**: 0.075% or 0.00075
 ## Apocriton voice
 defName: `WVC_VoiceMechaApocriton` | geneClass: `Verse.Gene`
 
@@ -8559,8 +8555,8 @@ defName: `WVC_VoiceMechaScyther` | geneClass: `Verse.Gene`
 
 
 **Selection weight (Genepack chance)**: 0.075% or 0.00075
-## Fabricor voice
-defName: `WVC_VoiceMechaFabricor` | geneClass: `Verse.Gene`
+## Pikeman voice
+defName: `WVC_VoiceMechaPikeman` | geneClass: `Verse.Gene`
 
 > Carriers of this gene have cool mechanoid-like voice.
 
@@ -8583,38 +8579,6 @@ defName: `WVC_VoiceMechaCentipede` | geneClass: `Verse.Gene`
 
 
 **Selection weight (Genepack chance)**: 0.075% or 0.00075
-## Pikeman voice
-defName: `WVC_VoiceMechaPikeman` | geneClass: `Verse.Gene`
-
-> Carriers of this gene have cool mechanoid-like voice.
-
-
-
-**Selection weight (Genepack chance)**: 0.075% or 0.00075
-## Centurion voice
-defName: `WVC_VoiceMechaCenturion` | geneClass: `Verse.Gene`
-
-> Carriers of this gene have cool mechanoid-like voice.
-
-
-
-**Selection weight (Genepack chance)**: 0.075% or 0.00075
-## Queen voice
-defName: `WVC_VoiceMechaWarqueen` | geneClass: `Verse.Gene`
-
-> Carriers of this gene have cool mechanoid-like voice.
-
-
-
-**Selection weight (Genepack chance)**: 0.075% or 0.00075
-## Diabolus voice
-defName: `WVC_VoiceMechaDiabolus` | geneClass: `Verse.Gene`
-
-> Carriers of this gene have cool mechanoid-like voice.
-
-
-
-**Selection weight (Genepack chance)**: 0.075% or 0.00075
 ## Urchin voice
 defName: `WVC_VoiceMechaUrchin` | geneClass: `Verse.Gene`
 
@@ -8631,14 +8595,57 @@ defName: `WVC_VoiceMechaTermite` | geneClass: `Verse.Gene`
 
 
 **Selection weight (Genepack chance)**: 0.075% or 0.00075
-## Cat voice
-defName: `WVC_VoiceAnimals_Cat` | geneClass: `Verse.Gene`
+## Militor voice
+defName: `WVC_VoiceMechaMilitor` | geneClass: `Verse.Gene`
 
-> Carriers of this gene have animal-like vocal chords.
+> Carriers of this gene have cool mechanoid-like voice.
 
 
 
-**Selection weight (Genepack chance)**: 0.003% or 3E-05
+**Selection weight (Genepack chance)**: 0.075% or 0.00075
+
+**In use by**:
+ - [Mechakin](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#mechakin)
+## Lifter voice
+defName: `WVC_VoiceMechaLifter` | geneClass: `Verse.Gene`
+
+> Carriers of this gene have cool mechanoid-like voice.
+
+
+
+**Selection weight (Genepack chance)**: 0.075% or 0.00075
+## Agrihand voice
+defName: `WVC_VoiceMechaAgrihand` | geneClass: `Verse.Gene`
+
+> Carriers of this gene have cool mechanoid-like voice.
+
+
+
+**Selection weight (Genepack chance)**: 0.075% or 0.00075
+## Constructoid voice
+defName: `WVC_VoiceMechaConstructoid` | geneClass: `Verse.Gene`
+
+> Carriers of this gene have cool mechanoid-like voice.
+
+
+
+**Selection weight (Genepack chance)**: 0.075% or 0.00075
+## Fabricor voice
+defName: `WVC_VoiceMechaFabricor` | geneClass: `Verse.Gene`
+
+> Carriers of this gene have cool mechanoid-like voice.
+
+
+
+**Selection weight (Genepack chance)**: 0.075% or 0.00075
+## Centurion voice
+defName: `WVC_VoiceMechaCenturion` | geneClass: `Verse.Gene`
+
+> Carriers of this gene have cool mechanoid-like voice.
+
+
+
+**Selection weight (Genepack chance)**: 0.075% or 0.00075
 ## Big cat voice
 defName: `WVC_VoiceAnimals_BigCat` | geneClass: `Verse.Gene`
 
@@ -8651,6 +8658,14 @@ defName: `WVC_VoiceAnimals_BigCat` | geneClass: `Verse.Gene`
 **In use by**:
  - [Deadcat](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#deadcat)
  - [Sandycat](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#sandycat)
+## Cat voice
+defName: `WVC_VoiceAnimals_Cat` | geneClass: `Verse.Gene`
+
+> Carriers of this gene have animal-like vocal chords.
+
+
+
+**Selection weight (Genepack chance)**: 0.003% or 3E-05
 
 # Cosmetic - body type
 ## Small size
@@ -8718,63 +8733,72 @@ defName: `WVC_Feminine` | geneClass: `WVC_XenotypesAndGenes.Gene_Feminine`
  - [Lilif](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#lilif)
 
 # Cosmetic - hair
-## Bright blue hair
-defName: `WVC_HairColor_b4c8ff_HEX` | geneClass: `Verse.Gene`
+## Glacial hair
+defName: `WVC_HairColor_GlacialIce` | geneClass: `Verse.Gene`
 
 > Carriers of this gene have a particular hair color. With multiple hair color genes, one is randomly selected.
 
 
 
 **Selection weight (Genepack chance)**: 0.02% or 0.0002
-
-**In use by**:
- - [Deadcat](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#deadcat)
-## Bright purple hair
-defName: `WVC_HairColor_c8b4ff_HEX` | geneClass: `Verse.Gene`
+## Coral hair
+defName: `WVC_HairColor_Coral` | geneClass: `Verse.Gene`
 
 > Carriers of this gene have a particular hair color. With multiple hair color genes, one is randomly selected.
 
 
 
 **Selection weight (Genepack chance)**: 0.02% or 0.0002
-## Bright red hair
-defName: `WVC_HairColor_ffb4b4_HEX` | geneClass: `Verse.Gene`
+## Sand hair
+defName: `WVC_HairColor_Sand` | geneClass: `Verse.Gene`
 
 > Carriers of this gene have a particular hair color. With multiple hair color genes, one is randomly selected.
 
 
 
 **Selection weight (Genepack chance)**: 0.02% or 0.0002
-## Bright yellow hair
-defName: `WVC_HairColor_fffab4_HEX` | geneClass: `Verse.Gene`
+## Undead hair
+defName: `WVC_HairColor_Undead` | geneClass: `Verse.Gene`
 
 > Carriers of this gene have a particular hair color. With multiple hair color genes, one is randomly selected.
 
 
 
 **Selection weight (Genepack chance)**: 0.02% or 0.0002
-## Bright cian hair
-defName: `WVC_HairColor_b4fff0_HEX` | geneClass: `Verse.Gene`
+## Marble hair
+defName: `WVC_HairColor_Marble` | geneClass: `Verse.Gene`
 
 > Carriers of this gene have a particular hair color. With multiple hair color genes, one is randomly selected.
 
 
 
 **Selection weight (Genepack chance)**: 0.02% or 0.0002
-## Bright orange hair
-defName: `WVC_HairColor_ffdcb4_HEX` | geneClass: `Verse.Gene`
+## Sandstone hair
+defName: `WVC_HairColor_Sandstone` | geneClass: `Verse.Gene`
 
 > Carriers of this gene have a particular hair color. With multiple hair color genes, one is randomly selected.
 
 
 
 **Selection weight (Genepack chance)**: 0.02% or 0.0002
-
-**In use by**:
- - [Bloodeater](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#bloodeater)
- - [Sandycat](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#sandycat)
 ## Bright pink hair
 defName: `WVC_HairColor_ffb4dc_HEX` | geneClass: `Verse.Gene`
+
+> Carriers of this gene have a particular hair color. With multiple hair color genes, one is randomly selected.
+
+
+
+**Selection weight (Genepack chance)**: 0.02% or 0.0002
+## Limestone hair
+defName: `WVC_HairColor_Limestone` | geneClass: `Verse.Gene`
+
+> Carriers of this gene have a particular hair color. With multiple hair color genes, one is randomly selected.
+
+
+
+**Selection weight (Genepack chance)**: 0.02% or 0.0002
+## Granite hair
+defName: `WVC_HairColor_Granite` | geneClass: `Verse.Gene`
 
 > Carriers of this gene have a particular hair color. With multiple hair color genes, one is randomly selected.
 
@@ -8798,48 +8822,28 @@ defName: `WVC_HairColor_Slate` | geneClass: `Verse.Gene`
  - [Lilif](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#lilif)
  - [Metalkin](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#metalkin)
  - [Rustkind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#rustkind)
-## Limestone hair
-defName: `WVC_HairColor_Limestone` | geneClass: `Verse.Gene`
+## Bright orange hair
+defName: `WVC_HairColor_ffdcb4_HEX` | geneClass: `Verse.Gene`
 
 > Carriers of this gene have a particular hair color. With multiple hair color genes, one is randomly selected.
 
 
 
 **Selection weight (Genepack chance)**: 0.02% or 0.0002
-## Granite hair
-defName: `WVC_HairColor_Granite` | geneClass: `Verse.Gene`
+
+**In use by**:
+ - [Bloodeater](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#bloodeater)
+ - [Sandycat](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#sandycat)
+## Bright yellow hair
+defName: `WVC_HairColor_fffab4_HEX` | geneClass: `Verse.Gene`
 
 > Carriers of this gene have a particular hair color. With multiple hair color genes, one is randomly selected.
 
 
 
 **Selection weight (Genepack chance)**: 0.02% or 0.0002
-## Sandstone hair
-defName: `WVC_HairColor_Sandstone` | geneClass: `Verse.Gene`
-
-> Carriers of this gene have a particular hair color. With multiple hair color genes, one is randomly selected.
-
-
-
-**Selection weight (Genepack chance)**: 0.02% or 0.0002
-## Marble hair
-defName: `WVC_HairColor_Marble` | geneClass: `Verse.Gene`
-
-> Carriers of this gene have a particular hair color. With multiple hair color genes, one is randomly selected.
-
-
-
-**Selection weight (Genepack chance)**: 0.02% or 0.0002
-## Undead hair
-defName: `WVC_HairColor_Undead` | geneClass: `Verse.Gene`
-
-> Carriers of this gene have a particular hair color. With multiple hair color genes, one is randomly selected.
-
-
-
-**Selection weight (Genepack chance)**: 0.02% or 0.0002
-## Sand hair
-defName: `WVC_HairColor_Sand` | geneClass: `Verse.Gene`
+## Bright red hair
+defName: `WVC_HairColor_ffb4b4_HEX` | geneClass: `Verse.Gene`
 
 > Carriers of this gene have a particular hair color. With multiple hair color genes, one is randomly selected.
 
@@ -8854,26 +8858,232 @@ defName: `WVC_HairColor_c8ffb4_HEX` | geneClass: `Verse.Gene`
 
 
 **Selection weight (Genepack chance)**: 0.02% or 0.0002
-## Coral hair
-defName: `WVC_HairColor_Coral` | geneClass: `Verse.Gene`
+## Bright cian hair
+defName: `WVC_HairColor_b4fff0_HEX` | geneClass: `Verse.Gene`
 
 > Carriers of this gene have a particular hair color. With multiple hair color genes, one is randomly selected.
 
 
 
 **Selection weight (Genepack chance)**: 0.02% or 0.0002
-## Glacial hair
-defName: `WVC_HairColor_GlacialIce` | geneClass: `Verse.Gene`
+## Bright purple hair
+defName: `WVC_HairColor_c8b4ff_HEX` | geneClass: `Verse.Gene`
 
 > Carriers of this gene have a particular hair color. With multiple hair color genes, one is randomly selected.
 
 
 
 **Selection weight (Genepack chance)**: 0.02% or 0.0002
+## Bright blue hair
+defName: `WVC_HairColor_b4c8ff_HEX` | geneClass: `Verse.Gene`
+
+> Carriers of this gene have a particular hair color. With multiple hair color genes, one is randomly selected.
+
+
+
+**Selection weight (Genepack chance)**: 0.02% or 0.0002
+
+**In use by**:
+ - [Deadcat](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#deadcat)
 
 # Cosmetic - skin
+## Flesh red skin
+defName: `WVC_SkinColor_FleshRed` | geneClass: `Verse.Gene`
+
+> Carriers of this gene have a unique skin color.
+
+
+
+**Selection weight (Genepack chance)**: 0.05% or 0.0005
+
+**In use by**:
+ - [Beholdkind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#beholdkind)
+## Milk white skin
+defName: `WVC_SkinColor_MilkWhite` | geneClass: `Verse.Gene`
+
+> Carriers of this gene have a unique skin color.
+
+
+
+**Selection weight (Genepack chance)**: 0.05% or 0.0005
+
+**In use by**:
+ - [Nociokin](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#nociokin)
+ - [Reaperkind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#reaperkind)
+## Flesh pink skin
+defName: `WVC_SkinColor_FleshPink` | geneClass: `Verse.Gene`
+
+> Carriers of this gene have a unique skin color.
+
+
+
+**Selection weight (Genepack chance)**: 0.05% or 0.0005
+
+**In use by**:
+ - [Overrider](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#overrider)
+ - [Fleshkind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#fleshkind)
+## Dark blue skin
+defName: `WVC_SkinColor_DarkBlue` | geneClass: `Verse.Gene`
+
+> Carriers of this gene have a unique skin color.
+
+
+
+**Selection weight (Genepack chance)**: 0.05% or 0.0005
+
+**In use by**:
+ - [Chimerkin](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#chimerkin)
+## Old bones
+defName: `WVC_SkinColor_OldBones` | geneClass: `Verse.Gene`
+
+> Carriers of this gene have a unique skin color.
+
+
+
+**Selection weight (Genepack chance)**: 0.05% or 0.0005
+
+**In use by**:
+ - [Ripperkind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#ripperkind)
+## Bright purple skin
+defName: `WVC_SkinColor_c8b4ff_HEX` | geneClass: `Verse.Gene`
+
+> Carriers of this gene have a unique skin color.
+
+
+
+**Selection weight (Genepack chance)**: 0.05% or 0.0005
+## Bright green skin
+defName: `WVC_SkinColor_c8ffb4_HEX` | geneClass: `Verse.Gene`
+
+> Carriers of this gene have a unique skin color.
+
+
+
+**Selection weight (Genepack chance)**: 0.05% or 0.0005
+## Bright red skin
+defName: `WVC_SkinColor_ffb4b4_HEX` | geneClass: `Verse.Gene`
+
+> Carriers of this gene have a unique skin color.
+
+
+
+**Selection weight (Genepack chance)**: 0.05% or 0.0005
+
+**In use by**:
+ - [Lilif](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#lilif)
 ## Bright yellow skin
 defName: `WVC_SkinColor_fffab4_HEX` | geneClass: `Verse.Gene`
+
+> Carriers of this gene have a unique skin color.
+
+
+
+**Selection weight (Genepack chance)**: 0.05% or 0.0005
+## Bright cian skin
+defName: `WVC_SkinColor_b4fff0_HEX` | geneClass: `Verse.Gene`
+
+> Carriers of this gene have a unique skin color.
+
+
+
+**Selection weight (Genepack chance)**: 0.05% or 0.0005
+## Bright orange skin
+defName: `WVC_SkinColor_ffdcb4_HEX` | geneClass: `Verse.Gene`
+
+> Carriers of this gene have a unique skin color.
+
+
+
+**Selection weight (Genepack chance)**: 0.05% or 0.0005
+
+**In use by**:
+ - [Golyad](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#golyad)
+## Bright pink skin
+defName: `WVC_SkinColor_ffb4dc_HEX` | geneClass: `Verse.Gene`
+
+> Carriers of this gene have a unique skin color.
+
+
+
+**Selection weight (Genepack chance)**: 0.05% or 0.0005
+## Slate skin
+defName: `WVC_SkinColor_Slate` | geneClass: `Verse.Gene`
+
+> Carriers of this gene have a unique skin color.
+
+
+
+**Selection weight (Genepack chance)**: 0.05% or 0.0005
+
+**In use by**:
+ - [Ashen](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#ashen)
+ - [Deadcat](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#deadcat)
+ - [Duplicator](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#duplicator)
+ - [Golemkind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#golemkind)
+ - [Sandycat](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#sandycat)
+## Limestone skin
+defName: `WVC_SkinColor_Limestone` | geneClass: `Verse.Gene`
+
+> Carriers of this gene have a unique skin color.
+
+
+
+**Selection weight (Genepack chance)**: 0.05% or 0.0005
+
+**In use by**:
+ - [Golemkind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#golemkind)
+## Granite skin
+defName: `WVC_SkinColor_Granite` | geneClass: `Verse.Gene`
+
+> Carriers of this gene have a unique skin color.
+
+
+
+**Selection weight (Genepack chance)**: 0.05% or 0.0005
+
+**In use by**:
+ - [Golemkind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#golemkind)
+ - [Resurgent](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#resurgent)
+## Marble skin
+defName: `WVC_SkinColor_Marble` | geneClass: `Verse.Gene`
+
+> Carriers of this gene have a unique skin color.
+
+
+
+**Selection weight (Genepack chance)**: 0.05% or 0.0005
+
+**In use by**:
+ - [Golemkind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#golemkind)
+## Coral skin
+defName: `WVC_SkinColor_Coral` | geneClass: `Verse.Gene`
+
+> Carriers of this gene have a unique skin color.
+
+
+
+**Selection weight (Genepack chance)**: 0.05% or 0.0005
+## Sandstone skin
+defName: `WVC_SkinColor_Sandstone` | geneClass: `Verse.Gene`
+
+> Carriers of this gene have a unique skin color.
+
+
+
+**Selection weight (Genepack chance)**: 0.05% or 0.0005
+
+**In use by**:
+ - [Golemkind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#golemkind)
+## Sand skin
+defName: `WVC_SkinColor_Sand` | geneClass: `Verse.Gene`
+
+> Carriers of this gene have a unique skin color.
+
+
+
+**Selection weight (Genepack chance)**: 0.05% or 0.0005
+## Glacial skin
+defName: `WVC_SkinColor_GlacialIce` | geneClass: `Verse.Gene`
 
 > Carriers of this gene have a unique skin color.
 
@@ -8904,144 +9114,6 @@ defName: `WVC_SkinColor_Undead` | geneClass: `Verse.Gene`
 
 **In use by**:
  - [Undead](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#undead)
-## Sand skin
-defName: `WVC_SkinColor_Sand` | geneClass: `Verse.Gene`
-
-> Carriers of this gene have a unique skin color.
-
-
-
-**Selection weight (Genepack chance)**: 0.05% or 0.0005
-## Glacial skin
-defName: `WVC_SkinColor_GlacialIce` | geneClass: `Verse.Gene`
-
-> Carriers of this gene have a unique skin color.
-
-
-
-**Selection weight (Genepack chance)**: 0.05% or 0.0005
-## Coral skin
-defName: `WVC_SkinColor_Coral` | geneClass: `Verse.Gene`
-
-> Carriers of this gene have a unique skin color.
-
-
-
-**Selection weight (Genepack chance)**: 0.05% or 0.0005
-## Marble skin
-defName: `WVC_SkinColor_Marble` | geneClass: `Verse.Gene`
-
-> Carriers of this gene have a unique skin color.
-
-
-
-**Selection weight (Genepack chance)**: 0.05% or 0.0005
-
-**In use by**:
- - [Golemkind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#golemkind)
-## Sandstone skin
-defName: `WVC_SkinColor_Sandstone` | geneClass: `Verse.Gene`
-
-> Carriers of this gene have a unique skin color.
-
-
-
-**Selection weight (Genepack chance)**: 0.05% or 0.0005
-
-**In use by**:
- - [Golemkind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#golemkind)
-## Granite skin
-defName: `WVC_SkinColor_Granite` | geneClass: `Verse.Gene`
-
-> Carriers of this gene have a unique skin color.
-
-
-
-**Selection weight (Genepack chance)**: 0.05% or 0.0005
-
-**In use by**:
- - [Golemkind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#golemkind)
- - [Resurgent](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#resurgent)
-## Limestone skin
-defName: `WVC_SkinColor_Limestone` | geneClass: `Verse.Gene`
-
-> Carriers of this gene have a unique skin color.
-
-
-
-**Selection weight (Genepack chance)**: 0.05% or 0.0005
-
-**In use by**:
- - [Golemkind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#golemkind)
-## Slate skin
-defName: `WVC_SkinColor_Slate` | geneClass: `Verse.Gene`
-
-> Carriers of this gene have a unique skin color.
-
-
-
-**Selection weight (Genepack chance)**: 0.05% or 0.0005
-
-**In use by**:
- - [Ashen](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#ashen)
- - [Deadcat](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#deadcat)
- - [Duplicator](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#duplicator)
- - [Golemkind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#golemkind)
- - [Sandycat](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#sandycat)
-## Bright pink skin
-defName: `WVC_SkinColor_ffb4dc_HEX` | geneClass: `Verse.Gene`
-
-> Carriers of this gene have a unique skin color.
-
-
-
-**Selection weight (Genepack chance)**: 0.05% or 0.0005
-## Bright orange skin
-defName: `WVC_SkinColor_ffdcb4_HEX` | geneClass: `Verse.Gene`
-
-> Carriers of this gene have a unique skin color.
-
-
-
-**Selection weight (Genepack chance)**: 0.05% or 0.0005
-
-**In use by**:
- - [Golyad](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#golyad)
-## Bright cian skin
-defName: `WVC_SkinColor_b4fff0_HEX` | geneClass: `Verse.Gene`
-
-> Carriers of this gene have a unique skin color.
-
-
-
-**Selection weight (Genepack chance)**: 0.05% or 0.0005
-## Bright red skin
-defName: `WVC_SkinColor_ffb4b4_HEX` | geneClass: `Verse.Gene`
-
-> Carriers of this gene have a unique skin color.
-
-
-
-**Selection weight (Genepack chance)**: 0.05% or 0.0005
-
-**In use by**:
- - [Lilif](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#lilif)
-## Bright green skin
-defName: `WVC_SkinColor_c8ffb4_HEX` | geneClass: `Verse.Gene`
-
-> Carriers of this gene have a unique skin color.
-
-
-
-**Selection weight (Genepack chance)**: 0.05% or 0.0005
-## Bright purple skin
-defName: `WVC_SkinColor_c8b4ff_HEX` | geneClass: `Verse.Gene`
-
-> Carriers of this gene have a unique skin color.
-
-
-
-**Selection weight (Genepack chance)**: 0.05% or 0.0005
 ## Bright blue skin
 defName: `WVC_SkinColor_b4c8ff_HEX` | geneClass: `Verse.Gene`
 
@@ -9050,63 +9122,6 @@ defName: `WVC_SkinColor_b4c8ff_HEX` | geneClass: `Verse.Gene`
 
 
 **Selection weight (Genepack chance)**: 0.05% or 0.0005
-## Dark blue skin
-defName: `WVC_SkinColor_DarkBlue` | geneClass: `Verse.Gene`
-
-> Carriers of this gene have a unique skin color.
-
-
-
-**Selection weight (Genepack chance)**: 0.05% or 0.0005
-
-**In use by**:
- - [Chimerkin](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#chimerkin)
-## Flesh red skin
-defName: `WVC_SkinColor_FleshRed` | geneClass: `Verse.Gene`
-
-> Carriers of this gene have a unique skin color.
-
-
-
-**Selection weight (Genepack chance)**: 0.05% or 0.0005
-
-**In use by**:
- - [Beholdkind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#beholdkind)
-## Flesh pink skin
-defName: `WVC_SkinColor_FleshPink` | geneClass: `Verse.Gene`
-
-> Carriers of this gene have a unique skin color.
-
-
-
-**Selection weight (Genepack chance)**: 0.05% or 0.0005
-
-**In use by**:
- - [Overrider](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#overrider)
- - [Fleshkind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#fleshkind)
-## Milk white skin
-defName: `WVC_SkinColor_MilkWhite` | geneClass: `Verse.Gene`
-
-> Carriers of this gene have a unique skin color.
-
-
-
-**Selection weight (Genepack chance)**: 0.05% or 0.0005
-
-**In use by**:
- - [Nociokin](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#nociokin)
- - [Reaperkind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#reaperkind)
-## Old bones
-defName: `WVC_SkinColor_OldBones` | geneClass: `Verse.Gene`
-
-> Carriers of this gene have a unique skin color.
-
-
-
-**Selection weight (Genepack chance)**: 0.05% or 0.0005
-
-**In use by**:
- - [Ripperkind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#ripperkind)
 
 # Miscellaneous - Xenotypes and Genes
 ## Not tasty
@@ -9179,25 +9194,6 @@ defName: `WVC_Dustogenic` | geneClass: `WVC_XenotypesAndGenes.Gene_BottomlessBel
 
 **In use by**:
  - [Feathered](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#feathered)
-## Sleepy stomach
-defName: `WVC_SleepyStomach` | geneClass: `WVC_XenotypesAndGenes.Gene_AddOrRemoveHediff`
-
-> Carriers of this gene get tired very quickly due to their slow metabolism, but they require very little food.
-
-
-- Complexity: +1
-- Metabolic efficiency: +1
-
-- Effects:
-	* Sleep fall rate x200%
-	* Rest rate multiplier x50%
-	* Hunger rate factor x20%
-
-**Selection weight (Genepack chance)**: 0.025% or 0.00025
-
-**In use by**:
- - [Blankind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#blankind)
- - [Golyad](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#golyad)
 ## Stone stomach
 defName: `WVC_StoneStomach` | geneClass: `WVC_XenotypesAndGenes.Gene_AddOrRemoveHediff`
 
@@ -9217,6 +9213,25 @@ defName: `WVC_StoneStomach` | geneClass: `WVC_XenotypesAndGenes.Gene_AddOrRemove
 
 **In use by**:
  - [Golemkind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#golemkind)
+## Sleepy stomach
+defName: `WVC_SleepyStomach` | geneClass: `WVC_XenotypesAndGenes.Gene_AddOrRemoveHediff`
+
+> Carriers of this gene get tired very quickly due to their slow metabolism, but they require very little food.
+
+
+- Complexity: +1
+- Metabolic efficiency: +1
+
+- Effects:
+	* Sleep fall rate x200%
+	* Rest rate multiplier x50%
+	* Hunger rate factor x20%
+
+**Selection weight (Genepack chance)**: 0.025% or 0.00025
+
+**In use by**:
+ - [Blankind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#blankind)
+ - [Golyad](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#golyad)
 ## Rest stomach
 defName: `WVC_RestStomach` | geneClass: `WVC_XenotypesAndGenes.Gene_RestStomach`
 
@@ -9247,19 +9262,6 @@ defName: `WVC_FamilyByBlood_Basic` | geneClass: `WVC_XenotypesAndGenes.Gene_Opin
 	* Cumulative +5 opinion about family members.
 
 **Selection weight (Genepack chance)**: 0.11% or 0.0011
-## Human-centric
-defName: `WVC_HumanCentric` | geneClass: `WVC_XenotypesAndGenes.Gene_Recluse`
-
-> Carriers of this gene cannot get along with non-intelligent creatures; they feel disgust for everything that is not a tool or a person.
-
-
-- Metabolic efficiency: +4
-
-- Effects:
-	* Decreases mood if there is any non-humans (ex: animals, mutants, mechs) in the colony.
-	* Ignores quest pawns.
-
-**Selection weight (Genepack chance)**: 0.022% or 0.00022
 ## One-man army
 defName: `WVC_OneManArmy` | geneClass: `WVC_XenotypesAndGenes.Gene_Recluse`
 
@@ -9276,6 +9278,19 @@ defName: `WVC_OneManArmy` | geneClass: `WVC_XenotypesAndGenes.Gene_Recluse`
 
 **In use by**:
  - [Nociokin](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#nociokin)
+## Human-centric
+defName: `WVC_HumanCentric` | geneClass: `WVC_XenotypesAndGenes.Gene_Recluse`
+
+> Carriers of this gene cannot get along with non-intelligent creatures; they feel disgust for everything that is not a tool or a person.
+
+
+- Metabolic efficiency: +4
+
+- Effects:
+	* Decreases mood if there is any non-humans (ex: animals, mutants, mechs) in the colony.
+	* Ignores quest pawns.
+
+**Selection weight (Genepack chance)**: 0.022% or 0.00022
 ## Mechabolism
 defName: `WVC_MecaBodyParts_Stomach` | geneClass: `Verse.Gene`
 
@@ -9345,6 +9360,23 @@ defName: `WVC_XenotypesAndGenes_RandomXenotypeForcer` | geneClass: `WVC_Xenotype
 
 
 **Selection weight (Genepack chance)**: 0.0056% or 5.6E-05
+## Healing stomach
+defName: `WVC_HealingStomach` | geneClass: `WVC_XenotypesAndGenes.Gene_HealingStomach`
+
+> Carriers of this gene have archites that synthesize nutrients during the regeneration.
+
+
+- Complexity: +3
+- Archite capsules: +1
+
+- Effects:
+	* Slowly regenerates wounds regardless of the pawn's healing factor.
+	* For each wound and each regenerated point, replenishes the hunger bar by 0.01
+
+**Selection weight (Genepack chance)**: 0.025% or 0.00025
+
+**In use by**:
+ - [Chimerkin](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#chimerkin)
 ## Super stomach
 defName: `WVC_SuperStomach` | geneClass: `WVC_XenotypesAndGenes.Gene_SuperMetabolism`
 
@@ -9366,23 +9398,6 @@ defName: `WVC_SuperStomach` | geneClass: `WVC_XenotypesAndGenes.Gene_SuperMetabo
 	* Removes: Ate low-class food: -8
 
 **Selection weight (Genepack chance)**: 0.025% or 0.00025
-## Healing stomach
-defName: `WVC_HealingStomach` | geneClass: `WVC_XenotypesAndGenes.Gene_HealingStomach`
-
-> Carriers of this gene have archites that synthesize nutrients during the regeneration.
-
-
-- Complexity: +3
-- Archite capsules: +1
-
-- Effects:
-	* Slowly regenerates wounds regardless of the pawn's healing factor.
-	* For each wound and each regenerated point, replenishes the hunger bar by 0.01
-
-**Selection weight (Genepack chance)**: 0.025% or 0.00025
-
-**In use by**:
- - [Chimerkin](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#chimerkin)
 ## Arrested study
 defName: `WVC_NoLearning` | geneClass: `WVC_XenotypesAndGenes.Gene_BackstoryChanger`
 
@@ -9516,52 +9531,6 @@ defName: `WVC_CyclicallySelfLearning` | geneClass: `WVC_XenotypesAndGenes.Gene_C
  - [Ferrkind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#ferrkind)
  - [Metalkin](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#metalkin)
  - [Rustkind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#rustkind)
-## Chemical analyzer
-defName: `WVC_MecaBodyParts_Nose` | geneClass: `Verse.Gene`
-
-> Carriers of this gene have archites that enhance their sense of smell and analyze surrounding odors.
-
-
-- Archite capsules: +1
-
-- Effects:
-	* Food poison chance x0%
-	* Global work speed +5%
-	* Work speed is unaffected by darkness.
-
-- Mood:
-	* Removes: Darkness: -5
-
-**Selection weight (Genepack chance)**: 0.125% or 0.00125
-
-**In use by**:
- - [Duplicator](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#duplicator)
-## Sound analyzer
-defName: `WVC_MecaBodyParts_Ear` | geneClass: `Verse.Gene`
-
-> Carriers of this gene have archites that enhance hearing and, by analyzing sounds, help carriers navigate even in complete darkness.
-
-
-- Archite capsules: +1
-
-- Effects:
-	* Global work speed +12%
-	* Hearing +5%
-	* Work speed is unaffected by darkness.
-
-- Immune to:
-	* Hearing loss
-
-- Mood:
-	* Removes: Darkness: -5
-
-**Selection weight (Genepack chance)**: 0.125% or 0.00125
-
-**In use by**:
- - [Ferrkind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#ferrkind)
- - [Mechakin](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#mechakin)
- - [Metalkin](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#metalkin)
- - [Rustkind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#rustkind)
 ## Visual analyzer
 defName: `WVC_MecaBodyParts_Eye` | geneClass: `Verse.Gene`
 
@@ -9588,6 +9557,52 @@ defName: `WVC_MecaBodyParts_Eye` | geneClass: `Verse.Gene`
  - [Mechakin](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#mechakin)
  - [Metalkin](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#metalkin)
  - [Rustkind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#rustkind)
+## Sound analyzer
+defName: `WVC_MecaBodyParts_Ear` | geneClass: `Verse.Gene`
+
+> Carriers of this gene have archites that enhance hearing and, by analyzing sounds, help carriers navigate even in complete darkness.
+
+
+- Archite capsules: +1
+
+- Effects:
+	* Global work speed +12%
+	* Hearing +5%
+	* Work speed is unaffected by darkness.
+
+- Immune to:
+	* Hearing loss
+
+- Mood:
+	* Removes: Darkness: -5
+
+**Selection weight (Genepack chance)**: 0.125% or 0.00125
+
+**In use by**:
+ - [Ferrkind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#ferrkind)
+ - [Mechakin](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#mechakin)
+ - [Metalkin](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#metalkin)
+ - [Rustkind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#rustkind)
+## Chemical analyzer
+defName: `WVC_MecaBodyParts_Nose` | geneClass: `Verse.Gene`
+
+> Carriers of this gene have archites that enhance their sense of smell and analyze surrounding odors.
+
+
+- Archite capsules: +1
+
+- Effects:
+	* Food poison chance x0%
+	* Global work speed +5%
+	* Work speed is unaffected by darkness.
+
+- Mood:
+	* Removes: Darkness: -5
+
+**Selection weight (Genepack chance)**: 0.125% or 0.00125
+
+**In use by**:
+ - [Duplicator](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#duplicator)
 ## Shared metabolism
 defName: `WVC_SharedMetabolism` | geneClass: `WVC_XenotypesAndGenes.Gene_SharedMetabolism`
 
@@ -9703,20 +9718,6 @@ defName: `WVC_AgeDebuff_Timeless` | geneClass: `Verse.Gene`
 
 **In use by**:
  - [Blankind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#blankind)
-## Super endurance
-defName: `WVC_MecaBodyParts_Spine` | geneClass: `Verse.Gene`
-
-> Carriers of this gene have strong skeletal structure.
-
-
-- Complexity: +2
-- Metabolic efficiency: -1
-
-- Effects:
-	* Carrying capacity x150%
-	* Armor - Blunt +15.0%
-
-**Selection weight (Genepack chance)**: 0.125% or 0.00125
 ## Lightweight
 defName: `WVC_MecaBodyParts_Leg` | geneClass: `Verse.Gene`
 
@@ -9739,6 +9740,20 @@ defName: `WVC_MecaBodyParts_Leg` | geneClass: `Verse.Gene`
  - [Mechakin](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#mechakin)
  - [Metalkin](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#metalkin)
  - [Rustkind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#rustkind)
+## Super endurance
+defName: `WVC_MecaBodyParts_Spine` | geneClass: `Verse.Gene`
+
+> Carriers of this gene have strong skeletal structure.
+
+
+- Complexity: +2
+- Metabolic efficiency: -1
+
+- Effects:
+	* Carrying capacity x150%
+	* Armor - Blunt +15.0%
+
+**Selection weight (Genepack chance)**: 0.125% or 0.00125
 ## Ghoul metabolism
 defName: `WVC_ResurgentCells_AnomalyStability` | geneClass: `WVC_XenotypesAndGenes.Gene_GhoulMetabolism`
 
@@ -9760,6 +9775,22 @@ defName: `WVC_ResurgentCells_AnomalyStability` | geneClass: `WVC_XenotypesAndGen
 
 **In use by**:
  - [Sandycat](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#sandycat)
+## Tentacle hands
+defName: `WVC_TentacleHands` | geneClass: `Verse.Gene`
+
+> Carriers of this gene have flexible, tentacle-like fingers that they can dexterously manipulate.
+
+
+- Complexity: +1
+- Metabolic efficiency: -2
+
+- Effects:
+	* Manipulation x120%
+
+**Selection weight (Genepack chance)**: 0.08% or 0.0008
+
+**In use by**:
+ - [Fleshkind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#fleshkind)
 ## Very weak hands
 defName: `WVC_AgeDebuff_Manipulation` | geneClass: `Verse.Gene`
 
@@ -9786,34 +9817,6 @@ defName: `WVC_AgeDebuff_Armless` | geneClass: `Verse.Gene`
 	* Manipulation x10%
 
 **Selection weight (Genepack chance)**: 0.025% or 0.00025
-## Tentacle hands
-defName: `WVC_TentacleHands` | geneClass: `Verse.Gene`
-
-> Carriers of this gene have flexible, tentacle-like fingers that they can dexterously manipulate.
-
-
-- Complexity: +1
-- Metabolic efficiency: -2
-
-- Effects:
-	* Manipulation x120%
-
-**Selection weight (Genepack chance)**: 0.08% or 0.0008
-
-**In use by**:
- - [Fleshkind](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#fleshkind)
-## Archite claws
-defName: `WVC_MecaBodyParts_Claws` | geneClass: `WVC_XenotypesAndGenes.Gene_AddOrRemoveHediff`
-
-> Carriers of this gene grow sharp claws that can serve as natural weapons.
-
-
-- Complexity: +2
-- Metabolic efficiency: -2
-- Archite capsules: +1
-
-
-**Selection weight (Genepack chance)**: 0.05% or 0.0005
 ## Kitty claws
 defName: `WVC_NaturalBodyParts_Claws` | geneClass: `WVC_XenotypesAndGenes.Gene_AddOrRemoveHediff`
 
@@ -9828,6 +9831,18 @@ defName: `WVC_NaturalBodyParts_Claws` | geneClass: `WVC_XenotypesAndGenes.Gene_A
 
 **In use by**:
  - [Sandycat](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Xenotypes#sandycat)
+## Archite claws
+defName: `WVC_MecaBodyParts_Claws` | geneClass: `WVC_XenotypesAndGenes.Gene_AddOrRemoveHediff`
+
+> Carriers of this gene grow sharp claws that can serve as natural weapons.
+
+
+- Complexity: +2
+- Metabolic efficiency: -2
+- Archite capsules: +1
+
+
+**Selection weight (Genepack chance)**: 0.05% or 0.0005
 ## Bioferrite tentacles
 defName: `WVC_BioferriteGrowths` | geneClass: `WVC_XenotypesAndGenes.Gene_Spawner`
 
@@ -9847,38 +9862,8 @@ defName: `WVC_BioferriteGrowths` | geneClass: `WVC_XenotypesAndGenes.Gene_Spawne
 	* Spawns 32 (xMet) biofferite every 8 days.
 
 **Selection weight (Genepack chance)**: 0.02% or 0.0002
-## Slate molt
-defName: `WVC_StoneChunkSpawner_Slate` | geneClass: `WVC_XenotypesAndGenes.Gene_Spawner`
-
-> Carriers of this gene have tough and rough skin, causing the carrier to shed in stone chunks.
-
-
-- Takes effect after age: 3
-
-- Complexity: +2
-
-- Effects:
-	* Golembond +6.0
-	* Spawns stonechunk every 10-15 days.
-
-**Selection weight (Genepack chance)**: 0.41% or 0.0041
-## Limestone molt
-defName: `WVC_StoneChunkSpawner_Limestone` | geneClass: `WVC_XenotypesAndGenes.Gene_Spawner`
-
-> Carriers of this gene have tough and rough skin, causing the carrier to shed in stone chunks.
-
-
-- Takes effect after age: 3
-
-- Complexity: +2
-
-- Effects:
-	* Golembond +6.0
-	* Spawns stonechunk every 10-15 days.
-
-**Selection weight (Genepack chance)**: 0.41% or 0.0041
-## Granite molt
-defName: `WVC_StoneChunkSpawner_Granite` | geneClass: `WVC_XenotypesAndGenes.Gene_Spawner`
+## Marble molt
+defName: `WVC_StoneChunkSpawner_Marble` | geneClass: `WVC_XenotypesAndGenes.Gene_Spawner`
 
 > Carriers of this gene have tough and rough skin, causing the carrier to shed in stone chunks.
 
@@ -9907,8 +9892,38 @@ defName: `WVC_StoneChunkSpawner_Sandstone` | geneClass: `WVC_XenotypesAndGenes.G
 	* Spawns stonechunk every 10-15 days.
 
 **Selection weight (Genepack chance)**: 0.41% or 0.0041
-## Marble molt
-defName: `WVC_StoneChunkSpawner_Marble` | geneClass: `WVC_XenotypesAndGenes.Gene_Spawner`
+## Granite molt
+defName: `WVC_StoneChunkSpawner_Granite` | geneClass: `WVC_XenotypesAndGenes.Gene_Spawner`
+
+> Carriers of this gene have tough and rough skin, causing the carrier to shed in stone chunks.
+
+
+- Takes effect after age: 3
+
+- Complexity: +2
+
+- Effects:
+	* Golembond +6.0
+	* Spawns stonechunk every 10-15 days.
+
+**Selection weight (Genepack chance)**: 0.41% or 0.0041
+## Limestone molt
+defName: `WVC_StoneChunkSpawner_Limestone` | geneClass: `WVC_XenotypesAndGenes.Gene_Spawner`
+
+> Carriers of this gene have tough and rough skin, causing the carrier to shed in stone chunks.
+
+
+- Takes effect after age: 3
+
+- Complexity: +2
+
+- Effects:
+	* Golembond +6.0
+	* Spawns stonechunk every 10-15 days.
+
+**Selection weight (Genepack chance)**: 0.41% or 0.0041
+## Slate molt
+defName: `WVC_StoneChunkSpawner_Slate` | geneClass: `WVC_XenotypesAndGenes.Gene_Spawner`
 
 > Carriers of this gene have tough and rough skin, causing the carrier to shed in stone chunks.
 
