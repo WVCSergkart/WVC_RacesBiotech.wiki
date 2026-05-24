@@ -478,6 +478,6 @@ https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#no-wound-healin
 https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#flesh-eye-skin
 https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#fleshmass-anomaly
 
-**When was added:**: 2.3.2
+**When was added:**: v2.3.2
 
 **Dev comment**: This xenotype isn't designed for the challenge "as is" and assumes the player will choose and configure their own limitations. Its primary focus is rapid reproduction and constant micromanagement of pawn genes. In normal play, however, it's very easy to use, even with its debuffs.
