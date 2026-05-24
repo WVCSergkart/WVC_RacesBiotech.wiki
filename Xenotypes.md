@@ -31,6 +31,8 @@ Therefore, despite the mod's focus on xenotypes, custom xenotypes are not in foc
 
 However, they have very weak immunity, they are unable to learn skills and very quickly forget the ones they have learned.
 
+**When was added:**: ???
+
 **Dev comment**: This xenotype was designed with a challenge in mind, but subsequently underwent a number of rethinking. Its current version should be the weakest of all xenotypes, but with the ability, with proper handling, to turn into a serious force.
 
 # Mechakin
@@ -46,6 +48,8 @@ They are immortal, they don't need sleep or comfort, they have a sharp tail scyt
 They can reproduce using a gestator, which is capable of [gestating xenotypes](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#xenotype-gestator) that are 40% genetically identical to them.
 
 They have an innate [mechlink](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#mechlinks) and need to [charge](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#rechargeable) instead of eating.
+
+**When was added:**: ???
 
 **Dev comment**: This xenotype was designed for solo mechanitor playtrough. It should not provide a challenge, but should provide a new experience for the mechanitor run.
 
@@ -65,6 +69,8 @@ They can [regrow](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WI
 
 Their genes can be duplicated and used as [genepacks](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#genemaker). They can also [implant](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#gene-implanters-reimplanters) their genes into others.
 
+**When was added:**: ???
+
 **Dev comment**: This is a fairly easy xenotype to play. It is very unpretentious, doesn't need medicine, and in playthrough with mechanoids, they don't even need food. This xenotype should be suitable for relaxed playthroughs.
 
 ## Ferrkind
@@ -75,6 +81,8 @@ Their genes can be duplicated and used as [genepacks](https://github.com/WVCSerg
 https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#chimera
 https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#ageless
 https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#sub-genes-1
+
+**When was added:**: ???
 
 **Dev comment**: --
 
@@ -98,6 +106,8 @@ Their [eyes](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#ey
 
 Their most important ability is the [duplicator](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#duplicator). Like the corrupted obelisk, they can create duplicates. Both of themselves and others.
 
+**When was added:**: ???
+
 **Dev comment**: Compared to other mecha-xenotypes, this one is weaker. And although it is not designed for difficult playthrough, it should give certain challenges in the absence of other xenotypes in the settlement.
 
 # Golyad
@@ -111,6 +121,8 @@ Being very weak and almost incapable of fighting on their own, this xenotype req
 
 They tire very quickly and require a lot of sleep. And any injuries can be fatal for them. However, they have excellent immunity and require very little food.
 
+**When was added:**: ???
+
 **Dev comment**: Being a combination of dryad and golem mechanics, this xenotype should not be difficult to play. Its main focus is solo tribal mechanitor playthrough diluted with dryads. The combination of gene mechanics is designed so that the player will have less direct control over the situation, where planning ahead is more important than reaction.
 
 # Golemkind
@@ -123,6 +135,8 @@ This xenotype has good armor, takes less damage and is not hunted by predators.
 Like the Golyad xenotype, this xenotype is capable of creating golems, but unlike the Golyads, it is entirely focused on [golems](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#golem-mechlink-golems-mechanoids).
 
 This xenotype requires very little [food](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#stone-stomach), but is very slow.
+
+**When was added:**: ???
 
 **Dev comment**: This xenotype was designed with a focus on golem mechanics. It has a significantly higher maximum golem limit than all other xenotypes. The difficulty balance of this xenotype should be medium, with its own strengths and weaknesses, and should be best suited for tribal mechanitor playthrough.
 
@@ -139,6 +153,8 @@ This xenotype can [implant](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki
 
 Most important stats, such as healig, immunity, hunger, work speed, etc. are randomized. And can be both positive and negative.
 
+**When was added:**: ???
+
 **Dev comment**: This xenotype was not created for challenge, but due to randomized stats may provide some challenge in playthrough.
 
 ## Resurgent
@@ -154,6 +170,8 @@ Hunger and rest depend on the level of cells. The more cells, the less the pawn 
 Resurgent cells are replenished automatically and are spent either on special xenotype abilities (such as clotting wounds) or other effects, such as supporting [Thralls](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#thrall-master-and-thrall) (1.5 only).
 
 [Thralls](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#thrall-master-and-thrall) are the main mechanic of this xenotype, with the help of it the player can raise the dead, thus creating workers or warriors for the colony.
+
+**When was added:**: ???
 
 **Dev comment**: This xenotype was not designed for challenge. With high resource values, it becomes very easy to play. However, it is not combat-oriented at all, and encounters with the enemy can cause some difficulties.
 
@@ -172,6 +190,8 @@ They are incredibly [beautiful](https://github.com/WVCSergkart/WVC_RacesBiotech/
 They can gain additional genes relative to their peers using the [feathered ageless](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#feathered-ageless) gene.
 
 The xenotype also has the [destined dead](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#destined-dead) gene, which with some chance (Default 12%) in the event of the death of a pawn, will spawn its copy.
+
+**When was added:**: ???
 
 **Dev comment**: -
 
@@ -192,6 +212,8 @@ The xenotype also has the [destined dead](https://github.com/WVCSergkart/WVC_Rac
 
 The last major and important mechanic of this xenotype is the [false mechlink](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#false-mechlink) gene. With the help of this gene, the colony can quickly be replenished with useful (or not so useful) mechanoids.
 
+**When was added:**: ???
+
 **Dev comment**: This xenotype is not intended as a challenge and the difficulty of playing with this xenotype directly depends on the starting conditions. Its main idea is a heroic playthrough with one pawn that will get a second chance, if it fails, again and again, and continue its story.
 
 ## Ashen
@@ -208,6 +230,8 @@ Pawns with this xenotype are not at all picky about food, and can satisfy their 
 
 The second major mechanic of this xenotype is the [scarifier](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#scarifier-wip). Pawns occasionally receive scars and buffs based on their numbers.
 
+**When was added:**: ???
+
 **Dev comment**: This xenotype is not at all designed for a challenge; it was designed with an eye to playthrough with no more than 5 pawns, where, depending on the threats, the player would change xenotypes to a more suitable one for the situation, without needing an army of 20+ pawns and hundreds of combat hamsters.
 
 # Lilif
@@ -222,6 +246,8 @@ They are [angelically beautiful](https://github.com/WVCSergkart/WVC_RacesBiotech
 They require a lot of hemogen and can obtain it in a variety of ways. [A](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#eternal-hunger), [B](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#psyfeeder), [C](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#blood-harvester)
 
 They are also blind and very weak physically. And they cannot [learn skills](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#telepath-study) in the standard way.
+
+**When was added:**: ???
 
 **Dev comment**: This xenotype was not designed for a hardcore challenge. And despite the rather significant debuffs, it will greatly simplify the game if handled correctly.
 
@@ -250,6 +276,8 @@ They can form a [psylink](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/G
 
 Their "[beauty](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#demon-beauty)" is very attractive to themselves, and repels others.
 
+**When was added:**: ???
+
 **Dev comment**: This xenotype's focus is on non-standard playthroughs, where you can neglect most of the necessary things, like food and medicine, but with a dependence on the refrigerator. Playthrough with this xenotype can be both difficult and incredibly easy. A colony of deadcats can be the strongest psycasters capable of defeating huge raids, but they are guaranteed to die from seasonal flu.
 
 # Sandycat
@@ -266,6 +294,8 @@ The xenotype spreads with the help of a special [implanter gene](https://github.
 
 Sandycats also cannot tolerate low temperatures; heat is necessary for their survival.
 
+**When was added:**: ???
+
 **Dev comment**: This is a rather difficult xenotype to play. Since, in addition to the unusual requirement for the temperature range, there is the need for “unusual food”. To feed one cat, it is recommended to keep at least 2 non-hemogenic pawns.
 
 # Bloodeater
@@ -280,6 +310,8 @@ They can also get the necessary [nutrients from the sun.](https://github.com/WVC
 Using bloodfeed they [charm](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#bloodfeeder-beauty) their victims, which slightly compensates for the negative debuff to opinion.
 
 They are virtually [immune](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#perfect-immunity-non-senescent-and-similar) to disease and can [spread](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#implanter-fang-non-archite) using their bloodfeed ability.
+
+**When was added:**: ???
 
 **Dev comment**: This xenotype is not intended for the challenge. And having many strengths, but also several weaknesses, it should be suitable for moderately difficult gameplay.
 
@@ -297,6 +329,8 @@ When exposed to sunlight, they [get burns](https://github.com/WVCSergkart/WVC_Ra
 Like bloodeaters, they can [implant](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#implanter-fangs) a copy of their genes using the bloodfeed ability.
 
 But the most important distinguishing feature is the [chimera mechanics](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#chimera). Chimera allows chimerkin to copy the genes of other pawns and implant them at will. But this has some limitations.
+
+**When was added:**: ???
 
 **Dev comment**: This xenotype is intended to be one hero's adventure in collecting genes. Being not difficult but with its weaknesses, this xenotype should be a kind of new experience in gene collecting.
 
@@ -318,6 +352,8 @@ They have a gene that helps them [build and repair (WIP)](https://github.com/WVC
 They also have the ability to [implant](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#incrementer) standard (vanilla mechanics based) implants without medication and instantly.
 
 They also slowly generate [research (WIP)](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#fleshmass-thinker-wip) points for the current non-anomaly project.
+
+**When was added:**: ???
 
 **Dev comment**: This xenotype has a very "crooked" balance curve. The start of this xenotype is quite difficult, but gradually it becomes easier, until the pawn becomes almost invulnerable. Genes that give _immortality do not work_ on this xenotype, since upon death the body is destroyed by the spawned fleshmass heart.
 
@@ -342,6 +378,8 @@ They have fairly high base survivability, but do not tolerate other pawns in the
 
 When they are resting or unconscious, they generate research points.
 
+**When was added:**: ???
+
 **Dev comment**: This xenotype is designed for mechanitor playthrough not limited by the player's resources. And the xenotype is designed so as to motivate the player to cleverly swap deathrest pawns between themselves, while formally remaining solo. This xenotype is very easy to play. _It's not meant to be difficult at all._ And it can cause difficulties only due to unfamiliarity with its mechanics.
 
 # Thrall (1.5 only)
@@ -362,6 +400,8 @@ The main mechanic of this xenotype is hybridization. Pawns with the genes of a [
 
 The genes are chosen randomly, but identical inputs will produce the same result.
 
+**When was added:**: ???
+
 **Dev comment**: Its main feature is gene hybridization, assembling a suitable xeno- set through trial and error. Unlike the chimera, the result is unpredictable, and it is essentially a more simplified version of the chimera. This xenotype is quite chaotic, and before the game starts, you might get a combination that will make the game considerably easier.
 
 # Reaperkind
@@ -373,6 +413,8 @@ https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#chimera
 https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#archiver-anomaly-dlc
 https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#dead-stomach
 https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#sub-genes-1
+
+**When was added:**: ???
 
 **Dev comment**: --
 
@@ -386,6 +428,8 @@ https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#thrall-master-a
 https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#eternal-hunger
 https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#sub-genes-1
 https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#hemogenic-scarless
+
+**When was added:**: ???
 
 **Dev comment**: --
 
@@ -403,6 +447,8 @@ https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#telepath
 https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#overrider
 https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#hivemind
 
+**When was added:**: ???
+
 **Dev comment**: --
 
 # Fleshkind
@@ -417,4 +463,21 @@ https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#duplicator
 https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#outcomes
 https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#flesh-eye-skin
 
+**When was added:**: ???
+
 **Dev comment**: --
+
+# Leper
+![Xenotype_Leper_v0](https://github.com/user-attachments/assets/aea969a2-cddf-4ae3-814e-e2e4a92fff88)
+
+**Leper** - are a shapeshifter xenotype focused on extremely rapid reproduction. Their strength increases gradually and can be flexibly modified by the fleshshaper gene. (Anomaly DLC)
+
+https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#fleshshaper
+https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#fleshmass-nucleus
+https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#no-wound-healing
+https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#flesh-eye-skin
+https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#fleshmass-anomaly
+
+**When was added:**: 2.3.2
+
+**Dev comment**: This xenotype isn't designed for the challenge "as is" and assumes the player will choose and configure their own limitations. Its primary focus is rapid reproduction and constant micromanagement of pawn genes. In normal play, however, it's very easy to use, even with its debuffs.
