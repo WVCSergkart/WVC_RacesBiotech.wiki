@@ -299,7 +299,7 @@ The metabolism limit depends on certain special genes. The default range is -5 t
 
 **Limits can be disabled in the settings.**
 
-## Devour (Anomaly DLC)
+## Devour (Anomaly DLC) (v2.3.2_Leper or below)
 Devour - This is a basic ability of the chimera gene. It allows the pawn to obtain one of the unique xenotypes, depending on the entity.
 
 Just select any pawn with the chimera gene, and then right-click on the entity, in the context menu there should be a button "devour". Depending on the requirements, after clicking, a message with a hint will pop up.
@@ -319,7 +319,7 @@ Each tool gene has its own characteristics and abilities; they differ in their o
 
 Most tools can be obtained through the Absorb mechanic, but some require secret or special conditions.
 
-### Sewn-in tools
+### Sewn-in tools (v2.3.2_Leper or below)
 By default, the Chimera has several built-in ways to obtain genes. For example, eating corpses and meat has a small chance of yielding one non-rare gene.
 
 Bloodfeed-copy is also built into the Chimera. Any gene that triggers bloodfeed allows the Chimera to copy a random gene from a target.
