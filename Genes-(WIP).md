@@ -166,6 +166,24 @@ This fork replaces similar mechanics of VRE with mechanics of my mod, including 
 
 Please note that this fork will not be compatible with mods that depend on the original.
 
+# Holder
+A simple gene in its concept, it is a temporary storage for pawns that have no tasks. It's a simplified version of the Archiver gene mechanics.
+
+The pawn inside the gene is partially frozen; only genes, hediffs, and abilities tick very slowly.
+
+Not all genes and hediffs tick; this depends on how well they were coded. That is, simply whether they support the vanilla tick interval.
+
+Pawns can be released from the gene at any time, either all at once or individually.
+
+While inside, pawns slowly regenerate all needs and cannot be killed by any effects.
+
+(_Req version 2.3.3 and above._)
+
+## Holded
+A gene that serves as a "pass" to the gene holder's storage.
+
+Pawns with this gene can be stored in the holder. They also automatically search for a holder if they have no tasks for too long.
+
 # Shapeshifter
 ![Gene_Shapeshifter_v1](https://github.com/user-attachments/assets/21e79412-30fd-4798-8090-a7b4940d433e)
 
