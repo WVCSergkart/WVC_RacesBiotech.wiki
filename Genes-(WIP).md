@@ -169,7 +169,7 @@ Please note that this fork will not be compatible with mods that depend on the o
 # Holder
 A simple gene in its concept, it is a temporary storage for pawns that have no tasks. It's a simplified version of the Archiver gene mechanics.
 
-The pawn inside the gene is partially frozen; only genes, hediffs, and abilities tick very slowly.
+The pawn inside the gene is partially frozen; only genes, hediffs, and abilities (very slowly) tick.
 
 Not all genes and hediffs tick; this depends on how well they were coded. That is, simply whether they support the vanilla tick interval.
 
