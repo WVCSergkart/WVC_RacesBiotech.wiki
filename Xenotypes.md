@@ -481,3 +481,16 @@ https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#fleshmass-anoma
 **When was added:**: v2.3.2
 
 **Dev comment**: This xenotype isn't designed for the challenge "as is" and assumes the player will choose and configure their own limitations. Its primary focus is rapid reproduction and constant micromanagement of pawn genes. In normal play, however, it's very easy to use, even with its debuffs.
+
+# Mechamata
+![Xenotype_Mechamata0c](https://github.com/user-attachments/assets/1179a767-2ae0-4fee-9592-b748ac474ec9)
+
+**Mechamata** - shapeshifter xenotype with a focus on passively scanning encountered xenotypes and acquiring their genes. Being hivemind xenotypes without the ability to use psychic abilities, they act as a skill repository for the hivemind and, being highly resilient, serve as a human shield.
+
+https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#shapeshifter
+https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#overrider
+https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#hivemind
+
+**When was added:**: v2.3.3
+
+**Dev comment**: -
