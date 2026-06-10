@@ -3,7 +3,7 @@ This page is a dump of all genes from the mod. The information about the genes p
 
 Use ctrl+f for navigation.
 
-This information is relevant for version: [v2.3.3_Mechamata](https://github.com/WVCSergkart/WVC_RacesBiotech/releases/tag/v2.3.3_Mechamata)
+This information is relevant for version: [v2.3.4_Stats](https://github.com/WVCSergkart/WVC_RacesBiotech/releases/tag/v2.3.4_Stats)
 
 # Archite
 ## Never dead
@@ -60,6 +60,7 @@ defName: `WVC_Backup` | geneClass: `WVC_XenotypesAndGenes.Gene_Backup`
 	* The pawn can be recalled through the console, summoned as a boss mechanoid.
 	* This summoning returns all pawns that died with this gene, if they still exist.
 	* Only a mechanitor can summon.
+	* Summon will fail if mechhive is deactivated.
 
 **Selection weight (Genepack chance)**: 0.0009999999% or 1E-05
 
@@ -1744,7 +1745,7 @@ defName: `WVC_HiveMind_Skills` | geneClass: `WVC_XenotypesAndGenes.Gene_HiveMind
 - Archite capsules: +3
 
 - Effects:
-	* Affects all owners of any gene of the hivemind series. Psy-deaf pawns are ignored.
+	* Affects all owners of any gene of the hivemind series.
 	* Efficiency of sync- depends on the size of the hive.
 	* From time to time, it synchronizes the skills levels.
 	* If the skill level increases, the experience is reset.
@@ -1766,7 +1767,7 @@ defName: `WVC_Hivemind_Thoughts` | geneClass: `WVC_XenotypesAndGenes.Gene_Hivemi
 - Archite capsules: +1
 
 - Effects:
-	* Affects all owners of any gene of the hivemind series. Psy-deaf pawns are ignored.
+	* Affects all owners of any gene of the hivemind series.
 	* Efficiency of sync- depends on the size of the hive.
 	* From time to time, shifts the mood of all hivemind pawns, relative to the total mood of all hivemind pawns.
 	* Mood offset and duration depends on the psy-sensitivity of the entire hivemind.
@@ -1784,7 +1785,7 @@ defName: `WVC_HiveMind_Needs` | geneClass: `WVC_XenotypesAndGenes.Gene_HiveMind_
 - Archite capsules: +1
 
 - Effects:
-	* Affects all owners of any gene of the hivemind series. Psy-deaf pawns are ignored.
+	* Affects all owners of any gene of the hivemind series.
 	* Efficiency of sync- depends on the size of the hive.
 	* From time to time, it synchronizes needs.
 	* Only recreation, comfort, outdoors, indoors, beauty are synchronized.
@@ -1806,7 +1807,7 @@ defName: `WVC_Hivemind_SharedFood` | geneClass: `WVC_XenotypesAndGenes.Gene_Hive
 - Archite capsules: +2
 
 - Effects:
-	* Affects all owners of any gene of the hivemind series. Psy-deaf pawns are ignored.
+	* Affects all owners of any gene of the hivemind series.
 	* Efficiency of sync- depends on the size of the hive.
 	* Synchronizes food needs between hivemind drones.
 	* Synchronization occurs to the average total value.
@@ -1943,6 +1944,7 @@ defName: `WVC_Hivemind_Regeneration` | geneClass: `WVC_XenotypesAndGenes.Gene_Hi
 
 - Effects:
 	* Healing: 4 hp/day * hivemind pawns.
+	* Affected by hivemind psy-sensitivity.
 	* Pawns with this gene are considered part of the Hivemind.
 
 **Selection weight (Genepack chance)**: 0% or 0
@@ -2001,7 +2003,7 @@ defName: `WVC_Hivemind_Traits` | geneClass: `WVC_XenotypesAndGenes.Gene_Hivemind
 ## Hivemind telepathy
 defName: `WVC_Hivemind_Telepathy` | geneClass: `WVC_XenotypesAndGenes.Gene_Hivemind_Telepathy`
 
-> Carriers of this gene can communicate telepathically with other drones of the hivemind.
+> Carriers of this gene create a telepathic network that allows hivemind drones to communicate over a distance.
 
 
 - Complexity: +1
@@ -2009,7 +2011,8 @@ defName: `WVC_Hivemind_Telepathy` | geneClass: `WVC_XenotypesAndGenes.Gene_Hivem
 - Archite capsules: +1
 
 - Effects:
-	* Carrier can enter into random social interaction with any hivemind pawn on the map, at any distance.
+	* From time to time, hivemind drones may engage in random social interactions at a distance, regardless of psy-sensitivity and the presence of this gene.
+	* Affected by hivemind psy-sensitivity.
 	* Pawns with this gene are considered part of the Hivemind.
 
 **Selection weight (Genepack chance)**: 0% or 0
@@ -4185,7 +4188,9 @@ defName: `WVC_Energyshifter` | geneClass: `WVC_XenotypesAndGenes.Gene_Energyshif
 	* Allows to change the xenotype at any time.
 	* Guaranteed to be inherited in normal pregnancy.
 	* Offsets nutrients as a % of maximum. Dependent on active sub-genes and total metabolism.
+	* The amount of endogenes affects the final post-process of offset. From x0.9 to x3.00
 	* Allows to turn sub-genes on and off.
+	* If mechhive is active, then share the database with other genes.
 
 **Selection weight (Genepack chance)**: 0.0044% or 4.4E-05
 
@@ -4486,6 +4491,7 @@ Tip: Use the genes settings gizmo to control the gene.
 	* Adding new xenogenes consumes genetic material depending on the complexity of the genes.
 	* Archite genes always consume all genetic material.
 	* The amount of genetic material can be seen on the gene label.
+	* If genes regrowing then genetic material stops accumulating, instead the duration of genes regrowing decreases.
 	* Resource offset: -6%/day
 
 **Selection weight (Genepack chance)**: 0% or 0
@@ -4495,7 +4501,7 @@ Tip: Use the genes settings gizmo to control the gene.
 ## Xenotypes researcher
 defName: `WVC_Energyshifter_XenotypesUnlocker` | geneClass: `WVC_XenotypesAndGenes.Gene_Energyshifter_XenotypesUnlocker`
 
-> Carriers of this gene have archites that can freely edit the owner's xenogenes.
+> Carriers of this gene have archites that are able to collect genetic information from surrounding pawns.
 
 
 - Requires: [Energyshifter](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-DUMP#energyshifter) ([Genes-WIP](https://github.com/WVCSergkart/WVC_RacesBiotech/wiki/Genes-(WIP)#energyshifter))
@@ -4506,9 +4512,10 @@ defName: `WVC_Energyshifter_XenotypesUnlocker` | geneClass: `WVC_XenotypesAndGen
 - Effects:
 	* Slowly researching new xenotypes for the energyshifter gene.
 	* Xenotypes are researched relative to encountered pawns.
-	* Once a day, the map is scanned and a list of pawns for research is compiled.
+	* Scans the map once a day and compiles a list of possible genes for research.
+	* Pawns and corpses are supported. Works for all maps.
 	* Every few hours, one unknown gene is researched.
-	* When a full set of genes is collected, a xenotype is unlocked.
+	* When a 70% set of genes is collected, a xenotype is unlocked.
 	* Any xenotypes and genes that the energyshifter has not yet received will be researched, regardless of whether they are default.
 	* Researched genes can be implanted with the xenogenes editor gene.
 	* Resource offset: -8%/day
@@ -4853,6 +4860,7 @@ Tip: Use the genes settings gizmo to control the gene.
 	* Allows to toggle mechanoid summoning.
 	* Summon mechs from 1 to 6 every 8-16 days.
 	* Increases the gestation time of mechs by x20
+	* Summon will fail if mechhive is deactivated.
 
 **Selection weight (Genepack chance)**: 0.2% or 0.002
 ## Hemogenic charge
@@ -5562,7 +5570,7 @@ Tip: Use the genes settings gizmo to control the gene.
 	* Perfect memory
 
 - Effects:
-	* Guaranteed to teach 1 level in each skill every 12 days.
+	* Guaranteed to teach 1 level in each skill every 20 days.
 	* This gene is not mutually exclusive with similar genes.
 
 **Selection weight (Genepack chance)**: 0% or 0
@@ -5579,7 +5587,7 @@ Tip: Use the genes settings gizmo to control the gene.
 
 - Effects:
 	* Global learning factor x0%
-	* Recreation: 33 %/day
+	* Recreation: 66 %/day
 	* This gene is not mutually exclusive with similar genes.
 
 **Selection weight (Genepack chance)**: 0% or 0
@@ -9739,6 +9747,12 @@ defName: `WVC_OneManArmy` | geneClass: `WVC_XenotypesAndGenes.Gene_Recluse`
 - Effects:
 	* Decreases mood if there is more than 1 pawn in the colony.
 	* Ignores all quest, prisoner, anomaly mutant and deathresting pawns.
+
+- Mood:
+	* Removes: Denied joining: -3
+	* Removes: Colonist banished: -3
+	* Removes: Colonist banished to death: -6
+	* Removes: Prisoner banished to death: -4
 
 **Selection weight (Genepack chance)**: 0.022% or 0.00022
 
