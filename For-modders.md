@@ -2,7 +2,7 @@
 A special def that is needed for compatibility with other mods.
 
 ```xml
-  <WVC_XenotypesAndGenes.XenotypesAndGenesListDef>
+  <WVC_XenotypesAndGenes.UtilityDef>
 	<defName>NewListDef</defName>
 	<!-- List of backstories that will not be overridden by the backstory changer. Required backstory defNames -->
 	<blackListedBackstoryForChanger>
@@ -52,7 +52,7 @@ A special def that is needed for compatibility with other mods.
 	<hivemindGeneTypes>
 	  <!-- <li>SomeMode.SomeGeneClass</li> -->
 	</hivemindGeneTypes>
-  </WVC_XenotypesAndGenes.XenotypesAndGenesListDef>
+  </WVC_XenotypesAndGenes.UtilityDef>
 ```
 
 # Duplicator outcomes
