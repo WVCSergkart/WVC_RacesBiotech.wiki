@@ -79,3 +79,39 @@ A gene can only be obtained if the pawn does not have the gene and the gene's pr
 	</geneDefs>
   </WVC_XenotypesAndGenes.DuplicatorOutcomeDef>
 ```
+
+# Xenotype morph/Targeted morph
+
+Allows to create a targeted morph into the desired xenotype/xenotypes.
+
+Example:
+```xml
+  <GeneDef ParentName="WVC_XenotypesAndGenes_GeneMorpher_SubGenes">
+	<defName>MOD_MorphTargeter_DirtmoleGenie</defName>
+	<label>targeted morph (dirtmole and genie)</label>
+	<description>Carriers of this gene can only morph into dirthmole or genie.</description>
+	<descriptionHyperlinks>
+	  <XenotypeDef>Dirtmole</XenotypeDef>
+	  <XenotypeDef>Genie</XenotypeDef>
+	</descriptionHyperlinks>
+	<geneClass>WVC_XenotypesAndGenes.Gene_MorpherXenotypeTargeter</geneClass>
+	<iconPath>WVC/UI/Genes/Gene_MorpherSubGene_TargetUndead</iconPath>
+	<displayOrderInCategory>-50.100</displayOrderInCategory>
+	<customEffectDescriptions>
+		<li>Limits the morph to 2 possible xenotypes: Feathered and Ashen.</li>
+	</customEffectDescriptions>
+	<exclusionTags>
+		<li>WVC_MorphCondition_Targeter</li>
+	</exclusionTags>
+	<modExtensions>
+		<li Class="WVC_XenotypesAndGenes.GeneExtension_Giver">
+			<morpherXenotypeChances>
+			  <Dirtmole>0.80</Dirtmole>
+			  <Genie>0.20</Genie>
+			</morpherXenotypeChances>
+		</li>
+	</modExtensions>
+  </GeneDef>
+```
+
+Pawns with the gene from the example will morph into the dirtmole or genie xenotype.
