@@ -1,4 +1,4 @@
-# General information
+# Main
 This page is updated with low priority. Therefore, most mechanics that can be used as an XML modder may not be mentioned here.
 
 If for any reason you want to use a mod as a framework, and you know what the mod does but are unsure whether it can be utilized in XML, please create a thread in the discussions or issues with your question. I'll try to answer and add information where possible. This will help keep this page more or less up-to-date.
